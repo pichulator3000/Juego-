@@ -2413,593 +2413,15 @@ window.DECK = {
         }
       ]
     },
-    "series_tv": {
-      "icon": "📺",
+    "serie_got": {
+      "icon": "🐉",
       "color": "var(--violet)",
+      "group": "series",
+      "name": "Game of Thrones",
       "questions": [
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el segundo nombre de Ted Mosby?",
-          "answer": "Evelyn"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la ciudad y estado donde creció Marshall Eriksen?",
-          "answer": "St. Cloud, Minnesota"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del pueblo natal de Ted Mosby?",
-          "answer": "Shaker Heights, Ohio"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué acrónimo define exactamente el trabajo que hace Barney Stinson en GNB?",
-          "answer": "P.L.E.A.S.E. (Provide Legal Exculpation And Sign Everything)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la alter ego grunge, oscura y depresiva de Robin Sparkles en los años 90?",
-          "answer": "Robin Daggers"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el título de la exitosa canción de despecho que lanza Robin Daggers?",
-          "answer": "P.S. I Love You"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la película inmensamente exitosa que escribe Tony sobre su historia con Stella y Ted?",
-          "answer": "The Wedding Bride (La Novia de la Boda)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del ridículo personaje villano de la película que está basado claramente en Ted?",
-          "answer": "Jed Mosley"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es la única regla de oro, aparte del nombre, para pertenecer a la banda musical de Marshall en la universidad?",
-          "answer": "Todos deben ser bajistas"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la banda universitaria de Marshall y Brad?",
-          "answer": "The Funk, The Whole Funk, and Nothing But The Funk"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre completo de \"La Madre\"?",
-          "answer": "Tracy McConnell"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la compañera de cuarto de La Madre, con quien Ted sale primero?",
-          "answer": "Cindy"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la banda musical en la que toca el bajo La Madre y que contratan para la boda de Barney?",
-          "answer": "Superfreakonomics"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del edificio en Nueva York que Ted Mosby finalmente logra diseñar y construir para GNB?",
-          "answer": "GNB Tower (Torre GNB)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el histórico y deteriorado edificio que Zoey intenta salvar de la demolición de GNB?",
-          "answer": "The Arcadian (El Arcadian)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el apodo de la mujer con la que Barney se \"casa\" falsamente para complacer a su madre?",
-          "answer": "Betty"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del hermano afroamericano y gay de Barney?",
-          "answer": "James Stinson"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿en qué lugar exacto se hace Ted el tatuaje de la mariposa azul tras una noche de borrachera?",
-          "answer": "En la espalda baja (un tramp stamp)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué objeto roba Ted del restaurante \"Carmichael's\" en su primera cita con Robin?",
-          "answer": "Un corno francés azul"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿dónde olvida inicialmente La Madre su paraguas amarillo, el cual luego recoge Ted?",
-          "answer": "En la fiesta del Día de San Patricio"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es la palabra de seguridad universal y secreta que tienen Marshall y Lily para detener peleas?",
-          "answer": "Marshmallow (Malvavisco)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿dónde esconde Lily compulsivamente su inmensa deuda de tarjetas de crédito?",
-          "answer": "En el clóset secreto (Caja de la vergüenza)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la stripper rusa que resulta ser la doppelganger idéntica de Lily?",
-          "answer": "Jasmine"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué profesión tiene la doppelganger idéntica de Barney Stinson?",
-          "answer": "Ginecólogo / Especialista en fertilidad (Dr. John Stangel)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el bar y negocio que Ted y Barney deciden abrir temporalmente en el departamento?",
-          "answer": "Puzzles"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del pub irlandés debajo del apartamento donde siempre se juntan?",
-          "answer": "MacLaren's Pub"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la cabra que Ted encuentra en el baño en su cumpleaños?",
-          "answer": "Missy"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el título del exitoso primer y único hit pop adolescente de Robin Sparkles en Canadá?",
-          "answer": "Let's Go to the Mall"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el compañero adolescente de televisión de Robin que resuelve misterios matemáticos en el espacio?",
-          "answer": "Alan Thicke (y Jessica Glitter)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué canción épica y antigua suena infinitamente cada vez que Marshall maneja su amado auto Fiero?",
-          "answer": "I'm Gonna Be (500 Miles) de The Proclaimers"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre completo del primer hijo de Marshall y Lily?",
-          "answer": "Marvin Waitforit Eriksen"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llaman los dos hijos de Ted y Tracy a los que él les cuenta la historia en el futuro?",
-          "answer": "Penny y Luke"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿quién es el ídolo de la infancia de Barney, el actor de Karate Kid al que él considera el verdadero héroe?",
-          "answer": "William Zabka"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué famoso presentador de televisión estadounidense organiza la boda oficial entre Barney y Robin?",
-          "answer": "Ninguno oficial, los casa el propio Barney (y luego en la serie la ceremonia es oficiada por un ministro, pero la primera \"boda\" falsa en Atlantic City es oficiada por el capitán de un barco falso... En la verdadera los casa Barney y Marshall). Corrección de seguridad: ¿Quién oficia legalmente la boda de Marshall y Lily? (Barney Stinson)."
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre de la firma de arquitectura independiente que Ted funda en su propio apartamento?",
-          "answer": "Mosbius Designs"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿quién de los protagonistas es designado legalmente como el \"Comisionado de la Apuesta de Cachetadas (Slap Bet)\"?",
-          "answer": "Lily Aldrin"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el número exacto, casi estadísticamente imposible, que Barney usa para todas sus estadísticas inventadas?",
-          "answer": "83"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre de la chica con \"ojos de loca\" (Crazy Eyes) que rompe los premios de Marshall?",
-          "answer": "Chloe"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la jugada maestra y engañosa del Playbook que Barney usa para proponerle matrimonio a Robin?",
-          "answer": "The Robin"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del alter ego millonario y aventurero que Barney usa y que tiene su propia página web en internet?",
-          "answer": "Lorenzo Von Matterhorn"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿a qué prestigiosa universidad asistieron Ted, Marshall y Lily?",
-          "answer": "Wesleyan University"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es la extravagante y ridícula prenda de vestir que Barney es forzado a usar durante un año tras perder una apuesta?",
-          "answer": "La Corbata de Patitos (Ducky Tie)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el \"Hombre Desnudo\", el chico que inventó la técnica de desnudarse en la primera cita?",
-          "answer": "Mitch"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el excéntrico millonario ex esposo de Zoey que está obsesionado con los barcos?",
-          "answer": "El Capitán (George van Smoot)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué bebida alcohólica exclusiva y carísima exige Robin beber siempre sin hielo?",
-          "answer": "Whisky Glen McKenna"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el perro rescatado por Robin y su ex novio argentino Gael?",
-          "answer": "Scooby"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué evento o elemento es el protagonista del mayor misterio sin resolver de Ted al despertar tras emborracharse?",
-          "answer": "El incidente de la Piña (The Pineapple Incident)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la canción original que canta Marshall para celebrar cada vez que le da una cachetada a Barney?",
-          "answer": "You Just Got Slapped"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la antigua novia del instituto con la que Ted se reencuentra cíclicamente y siempre termina mal?",
-          "answer": "Karen"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es la fobia irracional que sufre el jefe de Marshall, Arthur Hobbs, que lo hace gritar incontrolablemente?",
-          "answer": "Gritar a sus empleados (o su obsesión por su perro Tugboat)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué famosa figura del pop femenino fue atacada físicamente por Stella en un centro comercial, dejándola vetada?",
-          "answer": "Ninguna (Dato corregido de seguridad). ¿Quién fue la famosa invitada especial que interpretó a Abby, la recepcionista de la clínica de Stella? (Britney Spears)."
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué película de acción ven sagradamente Ted, Marshall y Barney cada vez que están deprimidos o es el Día de San Valentín?",
-          "answer": "Depredador (Predator)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el título del enorme cartel rojo que cuelgan en el departamento cada vez que el grupo debe confrontar a alguien?",
-          "answer": "Intervention (Intervención)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el padre de Lily, que es un creador de juegos de mesa fracasados?",
-          "answer": "Mickey Aldrin"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el número original de cachetadas que Marshall gana el derecho a darle a Barney tras descubrir que Robin era Robin Sparkles?",
-          "answer": "5 cachetadas"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la panadería o repostería en Victoria donde trabaja cuando conoce a Ted?",
-          "answer": "Buttercup Bake Shop"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el segundo éxito musical que graba Robin Sparkles en la playa, revelado en la tercera temporada?",
-          "answer": "Sandcastles in the Sand"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué idioma habla secretamente Carl el cantinero, lo que le permite entender los insultos de los clientes?",
-          "answer": "Líbano/Árabe"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el \"manual\" de estafas y trucos para ligar mujeres que escribe Barney Stinson?",
-          "answer": "The Playbook (El Libro de Jugadas)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué tipo de comida chatarra está buscando Marshall desesperadamente por todo Nueva York durante un episodio entero?",
-          "answer": "La mejor hamburguesa del mundo"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué frase o regla inmortal inventa Barney que prohíbe las citas con mujeres mayores a una cierta edad si la relación edad/belleza no coincide?",
-          "answer": "La regla de platino"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el juego inventado por el grupo que consiste en beber cada vez que Robin dice la palabra \"Pero um\" (But um) en su programa de televisión?",
-          "answer": "El juego de beber de Robin Scherbatsky"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el presentador de noticias compañero de Robin, egocéntrico y famoso por siempre usar frases cliché?",
-          "answer": "Sandy Rivers"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la obra de teatro insufrible y vanguardista que monta Lily para torturar emocionalmente a Barney?",
-          "answer": "Suck It, Lily (Chúpate esa, Lily)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la canción principal y grandiosa que Barney interpreta en el episodio especial número 100 defendiendo su vestuario?",
-          "answer": "Nothing Suits Me Like a Suit (Nada me queda como un traje)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿dónde viaja finalmente Lily cuando abandona a Marshall antes de su primera boda y cancela el compromiso?",
-          "answer": "A San Francisco (a un programa de arte)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué actor o estrella del pop aparece sorpresivamente como el acompañante de Robin al matrimonio de Barney en la boda imaginaria/chiste?",
-          "answer": "Enrique Iglesias (como Gael)"
-        },
-        {
-          "text": "En Friends, ¿a nombre de quién está dirigida la suscripción de la revista TV Guide que llega al apartamento de Joey y Chandler?",
-          "answer": "Miss Chanandler Bong"
-        },
-        {
-          "text": "En Friends, ¿cuál es el número final y definitivo del apartamento de Monica tras el cambio de numeración en la primera temporada?",
-          "answer": "20"
-        },
-        {
-          "text": "En Friends, ¿cuál es el segundo nombre de Chandler Bing?",
-          "answer": "Muriel"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la falsa identidad y nombre constante que utiliza Phoebe Buffay cuando necesita mentir?",
-          "answer": "Regina Phalange"
-        },
-        {
-          "text": "En Friends, ¿cuál es el nombre completo falso que Joey inventa y usa recurrentemente cuando se presenta en situaciones comprometedoras?",
-          "answer": "Ken Adams"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el pingüino de peluche que Joey abraza para dormir y no quiere compartir con la hija de Rachel?",
-          "answer": "Hugsy"
-        },
-        {
-          "text": "En Friends, ¿cuál es el nombre del mono capuchino mascota de Ross que termina convirtiéndose en una estrella de Hollywood?",
-          "answer": "Marcel"
-        },
-        {
-          "text": "En Friends, ¿cuál es la dirección exacta e inventada en el extranjero a la que Chandler afirma mudarse para huir de Janice?",
-          "answer": "15 Yemen Road, Yemen (Calle Yemen 15, Yemen)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la estrambótica representante de actores que le consigue trabajos a Joey Tribbiani?",
-          "answer": "Estelle Leonard"
-        },
-        {
-          "text": "En Friends, ¿cuáles son los nombres de pila de las dos hermanas millonarias y malcriadas de Rachel Green?",
-          "answer": "Jill y Amy"
-        },
-        {
-          "text": "En Friends, ¿cuál es el nombre del personaje médico que interpreta Joey en la teleserie Days of Our Lives (Los Días de Nuestra Vida)?",
-          "answer": "Dr. Drake Ramoray"
-        },
-        {
-          "text": "En Friends, ¿cómo se llamaba el millonario que quería convertirse en campeón de la Ultimate Fighting Champion (UFC) y que fue novio de Monica?",
-          "answer": "Pete Becker"
-        },
-        {
-          "text": "En Friends, ¿qué animal es y cómo se llama la macabra mascota sin pelo que Rachel compra por 1.000 dólares?",
-          "answer": "Un gato esfinge (Sphynx) llamado Mrs. Whiskerson"
-        },
-        {
-          "text": "En Friends, ¿qué error comete Rachel al cocinar un postre tradicional inglés (Trifle) para el Día de Acción de Gracias?",
-          "answer": "Mezcla la receta con la de un pastel de carne (Shepherd's pie)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la filosofía de arte marcial que Ross asegura dominar, definida como \"un estado de total conciencia\"?",
-          "answer": "Unagi"
-        },
-        {
-          "text": "En Friends, ¿cuál es la famosa excusa de tres palabras que Ross grita repetidamente para justificar haberse acostado con otra chica?",
-          "answer": "\"We were on a break!\" (¡Estábamos dándonos un tiempo!)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el apodo vergonzoso que Mónica recibía cuando jugaba hockey sobre césped en la secundaria debido a su peso?",
-          "answer": "Big Fat Goalie (Gran portera gorda)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la tienda de muebles donde Rachel compra toda la decoración de su departamento escondiéndoselo a Phoebe?",
-          "answer": "Pottery Barn"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la esposa inglesa de Ross con la que se casa en Londres y que le exige dejar de ver a Rachel?",
-          "answer": "Emily Waltham"
-        },
-        {
-          "text": "En Friends, ¿cuál es el nombre del científico que es el gran amor de Phoebe pero que se muda a Minsk por años?",
-          "answer": "David"
-        },
-        {
-          "text": "En Friends, ¿qué palabra escribe Rachel mal en su currículum, dejándola en ridículo en las entrevistas de trabajo?",
-          "answer": "Compuper (en vez de computer)"
-        },
-        {
-          "text": "En Friends, ¿qué forma y material tiene el codiciado trofeo familiar de los hermanos Geller (La Copa Geller)?",
-          "answer": "Un muñeco troll clavado en un trozo de madera"
-        },
-        {
-          "text": "En Friends, ¿cuál era el nombre de la banda musical que formaron Ross y Chandler cuando estaban en la universidad?",
-          "answer": "Way, No Way"
-        },
-        {
-          "text": "En Friends, ¿cómo le llama Chandler a su tercer pezón o pezón supernumerario?",
-          "answer": "Un \"nubbin\" (botón)"
-        },
-        {
-          "text": "En Friends, ¿cuáles son los nombres de los tres trillizos que Phoebe da a luz para su hermano?",
-          "answer": "Frank Jr. Jr., Leslie y Chandler"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el juego de cartas totalmente inventado por Chandler con reglas absurdas para regalarle dinero a Joey sin que se ofenda?",
-          "answer": "Cups (Copas)"
-        },
-        {
-          "text": "En Friends, ¿a qué ciudad de Estados Unidos es trasladado Chandler por error en su trabajo tras quedarse dormido en una junta?",
-          "answer": "Tulsa (Oklahoma)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el diner temático de los años 50 donde Monica tiene que trabajar disfrazada usando pelucas y senos falsos?",
-          "answer": "Moondance Diner"
-        },
-        {
-          "text": "En Friends, ¿cuál es la famosa y seductora frase que Joey utiliza como su táctica infalible para conquistar mujeres?",
-          "answer": "\"How you doin'?\" (¿Cómo te va?)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama la madre de Chandler, que es una famosísima y atractiva autora de novelas eróticas?",
-          "answer": "Nora Tyler Bing"
-        },
-        {
-          "text": "En Friends, ¿qué profesión falsa usa Chandler para impresionar a un chico para Phoebe que resulta estar casado? (Corrección) ¿Cuál era el trabajo original e incomprensible de Chandler antes de renunciar en la temporada 9?",
-          "answer": "Análisis estadístico y reconfiguración de datos"
-        },
-        {
-          "text": "En Friends, ¿quién es el actor principal de Hollywood del cual Joey es contratado para ser su \"doble de trasero\" en la ducha?",
-          "answer": "Al Pacino"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el estricto jefe de Rachel en Ralph Lauren que le hace seis interminables entrevistas?",
-          "answer": "El Sr. Zelner"
-        },
-        {
-          "text": "En Friends, ¿cuál es el libro clásico favorito de Joey que mete al congelador cada vez que se asusta leyéndolo?",
-          "answer": "El Resplandor (The Shining)"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el compañero de piso psicópata de Chandler que seca frutas y lo acusa de matar a su pez?",
-          "answer": "Eddie Menuek"
-        },
-        {
-          "text": "En Friends, ¿qué animal está representado en la gigante y fea estatua de cerámica blanca que Joey compra cuando se vuelve rico?",
-          "answer": "Un perro (un galgo)"
-        },
-        {
-          "text": "En Friends, ¿qué famoso cantante británico de rock hace un cameo como él mismo en Londres cantando junto al sombrero de Joey?",
-          "answer": "No cantando (esa es una trampa común), pero Sarah Ferguson aparece. ¿Qué animal exótico tiene Chandler alergia o miedo profundo según revelan en la serie? (Los perros)."
-        },
-        {
-          "text": "En Friends, ¿qué instrumento musical intenta tocar obsesivamente Ross demostrando un \"talento\" inexistente llamado \"el Sonido\"?",
-          "answer": "El teclado electrónico"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el vecino del piso de abajo que constantemente se queja del ruido y usa una escoba para golpear el techo?",
-          "answer": "El señor Heckles"
-        },
-        {
-          "text": "En Friends, ¿quién de los seis amigos compra el departamento del \"Hombre desnudo feo\" al otro lado de la calle?",
-          "answer": "Ross Geller"
-        },
-        {
-          "text": "En Friends, ¿cuál es el título del cómic que Ross dibujaba cuando era un niño nerd?",
-          "answer": "Science Boy (El Chico Ciencia)"
-        },
-        {
-          "text": "En Friends, ¿qué popular canción pop ensaya Ross tocando la gaita escocesa de forma espantosa para la boda de Mónica y Chandler?",
-          "answer": "Celebration de Kool & The Gang"
-        },
-        {
-          "text": "En Friends, ¿de qué color es el icónico sofá de terciopelo que el grupo siempre ocupa en la cafetería Central Perk?",
-          "answer": "Naranja"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el extravagante show en Las Vegas que protagoniza el padre transgénero de Chandler?",
-          "answer": "Viva Las Gaygas"
-        },
-        {
-          "text": "En Friends, ¿qué película de culto de los años 80 es en realidad la película favorita de Rachel, a pesar de que ella dice que es \"Relaciones Peligrosas\"?",
-          "answer": "Weekend at Bernie's (Este muerto está muy vivo)"
-        },
-        {
-          "text": "En Friends, ¿quién es la chica de la fotocopiadora con la que Ross se acuesta la misma noche que termina con Rachel?",
-          "answer": "Chloe"
-        },
-        {
-          "text": "En Friends, ¿cuál es el único tomo de la enciclopedia universal que Joey puede permitirse comprar de un vendedor puerta a puerta?",
-          "answer": "La letra V"
-        },
-        {
-          "text": "En Friends, ¿qué nombre usa Phoebe para su alter ego y canción cuando graba profesionalmente \"Smelly Cat\" y descubre que fue doblada?",
-          "answer": "No la nombra diferente, la engañan. Pregunta exacta: ¿Quién es la hermana gemela malvada de Phoebe que usa su nombre para grabar pornografía?"
-        },
-        {
-          "text": "En Friends, ¿qué hay oculto y bajo llave en el misterioso clóset secreto del departamento de Monica que Chandler finalmente logra abrir?",
-          "answer": "Un absoluto caos de basura y objetos desordenados"
-        },
-        {
-          "text": "En Friends, ¿de qué profesión trabajaba originalmente la ex esposa lesbiana de Ross, Carol Willick?",
-          "answer": "Profesora de escuela"
-        },
-        {
-          "text": "En Friends, ¿qué número de veces exactas se ha casado y divorciado Ross a lo largo de toda su vida antes del final de la serie?",
-          "answer": "Tres veces (Carol, Emily y Rachel)"
-        },
-        {
-          "text": "En Friends, ¿quién de los seis amigos detesta el Día de Acción de Gracias porque coincide con el día en que sus padres anunciaron su divorcio?",
-          "answer": "Chandler Bing"
-        },
-        {
-          "text": "En Friends, ¿cuál es la palabra o señal clave secreta que Joey y Chandler usan para advertir peligro o que alguien feo se acerca en Inglaterra?",
-          "answer": "Vicar (Vicario)"
-        },
-        {
-          "text": "En Friends, ¿qué apodo despectivo usaban Ross y Monica en la adolescencia para referirse secretamente al joven Chandler cuando iba a su casa?",
-          "answer": "El niño de los zapatos divertidos (o el sabelotodo)"
-        },
-        {
-          "text": "En Friends, ¿qué famosa fobia irracional sufre Ross Geller, la cual sus amigos no pueden creer?",
-          "answer": "Miedo al helado (porque está muy frío y le duele el cerebro)"
-        },
-        {
-          "text": "En Friends, ¿cuál es el apodo del robot detective con el que Joey co-protagoniza su propia serie de televisión?",
-          "answer": "C.H.E.E.S.E. (Queso)"
-        },
-        {
-          "text": "En Friends, ¿cuántas hermanas mujeres exactas tiene Joey Tribbiani, y con una de ellas se acuesta Chandler estando borracho?",
-          "answer": "Siete hermanas"
-        },
-        {
-          "text": "En Friends, ¿quién es el esposo de Phoebe en la última temporada de la serie y que toca el piano de aire?",
-          "answer": "Mike Hannigan"
-        },
-        {
-          "text": "En Friends, ¿qué doloroso y enorme animal marino le pica en la pierna a Monica en la playa, obligando a Chandler a orinar sobre ella?",
-          "answer": "Una medusa"
-        },
-        {
-          "text": "En Friends, ¿cómo se llamaba el hombre calvo que fue el prometido al cual Rachel abandonó en el altar en el primer episodio de la serie?",
-          "answer": "Barry Farber"
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el complejo juego de concursos televisivo que Joey audiciona para presentar, y donde los concursantes pueden \"girar la Rueda del Caos\"?",
-          "answer": "Bamboozled"
-        },
-        {
-          "text": "En Friends, ¿quién fue el compañero de cuarto intermedio de Monica, un viejo desnudo, antes de que Rachel se mudara con ella?",
-          "answer": "Nadie, vivía sola (o con Phoebe anteriormente). Dato exacto: ¿Cuál era la profesión de la persona que vivía con Monica antes de Rachel? (Phoebe era masajista)."
-        },
-        {
-          "text": "En Friends, ¿qué animal del zoológico de San Diego obligan a transportar en un vuelo a Ross como castigo tras perder los estribos por su sándwich?",
-          "answer": "Ninguno (es suspendido). Dato exacto: ¿Qué le escribió Ross a la nota de su sándwich de pavo en el trabajo? (The Moist Maker / El Hacedor de Humedad)."
-        },
-        {
-          "text": "En Friends, ¿cuál es el apodo secreto o identidad de superhéroe que Phoebe inventó que tenía de niña tras ver cómics?",
-          "answer": "Supergirl no, Phoebe no tenía superhéroe. Dato exacto: ¿A qué cantante famoso cree Phoebe que es su padre debido a una mentira de su abuela? (El hombre de los comerciales de perfume/Goma de mascar o Einstein). Es Albert Einstein en la foto."
-        },
-        {
-          "text": "En Friends, ¿cómo se llama el antiguo novio de Monica, mucho mayor que ella e íntimo amigo de su padre, que era oftalmólogo?",
-          "answer": "Dr. Richard Burke"
-        },
-        {
-          "text": "En Friends, ¿qué marca o estilo de bolso es el que Rachel convence a Joey de usar, asegurando que es totalmente \"unisex\" pero todos se ríen de él?",
-          "answer": "Un \"Man bag\" (Bolso de hombre)"
-        },
         {
           "text": "¿Cómo se llamaba el lobo de Jon Snow? ",
           "answer": "Fantasma (Ghost)"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién mata a Gus Fring? ",
-          "answer": "Héctor Salamanca"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién mata a Mike Ehrmantraut? ",
-          "answer": "Walter White"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién envenena a Brock? ",
-          "answer": "Walter White"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién ve morir a Jane? ",
-          "answer": "Walter White"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién mata a Andrea? ",
-          "answer": "Todd"
-        },
-        {
-          "text": "En Breaking Bad, ¿quién mata a Hank Schrader? ",
-          "answer": "Jack Welker"
-        },
-        {
-          "text": "En Breaking Bad, ¿qué nombre usa Walter en el negocio de la metanfetamina? ",
-          "answer": "Heisenberg"
-        },
-        {
-          "text": "En Better Call Saul, ¿quién mata a Howard Hamlin? ",
-          "answer": "Lalo Salamanca"
-        },
-        {
-          "text": "En Better Call Saul, ¿quién mata a Lalo Salamanca? ",
-          "answer": "Gus Fring"
-        },
-        {
-          "text": "En Better Call Saul, ¿quién mata a Nacho Varga? ",
-          "answer": "Nacho Varga"
-        },
-        {
-          "text": "En Better Call Saul, ¿quién quema la casa de Chuck? ",
-          "answer": "Chuck McGill"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué nombre usa Jimmy McGill como abogado? ",
-          "answer": "Saul Goodman"
         },
         {
           "text": "En Game of Thrones, ¿quién mata a Joffrey? ",
@@ -3454,106 +2876,6 @@ window.DECK = {
           "answer": "Samwell Tarly"
         },
         {
-          "text": "En Friends, ¿quién descubre primero la relación entre Monica y Chandler? ",
-          "answer": "Joey"
-        },
-        {
-          "text": "En Friends, ¿quién se casa con Emily? ",
-          "answer": "Ross"
-        },
-        {
-          "text": "En Friends, ¿quién se casa con Mike? ",
-          "answer": "Phoebe"
-        },
-        {
-          "text": "En Friends, ¿quién es el padre del hijo de Rachel? ",
-          "answer": "Ross"
-        },
-        {
-          "text": "En Friends, ¿qué personaje se muda a Tulsa? ",
-          "answer": "Chandler"
-        },
-        {
-          "text": "En The Office, ¿quién compra la casa de los padres de Pam? ",
-          "answer": "Jim"
-        },
-        {
-          "text": "En The Office, ¿quién se convierte en gerente de Dunder Mifflin Scranton al final? ",
-          "answer": "Dwight"
-        },
-        {
-          "text": "En The Office, ¿quién crea la Michael Scott Paper Company? ",
-          "answer": "Michael"
-        },
-        {
-          "text": "En Stranger Things, ¿quién mata a Billy? ",
-          "answer": "Mind Flayer"
-        },
-        {
-          "text": "En Stranger Things, ¿quién es Vecna realmente? ",
-          "answer": "Henry Creel"
-        },
-        {
-          "text": "En Stranger Things, ¿quién es el sujeto número Uno? ",
-          "answer": "Henry Creel"
-        },
-        {
-          "text": "En Stranger Things, ¿quién abre originalmente el portal al Upside Down? ",
-          "answer": "Eleven"
-        },
-        {
-          "text": "En Lost, ¿quién mata a John Locke? ",
-          "answer": "Ben Linus"
-        },
-        {
-          "text": "En Lost, ¿quién es el hermano de Jacob? ",
-          "answer": "Hombre de Negro"
-        },
-        {
-          "text": "En Lost, ¿quién mata a Jacob? ",
-          "answer": "Ben Linus"
-        },
-        {
-          "text": "En Lost, ¿qué nombre real tiene Sawyer? ",
-          "answer": "James Ford"
-        },
-        {
-          "text": "En Suits, ¿quién contrata originalmente a Mike Ross? ",
-          "answer": "Harvey Specter"
-        },
-        {
-          "text": "En Suits, ¿quién se casa con Mike Ross? ",
-          "answer": "Rachel Zane"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿quién es la madre de los hijos de Ted? ",
-          "answer": "Tracy McConnell"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿quién se casa con Robin? ",
-          "answer": "Barney Stinson"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿quién se casa con Tracy? ",
-          "answer": "Ted Mosby"
-        },
-        {
-          "text": "En Succession, ¿quién sucede a Logan como CEO de Waystar? ",
-          "answer": "Tom Wambsgans"
-        },
-        {
-          "text": "En Succession, ¿quién mata accidentalmente al camarero? ",
-          "answer": "Kendall Roy"
-        },
-        {
-          "text": "En Succession, ¿quién compra Waystar Royco? ",
-          "answer": "Lukas Matsson"
-        },
-        {
-          "text": "¿Qué personaje de Breaking Bad utiliza originalmente el nombre falso Heisenberg? ",
-          "answer": "Walter White"
-        },
-        {
           "text": "¿Qué personaje de Game of Thrones mata a Joffrey Baratheon mediante envenenamiento? ",
           "answer": "Olenna Tyrell"
         },
@@ -3604,10 +2926,590 @@ window.DECK = {
         {
           "text": "¿Cómo se llama la ciudad donde se encuentra el Iron Throne? ",
           "answer": "King’s Landing"
+        }
+      ]
+    },
+    "serie_himym": {
+      "icon": "🍍",
+      "color": "var(--cyan)",
+      "group": "series",
+      "name": "How I Met Your Mother",
+      "questions": [
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el segundo nombre de Ted Mosby?",
+          "answer": "Evelyn"
         },
         {
-          "text": "¿Qué actor interpretó a Gus Fring tanto en Breaking Bad como en Better Call Saul? ",
-          "answer": "Giancarlo Esposito"
+          "text": "En How I Met Your Mother, ¿cómo se llama la ciudad y estado donde creció Marshall Eriksen?",
+          "answer": "St. Cloud, Minnesota"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del pueblo natal de Ted Mosby?",
+          "answer": "Shaker Heights, Ohio"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué acrónimo define exactamente el trabajo que hace Barney Stinson en GNB?",
+          "answer": "P.L.E.A.S.E. (Provide Legal Exculpation And Sign Everything)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la alter ego grunge, oscura y depresiva de Robin Sparkles en los años 90?",
+          "answer": "Robin Daggers"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el título de la exitosa canción de despecho que lanza Robin Daggers?",
+          "answer": "P.S. I Love You"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la película inmensamente exitosa que escribe Tony sobre su historia con Stella y Ted?",
+          "answer": "The Wedding Bride (La Novia de la Boda)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del ridículo personaje villano de la película que está basado claramente en Ted?",
+          "answer": "Jed Mosley"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es la única regla de oro, aparte del nombre, para pertenecer a la banda musical de Marshall en la universidad?",
+          "answer": "Todos deben ser bajistas"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la banda universitaria de Marshall y Brad?",
+          "answer": "The Funk, The Whole Funk, and Nothing But The Funk"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre completo de \"La Madre\"?",
+          "answer": "Tracy McConnell"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la compañera de cuarto de La Madre, con quien Ted sale primero?",
+          "answer": "Cindy"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la banda musical en la que toca el bajo La Madre y que contratan para la boda de Barney?",
+          "answer": "Superfreakonomics"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del edificio en Nueva York que Ted Mosby finalmente logra diseñar y construir para GNB?",
+          "answer": "GNB Tower (Torre GNB)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el histórico y deteriorado edificio que Zoey intenta salvar de la demolición de GNB?",
+          "answer": "The Arcadian (El Arcadian)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el apodo de la mujer con la que Barney se \"casa\" falsamente para complacer a su madre?",
+          "answer": "Betty"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del hermano afroamericano y gay de Barney?",
+          "answer": "James Stinson"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿en qué lugar exacto se hace Ted el tatuaje de la mariposa azul tras una noche de borrachera?",
+          "answer": "En la espalda baja (un tramp stamp)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué objeto roba Ted del restaurante \"Carmichael's\" en su primera cita con Robin?",
+          "answer": "Un corno francés azul"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿dónde olvida inicialmente La Madre su paraguas amarillo, el cual luego recoge Ted?",
+          "answer": "En la fiesta del Día de San Patricio"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es la palabra de seguridad universal y secreta que tienen Marshall y Lily para detener peleas?",
+          "answer": "Marshmallow (Malvavisco)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿dónde esconde Lily compulsivamente su inmensa deuda de tarjetas de crédito?",
+          "answer": "En el clóset secreto (Caja de la vergüenza)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la stripper rusa que resulta ser la doppelganger idéntica de Lily?",
+          "answer": "Jasmine"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué profesión tiene la doppelganger idéntica de Barney Stinson?",
+          "answer": "Ginecólogo / Especialista en fertilidad (Dr. John Stangel)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el bar y negocio que Ted y Barney deciden abrir temporalmente en el departamento?",
+          "answer": "Puzzles"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del pub irlandés debajo del apartamento donde siempre se juntan?",
+          "answer": "MacLaren's Pub"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la cabra que Ted encuentra en el baño en su cumpleaños?",
+          "answer": "Missy"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el título del exitoso primer y único hit pop adolescente de Robin Sparkles en Canadá?",
+          "answer": "Let's Go to the Mall"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el compañero adolescente de televisión de Robin que resuelve misterios matemáticos en el espacio?",
+          "answer": "Alan Thicke (y Jessica Glitter)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué canción épica y antigua suena infinitamente cada vez que Marshall maneja su amado auto Fiero?",
+          "answer": "I'm Gonna Be (500 Miles) de The Proclaimers"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre completo del primer hijo de Marshall y Lily?",
+          "answer": "Marvin Waitforit Eriksen"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llaman los dos hijos de Ted y Tracy a los que él les cuenta la historia en el futuro?",
+          "answer": "Penny y Luke"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién es el ídolo de la infancia de Barney, el actor de Karate Kid al que él considera el verdadero héroe?",
+          "answer": "William Zabka"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué famoso presentador de televisión estadounidense organiza la boda oficial entre Barney y Robin?",
+          "answer": "Ninguno oficial, los casa el propio Barney (y luego en la serie la ceremonia es oficiada por un ministro, pero la primera \"boda\" falsa en Atlantic City es oficiada por el capitán de un barco falso... En la verdadera los casa Barney y Marshall). Corrección de seguridad: ¿Quién oficia legalmente la boda de Marshall y Lily? (Barney Stinson)."
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre de la firma de arquitectura independiente que Ted funda en su propio apartamento?",
+          "answer": "Mosbius Designs"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién de los protagonistas es designado legalmente como el \"Comisionado de la Apuesta de Cachetadas (Slap Bet)\"?",
+          "answer": "Lily Aldrin"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el número exacto, casi estadísticamente imposible, que Barney usa para todas sus estadísticas inventadas?",
+          "answer": "83"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre de la chica con \"ojos de loca\" (Crazy Eyes) que rompe los premios de Marshall?",
+          "answer": "Chloe"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la jugada maestra y engañosa del Playbook que Barney usa para proponerle matrimonio a Robin?",
+          "answer": "The Robin"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre del alter ego millonario y aventurero que Barney usa y que tiene su propia página web en internet?",
+          "answer": "Lorenzo Von Matterhorn"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿a qué prestigiosa universidad asistieron Ted, Marshall y Lily?",
+          "answer": "Wesleyan University"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es la extravagante y ridícula prenda de vestir que Barney es forzado a usar durante un año tras perder una apuesta?",
+          "answer": "La Corbata de Patitos (Ducky Tie)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el \"Hombre Desnudo\", el chico que inventó la técnica de desnudarse en la primera cita?",
+          "answer": "Mitch"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el excéntrico millonario ex esposo de Zoey que está obsesionado con los barcos?",
+          "answer": "El Capitán (George van Smoot)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué bebida alcohólica exclusiva y carísima exige Robin beber siempre sin hielo?",
+          "answer": "Whisky Glen McKenna"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el perro rescatado por Robin y su ex novio argentino Gael?",
+          "answer": "Scooby"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué evento o elemento es el protagonista del mayor misterio sin resolver de Ted al despertar tras emborracharse?",
+          "answer": "El incidente de la Piña (The Pineapple Incident)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la canción original que canta Marshall para celebrar cada vez que le da una cachetada a Barney?",
+          "answer": "You Just Got Slapped"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la antigua novia del instituto con la que Ted se reencuentra cíclicamente y siempre termina mal?",
+          "answer": "Karen"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es la fobia irracional que sufre el jefe de Marshall, Arthur Hobbs, que lo hace gritar incontrolablemente?",
+          "answer": "Gritar a sus empleados (o su obsesión por su perro Tugboat)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué famosa figura del pop femenino fue atacada físicamente por Stella en un centro comercial, dejándola vetada?",
+          "answer": "Ninguna (Dato corregido de seguridad). ¿Quién fue la famosa invitada especial que interpretó a Abby, la recepcionista de la clínica de Stella? (Britney Spears)."
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué película de acción ven sagradamente Ted, Marshall y Barney cada vez que están deprimidos o es el Día de San Valentín?",
+          "answer": "Depredador (Predator)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el título del enorme cartel rojo que cuelgan en el departamento cada vez que el grupo debe confrontar a alguien?",
+          "answer": "Intervention (Intervención)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el padre de Lily, que es un creador de juegos de mesa fracasados?",
+          "answer": "Mickey Aldrin"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el número original de cachetadas que Marshall gana el derecho a darle a Barney tras descubrir que Robin era Robin Sparkles?",
+          "answer": "5 cachetadas"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la panadería o repostería en Victoria donde trabaja cuando conoce a Ted?",
+          "answer": "Buttercup Bake Shop"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el segundo éxito musical que graba Robin Sparkles en la playa, revelado en la tercera temporada?",
+          "answer": "Sandcastles in the Sand"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué idioma habla secretamente Carl el cantinero, lo que le permite entender los insultos de los clientes?",
+          "answer": "Líbano/Árabe"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el \"manual\" de estafas y trucos para ligar mujeres que escribe Barney Stinson?",
+          "answer": "The Playbook (El Libro de Jugadas)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué tipo de comida chatarra está buscando Marshall desesperadamente por todo Nueva York durante un episodio entero?",
+          "answer": "La mejor hamburguesa del mundo"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué frase o regla inmortal inventa Barney que prohíbe las citas con mujeres mayores a una cierta edad si la relación edad/belleza no coincide?",
+          "answer": "La regla de platino"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el juego inventado por el grupo que consiste en beber cada vez que Robin dice la palabra \"Pero um\" (But um) en su programa de televisión?",
+          "answer": "El juego de beber de Robin Scherbatsky"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el presentador de noticias compañero de Robin, egocéntrico y famoso por siempre usar frases cliché?",
+          "answer": "Sandy Rivers"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la obra de teatro insufrible y vanguardista que monta Lily para torturar emocionalmente a Barney?",
+          "answer": "Suck It, Lily (Chúpate esa, Lily)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la canción principal y grandiosa que Barney interpreta en el episodio especial número 100 defendiendo su vestuario?",
+          "answer": "Nothing Suits Me Like a Suit (Nada me queda como un traje)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿dónde viaja finalmente Lily cuando abandona a Marshall antes de su primera boda y cancela el compromiso?",
+          "answer": "A San Francisco (a un programa de arte)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué actor o estrella del pop aparece sorpresivamente como el acompañante de Robin al matrimonio de Barney en la boda imaginaria/chiste?",
+          "answer": "Enrique Iglesias (como Gael)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién es la madre de los hijos de Ted? ",
+          "answer": "Tracy McConnell"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién se casa con Robin? ",
+          "answer": "Barney Stinson"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién se casa con Tracy? ",
+          "answer": "Ted Mosby"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es el nombre artístico que usaba Robin Scherbatsky cuando era una estrella pop adolescente en Canadá? ",
+          "answer": "Robin Sparkles"
+        }
+      ]
+    },
+    "serie_friends": {
+      "icon": "☕",
+      "color": "var(--pink)",
+      "group": "series",
+      "name": "Friends",
+      "questions": [
+        {
+          "text": "En Friends, ¿a nombre de quién está dirigida la suscripción de la revista TV Guide que llega al apartamento de Joey y Chandler?",
+          "answer": "Miss Chanandler Bong"
+        },
+        {
+          "text": "En Friends, ¿cuál es el número final y definitivo del apartamento de Monica tras el cambio de numeración en la primera temporada?",
+          "answer": "20"
+        },
+        {
+          "text": "En Friends, ¿cuál es el segundo nombre de Chandler Bing?",
+          "answer": "Muriel"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la falsa identidad y nombre constante que utiliza Phoebe Buffay cuando necesita mentir?",
+          "answer": "Regina Phalange"
+        },
+        {
+          "text": "En Friends, ¿cuál es el nombre completo falso que Joey inventa y usa recurrentemente cuando se presenta en situaciones comprometedoras?",
+          "answer": "Ken Adams"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el pingüino de peluche que Joey abraza para dormir y no quiere compartir con la hija de Rachel?",
+          "answer": "Hugsy"
+        },
+        {
+          "text": "En Friends, ¿cuál es el nombre del mono capuchino mascota de Ross que termina convirtiéndose en una estrella de Hollywood?",
+          "answer": "Marcel"
+        },
+        {
+          "text": "En Friends, ¿cuál es la dirección exacta e inventada en el extranjero a la que Chandler afirma mudarse para huir de Janice?",
+          "answer": "15 Yemen Road, Yemen (Calle Yemen 15, Yemen)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la estrambótica representante de actores que le consigue trabajos a Joey Tribbiani?",
+          "answer": "Estelle Leonard"
+        },
+        {
+          "text": "En Friends, ¿cuáles son los nombres de pila de las dos hermanas millonarias y malcriadas de Rachel Green?",
+          "answer": "Jill y Amy"
+        },
+        {
+          "text": "En Friends, ¿cuál es el nombre del personaje médico que interpreta Joey en la teleserie Days of Our Lives (Los Días de Nuestra Vida)?",
+          "answer": "Dr. Drake Ramoray"
+        },
+        {
+          "text": "En Friends, ¿cómo se llamaba el millonario que quería convertirse en campeón de la Ultimate Fighting Champion (UFC) y que fue novio de Monica?",
+          "answer": "Pete Becker"
+        },
+        {
+          "text": "En Friends, ¿qué animal es y cómo se llama la macabra mascota sin pelo que Rachel compra por 1.000 dólares?",
+          "answer": "Un gato esfinge (Sphynx) llamado Mrs. Whiskerson"
+        },
+        {
+          "text": "En Friends, ¿qué error comete Rachel al cocinar un postre tradicional inglés (Trifle) para el Día de Acción de Gracias?",
+          "answer": "Mezcla la receta con la de un pastel de carne (Shepherd's pie)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la filosofía de arte marcial que Ross asegura dominar, definida como \"un estado de total conciencia\"?",
+          "answer": "Unagi"
+        },
+        {
+          "text": "En Friends, ¿cuál es la famosa excusa de tres palabras que Ross grita repetidamente para justificar haberse acostado con otra chica?",
+          "answer": "\"We were on a break!\" (¡Estábamos dándonos un tiempo!)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el apodo vergonzoso que Mónica recibía cuando jugaba hockey sobre césped en la secundaria debido a su peso?",
+          "answer": "Big Fat Goalie (Gran portera gorda)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la tienda de muebles donde Rachel compra toda la decoración de su departamento escondiéndoselo a Phoebe?",
+          "answer": "Pottery Barn"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la esposa inglesa de Ross con la que se casa en Londres y que le exige dejar de ver a Rachel?",
+          "answer": "Emily Waltham"
+        },
+        {
+          "text": "En Friends, ¿cuál es el nombre del científico que es el gran amor de Phoebe pero que se muda a Minsk por años?",
+          "answer": "David"
+        },
+        {
+          "text": "En Friends, ¿qué palabra escribe Rachel mal en su currículum, dejándola en ridículo en las entrevistas de trabajo?",
+          "answer": "Compuper (en vez de computer)"
+        },
+        {
+          "text": "En Friends, ¿qué forma y material tiene el codiciado trofeo familiar de los hermanos Geller (La Copa Geller)?",
+          "answer": "Un muñeco troll clavado en un trozo de madera"
+        },
+        {
+          "text": "En Friends, ¿cuál era el nombre de la banda musical que formaron Ross y Chandler cuando estaban en la universidad?",
+          "answer": "Way, No Way"
+        },
+        {
+          "text": "En Friends, ¿cómo le llama Chandler a su tercer pezón o pezón supernumerario?",
+          "answer": "Un \"nubbin\" (botón)"
+        },
+        {
+          "text": "En Friends, ¿cuáles son los nombres de los tres trillizos que Phoebe da a luz para su hermano?",
+          "answer": "Frank Jr. Jr., Leslie y Chandler"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el juego de cartas totalmente inventado por Chandler con reglas absurdas para regalarle dinero a Joey sin que se ofenda?",
+          "answer": "Cups (Copas)"
+        },
+        {
+          "text": "En Friends, ¿a qué ciudad de Estados Unidos es trasladado Chandler por error en su trabajo tras quedarse dormido en una junta?",
+          "answer": "Tulsa (Oklahoma)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el diner temático de los años 50 donde Monica tiene que trabajar disfrazada usando pelucas y senos falsos?",
+          "answer": "Moondance Diner"
+        },
+        {
+          "text": "En Friends, ¿cuál es la famosa y seductora frase que Joey utiliza como su táctica infalible para conquistar mujeres?",
+          "answer": "\"How you doin'?\" (¿Cómo te va?)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama la madre de Chandler, que es una famosísima y atractiva autora de novelas eróticas?",
+          "answer": "Nora Tyler Bing"
+        },
+        {
+          "text": "En Friends, ¿qué profesión falsa usa Chandler para impresionar a un chico para Phoebe que resulta estar casado? (Corrección) ¿Cuál era el trabajo original e incomprensible de Chandler antes de renunciar en la temporada 9?",
+          "answer": "Análisis estadístico y reconfiguración de datos"
+        },
+        {
+          "text": "En Friends, ¿quién es el actor principal de Hollywood del cual Joey es contratado para ser su \"doble de trasero\" en la ducha?",
+          "answer": "Al Pacino"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el estricto jefe de Rachel en Ralph Lauren que le hace seis interminables entrevistas?",
+          "answer": "El Sr. Zelner"
+        },
+        {
+          "text": "En Friends, ¿cuál es el libro clásico favorito de Joey que mete al congelador cada vez que se asusta leyéndolo?",
+          "answer": "El Resplandor (The Shining)"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el compañero de piso psicópata de Chandler que seca frutas y lo acusa de matar a su pez?",
+          "answer": "Eddie Menuek"
+        },
+        {
+          "text": "En Friends, ¿qué animal está representado en la gigante y fea estatua de cerámica blanca que Joey compra cuando se vuelve rico?",
+          "answer": "Un perro (un galgo)"
+        },
+        {
+          "text": "En Friends, ¿qué famoso cantante británico de rock hace un cameo como él mismo en Londres cantando junto al sombrero de Joey?",
+          "answer": "No cantando (esa es una trampa común), pero Sarah Ferguson aparece. ¿Qué animal exótico tiene Chandler alergia o miedo profundo según revelan en la serie? (Los perros)."
+        },
+        {
+          "text": "En Friends, ¿qué instrumento musical intenta tocar obsesivamente Ross demostrando un \"talento\" inexistente llamado \"el Sonido\"?",
+          "answer": "El teclado electrónico"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el vecino del piso de abajo que constantemente se queja del ruido y usa una escoba para golpear el techo?",
+          "answer": "El señor Heckles"
+        },
+        {
+          "text": "En Friends, ¿quién de los seis amigos compra el departamento del \"Hombre desnudo feo\" al otro lado de la calle?",
+          "answer": "Ross Geller"
+        },
+        {
+          "text": "En Friends, ¿cuál es el título del cómic que Ross dibujaba cuando era un niño nerd?",
+          "answer": "Science Boy (El Chico Ciencia)"
+        },
+        {
+          "text": "En Friends, ¿qué popular canción pop ensaya Ross tocando la gaita escocesa de forma espantosa para la boda de Mónica y Chandler?",
+          "answer": "Celebration de Kool & The Gang"
+        },
+        {
+          "text": "En Friends, ¿de qué color es el icónico sofá de terciopelo que el grupo siempre ocupa en la cafetería Central Perk?",
+          "answer": "Naranja"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el extravagante show en Las Vegas que protagoniza el padre transgénero de Chandler?",
+          "answer": "Viva Las Gaygas"
+        },
+        {
+          "text": "En Friends, ¿qué película de culto de los años 80 es en realidad la película favorita de Rachel, a pesar de que ella dice que es \"Relaciones Peligrosas\"?",
+          "answer": "Weekend at Bernie's (Este muerto está muy vivo)"
+        },
+        {
+          "text": "En Friends, ¿quién es la chica de la fotocopiadora con la que Ross se acuesta la misma noche que termina con Rachel?",
+          "answer": "Chloe"
+        },
+        {
+          "text": "En Friends, ¿cuál es el único tomo de la enciclopedia universal que Joey puede permitirse comprar de un vendedor puerta a puerta?",
+          "answer": "La letra V"
+        },
+        {
+          "text": "En Friends, ¿qué nombre usa Phoebe para su alter ego y canción cuando graba profesionalmente \"Smelly Cat\" y descubre que fue doblada?",
+          "answer": "No la nombra diferente, la engañan. Pregunta exacta: ¿Quién es la hermana gemela malvada de Phoebe que usa su nombre para grabar pornografía?"
+        },
+        {
+          "text": "En Friends, ¿qué hay oculto y bajo llave en el misterioso clóset secreto del departamento de Monica que Chandler finalmente logra abrir?",
+          "answer": "Un absoluto caos de basura y objetos desordenados"
+        },
+        {
+          "text": "En Friends, ¿de qué profesión trabajaba originalmente la ex esposa lesbiana de Ross, Carol Willick?",
+          "answer": "Profesora de escuela"
+        },
+        {
+          "text": "En Friends, ¿qué número de veces exactas se ha casado y divorciado Ross a lo largo de toda su vida antes del final de la serie?",
+          "answer": "Tres veces (Carol, Emily y Rachel)"
+        },
+        {
+          "text": "En Friends, ¿quién de los seis amigos detesta el Día de Acción de Gracias porque coincide con el día en que sus padres anunciaron su divorcio?",
+          "answer": "Chandler Bing"
+        },
+        {
+          "text": "En Friends, ¿cuál es la palabra o señal clave secreta que Joey y Chandler usan para advertir peligro o que alguien feo se acerca en Inglaterra?",
+          "answer": "Vicar (Vicario)"
+        },
+        {
+          "text": "En Friends, ¿qué apodo despectivo usaban Ross y Monica en la adolescencia para referirse secretamente al joven Chandler cuando iba a su casa?",
+          "answer": "El niño de los zapatos divertidos (o el sabelotodo)"
+        },
+        {
+          "text": "En Friends, ¿qué famosa fobia irracional sufre Ross Geller, la cual sus amigos no pueden creer?",
+          "answer": "Miedo al helado (porque está muy frío y le duele el cerebro)"
+        },
+        {
+          "text": "En Friends, ¿cuál es el apodo del robot detective con el que Joey co-protagoniza su propia serie de televisión?",
+          "answer": "C.H.E.E.S.E. (Queso)"
+        },
+        {
+          "text": "En Friends, ¿cuántas hermanas mujeres exactas tiene Joey Tribbiani, y con una de ellas se acuesta Chandler estando borracho?",
+          "answer": "Siete hermanas"
+        },
+        {
+          "text": "En Friends, ¿quién es el esposo de Phoebe en la última temporada de la serie y que toca el piano de aire?",
+          "answer": "Mike Hannigan"
+        },
+        {
+          "text": "En Friends, ¿qué doloroso y enorme animal marino le pica en la pierna a Monica en la playa, obligando a Chandler a orinar sobre ella?",
+          "answer": "Una medusa"
+        },
+        {
+          "text": "En Friends, ¿cómo se llamaba el hombre calvo que fue el prometido al cual Rachel abandonó en el altar en el primer episodio de la serie?",
+          "answer": "Barry Farber"
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el complejo juego de concursos televisivo que Joey audiciona para presentar, y donde los concursantes pueden \"girar la Rueda del Caos\"?",
+          "answer": "Bamboozled"
+        },
+        {
+          "text": "En Friends, ¿quién fue el compañero de cuarto intermedio de Monica, un viejo desnudo, antes de que Rachel se mudara con ella?",
+          "answer": "Nadie, vivía sola (o con Phoebe anteriormente). Dato exacto: ¿Cuál era la profesión de la persona que vivía con Monica antes de Rachel? (Phoebe era masajista)."
+        },
+        {
+          "text": "En Friends, ¿qué animal del zoológico de San Diego obligan a transportar en un vuelo a Ross como castigo tras perder los estribos por su sándwich?",
+          "answer": "Ninguno (es suspendido). Dato exacto: ¿Qué le escribió Ross a la nota de su sándwich de pavo en el trabajo? (The Moist Maker / El Hacedor de Humedad)."
+        },
+        {
+          "text": "En Friends, ¿cuál es el apodo secreto o identidad de superhéroe que Phoebe inventó que tenía de niña tras ver cómics?",
+          "answer": "Supergirl no, Phoebe no tenía superhéroe. Dato exacto: ¿A qué cantante famoso cree Phoebe que es su padre debido a una mentira de su abuela? (El hombre de los comerciales de perfume/Goma de mascar o Einstein). Es Albert Einstein en la foto."
+        },
+        {
+          "text": "En Friends, ¿cómo se llama el antiguo novio de Monica, mucho mayor que ella e íntimo amigo de su padre, que era oftalmólogo?",
+          "answer": "Dr. Richard Burke"
+        },
+        {
+          "text": "En Friends, ¿qué marca o estilo de bolso es el que Rachel convence a Joey de usar, asegurando que es totalmente \"unisex\" pero todos se ríen de él?",
+          "answer": "Un \"Man bag\" (Bolso de hombre)"
+        },
+        {
+          "text": "En Friends, ¿quién descubre primero la relación entre Monica y Chandler? ",
+          "answer": "Joey"
+        },
+        {
+          "text": "En Friends, ¿quién se casa con Emily? ",
+          "answer": "Ross"
+        },
+        {
+          "text": "En Friends, ¿quién se casa con Mike? ",
+          "answer": "Phoebe"
+        },
+        {
+          "text": "En Friends, ¿quién es el padre del hijo de Rachel? ",
+          "answer": "Ross"
+        },
+        {
+          "text": "En Friends, ¿qué personaje se muda a Tulsa? ",
+          "answer": "Chandler"
         },
         {
           "text": "¿Qué personaje de Friends trabajaba como paleontólogo? ",
@@ -3618,24 +3520,196 @@ window.DECK = {
           "answer": "Muriel"
         },
         {
-          "text": "¿Qué personaje de The Office se convierte finalmente en gerente regional de Dunder Mifflin en Scranton? ",
-          "answer": "Dwight Schrute"
+          "text": "En Friends, ¿cómo se llama la icónica cafetería donde el grupo pasa la mayor parte del tiempo? ",
+          "answer": "Central Perk"
+        }
+      ]
+    },
+    "serie_bb": {
+      "icon": "🧪",
+      "color": "var(--lime)",
+      "group": "series",
+      "name": "Breaking Bad",
+      "questions": [
+        {
+          "text": "En Breaking Bad, ¿quién mata a Gus Fring? ",
+          "answer": "Héctor Salamanca"
         },
         {
-          "text": "¿Qué personaje de Succession es el fundador de Waystar Royco? ",
-          "answer": "Logan Roy"
+          "text": "En Breaking Bad, ¿quién mata a Mike Ehrmantraut? ",
+          "answer": "Walter White"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién envenena a Brock? ",
+          "answer": "Walter White"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién ve morir a Jane? ",
+          "answer": "Walter White"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién mata a Andrea? ",
+          "answer": "Todd"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién mata a Hank Schrader? ",
+          "answer": "Jack Welker"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué nombre usa Walter en el negocio de la metanfetamina? ",
+          "answer": "Heisenberg"
+        },
+        {
+          "text": "¿Qué personaje de Breaking Bad utiliza originalmente el nombre falso Heisenberg? ",
+          "answer": "Walter White"
+        },
+        {
+          "text": "¿Qué actor interpretó a Gus Fring tanto en Breaking Bad como en Better Call Saul? ",
+          "answer": "Giancarlo Esposito"
+        }
+      ]
+    },
+    "serie_bcs": {
+      "icon": "⚖️",
+      "color": "var(--accent)",
+      "group": "series",
+      "name": "Better Call Saul",
+      "questions": [
+        {
+          "text": "En Better Call Saul, ¿quién mata a Howard Hamlin? ",
+          "answer": "Lalo Salamanca"
+        },
+        {
+          "text": "En Better Call Saul, ¿quién mata a Lalo Salamanca? ",
+          "answer": "Gus Fring"
+        },
+        {
+          "text": "En Better Call Saul, ¿quién mata a Nacho Varga? ",
+          "answer": "Nacho Varga"
+        },
+        {
+          "text": "En Better Call Saul, ¿quién quema la casa de Chuck? ",
+          "answer": "Chuck McGill"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué nombre usa Jimmy McGill como abogado? ",
+          "answer": "Saul Goodman"
         },
         {
           "text": "¿Qué actor interpreta a Lalo Salamanca en Better Call Saul? ",
           "answer": "Tony Dalton"
+        }
+      ]
+    },
+    "serie_office": {
+      "icon": "📎",
+      "color": "var(--cyan)",
+      "group": "series",
+      "name": "The Office",
+      "questions": [
+        {
+          "text": "En The Office, ¿quién compra la casa de los padres de Pam? ",
+          "answer": "Jim"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre artístico que usaba Robin Scherbatsky cuando era una estrella pop adolescente en Canadá? ",
-          "answer": "Robin Sparkles"
+          "text": "En The Office, ¿quién se convierte en gerente de Dunder Mifflin Scranton al final? ",
+          "answer": "Dwight"
         },
         {
-          "text": "En Friends, ¿cómo se llama la icónica cafetería donde el grupo pasa la mayor parte del tiempo? ",
-          "answer": "Central Perk"
+          "text": "En The Office, ¿quién crea la Michael Scott Paper Company? ",
+          "answer": "Michael"
+        },
+        {
+          "text": "¿Qué personaje de The Office se convierte finalmente en gerente regional de Dunder Mifflin en Scranton? ",
+          "answer": "Dwight Schrute"
+        }
+      ]
+    },
+    "serie_stranger": {
+      "icon": "🔦",
+      "color": "var(--pink)",
+      "group": "series",
+      "name": "Stranger Things",
+      "questions": [
+        {
+          "text": "En Stranger Things, ¿quién mata a Billy? ",
+          "answer": "Mind Flayer"
+        },
+        {
+          "text": "En Stranger Things, ¿quién es Vecna realmente? ",
+          "answer": "Henry Creel"
+        },
+        {
+          "text": "En Stranger Things, ¿quién es el sujeto número Uno? ",
+          "answer": "Henry Creel"
+        },
+        {
+          "text": "En Stranger Things, ¿quién abre originalmente el portal al Upside Down? ",
+          "answer": "Eleven"
+        }
+      ]
+    },
+    "serie_lost": {
+      "icon": "🏝️",
+      "color": "var(--lime)",
+      "group": "series",
+      "name": "Lost",
+      "questions": [
+        {
+          "text": "En Lost, ¿quién mata a John Locke? ",
+          "answer": "Ben Linus"
+        },
+        {
+          "text": "En Lost, ¿quién es el hermano de Jacob? ",
+          "answer": "Hombre de Negro"
+        },
+        {
+          "text": "En Lost, ¿quién mata a Jacob? ",
+          "answer": "Ben Linus"
+        },
+        {
+          "text": "En Lost, ¿qué nombre real tiene Sawyer? ",
+          "answer": "James Ford"
+        }
+      ]
+    },
+    "serie_suits": {
+      "icon": "💼",
+      "color": "var(--violet)",
+      "group": "series",
+      "name": "Suits",
+      "questions": [
+        {
+          "text": "En Suits, ¿quién contrata originalmente a Mike Ross? ",
+          "answer": "Harvey Specter"
+        },
+        {
+          "text": "En Suits, ¿quién se casa con Mike Ross? ",
+          "answer": "Rachel Zane"
+        }
+      ]
+    },
+    "serie_succession": {
+      "icon": "👑",
+      "color": "var(--accent)",
+      "group": "series",
+      "name": "Succession",
+      "questions": [
+        {
+          "text": "En Succession, ¿quién sucede a Logan como CEO de Waystar? ",
+          "answer": "Tom Wambsgans"
+        },
+        {
+          "text": "En Succession, ¿quién mata accidentalmente al camarero? ",
+          "answer": "Kendall Roy"
+        },
+        {
+          "text": "En Succession, ¿quién compra Waystar Royco? ",
+          "answer": "Lukas Matsson"
+        },
+        {
+          "text": "¿Qué personaje de Succession es el fundador de Waystar Royco? ",
+          "answer": "Logan Roy"
         }
       ]
     },

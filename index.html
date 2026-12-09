@@ -221,6 +221,9 @@
   .topic:has(:checked) .topic-check{ background:var(--topic-color); border-color:var(--topic-color); color:#0C0D16; }
   .topic:has(:focus-visible){ outline:2px solid var(--accent); outline-offset:2px; }
   .topic:has(:disabled){ opacity:.45; cursor:not-allowed; }
+  .topic .chev{ position:absolute; top:50%; right:10px; translate:0 -50%; color:var(--text-3); }
+  .topic .chev .ico{ inline-size:18px; block-size:18px; }
+  .topic.is-open-group{ border-color:var(--topic-color); background:color-mix(in oklab, var(--topic-color) 10%, var(--surface)); }
 
   .mode-note{
     margin-top:12px; padding:12px 14px; border-radius:var(--r-md);
@@ -409,7 +412,7 @@
   var COMPETITIVE_MIN_TOPICS = 4;
 
   var TOPIC_NAMES = {
-    cine: 'Cine', series_tv: 'Series y TV', Disney: 'Disney', musica: 'Música', futbol: 'Fútbol',
+    cine: 'Cine', Disney: 'Disney', musica: 'Música', futbol: 'Fútbol',
     historia_geografia: 'Historia y Geografía', ciencia: 'Ciencia', superheroes: 'Superhéroes', papu: 'Modo Papu'
   };
   var MODES = {
@@ -426,6 +429,7 @@
     modoPapu: false,
     trucoMensaje: '',
     selectedTopics: [],
+    seriesOpen: false,         // submenú de series abierto en el selector de temas
     triviaScores: [],
     triviaBadges: [],
     triviaTopicQueues: [],
@@ -448,7 +452,7 @@
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function initials(name){ return name.trim().slice(0, 1).toUpperCase(); }
   function icon(name){ return '<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-' + name + '"/></svg>'; }
-  function topicName(key){ return TOPIC_NAMES[key] || key.replace(/_/g, ' ').replace(/\b\w/g, function(c){ return c.toUpperCase(); }); }
+  function topicName(key){ return (TRIVIA[key] && TRIVIA[key].name) || TOPIC_NAMES[key] || key.replace(/_/g, ' ').replace(/\b\w/g, function(c){ return c.toUpperCase(); }); }
   function topicColor(key){ return (TRIVIA[key] && TRIVIA[key].color) || 'var(--accent)'; }
   function shuffle(arr){
     var a = arr.slice();
@@ -681,29 +685,56 @@
       '</section>';
   }
 
-  function renderTopicPicker(){
-    var keys = Object.keys(TRIVIA).filter(function(k){ return k !== 'papu'; });
+  function topicTile(key){
+    var t = TRIVIA[key];
     var full = state.selectedTopics.length >= MAX_TOPICS;
-    var tiles = keys.map(function(key){
-      var t = TRIVIA[key];
-      var checked = state.selectedTopics.indexOf(key) !== -1;
-      return '<label class="topic" style="--topic-color:' + t.color + '">' +
-        '<input class="visually-hidden" type="checkbox" data-action="toggle-topic" data-topic="' + esc(key) + '"' + (checked ? ' checked' : '') + (full && !checked ? ' disabled' : '') + ' />' +
-        '<span class="topic-icon" aria-hidden="true">' + t.icon + '</span>' +
-        '<span class="topic-name">' + esc(topicName(key)) + '<span class="topic-count">' + t.questions.length + ' preguntas</span></span>' +
-        '<span class="topic-check" aria-hidden="true">' + icon('check') + '</span>' +
-      '</label>';
-    }).join('');
+    var checked = state.selectedTopics.indexOf(key) !== -1;
+    return '<label class="topic" style="--topic-color:' + t.color + '">' +
+      '<input class="visually-hidden" type="checkbox" data-action="toggle-topic" data-topic="' + esc(key) + '"' + (checked ? ' checked' : '') + (full && !checked ? ' disabled' : '') + ' />' +
+      '<span class="topic-icon" aria-hidden="true">' + t.icon + '</span>' +
+      '<span class="topic-name">' + esc(topicName(key)) + '<span class="topic-count">' + t.questions.length + ' preguntas</span></span>' +
+      '<span class="topic-check" aria-hidden="true">' + icon('check') + '</span>' +
+    '</label>';
+  }
+  function seriesKeys(){ return Object.keys(TRIVIA).filter(function(k){ return TRIVIA[k].group === 'series'; }); }
+  function topicNote(){
     var n = state.selectedTopics.length;
-    var note = n === 0 ? 'Elige entre 1 y ' + MAX_TOPICS + ' temas.'
+    return n === 0 ? 'Elige entre 1 y ' + MAX_TOPICS + ' temas.'
       : (n >= COMPETITIVE_MIN_TOPICS
         ? '<strong>Carrera por chapas:</strong> gana quien consiga 3 aciertos en cada tema elegido.'
         : '<strong>Modo vidas:</strong> todos parten con 100. Cada error resta ' + esc(String(state.settings.culturaDamage)) + '. Gana el último en pie. Con ' + COMPETITIVE_MIN_TOPICS + ' temas o más se juega por chapas.');
+  }
+  function renderTopicPicker(){
+    var n = state.selectedTopics.length;
+    var sKeys = seriesKeys();
+    if (state.seriesOpen && sKeys.length){
+      return '<fieldset class="section" style="border:0; padding:0; margin-inline:0; min-width:0;">' +
+        '<legend class="section-head" style="width:100%; padding:0;"><span class="section-title">Series</span></legend>' +
+        '<p class="section-meta" style="margin:-6px 0 10px;">' + n + ' de ' + MAX_TOPICS + ' temas elegidos en total</p>' +
+        '<div class="topics">' + sKeys.map(topicTile).join('') + '</div>' +
+        '<p class="mode-note">' + topicNote() + '</p>' +
+        '<button type="button" class="btn btn-secondary btn-block" style="margin-top:12px;" data-action="close-series">Listo, volver a los temas</button>' +
+      '</fieldset>';
+    }
+    var seriesDone = false;
+    var tiles = Object.keys(TRIVIA).filter(function(k){ return k !== 'papu'; }).map(function(key){
+      var t = TRIVIA[key];
+      if (t.group !== 'series') return topicTile(key);
+      if (seriesDone) return '';
+      seriesDone = true;
+      var chosen = sKeys.filter(function(k){ return state.selectedTopics.indexOf(k) !== -1; }).length;
+      var total = sKeys.reduce(function(sum, k){ return sum + TRIVIA[k].questions.length; }, 0);
+      return '<button type="button" class="topic' + (chosen ? ' is-open-group' : '') + '" style="--topic-color:var(--violet); text-align:start;" data-action="open-series">' +
+        '<span class="topic-icon" aria-hidden="true">📺</span>' +
+        '<span class="topic-name">Series<span class="topic-count">' + sKeys.length + ' series · ' + total + ' preguntas' + (chosen ? ' · ' + chosen + ' elegida' + (chosen > 1 ? 's' : '') : '') + '</span></span>' +
+        '<span class="chev" aria-hidden="true">' + icon('chev') + '</span>' +
+      '</button>';
+    }).join('');
     return '<fieldset class="section" style="border:0; padding:0; margin-inline:0; min-width:0;">' +
       '<legend class="section-head" style="width:100%; padding:0;"><span class="section-title">Temas</span></legend>' +
       '<p class="section-meta" style="margin:-6px 0 10px;">' + n + ' de ' + MAX_TOPICS + ' elegidos</p>' +
       '<div class="topics">' + tiles + '</div>' +
-      '<p class="mode-note">' + note + '</p>' +
+      '<p class="mode-note">' + topicNote() + '</p>' +
     '</fieldset>';
   }
 
@@ -937,6 +968,7 @@
   function go(screen){
     if (state.screen === 'play' && screen !== 'play') stopRoscoTimer();
     state.screen = screen;
+    if (screen === 'home') state.seriesOpen = false;
     var hadFocus = app.contains(document.activeElement);
     function focusView(){ if (hadFocus && !app.contains(document.activeElement)) app.focus(); }
     if (document.startViewTransition && !(reduceMotion && reduceMotion.matches)){
@@ -1024,6 +1056,8 @@
       state.selectedMode = t.getAttribute('data-mode');
       go('setup');
     }
+    else if (action === 'open-series'){ state.seriesOpen = true; render(); }
+    else if (action === 'close-series'){ state.seriesOpen = false; render(); }
     else if (action === 'go-home'){ go('home'); }
     else if (action === 'open-ajustes'){ go('ajustes'); }
     else if (action === 'close-ajustes'){ go('setup'); }
