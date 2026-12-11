@@ -1,23 +1,19 @@
 window.PASAPALABRA_FUTBOL = {
  "A": [
   {
-   "text": "Empieza con A. Delantero chileno apodado \"Niño Maravilla\", figura de La Roja campeona de la Copa América 2015 y 2016.",
-   "answer": "Alexis"
-  },
-  {
-   "text": "Empieza con A. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
+   "text": "Empieza con A. Volante chileno que jugó en Juventus, Bayern Múnich y Barcelona y fue campeón de América en 2015.",
    "answer": "Arturo Vidal"
   },
   {
-   "text": "Empieza con A. Delantero argentino del gol del título de la Premier League 2012 para el Manchester City.",
-   "answer": "Agüero"
+   "text": "Empieza con A. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
+   "answer": "Alexis Sánchez"
   },
   {
-   "text": "Empieza con A. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
+   "text": "Empieza con A. Delantero argentino que ganó cinco Copas de Europa seguidas con el Real Madrid en los años 50.",
    "answer": "Alfredo Di Stéfano"
   },
   {
-   "text": "Empieza con A. Mediocampista español que marcó el gol de la final del Mundial 2010.",
+   "text": "Empieza con A. Mediocampista español que marcó el gol de la final del Mundial 2010 ante Países Bajos.",
    "answer": "Andrés Iniesta"
   },
   {
@@ -25,75 +21,59 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alan Shearer"
   },
   {
-   "text": "Empieza con A. Entrenador francés que dirigió al Arsenal entre 1996 y 2018.",
+   "text": "Empieza con A. Técnico francés que dirigió 22 años al Arsenal y lo llevó a la temporada invicta 2003-04.",
    "answer": "Arsène Wenger"
   },
   {
-   "text": "Empieza con A. Entrenador italiano del Milan de Van Basten, Gullit y Rijkaard.",
+   "text": "Empieza con A. Técnico italiano del Milan campeón de Europa en 1989 y 1990.",
    "answer": "Arrigo Sacchi"
   },
   {
-   "text": "Empieza con A. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
+   "text": "Empieza con A. Mediocampista italiano de barba y pases largos, campeón del mundo en 2006.",
    "answer": "Andrea Pirlo"
   },
   {
-   "text": "Empieza con A. Defensor italiano campeón del Mundial 2006.",
+   "text": "Empieza con A. Defensor italiano de Lazio y Milan, campeón del mundo en 2006.",
    "answer": "Alessandro Nesta"
   },
   {
-   "text": "Empieza con A. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
+   "text": "Empieza con A. Extremo uruguayo que marcó el 2-1 a Brasil en el Maracanazo de 1950.",
    "answer": "Alcides Ghiggia"
   },
   {
-   "text": "Empieza con A. Delantero brasileño máximo goleador del Mundial de 1950.",
-   "answer": "Ademir"
-  },
-  {
-   "text": "Empieza con A. Delantero brasileño que reemplazó a Pelé en el Mundial de Chile 1962.",
+   "text": "Empieza con A. Delantero brasileño que reemplazó a Pelé lesionado en el Mundial de Chile 1962.",
    "answer": "Amarildo"
   },
   {
-   "text": "Empieza con A. Delantero brasileño apodado \"Imperador\", que jugó en el Inter de Milán.",
-   "answer": "Adriano"
-  },
-  {
-   "text": "Empieza con A. Delantero argentino apodado \"Burrito\", formado en River Plate.",
-   "answer": "Ariel Ortega"
-  },
-  {
-   "text": "Empieza con A. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
+   "text": "Empieza con A. Lateral ecuatoriano que jugó casi diez años en el Manchester United.",
    "answer": "Antonio Valencia"
   },
   {
-   "text": "Empieza con A. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
+   "text": "Empieza con A. Técnico italiano campeón de la Champions con el Milan y con el Real Madrid.",
+   "answer": "Ancelotti"
   },
   {
-   "text": "Empieza con A. Club madrileño apodado \"Los Colchoneros\".",
-   "answer": "Atlético de Madrid"
+   "text": "Empieza con A. Defensor brasileño campeón del mundo en 1994 e ídolo de la Roma.",
+   "answer": "Aldair"
   },
   {
-   "text": "Empieza con A. Club londinense apodado \"The Gunners\".",
-   "answer": "Arsenal"
-  },
-  {
-   "text": "Empieza con A. Club inglés de Birmingham, campeón de Europa en 1982.",
+   "text": "Empieza con A. Club de Birmingham campeón de la Copa de Europa en 1982.",
    "answer": "Aston Villa"
   },
   {
-   "text": "Empieza con A. Club de Ámsterdam, cuna del \"fútbol total\".",
+   "text": "Empieza con A. Club de Ámsterdam campeón de Europa en 1971, 1972, 1973 y 1995.",
    "answer": "Ajax"
   },
   {
-   "text": "Empieza con A. Club de Bérgamo que ganó la Europa League en 2024.",
+   "text": "Empieza con A. Club de Bérgamo campeón de la Europa League 2023-24.",
    "answer": "Atalanta"
   },
   {
-   "text": "Empieza con A. Club belga con sede en Bruselas, el más laureado de su liga.",
+   "text": "Empieza con A. Club de Bruselas, el más ganador del fútbol belga.",
    "answer": "Anderlecht"
   },
   {
-   "text": "Empieza con A. Club de Bilbao que solo alinea jugadores de origen vasco.",
+   "text": "Empieza con A. Club de Bilbao que solo ficha jugadores formados en el País Vasco.",
    "answer": "Athletic Club"
   },
   {
@@ -101,31 +81,43 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Argentinos Juniors"
   },
   {
-   "text": "Empieza con A. Club de Medellín campeón de la Copa Libertadores 1989.",
+   "text": "Empieza con A. Club de Medellín campeón de la Copa Libertadores 1989 y 2016.",
    "answer": "Atlético Nacional"
   },
   {
-   "text": "Empieza con A. Club peruano de Lima, fundado en 1901.",
+   "text": "Empieza con A. Club limeño de camiseta azul y blanca, rival de Universitario.",
    "answer": "Alianza Lima"
   },
   {
-   "text": "Empieza con A. Club chileno de La Florida, de colores verde y blanco.",
+   "text": "Empieza con A. Club chileno de La Florida de camiseta verde y blanca, fundado por inmigrantes italianos.",
    "answer": "Audax Italiano"
   },
   {
-   "text": "Empieza con A. Estadio del Liverpool donde se canta \"You'll Never Walk Alone\".",
+   "text": "Empieza con A. Club escocés campeón de la Recopa de Europa 1983 dirigido por Alex Ferguson.",
+   "answer": "Aberdeen"
+  },
+  {
+   "text": "Empieza con A. Club milanés de camiseta rojinegra que juega en San Siro.",
+   "answer": "AC Milan"
+  },
+  {
+   "text": "Empieza con A. Club de la capital italiana de Totti, campeón de la Serie A en 2001.",
+   "answer": "AS Roma"
+  },
+  {
+   "text": "Empieza con A. Estadio de Liverpool donde se canta \"You'll Never Walk Alone\".",
    "answer": "Anfield"
   },
   {
-   "text": "Empieza con A. Estadio del Bayern de Múnich, inaugurado en 2005.",
+   "text": "Empieza con A. Estadio del Bayern de Múnich, famoso por su fachada que cambia de color.",
    "answer": "Allianz Arena"
   },
   {
-   "text": "Empieza con A. Estadio de Ciudad de México sede de las finales de 1970 y 1986.",
+   "text": "Empieza con A. Estadio de Ciudad de México donde Maradona anotó la \"Mano de Dios\" en 1986.",
    "answer": "Azteca"
   },
   {
-   "text": "Empieza con A. Estadio de Estambul de la final de Champions 2005.",
+   "text": "Empieza con A. Estadio de Estambul donde el Liverpool remontó al Milan en la final de Champions 2005.",
    "answer": "Atatürk"
   },
   {
@@ -133,144 +125,24 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Argentina"
   },
   {
-   "text": "Empieza con A. Selección asiática que derrotó 2-1 a Argentina en el Mundial 2022.",
+   "text": "Empieza con A. Selección campeona del mundo en 1954, 1974, 1990 y 2014.",
+   "answer": "Alemania"
+  },
+  {
+   "text": "Empieza con A. Selección asiática que ganó 2-1 a Argentina en el debut del Mundial de Catar 2022.",
    "answer": "Arabia Saudita"
   },
   {
-   "text": "Empieza con A. Selección africana que venció 2-1 a Alemania en el Mundial de 1982.",
-   "answer": "Argelia"
+   "text": "Empieza con A. Ciudad de un club cuatro veces campeón de Europa, con camiseta blanca y roja.",
+   "answer": "Ámsterdam"
   },
   {
-   "text": "Empieza con A. Persona que dirige el partido y hace cumplir el reglamento.",
-   "answer": "Árbitro"
-  },
-  {
-   "text": "Empieza con A. Estructura de dos postes y un travesaño donde se anotan los goles.",
-   "answer": "Arco"
-  },
-  {
-   "text": "Empieza con A. Jugador que defiende el arco y puede usar las manos en su área.",
-   "answer": "Arquero"
-  },
-  {
-   "text": "Empieza con A. Pase que permite al compañero anotar un gol.",
-   "answer": "Asistencia"
-  },
-  {
-   "text": "Empieza con A. Acción del arquero para detener un disparo.",
-   "answer": "Atajada"
-  },
-  {
-   "text": "Empieza con A. Tiempo extra de 30 minutos tras un empate en eliminatorias.",
-   "answer": "Alargue"
-  },
-  {
-   "text": "Empieza con A. Lista de los jugadores titulares que presenta cada equipo.",
-   "answer": "Alineación"
-  },
-  {
-   "text": "Empieza con A. Gol anotado por un jugador en su propio arco.",
-   "answer": "Autogol"
-  },
-  {
-   "text": "Empieza con A. Sanción de tarjeta amarilla por una falta leve.",
-   "answer": "Amonestación"
-  },
-  {
-   "text": "Empieza con A. Partido sin valor oficial que sirve de preparación.",
-   "answer": "Amistoso"
-  },
-  {
-   "text": "Empieza con A. Paso de un equipo a la categoría superior.",
-   "answer": "Ascenso"
-  },
-  {
-   "text": "Empieza con A. Delantero de área, referencia fija en ataque.",
-   "answer": "Ariete"
-  },
-  {
-   "text": "Empieza con A. Movimiento engañoso para dejar atrás al defensor.",
-   "answer": "Amague"
-  },
-  {
-   "text": "Empieza con A. Defensor colombiano asesinado en 1994 tras un autogol en el Mundial.",
-   "answer": "Andrés Escobar"
-  },
-  {
-   "text": "Empieza con A. Entrenador argentino que ganó la Copa América 1991 y 1993.",
-   "answer": "Alfio Basile"
-  },
-  {
-   "text": "Empieza con A. Defensor alemán que marcó el penal del título del Mundial 1990.",
-   "answer": "Andreas Brehme"
-  },
-  {
-   "text": "Empieza con A. Checo que inventó el penal de \"picadita\" en la Eurocopa 1976.",
-   "answer": "Antonín Panenka"
-  },
-  {
-   "text": "Empieza con A. Club de la capital italiana, de camiseta roja y amarilla.",
-   "answer": "AS Roma"
-  },
-  {
-   "text": "Empieza con A. Club milanés de camiseta rojinegra que juega en San Siro.",
-   "answer": "AC Milan"
-  },
-  {
-   "text": "Empieza con A. Club escocés que ganó la Recopa de Europa de 1983.",
-   "answer": "Aberdeen"
-  },
-  {
-   "text": "Empieza con A. Delantero italiano, símbolo de la Juventus y campeón del Mundial 2006.",
-   "answer": "Alessandro Del Piero"
-  },
-  {
-   "text": "Empieza con A. Delantero argentino, ídolo histórico de River Plate.",
-   "answer": "Ángel Labruna"
-  },
-  {
-   "text": "Empieza con A. Club mexicano apodado \"Las Águilas\".",
-   "answer": "América"
-  },
-  {
-   "text": "Empieza con A. Apodo de la selección de Italia por el color de su camiseta.",
-   "answer": "Azzurri"
-  },
-  {
-   "text": "Empieza con A. Apodo de la selección argentina por el color de su camiseta.",
-   "answer": "Albiceleste"
-  },
-  {
-   "text": "Empieza con A. Apodo de la selección de Paraguay.",
-   "answer": "Albirroja"
-  },
-  {
-   "text": "Empieza con A. Delantero de Colo-Colo que marcó 32 goles en 24 partidos en 1939.",
-   "answer": "Alfonso Domínguez"
-  },
-  {
-   "text": "Empieza con A. Delantero argentino apodado \"Beto\", goleador que brilló en el fútbol chileno.",
-   "answer": "Alberto Acosta"
-  },
-  {
-   "text": "Empieza con A. Barrio de Las Condes donde está el estadio de la Universidad Católica.",
-   "answer": "Apoquindo"
-  },
-  {
-   "text": "Empieza con A. Mediocampista chileno campeón de la Copa América 2015 y 2016.",
+   "text": "Empieza con A. Mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
    "answer": "Aránguiz"
   },
   {
-   "text": "Empieza con A. Club argentino de Mar del Plata apodado \"El Tiburón\".",
-   "answer": "Aldosivi"
-  },
-  {
-   "text": "Empieza con A. Fase del juego en que se busca llegar al arco rival.",
-   "answer": "Ataque"
-  },
-  {
-   "text": "Empieza con A. Delantero chileno del Barcelona, Arsenal y Udinese.",
-   "answer": "Alexis Sánchez"
+   "text": "Empieza con A. Delantero brasileño goleador del Mundial de 1950.",
+   "answer": "Ademir"
   },
   {
    "text": "Empieza con A. Mediocampista argentino campeón en 2022.",
@@ -315,208 +187,136 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "B": [
   {
-   "text": "Empieza con B. Mediocampista inglés campeón del mundo en 1966 y sobreviviente de Múnich 1958.",
+   "text": "Empieza con B. Técnico argentino que clasificó a Chile al Mundial de Sudáfrica 2010.",
+   "answer": "Bielsa"
+  },
+  {
+   "text": "Empieza con B. Arquero chileno, capitán de la Roja campeona de la Copa América 2015 y 2016.",
+   "answer": "Bravo"
+  },
+  {
+   "text": "Empieza con B. Club catalán del Camp Nou, ganador de seis títulos en 2009 con Guardiola.",
+   "answer": "Barcelona"
+  },
+  {
+   "text": "Empieza con B. Club alemán campeón de Europa en 1974, 1975 y 1976 con Beckenbauer.",
+   "answer": "Bayern Múnich"
+  },
+  {
+   "text": "Empieza con B. Club de La Boca, de camiseta azul y oro, del estadio La Bombonera.",
+   "answer": "Boca Juniors"
+  },
+  {
+   "text": "Empieza con B. Selección pentacampeona del mundo en 1958, 1962, 1970, 1994 y 2002.",
+   "answer": "Brasil"
+  },
+  {
+   "text": "Empieza con B. Selección tercera del Mundial 2018 con Hazard y De Bruyne.",
+   "answer": "Bélgica"
+  },
+  {
+   "text": "Empieza con B. Club alemán del \"Muro Amarillo\", campeón de la Champions 1997.",
+   "answer": "Borussia Dortmund"
+  },
+  {
+   "text": "Empieza con B. Club alemán campeón de la Bundesliga 2023-24 sin perder un partido.",
+   "answer": "Bayer Leverkusen"
+  },
+  {
+   "text": "Empieza con B. Capitán de Inglaterra campeón del mundo en 1966.",
+   "answer": "Bobby Moore"
+  },
+  {
+   "text": "Empieza con B. Mediocampista inglés del Manchester United, sobreviviente de la tragedia de Múnich.",
    "answer": "Bobby Charlton"
   },
   {
-   "text": "Empieza con B. Delantero brasileño de la celebración \"de la mecedora\" en el Mundial 1994.",
+   "text": "Empieza con B. Delantero brasileño que celebró un gol meciendo a un bebé en el Mundial 1994.",
    "answer": "Bebeto"
   },
   {
-   "text": "Empieza con B. Entrenador argentino apodado \"El Loco\" que dirigió a Chile en el Mundial 2010.",
-   "answer": "Bielsa"
+   "text": "Empieza con B. Delantero holandés del Arsenal que no viajaba en avión.",
+   "answer": "Bergkamp"
+  },
+  {
+   "text": "Empieza con B. Portero italiano de la Juventus campeón del mundo en 2006.",
+   "answer": "Buffon"
+  },
+  {
+   "text": "Empieza con B. Delantero italiano de coleta que falló el penal decisivo de la final del Mundial 1994.",
+   "answer": "Baggio"
+  },
+  {
+   "text": "Empieza con B. Delantero francés del Real Madrid, Balón de Oro 2022.",
+   "answer": "Benzema"
+  },
+  {
+   "text": "Empieza con B. Mediocampista inglés famoso por sus tiros libres, de Manchester United y Real Madrid.",
+   "answer": "Beckham"
+  },
+  {
+   "text": "Empieza con B. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
+   "answer": "Beckenbauer"
+  },
+  {
+   "text": "Empieza con B. Extremo galés del Real Madrid autor de una chilena en la final de Champions 2018.",
+   "answer": "Bale"
+  },
+  {
+   "text": "Empieza con B. Mediocampista del Barcelona campeón del mundo con España en 2010.",
+   "answer": "Busquets"
   },
   {
    "text": "Empieza con B. Estadio del Real Madrid.",
    "answer": "Bernabéu"
   },
   {
-   "text": "Empieza con B. Estadio de Boca Juniors en La Boca.",
-   "answer": "Bombonera"
-  },
-  {
-   "text": "Empieza con B. Club catalán del Camp Nou, el de Messi, Xavi e Iniesta.",
-   "answer": "Barcelona"
-  },
-  {
-   "text": "Empieza con B. Club alemán más ganador de la Bundesliga.",
-   "answer": "Bayern Múnich"
-  },
-  {
-   "text": "Empieza con B. Club de Buenos Aires de camiseta azul y oro, apodado \"Xeneize\".",
-   "answer": "Boca Juniors"
-  },
-  {
-   "text": "Empieza con B. Selección pentacampeona del mundo.",
-   "answer": "Brasil"
-  },
-  {
-   "text": "Empieza con B. Selección que obtuvo el tercer lugar del Mundial de 2018.",
-   "answer": "Bélgica"
-  },
-  {
-   "text": "Empieza con B. Selección que llegó a semifinales del Mundial de 1994.",
-   "answer": "Bulgaria"
-  },
-  {
-   "text": "Empieza con B. Club alemán del \"Muro Amarillo\".",
-   "answer": "Borussia Dortmund"
-  },
-  {
-   "text": "Empieza con B. Club de Lisboa apodado \"Las Águilas\".",
-   "answer": "Benfica"
-  },
-  {
-   "text": "Empieza con B. Club alemán apodado \"Aspirinas\".",
-   "answer": "Bayer Leverkusen"
-  },
-  {
-   "text": "Empieza con B. Defensor inglés, capitán del campeón del Mundial 1966.",
-   "answer": "Bobby Moore"
-  },
-  {
-   "text": "Empieza con B. Premio individual de France Football al mejor jugador del año.",
-   "answer": "Balón de Oro"
-  },
-  {
-   "text": "Empieza con B. Zona lateral del campo por donde avanzan los extremos.",
-   "answer": "Banda"
-  },
-  {
-   "text": "Empieza con B. Premio al máximo goleador de las ligas europeas.",
-   "answer": "Bota de Oro"
-  },
-  {
-   "text": "Empieza con B. Esfera con la que se juega al fútbol.",
-   "answer": "Balón"
-  },
-  {
-   "text": "Empieza con B. Fila de jugadores que protege el arco en un tiro libre.",
-   "answer": "Barrera"
-  },
-  {
-   "text": "Empieza con B. Banda que identifica al capitán del equipo.",
-   "answer": "Brazalete"
-  },
-  {
-   "text": "Empieza con B. Asientos de los suplentes junto a la cancha.",
-   "answer": "Banquillo"
-  },
-  {
-   "text": "Empieza con B. Grupo organizado de hinchas, con fama de violento.",
-   "answer": "Barra brava"
-  },
-  {
-   "text": "Empieza con B. Calzado con tapones para jugar al fútbol.",
-   "answer": "Botín"
-  },
-  {
-   "text": "Empieza con B. Deslizamiento para quitar el balón al rival.",
-   "answer": "Barrida"
-  },
-  {
-   "text": "Empieza con B. Portero italiano campeón del Mundial 2006.",
-   "answer": "Buffon"
-  },
-  {
-   "text": "Empieza con B. Delantero alemán autor del gol de oro de la Eurocopa 1996.",
-   "answer": "Bierhoff"
-  },
-  {
-   "text": "Empieza con B. Mediocampista argentino que marcó el gol del título del Mundial 1986.",
-   "answer": "Burruchaga"
-  },
-  {
-   "text": "Empieza con B. Delantero neerlandés, ídolo del Arsenal, de pase y control exquisitos.",
-   "answer": "Bergkamp"
-  },
-  {
-   "text": "Empieza con B. Extremo galés del Real Madrid, autor de una chilena en la final de Champions 2018.",
-   "answer": "Bale"
-  },
-  {
-   "text": "Empieza con B. Mediocampista alemán que jugó en el Bayern y en el Chelsea.",
-   "answer": "Ballack"
-  },
-  {
-   "text": "Empieza con B. Mediocampista croata del gran Milan de los 90.",
-   "answer": "Boban"
-  },
-  {
-   "text": "Empieza con B. Entrenador argentino apodado \"El Virrey\", campeón de la Libertadores con Boca.",
-   "answer": "Bianchi"
-  },
-  {
-   "text": "Empieza con B. Mediocampista argentino, ídolo histórico de Independiente.",
-   "answer": "Bochini"
-  },
-  {
-   "text": "Empieza con B. Portero chileno campeón de la Copa América 2015 y 2016.",
-   "answer": "Bravo"
-  },
-  {
-   "text": "Empieza con B. Lateral chileno campeón de la Copa América 2015 y 2016.",
-   "answer": "Beausejour"
-  },
-  {
-   "text": "Empieza con B. Club de Río de Janeiro donde jugó Garrincha.",
-   "answer": "Botafogo"
-  },
-  {
-   "text": "Empieza con B. Liga principal de fútbol de Alemania.",
+   "text": "Empieza con B. Liga de fútbol de Alemania, creada en 1963.",
    "answer": "Bundesliga"
   },
   {
-   "text": "Empieza con B. Delantero búlgaro que jugó en el Manchester United.",
-   "answer": "Berbatov"
+   "text": "Empieza con B. Premio de la revista France Football al mejor jugador del año, creado en 1956.",
+   "answer": "Balón de Oro"
   },
   {
-   "text": "Empieza con B. Delantero francés, Balón de Oro 2022 con el Real Madrid.",
-   "answer": "Benzema"
-  },
-  {
-   "text": "Empieza con B. Defensor francés campeón del Mundial 1998 y de la Eurocopa 2000.",
-   "answer": "Blanc"
-  },
-  {
-   "text": "Empieza con B. Delantero argentino apodado \"Batigol\", ídolo de la Fiorentina.",
-   "answer": "Batistuta"
-  },
-  {
-   "text": "Empieza con B. Delantero italiano de la coleta, falló el penal de la final de 1994.",
-   "answer": "Baggio"
-  },
-  {
-   "text": "Empieza con B. Mediocampista del Barça, campeón del mundo en 2010.",
-   "answer": "Busquets"
-  },
-  {
-   "text": "Empieza con B. Defensor italiano, símbolo del Milan.",
-   "answer": "Baresi"
-  },
-  {
-   "text": "Empieza con B. Mediocampista inglés famoso por sus tiros libres.",
-   "answer": "Beckham"
-  },
-  {
-   "text": "Empieza con B. Club alemán campeón de Europa en 1974, 1975 y 1976.",
-   "answer": "Bayern"
-  },
-  {
-   "text": "Empieza con B. Arquero brasileño culpado por el gol de Ghiggia en el Maracanazo.",
+   "text": "Empieza con B. Arquero brasileño culpado por el gol de Ghiggia en el Maracanazo de 1950.",
    "answer": "Barbosa"
+  },
+  {
+   "text": "Empieza con B. Delantero polaco de la Juventus de los años 80.",
+   "answer": "Boniek"
   },
   {
    "text": "Empieza con B. Futbolista belga cuya demanda cambió las reglas de traspasos en 1995.",
    "answer": "Bosman"
   },
   {
-   "text": "Empieza con B. Ciudad con más clubes de primera división del mundo, sede de River y Boca.",
+   "text": "Empieza con B. Ciudad de River Plate, Boca Juniors, Independiente y Racing.",
    "answer": "Buenos Aires"
   },
   {
-   "text": "Empieza con B. Alemán campeón del mundo como capitán y como entrenador.",
-   "answer": "Beckenbauer"
+   "text": "Empieza con B. Ciudad del club que solo ficha jugadores vascos.",
+   "answer": "Bilbao"
+  },
+  {
+   "text": "Empieza con B. Ciudad del Aston Villa, campeón de Europa en 1982.",
+   "answer": "Birmingham"
+  },
+  {
+   "text": "Empieza con B. Lateral chileno campeón de la Copa América 2015 y 2016.",
+   "answer": "Beausejour"
+  },
+  {
+   "text": "Empieza con B. Ciudad italiana del Bologna, con el estadio Renato Dall'Ara.",
+   "answer": "Bolonia"
+  },
+  {
+   "text": "Empieza con B. Mediocampista argentino que marcó el gol del título del Mundial 1986.",
+   "answer": "Burruchaga"
+  },
+  {
+   "text": "Empieza con B. Delantero alemán del primer gol de oro de una final, en la Eurocopa 1996.",
+   "answer": "Bierhoff"
   },
   {
    "text": "Empieza con B. Club inglés de Okocha.",
@@ -527,7 +327,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bayern de Múnich"
   },
   {
-   "text": "Empieza con B. Entrenador italiano campeón en 1982.",
+   "text": "Empieza con B. Técnico italiano campeón en 1982.",
    "answer": "Bearzot"
   },
   {
@@ -535,110 +335,86 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Brazuca"
   },
   {
-   "text": "Contiene la B. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
+   "text": "Empieza con B. Capital suiza donde Alemania Occidental ganó la final del Mundial de 1954 a Hungría.",
+   "answer": "Berna"
   },
   {
-   "text": "Contiene la B. Club de Bilbao que solo alinea jugadores de origen vasco.",
-   "answer": "Athletic Club"
-  },
-  {
-   "text": "Contiene la B. Selección asiática que derrotó 2-1 a Argentina en el Mundial 2022.",
-   "answer": "Arabia Saudita"
-  },
-  {
-   "text": "Contiene la B. Persona que dirige el partido y hace cumplir el reglamento.",
-   "answer": "Árbitro"
-  },
-  {
-   "text": "Contiene la B. Defensor colombiano asesinado en 1994 tras un autogol en el Mundial.",
-   "answer": "Andrés Escobar"
+   "text": "Empieza con B. Ciudad alemana de la final del Mundial 2006 que ganó Italia.",
+   "answer": "Berlín"
   }
  ],
  "C": [
   {
-   "text": "Empieza con C. Delantero portugués apodado CR7, con cinco Balones de Oro.",
-   "answer": "Cristiano Ronaldo"
+   "text": "Empieza con C. Club chileno del Estadio Monumental, campeón de la Copa Libertadores 1991.",
+   "answer": "Colo-Colo"
   },
   {
-   "text": "Empieza con C. Entrenador argentino campeón del Mundial 1986.",
-   "answer": "Carlos Bilardo"
+   "text": "Empieza con C. Club de Calama, subcampeón de la Copa Libertadores en 1981 y 1982.",
+   "answer": "Cobreloa"
   },
   {
-   "text": "Empieza con C. Capitán brasileño de 1970 que anotó el cuarto gol de la final.",
-   "answer": "Carlos Alberto"
+   "text": "Empieza con C. Club chileno de la mina de El Salvador, en la Región de Atacama.",
+   "answer": "Cobresal"
   },
   {
-   "text": "Empieza con C. Lateral derecho brasileño, capitán campeón del mundo en 2002.",
-   "answer": "Cafu"
-  },
-  {
-   "text": "Empieza con C. Holandés apodado \"El Flaco\", líder del Ajax y del fútbol total.",
-   "answer": "Cruyff"
+   "text": "Empieza con C. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
+   "answer": "Caszely"
   },
   {
    "text": "Empieza con C. Francés del Manchester United que levantaba el cuello de su camiseta.",
    "answer": "Cantona"
   },
   {
-   "text": "Empieza con C. Remate acrobático de espaldas al arco, con ambas piernas en el aire.",
-   "answer": "Chilena"
+   "text": "Empieza con C. Holandés tres veces Balón de Oro, estrella del Ajax y del Barcelona, creador del \"fútbol total\".",
+   "answer": "Cruyff"
   },
   {
-   "text": "Empieza con C. Club chileno más ganador, el \"Cacique\" del Estadio Monumental.",
-   "answer": "Colo-Colo"
+   "text": "Empieza con C. Lateral brasileño que levantó la Copa del Mundo como capitán en 2002.",
+   "answer": "Cafu"
   },
   {
-   "text": "Empieza con C. Club chileno de Calama, subcampeón de la Libertadores en 1981 y 1982.",
-   "answer": "Cobreloa"
-  },
-  {
-   "text": "Empieza con C. Delantero chileno \"El Chino\", máximo goleador de Colo-Colo.",
-   "answer": "Caszely"
-  },
-  {
-   "text": "Empieza con C. Mediocampista español formado en el Barcelona que jugó en el Arsenal.",
-   "answer": "Cesc Fàbregas"
-  },
-  {
-   "text": "Empieza con C. Mediocampista colombiano apodado \"El Pibe\", de melena rubia.",
-   "answer": "Carlos Valderrama"
-  },
-  {
-   "text": "Empieza con C. Entrenador italiano que llevó al Leicester al título de la Premier 2015-16.",
-   "answer": "Claudio Ranieri"
-  },
-  {
-   "text": "Empieza con C. Defensor español, capitán histórico del Barcelona.",
-   "answer": "Carles Puyol"
-  },
-  {
-   "text": "Empieza con C. Portero español campeón del Mundial 2010.",
+   "text": "Empieza con C. Portero español, capitán del Real Madrid y campeón del mundo en 2010.",
    "answer": "Casillas"
   },
   {
-   "text": "Empieza con C. Club paulista que ganó el Mundial de Clubes 2012.",
-   "answer": "Corinthians"
+   "text": "Empieza con C. Defensor italiano capitán campeón del mundo en 2006 y Balón de Oro ese año.",
+   "answer": "Cannavaro"
   },
   {
-   "text": "Empieza con C. Club de Belo Horizonte campeón de la Libertadores 1976.",
-   "answer": "Cruzeiro"
+   "text": "Empieza con C. Mediocampista brasileño que pasó del Liverpool al Barcelona.",
+   "answer": "Coutinho"
   },
   {
-   "text": "Empieza con C. Club londinense de Stamford Bridge.",
+   "text": "Empieza con C. Técnico argentino campeón del mundo en 1986.",
+   "answer": "Carlos Bilardo"
+  },
+  {
+   "text": "Empieza con C. Capitán de Brasil en 1970 que marcó el cuarto gol de la final.",
+   "answer": "Carlos Alberto"
+  },
+  {
+   "text": "Empieza con C. Arquero paraguayo goleador de tiros libres, ídolo de Vélez Sarsfield.",
+   "answer": "Chilavert"
+  },
+  {
+   "text": "Empieza con C. Arquero brasileño del São Paulo con más de cien goles en su carrera.",
+   "answer": "Ceni"
+  },
+  {
+   "text": "Empieza con C. Club londinense de Stamford Bridge, campeón de la Champions en 2012 y 2021.",
    "answer": "Chelsea"
   },
   {
-   "text": "Empieza con C. Club escocés de Glasgow campeón de Europa en 1967.",
+   "text": "Empieza con C. Club de Glasgow campeón de Europa en 1967, los \"Lisbon Lions\".",
    "answer": "Celtic"
   },
   {
-   "text": "Empieza con C. Club mexicano apodado \"La Máquina\".",
-   "answer": "Cruz Azul"
+   "text": "Empieza con C. Club de São Paulo campeón del Mundial de Clubes 2012.",
+   "answer": "Corinthians"
   },
   {
-   "text": "Empieza con C. Club de Vigo, de camiseta celeste.",
-   "answer": "Celta"
+   "text": "Empieza con C. Club de Belo Horizonte campeón de la Copa Libertadores en 1976 y 1997.",
+   "answer": "Cruzeiro"
   },
   {
    "text": "Empieza con C. Club de Guadalajara que solo alinea jugadores mexicanos.",
@@ -649,7 +425,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Copa América"
   },
   {
-   "text": "Empieza con C. Torneo de clubes más importante de Sudamérica.",
+   "text": "Empieza con C. Torneo de clubes más importante de Sudamérica, creado en 1960.",
    "answer": "Copa Libertadores"
   },
   {
@@ -657,40 +433,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Champions League"
   },
   {
-   "text": "Empieza con C. Saque desde la esquina del campo tras salir el balón por la línea de meta.",
-   "answer": "Córner"
+   "text": "Empieza con C. Antigua copa internacional de clubes disputada entre 1998 y 2001.",
+   "answer": "Copa Mercosur"
   },
   {
-   "text": "Empieza con C. Remate con la frente.",
-   "answer": "Cabezazo"
-  },
-  {
-   "text": "Empieza con C. Pase desde la banda hacia el área.",
-   "answer": "Centro"
-  },
-  {
-   "text": "Empieza con C. Ataque rápido tras recuperar el balón.",
-   "answer": "Contragolpe"
-  },
-  {
-   "text": "Empieza con C. Terreno donde se juega el partido.",
-   "answer": "Cancha"
-  },
-  {
-   "text": "Empieza con C. Pasar el balón entre las piernas del rival.",
-   "answer": "Caño"
-  },
-  {
-   "text": "Empieza con C. Jugador que ocupa la zona media del campo.",
-   "answer": "Centrocampista"
-  },
-  {
-   "text": "Empieza con C. Sustitución de un jugador por otro.",
-   "answer": "Cambio"
-  },
-  {
-   "text": "Empieza con C. Torneo entre campeones continentales previo al Mundial.",
-   "answer": "Copa Confederaciones"
+   "text": "Empieza con C. Antiguo duelo entre campeones de Europa y Sudamérica.",
+   "answer": "Copa Intercontinental"
   },
   {
    "text": "Empieza con C. Confederación de fútbol de Norte, Centroamérica y el Caribe.",
@@ -701,59 +449,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Conmebol"
   },
   {
-   "text": "Empieza con C. Partido entre dos rivales históricos.",
-   "answer": "Clásico"
-  },
-  {
-   "text": "Empieza con C. Ronda previa a las semifinales.",
-   "answer": "Cuartos de final"
-  },
-  {
-   "text": "Empieza con C. Apodo de los hinchas del FC Barcelona.",
-   "answer": "Culé"
-  },
-  {
-   "text": "Empieza con C. Apodo de los hinchas de la Universidad Católica.",
-   "answer": "Cruzado"
-  },
-  {
-   "text": "Empieza con C. Mediocampista brasileño que jugó en el Liverpool y en el Barcelona.",
-   "answer": "Coutinho"
-  },
-  {
-   "text": "Empieza con C. Defensor italiano, capitán campeón del mundo en 2006 y Balón de Oro ese año.",
-   "answer": "Cannavaro"
-  },
-  {
-   "text": "Empieza con C. Delantero argentino de melena rubia que marcó a Brasil en el Mundial 1990.",
-   "answer": "Caniggia"
-  },
-  {
-   "text": "Empieza con C. Defensor italiano campeón de la Eurocopa 2020.",
-   "answer": "Chiellini"
-  },
-  {
-   "text": "Empieza con C. Delantero argentino que jugó en Italia y en el Chelsea.",
-   "answer": "Crespo"
-  },
-  {
-   "text": "Empieza con C. Delantero uruguayo apodado \"El Matador\".",
-   "answer": "Cavani"
-  },
-  {
-   "text": "Empieza con C. Selección de Valderrama y Asprilla, cuartofinalista del Mundial 2014.",
+   "text": "Empieza con C. Selección de Valderrama, Higuita y Asprilla que ganó 5-0 en Buenos Aires en 1993.",
    "answer": "Colombia"
   },
   {
-   "text": "Empieza con C. Selección subcampeona del Mundial 2018.",
+   "text": "Empieza con C. Selección subcampeona del Mundial 2018 con Modrić.",
    "answer": "Croacia"
   },
   {
-   "text": "Empieza con C. Selección africana de Roger Milla, cuartofinalista del Mundial de 1990.",
+   "text": "Empieza con C. Selección africana de Roger Milla en el Mundial de Italia 1990.",
    "answer": "Camerún"
   },
   {
-   "text": "Empieza con C. Selección centroamericana cuartofinalista del Mundial 2014.",
+   "text": "Empieza con C. Selección cuartofinalista del Mundial 2014 con Keylor Navas.",
    "answer": "Costa Rica"
   },
   {
@@ -765,89 +473,77 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Corea del Sur"
   },
   {
-   "text": "Empieza con C. Delantero argentino nacionalizado chileno, apodado \"El Mágico\".",
-   "answer": "Canales"
+   "text": "Empieza con C. Estadio del FC Barcelona, el más grande de Europa.",
+   "answer": "Camp Nou"
   },
   {
-   "text": "Empieza con C. Antigua copa internacional de clubes del Cono Sur, disputada entre 1998 y 2001.",
-   "answer": "Copa Mercosur"
+   "text": "Empieza con C. Club andaluz donde brilló el \"Mágico\" González.",
+   "answer": "Cádiz"
   },
   {
-   "text": "Empieza con C. Apodo del Club Deportivo Universidad Católica.",
-   "answer": "Cruzados"
+   "text": "Empieza con C. Técnico italiano campeón de la Premier League 2015-16 con el Leicester.",
+   "answer": "Claudio Ranieri"
   },
   {
-   "text": "Empieza con C. Nombre actual del estadio de la Universidad Católica.",
-   "answer": "Claro Arena"
+   "text": "Empieza con C. Defensor español de melena, capitán del Barcelona.",
+   "answer": "Carles Puyol"
   },
   {
-   "text": "Empieza con C. Disparo muy fuerte y potente desde lejos.",
-   "answer": "Cañonazo"
+   "text": "Empieza con C. Mediocampista catalán que pasó del Arsenal al Barcelona.",
+   "answer": "Cesc Fàbregas"
+  },
+  {
+   "text": "Empieza con C. Delantero argentino de melena rubia que marcó a Brasil en el Mundial de 1990.",
+   "answer": "Caniggia"
+  },
+  {
+   "text": "Empieza con C. Ciudad del norte de Chile del club subcampeón de la Libertadores 1981.",
+   "answer": "Calama"
+  },
+  {
+   "text": "Empieza con C. Capital del país campeón de la Eurocopa 1992.",
+   "answer": "Copenhague"
+  },
+  {
+   "text": "Empieza con C. Región del Racing de Santander.",
+   "answer": "Cantabria"
+  },
+  {
+   "text": "Empieza con C. Ciudad galesa de un club que ganó la FA Cup en 1927.",
+   "answer": "Cardiff"
   },
   {
    "text": "Empieza con C. Club chileno de la ciudad portuaria del norte.",
    "answer": "Coquimbo Unido"
   },
   {
-   "text": "Empieza con C. Club chileno de la región del Maule.",
-   "answer": "Curicó Unido"
-  },
-  {
-   "text": "Empieza con C. Estadio del Barcelona.",
-   "answer": "Camp Nou"
-  },
-  {
-   "text": "Empieza con C. Delantero mexicano del América.",
-   "answer": "Cuauhtémoc Blanco"
-  },
-  {
    "text": "Empieza con C. Mediocampista español del Arsenal.",
    "answer": "Cazorla"
-  },
-  {
-   "text": "Empieza con C. Arquero paraguayo famoso por sus goles de tiro libre, ídolo de Vélez.",
-   "answer": "Chilavert"
-  },
-  {
-   "text": "Empieza con C. Arquero brasileño del São Paulo con más goles anotados en la historia.",
-   "answer": "Ceni"
-  },
-  {
-   "text": "Empieza con C. Apodo del delantero mexicano Javier Hernández.",
-   "answer": "Chicharito"
   }
  ],
  "D": [
-  {
-   "text": "Empieza con D. El \"Diez\" argentino, campeón del Mundial 1986 y autor del \"gol del siglo\".",
-   "answer": "Diego Maradona"
-  },
   {
    "text": "Empieza con D. Volante brasileño, capitán campeón del Mundial 1994.",
    "answer": "Dunga"
   },
   {
-   "text": "Empieza con D. Arquero italiano, capitán del campeón del Mundial 1982.",
+   "text": "Empieza con D. Arquero italiano que fue campeón del mundo en 1982 con 40 años.",
    "answer": "Dino Zoff"
   },
   {
-   "text": "Empieza con D. Mediocampista inglés del Manchester United y del Real Madrid.",
+   "text": "Empieza con D. Inglés de los tiros libres que fichó por LA Galaxy en 2007.",
    "answer": "David Beckham"
   },
   {
-   "text": "Empieza con D. Delantero marfileño que convirtió el penal decisivo de la Champions 2012.",
-   "answer": "Didier Drogba"
+   "text": "Empieza con D. Delantero marfileño que convirtió el penal decisivo de la Champions 2012 del Chelsea.",
+   "answer": "Drogba"
   },
   {
    "text": "Empieza con D. Delantero uruguayo, Balón de Oro del Mundial 2010.",
    "answer": "Diego Forlán"
   },
   {
-   "text": "Empieza con D. Entrenador argentino apodado \"Cholo\", del Atlético de Madrid.",
-   "answer": "Diego Simeone"
-  },
-  {
-   "text": "Empieza con D. Club ucraniano campeón de la Recopa de Europa 1975.",
+   "text": "Empieza con D. Club ucraniano campeón de la Recopa de Europa en 1975 y 1986.",
    "answer": "Dinamo de Kiev"
   },
   {
@@ -855,55 +551,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Deportivo La Coruña"
   },
   {
-   "text": "Empieza con D. Club chileno del norte, apodado \"El Puma\".",
-   "answer": "Deportes Antofagasta"
-  },
-  {
-   "text": "Empieza con D. Club chileno de la ciudad del mismo nombre.",
+   "text": "Empieza con D. Club chileno de la región de Coquimbo.",
    "answer": "Deportes La Serena"
-  },
-  {
-   "text": "Empieza con D. Acción de sortear a un rival con el balón.",
-   "answer": "Dribling"
-  },
-  {
-   "text": "Empieza con D. Línea de jugadores que protege el arco propio.",
-   "answer": "Defensa"
-  },
-  {
-   "text": "Empieza con D. Jugador que actúa más cerca del arco rival.",
-   "answer": "Delantero"
-  },
-  {
-   "text": "Empieza con D. Movimiento de un jugador para liberarse de su marca.",
-   "answer": "Desmarque"
-  },
-  {
-   "text": "Empieza con D. Dos goles de un mismo jugador en un partido.",
-   "answer": "Doblete"
-  },
-  {
-   "text": "Empieza con D. Número que lleva el jugador en la camiseta.",
-   "answer": "Dorsal"
-  },
-  {
-   "text": "Empieza con D. Tiro con fuerza hacia el arco.",
-   "answer": "Disparo"
-  },
-  {
-   "text": "Empieza con D. Gol que reduce la diferencia en el marcador.",
-   "answer": "Descuento"
-  },
-  {
-   "text": "Empieza con D. Partido entre rivales de una misma ciudad.",
-   "answer": "Derbi"
   },
   {
    "text": "Empieza con D. Defensor argentino, capitán campeón del Mundial 1978.",
    "answer": "Daniel Passarella"
   },
   {
-   "text": "Empieza con D. Delantero argentino de dos goles en la final de la Champions 2010.",
+   "text": "Empieza con D. Delantero argentino que marcó dos goles en la final de Champions 2010 del Inter.",
    "answer": "Diego Milito"
   },
   {
@@ -915,11 +571,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dalglish"
   },
   {
-   "text": "Empieza con D. Mediocampista luso-brasileño, campeón de la Champions 2006 con el Barcelona.",
+   "text": "Empieza con D. Mediocampista luso-brasileño campeón de la Champions 2006 con el Barcelona.",
    "answer": "Deco"
   },
   {
-   "text": "Empieza con D. Selección campeona de la Eurocopa 1992.",
+   "text": "Empieza con D. Selección campeona de la Eurocopa 1992 tras reemplazar a Yugoslavia.",
    "answer": "Dinamarca"
   },
   {
@@ -927,149 +583,57 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dani Alves"
   },
   {
-   "text": "Empieza con D. Delantero argentino apodado \"La Joya\".",
-   "answer": "Dybala"
-  },
-  {
-   "text": "Empieza con D. Mediocampista belga del Manchester City, famoso por sus pases.",
+   "text": "Empieza con D. Mediocampista belga del Manchester City famoso por sus pases.",
    "answer": "De Bruyne"
   },
   {
-   "text": "Empieza con D. Francés campeón del mundo como capitán (1998) y como entrenador (2018).",
+   "text": "Empieza con D. Francés campeón del mundo como capitán (1998) y como técnico (2018).",
    "answer": "Deschamps"
-  },
-  {
-   "text": "Empieza con D. Ciudad alemana de un club famoso por su \"Muro Amarillo\".",
-   "answer": "Dortmund"
   },
   {
    "text": "Empieza con D. Extremo argentino que marcó en la final del Mundial 2022.",
    "answer": "Di María"
   },
   {
+   "text": "Empieza con D. Delantero italiano, ídolo de la Juventus y campeón del mundo en 2006.",
+   "answer": "Del Piero"
+  },
+  {
+   "text": "Empieza con D. Ciudad alemana de un club con el \"Muro Amarillo\".",
+   "answer": "Dortmund"
+  },
+  {
    "text": "Empieza con D. Capital de Catar, sede del Mundial 2022.",
    "answer": "Doha"
   },
   {
-   "text": "Empieza con D. Defensor que se ubica en el centro de la última línea.",
-   "answer": "Defensa central"
+   "text": "Empieza con D. Capital del país de Roy Keane y de los Shamrock Rovers.",
+   "answer": "Dublín"
   },
   {
-   "text": "Empieza con D. Dos mediocampistas defensivos delante de la zaga.",
-   "answer": "Doble pivote"
+   "text": "Empieza con D. Ciudad alemana del Fortuna.",
+   "answer": "Düsseldorf"
   },
   {
-   "text": "Empieza con D. Club chileno de la región del Biobío.",
-   "answer": "Deportes Concepción"
-  },
-  {
-   "text": "Empieza con D. Club chileno de la capital de Tarapacá.",
+   "text": "Empieza con D. Club chileno de Tarapacá.",
    "answer": "Deportes Iquique"
-  },
-  {
-   "text": "Empieza con D. Delantero búlgaro del United.",
-   "answer": "Dimitar Berbatov"
-  },
-  {
-   "text": "Empieza con D. Delantero croata goleador del Mundial 1998.",
-   "answer": "Davor Šuker"
   },
   {
    "text": "Empieza con D. Delantero de Trinidad y Tobago del triplete del United.",
    "answer": "Dwight Yorke"
-  },
-  {
-   "text": "Contiene la D. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la D. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la D. Mediocampista español que marcó el gol de la final del Mundial 2010.",
-   "answer": "Andrés Iniesta"
-  },
-  {
-   "text": "Contiene la D. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la D. Defensor italiano campeón del Mundial 2006.",
-   "answer": "Alessandro Nesta"
-  },
-  {
-   "text": "Contiene la D. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
-  },
-  {
-   "text": "Contiene la D. Delantero brasileño máximo goleador del Mundial de 1950.",
-   "answer": "Ademir"
-  },
-  {
-   "text": "Contiene la D. Delantero brasileño que reemplazó a Pelé en el Mundial de Chile 1962.",
-   "answer": "Amarildo"
-  },
-  {
-   "text": "Contiene la D. Delantero brasileño apodado \"Imperador\", que jugó en el Inter de Milán.",
-   "answer": "Adriano"
-  },
-  {
-   "text": "Contiene la D. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
-  },
-  {
-   "text": "Contiene la D. Club madrileño apodado \"Los Colchoneros\".",
-   "answer": "Atlético de Madrid"
-  },
-  {
-   "text": "Contiene la D. Club belga con sede en Bruselas, el más laureado de su liga.",
-   "answer": "Anderlecht"
-  },
-  {
-   "text": "Contiene la D. Club chileno de La Florida, de colores verde y blanco.",
-   "answer": "Audax Italiano"
-  },
-  {
-   "text": "Contiene la D. Estadio del Liverpool donde se canta \"You'll Never Walk Alone\".",
-   "answer": "Anfield"
-  },
-  {
-   "text": "Contiene la D. Selección asiática que derrotó 2-1 a Argentina en el Mundial 2022.",
-   "answer": "Arabia Saudita"
-  },
-  {
-   "text": "Contiene la D. Acción del arquero para detener un disparo.",
-   "answer": "Atajada"
-  },
-  {
-   "text": "Contiene la D. Defensor colombiano asesinado en 1994 tras un autogol en el Mundial.",
-   "answer": "Andrés Escobar"
-  },
-  {
-   "text": "Contiene la D. Mediocampista argentino campeón del Mundial 1978 y figura del Tottenham.",
-   "answer": "Osvaldo Ardiles"
-  },
-  {
-   "text": "Contiene la D. Defensor alemán que marcó el penal del título del Mundial 1990.",
-   "answer": "Andreas Brehme"
-  },
-  {
-   "text": "Contiene la D. Club escocés que ganó la Recopa de Europa de 1983.",
-   "answer": "Aberdeen"
   }
  ],
  "E": [
   {
-   "text": "Empieza con E. Delantero chileno apodado \"Tanque\", máximo goleador histórico de Primera División.",
+   "text": "Empieza con E. Ciudad turca donde el Liverpool remontó al Milan en la final de la Champions 2005.",
+   "answer": "Estambul"
+  },
+  {
+   "text": "Empieza con E. Delantero chileno, máximo goleador histórico de la Primera División.",
    "answer": "Esteban Paredes"
   },
   {
-   "text": "Empieza con E. Delantero portugués \"Pantera Negra\", Balón de Oro 1965.",
-   "answer": "Eusébio"
-  },
-  {
-   "text": "Empieza con E. Torneo de clubes de la UEFA, de segundo nivel tras la Champions.",
+   "text": "Empieza con E. Torneo de clubes de la UEFA de segundo nivel tras la Champions.",
    "answer": "Europa League"
   },
   {
@@ -1077,7 +641,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Eintracht Frankfurt"
   },
   {
-   "text": "Empieza con E. Club inglés de Liverpool, fundado en 1878.",
+   "text": "Empieza con E. Club inglés de Liverpool que juega en Goodison Park.",
    "answer": "Everton"
   },
   {
@@ -1105,19 +669,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ecuador"
   },
   {
-   "text": "Empieza con E. Selección de las pirámides, la primera africana en un Mundial en 1934.",
+   "text": "Empieza con E. Selección de Mohamed Salah.",
    "answer": "Egipto"
   },
   {
-   "text": "Empieza con E. Anfitrión del Mundial 1994.",
+   "text": "Empieza con E. País anfitrión del Mundial 1994.",
    "answer": "Estados Unidos"
   },
   {
-   "text": "Empieza con E. Recinto de Ciudad de México, sede de las finales de 1970 y 1986.",
+   "text": "Empieza con E. Recinto de Ciudad de México, sede de las finales mundialistas de 1970 y 1986.",
    "answer": "Estadio Azteca"
   },
   {
-   "text": "Empieza con E. Recinto de Montevideo, sede de la final del primer Mundial.",
+   "text": "Empieza con E. Recinto de Montevideo, sede de la final del primer Mundial en 1930.",
    "answer": "Estadio Centenario"
   },
   {
@@ -1125,60 +689,32 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Estadio Monumental"
   },
   {
-   "text": "Empieza con E. Mediocampista argentino campeón del mundo en Catar 2022.",
-   "answer": "Enzo Fernández"
-  },
-  {
-   "text": "Empieza con E. Arquero argentino apodado \"Dibu\", campeón del mundo en 2022.",
-   "answer": "Emiliano Martínez"
-  },
-  {
-   "text": "Empieza con E. Delantero francés del Manchester United, ídolo de Old Trafford.",
-   "answer": "Eric Cantona"
-  },
-  {
-   "text": "Empieza con E. Fase de cruces en que el perdedor queda fuera.",
-   "answer": "Eliminación directa"
-  },
-  {
-   "text": "Empieza con E. Resultado en que ambos equipos hacen igual cantidad de goles.",
-   "answer": "Empate"
-  },
-  {
-   "text": "Empieza con E. Persona que dirige al equipo desde la banda.",
-   "answer": "Entrenador"
-  },
-  {
    "text": "Empieza con E. Recinto de Ñuñoa, sede de la final de la Copa América 2015.",
    "answer": "Estadio Nacional"
-  },
-  {
-   "text": "Empieza con E. Recinto de Roma compartido por Lazio y Roma.",
-   "answer": "Estadio Olímpico"
-  },
-  {
-   "text": "Empieza con E. Recinto de Rancagua donde juega O'Higgins.",
-   "answer": "Estadio El Teniente"
   },
   {
    "text": "Empieza con E. Recinto de Independencia, casa de Unión Española.",
    "answer": "Estadio Santa Laura"
   },
   {
+   "text": "Empieza con E. Recinto de Rancagua donde juega O'Higgins.",
+   "answer": "Estadio El Teniente"
+  },
+  {
+   "text": "Empieza con E. Recinto de Viña del Mar, casa de Everton.",
+   "answer": "Estadio Sausalito"
+  },
+  {
+   "text": "Empieza con E. Mediocampista argentino campeón del mundo en Catar 2022.",
+   "answer": "Enzo Fernández"
+  },
+  {
+   "text": "Empieza con E. Delantero francés ídolo de Old Trafford.",
+   "answer": "Eric Cantona"
+  },
+  {
    "text": "Empieza con E. Entrenador austriaco campeón de Europa con Feyenoord y con Hamburgo.",
    "answer": "Ernst Happel"
-  },
-  {
-   "text": "Empieza con E. Entrenador español que dirigió al Barcelona entre 2017 y 2020.",
-   "answer": "Ernesto Valverde"
-  },
-  {
-   "text": "Empieza con E. Mediocampista uruguayo apodado \"El Príncipe\", ídolo de River.",
-   "answer": "Enzo Francescoli"
-  },
-  {
-   "text": "Empieza con E. Delantero español apodado \"El Buitre\", símbolo del Real Madrid de los 80.",
-   "answer": "Emilio Butragueño"
   },
   {
    "text": "Empieza con E. Extremo belga que jugó en el Chelsea y el Real Madrid.",
@@ -1189,8 +725,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Erling Haaland"
   },
   {
-   "text": "Empieza con E. Duelo entre Real Madrid y Barcelona.",
-   "answer": "El Clásico"
+   "text": "Empieza con E. Defensor chileno, tres veces mejor jugador de Sudamérica, ídolo de Wanderers.",
+   "answer": "Elías Figueroa"
   },
   {
    "text": "Empieza con E. Club serbio de Belgrado campeón de Europa en 1991.",
@@ -1201,166 +737,46 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Eredivisie"
   },
   {
-   "text": "Empieza con E. Mediocampista creativo que conecta el medio con los delanteros.",
-   "answer": "Enganche"
+   "text": "Empieza con E. Duelo entre Real Madrid y Barcelona.",
+   "answer": "El Clásico"
   },
   {
-   "text": "Empieza con E. Lugar del campo desde donde se cobra el córner.",
-   "answer": "Esquina"
+   "text": "Empieza con E. Capital escocesa de Hearts y Hibernian.",
+   "answer": "Edimburgo"
   },
   {
-   "text": "Empieza con E. Recinto de Valparaíso donde juega Santiago Wanderers.",
-   "answer": "Estadio Elías Figueroa"
+   "text": "Empieza con E. Ciudad del PSV, campeón de Europa en 1988.",
+   "answer": "Eindhoven"
   },
   {
-   "text": "Empieza con E. Defensor chileno, tres veces mejor jugador de Sudamérica.",
-   "answer": "Elías Figueroa"
+   "text": "Empieza con E. Selección de Hampden Park.",
+   "answer": "Escocia"
   },
   {
-   "text": "Empieza con E. Torneo de 1980 en Uruguay entre campeones del mundo.",
-   "answer": "El Mundialito"
+   "text": "Empieza con E. Estadio del Manchester City.",
+   "answer": "Etihad"
   },
   {
-   "text": "Empieza con E. Disposición táctica del equipo, por ejemplo el 4-4-2.",
-   "answer": "Esquema"
+   "text": "Empieza con E. Estadio del Arsenal desde 2006.",
+   "answer": "Emirates"
   },
   {
-   "text": "Empieza con E. Conjunto de camiseta, short y medias.",
-   "answer": "Equipación"
+   "text": "Empieza con E. Delantero camerunés ganador de Champions con Barcelona e Inter.",
+   "answer": "Eto'o"
   },
   {
-   "text": "Empieza con E. Evitar al rival con un regate.",
-   "answer": "Esquivar"
-  },
-  {
-   "text": "Empieza con E. Conjunto de entrenadores y preparadores.",
-   "answer": "Equipo técnico"
-  },
-  {
-   "text": "Empieza con E. Chileno goleador de la Copa América 2015.",
-   "answer": "Eduardo Vargas"
-  },
-  {
-   "text": "Empieza con E. Portero holandés del Ajax y del United.",
-   "answer": "Edwin van der Sar"
-  },
-  {
-   "text": "Empieza con E. Salida del campo con tarjeta roja.",
-   "answer": "Expulsión"
-  },
-  {
-   "text": "Empieza con E. Jugador que ataca por las bandas.",
-   "answer": "Extremo"
-  },
-  {
-   "text": "Contiene la E. Delantero chileno apodado \"Niño Maravilla\", figura de La Roja campeona de la Copa América 2015 y 2016.",
-   "answer": "Alexis"
-  },
-  {
-   "text": "Contiene la E. Delantero argentino del gol del título de la Premier League 2012 para el Manchester City.",
-   "answer": "Agüero"
-  },
-  {
-   "text": "Contiene la E. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la E. Mediocampista español que marcó el gol de la final del Mundial 2010.",
-   "answer": "Andrés Iniesta"
-  },
-  {
-   "text": "Contiene la E. Delantero inglés, máximo goleador histórico de la Premier League.",
-   "answer": "Alan Shearer"
-  },
-  {
-   "text": "Contiene la E. Entrenador francés que dirigió al Arsenal entre 1996 y 2018.",
-   "answer": "Arsène Wenger"
-  },
-  {
-   "text": "Contiene la E. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la E. Defensor italiano campeón del Mundial 2006.",
-   "answer": "Alessandro Nesta"
-  },
-  {
-   "text": "Contiene la E. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
-  },
-  {
-   "text": "Contiene la E. Delantero brasileño máximo goleador del Mundial de 1950.",
-   "answer": "Ademir"
-  },
-  {
-   "text": "Contiene la E. Delantero argentino apodado \"Burrito\", formado en River Plate.",
-   "answer": "Ariel Ortega"
-  },
-  {
-   "text": "Contiene la E. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
-   "answer": "Antonio Valencia"
+   "text": "Empieza con E. Mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
+   "answer": "Eriksen"
   }
  ],
  "F": [
-  {
-   "text": "Empieza con F. Líbero alemán apodado \"El Káiser\", campeón del mundo como jugador y entrenador.",
-   "answer": "Franz Beckenbauer"
-  },
-  {
-   "text": "Empieza con F. Deporte de equipo que se juega con un balón, sin usar las manos.",
-   "answer": "Fútbol"
-  },
   {
    "text": "Empieza con F. Organismo que rige el fútbol mundial, con sede en Zúrich.",
    "answer": "FIFA"
   },
   {
-   "text": "Empieza con F. Último partido de un torneo.",
-   "answer": "Final"
-  },
-  {
-   "text": "Empieza con F. Infracción que el árbitro sanciona con un tiro libre.",
-   "answer": "Falta"
-  },
-  {
-   "text": "Empieza con F. Infracción de estar adelantado al penúltimo defensor al recibir el balón.",
-   "answer": "Fuera de juego"
-  },
-  {
-   "text": "Empieza con F. Delantero que retrocede al mediocampo para crear juego.",
-   "answer": "Falso nueve"
-  },
-  {
-   "text": "Empieza con F. Esquema táctico con que se ubican los jugadores en el campo.",
-   "answer": "Formación"
-  },
-  {
-   "text": "Empieza con F. Contratación de un jugador por otro club.",
-   "answer": "Fichaje"
-  },
-  {
-   "text": "Empieza con F. Conducta deportiva respetuosa con rivales y árbitro.",
-   "answer": "Fair play"
-  },
-  {
-   "text": "Empieza con F. Etapa en que los equipos juegan todos contra todos en su zona.",
-   "answer": "Fase de grupos"
-  },
-  {
-   "text": "Empieza con F. Movimiento engañoso para despistar al rival.",
-   "answer": "Finta"
-  },
-  {
-   "text": "Empieza con F. Estilo holandés de los años setenta en que todos intercambian posiciones.",
-   "answer": "Fútbol total"
-  },
-  {
    "text": "Empieza con F. Mediocampista inglés, goleador histórico del Chelsea.",
    "answer": "Frank Lampard"
-  },
-  {
-   "text": "Empieza con F. Defensor italiano, Balón de Oro 2006.",
-   "answer": "Fabio Cannavaro"
   },
   {
    "text": "Empieza con F. Delantero italiano, capitán de la Roma por más de veinte años.",
@@ -1371,7 +787,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Francisco Gento"
   },
   {
-   "text": "Empieza con F. Delantero español apodado \"El Niño\", autor del gol de la Eurocopa 2008.",
+   "text": "Empieza con F. Delantero español, autor del gol de la final de la Eurocopa 2008.",
    "answer": "Fernando Torres"
   },
   {
@@ -1379,19 +795,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Fernando Hierro"
   },
   {
-   "text": "Empieza con F. Delantero húngaro, \"Cañoncito Pum\", del Real Madrid.",
-   "answer": "Ferenc Puskás"
-  },
-  {
-   "text": "Empieza con F. Extremo francés que brilló en el Bayern Múnich.",
+   "text": "Empieza con F. Extremo francés del Bayern Múnich.",
    "answer": "Franck Ribéry"
   },
   {
-   "text": "Empieza con F. Club neerlandés de Róterdam campeón de Europa en 1970.",
+   "text": "Empieza con F. Club de Róterdam campeón de Europa en 1970.",
    "answer": "Feyenoord"
   },
   {
-   "text": "Empieza con F. Club turco de Estambul, de colores amarillo y azul.",
+   "text": "Empieza con F. Club de Estambul de colores amarillo y azul.",
    "answer": "Fenerbahçe"
   },
   {
@@ -1403,11 +815,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Fluminense"
   },
   {
-   "text": "Empieza con F. Club de Florencia, de camiseta violeta.",
+   "text": "Empieza con F. Club de Florencia de camiseta violeta.",
    "answer": "Fiorentina"
   },
   {
-   "text": "Empieza con F. Club del oeste de Londres, fundado en 1879.",
+   "text": "Empieza con F. Club del oeste de Londres fundado en 1879.",
    "answer": "Fulham"
   },
   {
@@ -1415,162 +827,70 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "FC Barcelona"
   },
   {
-   "text": "Empieza con F. Etapa de eliminación directa que termina con el partido decisivo.",
-   "answer": "Fase final"
-  },
-  {
    "text": "Empieza con F. Mediocampista argentino elegante, ídolo del Real Madrid.",
    "answer": "Fernando Redondo"
   },
   {
-   "text": "Empieza con F. Lateral italiano que anotó ante Alemania en la semifinal del Mundial 2006.",
+   "text": "Empieza con F. Lateral italiano que marcó ante Alemania en la semifinal del Mundial 2006.",
    "answer": "Fabio Grosso"
   },
   {
-   "text": "Empieza con F. Delantero italiano apodado \"Pippo\", goleador del Milan.",
-   "answer": "Filippo Inzaghi"
-  },
-  {
-   "text": "Empieza con F. Arquero francés campeón del mundo en 1998.",
+   "text": "Empieza con F. Arquero francés calvo campeón del mundo en 1998.",
    "answer": "Fabien Barthez"
   },
   {
-   "text": "Empieza con F. Delantero colombiano que jugó en el Parma y el Newcastle.",
+   "text": "Empieza con F. Delantero colombiano que jugó en Parma y Newcastle.",
    "answer": "Faustino Asprilla"
   },
   {
-   "text": "Empieza con F. Ídolo cruzado: una tribuna del estadio de la UC lleva su nombre.",
+   "text": "Empieza con F. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Fouillioux"
   },
   {
-   "text": "Empieza con F. Elías, defensor chileno, símbolo de Santiago Wanderers y de Chile en 1974.",
-   "answer": "Figueroa"
+   "text": "Empieza con F. Delantero uruguayo, Balón de Oro del Mundial 2010.",
+   "answer": "Forlán"
   },
   {
    "text": "Empieza con F. Entrenador portugués campeón de la Eurocopa 2016.",
    "answer": "Fernando Santos"
   },
   {
-   "text": "Empieza con F. Mediocampista uruguayo del Real Madrid.",
-   "answer": "Federico Valverde"
+   "text": "Empieza con F. Selección campeona del mundo en 1998 y 2018.",
+   "answer": "Francia"
   },
   {
-   "text": "Empieza con F. Variante de fútbol en cancha pequeña.",
-   "answer": "Futsal"
+   "text": "Empieza con F. País de la selección de Litmanen.",
+   "answer": "Finlandia"
   },
   {
-   "text": "Empieza con F. Portero uruguayo del Galatasaray.",
-   "answer": "Fernando Muslera"
+   "text": "Empieza con F. Ciudad italiana de la Fiorentina.",
+   "answer": "Florencia"
   },
   {
-   "text": "Empieza con F. Uruguayo apodado \"El Príncipe\", ídolo de River Plate.",
-   "answer": "Francescoli"
+   "text": "Empieza con F. Ciudad alemana del Eintracht.",
+   "answer": "Fráncfort"
   },
   {
-   "text": "Contiene la F. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
+   "text": "Empieza con F. Extremo portugués que pasó del Barcelona al Real Madrid en 2000.",
+   "answer": "Figo"
   },
   {
-   "text": "Contiene la F. Estadio del Liverpool donde se canta \"You'll Never Walk Alone\".",
-   "answer": "Anfield"
+   "text": "Empieza con F. Técnico escocés que dirigió 26 años al Manchester United.",
+   "answer": "Ferguson"
   },
   {
-   "text": "Contiene la F. Entrenador argentino que ganó la Copa América 1991 y 1993.",
-   "answer": "Alfio Basile"
-  },
-  {
-   "text": "Contiene la F. Delantero de Colo-Colo que marcó 32 goles en 24 partidos en 1939.",
-   "answer": "Alfonso Domínguez"
-  },
-  {
-   "text": "Contiene la F. Club de Lisboa apodado \"Las Águilas\".",
-   "answer": "Benfica"
-  },
-  {
-   "text": "Contiene la F. Portero italiano campeón del Mundial 2006.",
-   "answer": "Buffon"
-  },
-  {
-   "text": "Contiene la F. Delantero alemán autor del gol de oro de la Eurocopa 1996.",
-   "answer": "Bierhoff"
-  },
-  {
-   "text": "Contiene la F. Club de Río de Janeiro donde jugó Garrincha.",
-   "answer": "Botafogo"
-  },
-  {
-   "text": "Contiene la F. Lateral derecho brasileño, capitán campeón del mundo en 2002.",
-   "answer": "Cafu"
-  },
-  {
-   "text": "Contiene la F. Holandés apodado \"El Flaco\", líder del Ajax y del fútbol total.",
-   "answer": "Cruyff"
-  },
-  {
-   "text": "Contiene la F. Mediocampista español formado en el Barcelona que jugó en el Arsenal.",
-   "answer": "Cesc Fàbregas"
-  },
-  {
-   "text": "Contiene la F. Torneo entre campeones continentales previo al Mundial.",
-   "answer": "Copa Confederaciones"
-  },
-  {
-   "text": "Contiene la F. Confederación de fútbol de Norte, Centroamérica y el Caribe.",
-   "answer": "Concacaf"
-  },
-  {
-   "text": "Contiene la F. Ronda previa a las semifinales.",
-   "answer": "Cuartos de final"
-  },
-  {
-   "text": "Contiene la F. Arquero italiano, capitán del campeón del Mundial 1982.",
-   "answer": "Dino Zoff"
-  },
-  {
-   "text": "Contiene la F. Delantero uruguayo, Balón de Oro del Mundial 2010.",
-   "answer": "Diego Forlán"
-  },
-  {
-   "text": "Contiene la F. Club chileno del norte, apodado \"El Puma\".",
-   "answer": "Deportes Antofagasta"
-  },
-  {
-   "text": "Contiene la F. Línea de jugadores que protege el arco propio.",
-   "answer": "Defensa"
-  },
-  {
-   "text": "Contiene la F. Defensor que se ubica en el centro de la última línea.",
-   "answer": "Defensa central"
+   "text": "Empieza con F. Delantero francés con 13 goles en un solo Mundial, el de 1958.",
+   "answer": "Fontaine"
   }
  ],
  "G": [
   {
-   "text": "Empieza con G. Extremo brasileño apodado \"Alegría del pueblo\".",
-   "answer": "Garrincha"
-  },
-  {
-   "text": "Empieza con G. Tanto que se logra al cruzar el balón completamente la línea de meta.",
-   "answer": "Gol"
-  },
-  {
-   "text": "Empieza con G. Extremo galés del Real Madrid.",
+   "text": "Empieza con G. Extremo galés del Real Madrid autor de una chilena en la final de la Champions 2018.",
    "answer": "Gareth Bale"
   },
   {
-   "text": "Empieza con G. Delantero argentino apodado \"Batigol\", figura de la Fiorentina.",
-   "answer": "Gabriel Batistuta"
-  },
-  {
-   "text": "Empieza con G. Delantero alemán apodado \"Der Bomber\", campeón del mundo en 1974.",
-   "answer": "Gerd Müller"
-  },
-  {
-   "text": "Empieza con G. Arquero italiano campeón del mundo en 2006.",
+   "text": "Empieza con G. Portero italiano campeón del mundo en 2006.",
    "answer": "Gianluigi Buffon"
-  },
-  {
-   "text": "Empieza con G. Mediocampista rumano apodado \"el Maradona de los Cárpatos\".",
-   "answer": "Gheorghe Hagi"
   },
   {
    "text": "Empieza con G. Arquero inglés que atajó el cabezazo de Pelé en el Mundial de 1970.",
@@ -1581,23 +901,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Giuseppe Meazza"
   },
   {
-   "text": "Empieza con G. Entrenador italiano de la Juventus campeón de la Copa de Campeones 1985.",
+   "text": "Empieza con G. Técnico italiano de la Juventus campeón de la Copa de Campeones 1985.",
    "answer": "Giovanni Trapattoni"
   },
   {
-   "text": "Empieza con G. Extremo norirlandés del Manchester United apodado \"el Quinto Beatle\".",
-   "answer": "George Best"
-  },
-  {
-   "text": "Empieza con G. Entrenador inglés que llegó a semifinales del Mundial 2018.",
+   "text": "Empieza con G. Técnico inglés que llegó a semifinales del Mundial 2018.",
    "answer": "Gareth Southgate"
   },
   {
-   "text": "Empieza con G. Delantero italiano ídolo del Chelsea.",
+   "text": "Empieza con G. Delantero italiano, ídolo del Chelsea.",
    "answer": "Gianfranco Zola"
   },
   {
-   "text": "Empieza con G. Selección británica semifinalista de la Eurocopa 2016.",
+   "text": "Empieza con G. Selección semifinalista de la Eurocopa 2016 con Bale.",
    "answer": "Gales"
   },
   {
@@ -1609,35 +925,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Grecia"
   },
   {
-   "text": "Empieza con G. Conjunto de equipos que disputan una etapa entre sí.",
-   "answer": "Grupo"
-  },
-  {
-   "text": "Empieza con G. Asientos escalonados del estadio para los espectadores.",
-   "answer": "Gradas"
-  },
-  {
-   "text": "Empieza con G. Tanto que define un partido empatado en la prórroga.",
-   "answer": "Gol de oro"
-  },
-  {
-   "text": "Empieza con G. Tanto logrado directamente desde un saque de esquina.",
-   "answer": "Gol olímpico"
-  },
-  {
-   "text": "Empieza con G. Actitud de entrega y coraje en el partido, típica del fútbol sudamericano.",
-   "answer": "Garra"
-  },
-  {
-   "text": "Empieza con G. Jugador que más tantos marca en un torneo.",
-   "answer": "Goleador"
-  },
-  {
-   "text": "Empieza con G. Otro nombre del arquero.",
-   "answer": "Guardameta"
-  },
-  {
-   "text": "Empieza con G. Club turco de Estambul, de colores amarillo y rojo.",
+   "text": "Empieza con G. Club de Estambul de colores amarillo y rojo.",
    "answer": "Galatasaray"
   },
   {
@@ -1645,16 +933,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Genoa"
   },
   {
-   "text": "Empieza con G. Club del área metropolitana de Madrid, de camiseta azul.",
+   "text": "Empieza con G. Club del sur de Madrid, de camiseta azul.",
    "answer": "Getafe"
-  },
-  {
-   "text": "Empieza con G. Club catalán que sorprendió en La Liga reciente.",
-   "answer": "Girona"
-  },
-  {
-   "text": "Empieza con G. Club de La Plata apodado \"El Lobo\".",
-   "answer": "Gimnasia"
   },
   {
    "text": "Empieza con G. Club de Porto Alegre campeón de la Libertadores en 1983 y 1995.",
@@ -1665,7 +945,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Guillermo Ochoa"
   },
   {
-   "text": "Empieza con G. Arquero argentino héroe de los penales en el Mundial 1990.",
+   "text": "Empieza con G. Arquero argentino héroe de los penales en el Mundial de 1990.",
    "answer": "Goycochea"
   },
   {
@@ -1673,7 +953,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Gullit"
   },
   {
-   "text": "Empieza con G. Capitán del Liverpool campeón de Champions 2005.",
+   "text": "Empieza con G. Capitán del Liverpool campeón de la Champions 2005.",
    "answer": "Gerrard"
   },
   {
@@ -1685,47 +965,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Griezmann"
   },
   {
-   "text": "Empieza con G. Volante italiano apodado \"Ringhio\" campeón del mundo en 2006.",
-   "answer": "Gattuso"
-  },
-  {
-   "text": "Empieza con G. Entrenador argentino que clasificó a Perú al Mundial 2018.",
+   "text": "Empieza con G. Técnico argentino que clasificó a Perú al Mundial 2018.",
    "answer": "Gareca"
   },
   {
-   "text": "Empieza con G. Entrenador catalán campeón de Europa con el Barcelona en 2009.",
+   "text": "Empieza con G. Técnico catalán campeón de Europa con el Barcelona en 2009.",
    "answer": "Guardiola"
   },
   {
-   "text": "Empieza con G. Entrenador argentino campeón de la Libertadores con River en 2015 y 2018.",
+   "text": "Empieza con G. Técnico argentino campeón de la Libertadores con River en 2015 y 2018.",
    "answer": "Gallardo"
-  },
-  {
-   "text": "Empieza con G. Gol de Maradona a Inglaterra en 1986 tras gambetear a media cancha.",
-   "answer": "Gol del siglo"
-  },
-  {
-   "text": "Empieza con G. Gol espectacular.",
-   "answer": "Golazo"
-  },
-  {
-   "text": "Empieza con G. Movimiento hábil con el balón para eludir.",
-   "answer": "Gambeta"
-  },
-  {
-   "text": "Empieza con G. Apodo de las superestrellas que reunió el Real Madrid de los 2000.",
-   "answer": "Galáctico"
-  },
-  {
-   "text": "Empieza con G. Apodo en inglés del Arsenal.",
-   "answer": "Gunners"
   },
   {
    "text": "Empieza con G. Delantero brasileño del Flamengo.",
    "answer": "Gabigol"
   },
   {
-   "text": "Empieza con G. Ciudad ecuatoriana de Emelec y Barcelona SC.",
+   "text": "Empieza con G. Ciudad ecuatoriana de Emelec y Barcelona.",
    "answer": "Guayaquil"
   },
   {
@@ -1733,16 +989,28 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Green Cross"
   },
   {
-   "text": "Empieza con G. Defensor argentino que jugó en el Manchester United.",
+   "text": "Empieza con G. Ciudad escocesa de Celtic y Rangers.",
+   "answer": "Glasgow"
+  },
+  {
+   "text": "Empieza con G. Ciudad italiana de Genoa y Sampdoria.",
+   "answer": "Génova"
+  },
+  {
+   "text": "Empieza con G. Estadio del Everton.",
+   "answer": "Goodison Park"
+  },
+  {
+   "text": "Empieza con G. Defensor argentino del Manchester United.",
    "answer": "Gabriel Heinze"
   },
   {
-   "text": "Empieza con G. Delantero brasileño que jugó en el Manchester City y el Arsenal.",
-   "answer": "Gabriel Jesus"
+   "text": "Empieza con G. Delantero argentino del Real Madrid, Napoli y Juventus.",
+   "answer": "Gonzalo Higuaín"
   },
   {
-   "text": "Empieza con G. Delantero italiano de la Sampdoria y la Juventus.",
-   "answer": "Gianluca Vialli"
+   "text": "Empieza con G. Ciudad mexicana de Chivas y Atlas.",
+   "answer": "Guadalajara"
   },
   {
    "text": "Empieza con G. Inglés, Bota de Oro del Mundial 1986.",
@@ -1755,55 +1023,19 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con G. Lateral inglés del United.",
    "answer": "Gary Neville"
-  },
-  {
-   "text": "Empieza con G. Mediocampista inglés apodado \"Gazza\".",
-   "answer": "Gascoigne"
-  },
-  {
-   "text": "Contiene la G. Delantero argentino del gol del título de la Premier League 2012 para el Manchester City.",
-   "answer": "Agüero"
-  },
-  {
-   "text": "Contiene la G. Entrenador francés que dirigió al Arsenal entre 1996 y 2018.",
-   "answer": "Arsène Wenger"
-  },
-  {
-   "text": "Contiene la G. Entrenador italiano del Milan de Van Basten, Gullit y Rijkaard.",
-   "answer": "Arrigo Sacchi"
-  },
-  {
-   "text": "Contiene la G. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
-  },
-  {
-   "text": "Contiene la G. Delantero argentino apodado \"Burrito\", formado en River Plate.",
-   "answer": "Ariel Ortega"
-  },
-  {
-   "text": "Contiene la G. Club de La Paternal donde debutó Maradona en 1976.",
-   "answer": "Argentinos Juniors"
   }
  ],
  "H": [
-  {
-   "text": "Empieza con H. Seguidor apasionado que alienta a su equipo desde la tribuna.",
-   "answer": "Hincha"
-  },
-  {
-   "text": "Empieza con H. Tres goles marcados por un mismo jugador en un partido.",
-   "answer": "Hat-trick"
-  },
   {
    "text": "Empieza con H. Selección subcampeona del mundo en 1974, 1978 y 2010.",
    "answer": "Holanda"
   },
   {
-   "text": "Empieza con H. Selección de \"los Magiares Mágicos\", subcampeona del Mundial 1954.",
+   "text": "Empieza con H. Selección de los \"Magiares Mágicos\", subcampeona del Mundial 1954.",
    "answer": "Hungría"
   },
   {
-   "text": "Empieza con H. Delantero argentino que jugó en el Parma y el Chelsea.",
+   "text": "Empieza con H. Delantero argentino que jugó en Parma y Chelsea.",
    "answer": "Hernán Crespo"
   },
   {
@@ -1827,7 +1059,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hampden Park"
   },
   {
-   "text": "Empieza con H. Mediocampista japonés que jugó en el Perugia y la Roma.",
+   "text": "Empieza con H. Mediocampista japonés que jugó en Perugia y Roma.",
    "answer": "Hidetoshi Nakata"
   },
   {
@@ -1839,20 +1071,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Harry Kane"
   },
   {
-   "text": "Empieza con H. Delantero sueco ídolo del Celtic.",
+   "text": "Empieza con H. Delantero sueco, ídolo del Celtic.",
    "answer": "Henrik Larsson"
   },
   {
-   "text": "Empieza con H. Delantero mexicano que fue Pichichi con el Real Madrid.",
+   "text": "Empieza con H. Delantero mexicano campeón de goleo con el Real Madrid.",
    "answer": "Hugo Sánchez"
   },
   {
-   "text": "Empieza con H. Club chileno de Talcahuano.",
+   "text": "Empieza con H. Club chileno de Talcahuano ligado a la siderúrgica.",
    "answer": "Huachipato"
-  },
-  {
-   "text": "Empieza con H. Club de Buenos Aires apodado \"El Globo\".",
-   "answer": "Huracán"
   },
   {
    "text": "Empieza con H. Club croata de la costa dálmata.",
@@ -1863,27 +1091,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Honduras"
   },
   {
-   "text": "Empieza con H. Selección caribeña que jugó el Mundial de 1974.",
-   "answer": "Haití"
-  },
-  {
-   "text": "Empieza con H. Marcación en que cada defensor sigue a un rival por todo el campo.",
-   "answer": "Hombre a hombre"
-  },
-  {
-   "text": "Empieza con H. Espacio libre entre defensores donde se busca el pase.",
-   "answer": "Hueco"
-  },
-  {
-   "text": "Empieza con H. Conjunto de seguidores de un club.",
-   "answer": "Hinchada"
-  },
-  {
-   "text": "Empieza con H. Thierry, delantero francés, ídolo del Arsenal.",
+   "text": "Empieza con H. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
   },
   {
-   "text": "Empieza con H. Belga que brilló en el Chelsea.",
+   "text": "Empieza con H. Extremo belga que brilló en el Chelsea.",
    "answer": "Hazard"
   },
   {
@@ -1891,140 +1103,60 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Haaland"
   },
   {
-   "text": "Empieza con H. Rumano apodado \"El Maradona de los Cárpatos\".",
-   "answer": "Hagi"
-  },
-  {
    "text": "Empieza con H. Arquero colombiano famoso por el \"escorpión\".",
    "answer": "Higuita"
-  },
-  {
-   "text": "Empieza con H. Defensor español que fue capitán del Real Madrid.",
-   "answer": "Hierro"
   },
   {
    "text": "Empieza con H. Delantero argentino que jugó en el Real Madrid y la Juventus.",
    "answer": "Higuaín"
   },
   {
-   "text": "Empieza con H. Canción que se entona antes de los partidos.",
-   "answer": "Himno"
-  },
-  {
-   "text": "Empieza con H. Hinchas violentos, famosos en Inglaterra.",
-   "answer": "Hooligans"
-  },
-  {
-   "text": "Empieza con H. Delantero brasileño de gran físico, jugó en el Oporto y el Zenit.",
+   "text": "Empieza con H. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit.",
    "answer": "Hulk"
   },
   {
-   "text": "Contiene la H. Delantero inglés, máximo goleador histórico de la Premier League.",
-   "answer": "Alan Shearer"
+   "text": "Empieza con H. Antiguo estadio del Arsenal.",
+   "answer": "Highbury"
   },
   {
-   "text": "Contiene la H. Entrenador italiano del Milan de Van Basten, Gullit y Rijkaard.",
-   "answer": "Arrigo Sacchi"
+   "text": "Empieza con H. Estadio de Sheffield Wednesday.",
+   "answer": "Hillsborough"
   },
   {
-   "text": "Contiene la H. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
+   "text": "Empieza con H. Club de Hamburgo.",
+   "answer": "Hamburger SV"
   },
   {
-   "text": "Contiene la H. Club belga con sede en Bruselas, el más laureado de su liga.",
-   "answer": "Anderlecht"
+   "text": "Empieza con H. Club de Berlín.",
+   "answer": "Hertha"
   },
   {
-   "text": "Contiene la H. Club de Bilbao que solo alinea jugadores de origen vasco.",
-   "answer": "Athletic Club"
+   "text": "Empieza con H. Club húngaro del equipo de Puskás.",
+   "answer": "Honved"
   },
   {
-   "text": "Contiene la H. Defensor alemán que marcó el penal del título del Mundial 1990.",
-   "answer": "Andreas Brehme"
+   "text": "Empieza con H. Capital de Finlandia.",
+   "answer": "Helsinki"
   },
   {
-   "text": "Contiene la H. Francés tres veces Balón de Oro seguidas en los años 80.",
-   "answer": "Michel Platini"
+   "text": "Empieza con H. Ciudad alemana de un club de la Bundesliga.",
+   "answer": "Hannover"
   },
   {
-   "text": "Contiene la H. Extremo brasileño apodado \"Alegría del pueblo\".",
-   "answer": "Garrincha"
+   "text": "Empieza con H. Club inglés campeón tres veces seguidas en los años 20.",
+   "answer": "Huddersfield"
   },
   {
-   "text": "Contiene la H. Volante argentino apodado \"Jefecito\".",
-   "answer": "Javier Mascherano"
+   "text": "Empieza con H. Club de Edimburgo de camiseta granate.",
+   "answer": "Hearts"
   },
   {
-   "text": "Contiene la H. Mediocampista inglés campeón del mundo en 1966 y sobreviviente de Múnich 1958.",
-   "answer": "Bobby Charlton"
+   "text": "Empieza con H. Club de Edimburgo de camiseta verde.",
+   "answer": "Hibernian"
   },
   {
-   "text": "Contiene la H. Club alemán más ganador de la Bundesliga.",
-   "answer": "Bayern Múnich"
-  },
-  {
-   "text": "Contiene la H. Delantero alemán autor del gol de oro de la Eurocopa 1996.",
-   "answer": "Bierhoff"
-  },
-  {
-   "text": "Contiene la H. Mediocampista argentino que marcó el gol del título del Mundial 1986.",
-   "answer": "Burruchaga"
-  },
-  {
-   "text": "Contiene la H. Entrenador argentino apodado \"El Virrey\", campeón de la Libertadores con Boca.",
-   "answer": "Bianchi"
-  },
-  {
-   "text": "Contiene la H. Mediocampista argentino, ídolo histórico de Independiente.",
-   "answer": "Bochini"
-  },
-  {
-   "text": "Contiene la H. Mediocampista inglés famoso por sus tiros libres.",
-   "answer": "Beckham"
-  },
-  {
-   "text": "Contiene la H. Remate acrobático de espaldas al arco, con ambas piernas en el aire.",
-   "answer": "Chilena"
-  },
-  {
-   "text": "Contiene la H. Club paulista que ganó el Mundial de Clubes 2012.",
-   "answer": "Corinthians"
-  },
-  {
-   "text": "Contiene la H. Club londinense de Stamford Bridge.",
-   "answer": "Chelsea"
-  },
-  {
-   "text": "Contiene la H. Club de Guadalajara que solo alinea jugadores mexicanos.",
-   "answer": "Chivas"
-  },
-  {
-   "text": "Contiene la H. Torneo europeo de clubes, antes llamado Copa de Campeones.",
-   "answer": "Champions League"
-  },
-  {
-   "text": "Contiene la H. Terreno donde se juega el partido.",
-   "answer": "Cancha"
-  },
-  {
-   "text": "Contiene la H. Mediocampista brasileño que jugó en el Liverpool y en el Barcelona.",
-   "answer": "Coutinho"
-  },
-  {
-   "text": "Contiene la H. Defensor italiano campeón de la Eurocopa 2020.",
-   "answer": "Chiellini"
-  },
-  {
-   "text": "Contiene la H. Selección campeona de la Copa América 2015 y 2016.",
-   "answer": "Chile"
-  },
-  {
-   "text": "Contiene la H. Mediocampista inglés del Manchester United y del Real Madrid.",
-   "answer": "David Beckham"
-  },
-  {
-   "text": "Contiene la H. Delantero escocés, ídolo del Liverpool en los años 70 y 80.",
-   "answer": "Dalglish"
+   "text": "Empieza con H. Defensor español, capitán del Real Madrid.",
+   "answer": "Hierro"
   }
  ],
  "I": [
@@ -2049,14 +1181,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ibrahimović"
   },
   {
-   "text": "Empieza con I. Club de Avellaneda, \"Rey de Copas\" de la Libertadores.",
-   "answer": "Independiente"
-  },
-  {
-   "text": "Empieza con I. Delantero chileno apodado \"Bam Bam\", goleador en Real Madrid e Inter.",
-   "answer": "Iván Zamorano"
-  },
-  {
    "text": "Empieza con I. Portero español campeón del mundo en Sudáfrica 2010.",
    "answer": "Iker Casillas"
   },
@@ -2065,20 +1189,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Infantino"
   },
   {
-   "text": "Empieza con I. Equipo que no ha perdido.",
-   "answer": "Invicto"
-  },
-  {
-   "text": "Empieza con I. Delantero italiano apodado \"Pippo\", campeón del mundo en 2006.",
-   "answer": "Inzaghi"
-  },
-  {
    "text": "Empieza con I. Selección del \"Huh\" vikingo en la Eurocopa 2016.",
    "answer": "Islandia"
-  },
-  {
-   "text": "Empieza con I. Jugador admirado por los hinchas.",
-   "answer": "Ídolo"
   },
   {
    "text": "Empieza con I. Copa que ganó la Universidad Católica en 1994.",
@@ -2087,10 +1199,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con I. Estadio histórico de la Universidad Católica.",
    "answer": "Independencia"
-  },
-  {
-   "text": "Empieza con I. Antigua copa entre campeones de Europa y Sudamérica.",
-   "answer": "Intercontinental"
   },
   {
    "text": "Empieza con I. Selección de Roy Keane y Robbie Keane.",
@@ -2109,179 +1217,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Inglaterra 66"
   },
   {
-   "text": "Empieza con I. Mundial con la mascota Ciao y \"Notti Magiche\".",
+   "text": "Empieza con I. Mundial de la mascota Ciao y \"Notti Magiche\".",
    "answer": "Italia 90"
   },
   {
-   "text": "Empieza con I. Entrenador italiano del Inter.",
+   "text": "Empieza con I. Técnico italiano del Inter.",
    "answer": "Inzaghi Simone"
-  },
-  {
-   "text": "Contiene la I. Delantero chileno apodado \"Niño Maravilla\", figura de La Roja campeona de la Copa América 2015 y 2016.",
-   "answer": "Alexis"
-  },
-  {
-   "text": "Contiene la I. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la I. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la I. Mediocampista español que marcó el gol de la final del Mundial 2010.",
-   "answer": "Andrés Iniesta"
-  },
-  {
-   "text": "Contiene la I. Entrenador italiano del Milan de Van Basten, Gullit y Rijkaard.",
-   "answer": "Arrigo Sacchi"
-  },
-  {
-   "text": "Contiene la I. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la I. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
-  },
-  {
-   "text": "Contiene la I. Delantero brasileño máximo goleador del Mundial de 1950.",
-   "answer": "Ademir"
-  },
-  {
-   "text": "Contiene la I. Delantero brasileño que reemplazó a Pelé en el Mundial de Chile 1962.",
-   "answer": "Amarildo"
-  },
-  {
-   "text": "Contiene la I. Delantero brasileño apodado \"Imperador\", que jugó en el Inter de Milán.",
-   "answer": "Adriano"
-  },
-  {
-   "text": "Contiene la I. Delantero argentino apodado \"Burrito\", formado en River Plate.",
-   "answer": "Ariel Ortega"
-  },
-  {
-   "text": "Contiene la I. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
-   "answer": "Antonio Valencia"
-  },
-  {
-   "text": "Contiene la I. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
-  },
-  {
-   "text": "Contiene la I. Club madrileño apodado \"Los Colchoneros\".",
-   "answer": "Atlético de Madrid"
-  },
-  {
-   "text": "Contiene la I. Club inglés de Birmingham, campeón de Europa en 1982.",
-   "answer": "Aston Villa"
-  },
-  {
-   "text": "Contiene la I. Club de Bilbao que solo alinea jugadores de origen vasco.",
-   "answer": "Athletic Club"
-  },
-  {
-   "text": "Contiene la I. Club de La Paternal donde debutó Maradona en 1976.",
-   "answer": "Argentinos Juniors"
-  },
-  {
-   "text": "Contiene la I. Club de Medellín campeón de la Copa Libertadores 1989.",
-   "answer": "Atlético Nacional"
-  },
-  {
-   "text": "Contiene la I. Club peruano de Lima, fundado en 1901.",
-   "answer": "Alianza Lima"
-  },
-  {
-   "text": "Contiene la I. Club chileno de La Florida, de colores verde y blanco.",
-   "answer": "Audax Italiano"
-  },
-  {
-   "text": "Contiene la I. Estadio del Liverpool donde se canta \"You'll Never Walk Alone\".",
-   "answer": "Anfield"
-  },
-  {
-   "text": "Contiene la I. Estadio del Bayern de Múnich, inaugurado en 2005.",
-   "answer": "Allianz Arena"
-  },
-  {
-   "text": "Contiene la I. Selección campeona del mundo en 1978, 1986 y 2022.",
-   "answer": "Argentina"
-  },
-  {
-   "text": "Contiene la I. Selección asiática que derrotó 2-1 a Argentina en el Mundial 2022.",
-   "answer": "Arabia Saudita"
-  },
-  {
-   "text": "Contiene la I. Selección africana que venció 2-1 a Alemania en el Mundial de 1982.",
-   "answer": "Argelia"
-  },
-  {
-   "text": "Contiene la I. Persona que dirige el partido y hace cumplir el reglamento.",
-   "answer": "Árbitro"
-  },
-  {
-   "text": "Contiene la I. Pase que permite al compañero anotar un gol.",
-   "answer": "Asistencia"
-  },
-  {
-   "text": "Contiene la I. Lista de los jugadores titulares que presenta cada equipo.",
-   "answer": "Alineación"
-  },
-  {
-   "text": "Contiene la I. Sanción de tarjeta amarilla por una falta leve.",
-   "answer": "Amonestación"
-  },
-  {
-   "text": "Contiene la I. Partido sin valor oficial que sirve de preparación.",
-   "answer": "Amistoso"
-  },
-  {
-   "text": "Contiene la I. Delantero de área, referencia fija en ataque.",
-   "answer": "Ariete"
-  },
-  {
-   "text": "Contiene la I. Mediocampista argentino campeón del Mundial 1978 y figura del Tottenham.",
-   "answer": "Osvaldo Ardiles"
-  },
-  {
-   "text": "Contiene la I. Entrenador argentino que ganó la Copa América 1991 y 1993.",
-   "answer": "Alfio Basile"
-  },
-  {
-   "text": "Contiene la I. Checo que inventó el penal de \"picadita\" en la Eurocopa 1976.",
-   "answer": "Antonín Panenka"
-  },
-  {
-   "text": "Contiene la I. Club milanés de camiseta rojinegra que juega en San Siro.",
-   "answer": "AC Milan"
-  },
-  {
-   "text": "Contiene la I. Delantero italiano, símbolo de la Juventus y campeón del Mundial 2006.",
-   "answer": "Alessandro Del Piero"
-  },
-  {
-   "text": "Contiene la I. Club mexicano apodado \"Las Águilas\".",
-   "answer": "América"
-  },
-  {
-   "text": "Contiene la I. Apodo de la selección de Italia por el color de su camiseta.",
-   "answer": "Azzurri"
   }
  ],
  "J": [
-  {
-   "text": "Empieza con J. Volante argentino apodado \"Jefecito\".",
-   "answer": "Javier Mascherano"
-  },
-  {
-   "text": "Empieza con J. Club de Turín apodado \"La Vecchia Signora\".",
-   "answer": "Juventus"
-  },
-  {
-   "text": "Empieza con J. Expresión portuguesa para el fútbol vistoso de Brasil.",
-   "answer": "Jogo bonito"
-  },
   {
    "text": "Empieza con J. Extremo brasileño que marcó en todos los partidos del Mundial 1970.",
    "answer": "Jairzinho"
@@ -2291,24 +1235,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jules Rimet"
   },
   {
-   "text": "Empieza con J. Entrenador alemán campeón de Champions con el Liverpool en 2019.",
+   "text": "Empieza con J. Técnico alemán campeón de Champions con el Liverpool en 2019.",
    "answer": "Jürgen Klopp"
   },
   {
-   "text": "Empieza con J. Entrenador argentino de Chile campeón de la Copa América 2015.",
+   "text": "Empieza con J. Técnico argentino de Chile campeón de la Copa América 2015.",
    "answer": "Jorge Sampaoli"
-  },
-  {
-   "text": "Empieza con J. Mediocampista chileno apodado \"El Mago\".",
-   "answer": "Jorge Valdivia"
-  },
-  {
-   "text": "Empieza con J. Entrenador portugués apodado \"The Special One\".",
-   "answer": "José Mourinho"
-  },
-  {
-   "text": "Empieza con J. Árbitro asistente que señala el fuera de juego.",
-   "answer": "Juez de línea"
   },
   {
    "text": "Empieza con J. Brasileño especialista en tiros libres del Lyon.",
@@ -2317,14 +1249,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con J. Balón del Mundial de Sudáfrica 2010.",
    "answer": "Jabulani"
-  },
-  {
-   "text": "Empieza con J. Acción de juego que desarrolla un equipo.",
-   "answer": "Jugada"
-  },
-  {
-   "text": "Empieza con J. Conducta leal con rivales y árbitro.",
-   "answer": "Juego limpio"
   },
   {
    "text": "Empieza con J. Mediocampista argentino, ídolo de Boca Juniors.",
@@ -2347,36 +1271,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jordi Alba"
   },
   {
-   "text": "Empieza con J. Presidente de la FIFA entre 1974 y 1998.",
-   "answer": "Joao Havelange"
-  },
-  {
    "text": "Empieza con J. Holandés, tres Balones de Oro y creador del fútbol total.",
    "answer": "Johan Cruyff"
-  },
-  {
-   "text": "Empieza con J. Delantero alemán campeón del mundo en 1990.",
-   "answer": "Jürgen Klinsmann"
-  },
-  {
-   "text": "Empieza con J. Persona que practica el fútbol.",
-   "answer": "Jugador"
   },
   {
    "text": "Empieza con J. Delantero argentino campeón del mundo en 2022.",
    "answer": "Julián Álvarez"
   },
   {
-   "text": "Empieza con J. Entrenador argentino de la selección colombiana 2014.",
-   "answer": "Jose Pékerman"
-  },
-  {
    "text": "Empieza con J. Colombiano, Botín de Oro del Mundial 2014.",
    "answer": "James Rodríguez"
-  },
-  {
-   "text": "Empieza con J. Selección asiática finalista de la Copa Asiática 2023.",
-   "answer": "Jordania"
   },
   {
    "text": "Empieza con J. Selección asiática coanfitriona del Mundial 2002.",
@@ -2387,19 +1291,59 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jamaica"
   },
   {
-   "text": "Empieza con J. Eslogan de Nike y de Brasil.",
-   "answer": "Joga bonito"
+   "text": "Empieza con J. Selección asiática finalista de la Copa Asiática 2023.",
+   "answer": "Jordania"
   },
   {
-   "text": "Empieza con J. Argentino, capitán del Inter.",
-   "answer": "Javier Zanetti"
+   "text": "Empieza con J. Técnico argentino de la selección colombiana en 2014.",
+   "answer": "José Pékerman"
+  },
+  {
+   "text": "Empieza con J. Ciudad de la final del Mundial 2010.",
+   "answer": "Johannesburgo"
+  },
+  {
+   "text": "Empieza con J. Delantero inglés del Tottenham.",
+   "answer": "Jermaine Defoe"
+  },
+  {
+   "text": "Empieza con J. Argentino del gol de la final de 1986.",
+   "answer": "Jorge Burruchaga"
+  },
+  {
+   "text": "Empieza con J. Capitán y defensor del Chelsea.",
+   "answer": "John Terry"
+  },
+  {
+   "text": "Empieza con J. Extremo del Liverpool y de Inglaterra, nacido en Jamaica.",
+   "answer": "John Barnes"
+  },
+  {
+   "text": "Empieza con J. Arquero esloveno del Atlético de Madrid.",
+   "answer": "Jan Oblak"
+  },
+  {
+   "text": "Empieza con J. Mediocampista nigeriano ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
+  },
+  {
+   "text": "Empieza con J. Delantero francés, Balón de Oro 1991.",
+   "answer": "Jean-Pierre Papin"
+  },
+  {
+   "text": "Empieza con J. Lateral argentino que jugó en la Lazio.",
+   "answer": "Juan Pablo Sorín"
+  },
+  {
+   "text": "Empieza con J. Delantero alemán campeón del mundo en 1990.",
+   "answer": "Jürgen Klinsmann"
   },
   {
    "text": "Empieza con J. Delantero portugués del Atlético.",
    "answer": "João Félix"
   },
   {
-   "text": "Contiene la J. Club de Ámsterdam, cuna del \"fútbol total\".",
+   "text": "Contiene la J. Club de Ámsterdam campeón de Europa en 1971, 1972, 1973 y 1995.",
    "answer": "Ajax"
   },
   {
@@ -2407,15 +1351,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Argentinos Juniors"
   },
   {
-   "text": "Contiene la J. Acción del arquero para detener un disparo.",
-   "answer": "Atajada"
-  },
-  {
-   "text": "Contiene la J. Apodo de la selección de Paraguay.",
-   "answer": "Albirroja"
-  },
-  {
-   "text": "Contiene la J. Club de Buenos Aires de camiseta azul y oro, apodado \"Xeneize\".",
+   "text": "Contiene la J. Club de La Boca, de camiseta azul y oro, del estadio La Bombonera.",
    "answer": "Boca Juniors"
   },
   {
@@ -2427,52 +1363,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Estrella Roja"
   },
   {
-   "text": "Contiene la J. Infracción de estar adelantado al penúltimo defensor al recibir el balón.",
-   "answer": "Fuera de juego"
-  },
-  {
-   "text": "Contiene la J. Contratación de un jugador por otro club.",
-   "answer": "Fichaje"
-  },
-  {
-   "text": "Contiene la J. Delantero brasileño que jugó en el Manchester City y el Arsenal.",
-   "answer": "Gabriel Jesus"
+   "text": "Contiene la J. Ciudad mexicana de Chivas y Atlas.",
+   "answer": "Guadalajara"
   },
   {
    "text": "Contiene la J. Club croata de la costa dálmata.",
    "answer": "Hajduk Split"
   },
   {
-   "text": "Contiene la J. Apodo de la selección de Chile.",
-   "answer": "La Roja"
-  },
-  {
-   "text": "Contiene la J. Delantero chileno apodado \"Pulga Atómica\".",
-   "answer": "Leonardo Monje"
-  },
-  {
-   "text": "Contiene la J. Vigilancia de un jugador sobre un rival.",
-   "answer": "Marcaje"
-  },
-  {
-   "text": "Contiene la J. Delantero chileno apodado \"Pulga Atómica\".",
-   "answer": "Monje"
-  },
-  {
-   "text": "Contiene la J. Apodo de la selección de Holanda de los años setenta.",
-   "answer": "Naranja Mecánica"
-  },
-  {
-   "text": "Contiene la J. Estrella brasileña de PSG y Barcelona.",
-   "answer": "Neymar Jr"
-  },
-  {
    "text": "Contiene la J. Noruego que marcó el gol del título de la Champions 1999.",
    "answer": "Ole Gunnar Solskjær"
-  },
-  {
-   "text": "Contiene la J. Persona que busca nuevos talentos para un club.",
-   "answer": "Ojeador"
   },
   {
    "text": "Contiene la J. Selección subcampeona del mundo en tres ocasiones.",
@@ -2483,18 +1383,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Río de Janeiro"
   },
   {
-   "text": "Contiene la J. Partido de desempate para definir un clasificado.",
-   "answer": "Repechaje"
-  },
-  {
-   "text": "Contiene la J. Expulsión inmediata por falta grave.",
-   "answer": "Roja directa"
-  },
-  {
-   "text": "Contiene la J. Apodo del Atlético de Madrid.",
-   "answer": "Rojiblancos"
-  },
-  {
    "text": "Contiene la J. Arquero chileno del incidente de la bengala en el Maracaná en 1989.",
    "answer": "Roberto Rojas"
   },
@@ -2503,17 +1391,29 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rijkaard"
   },
   {
-   "text": "Contiene la J. Club de Asturias.",
-   "answer": "Sporting de Gijón"
+   "text": "Contiene la J. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
+   "answer": "Sneijder"
   },
   {
-   "text": "Contiene la J. Mediocampista holandés, subcampeón del mundo en 2010.",
-   "answer": "Sneijder"
+   "text": "Contiene la J. Mediocampista holandés del Liverpool.",
+   "answer": "Wijnaldum"
+  },
+  {
+   "text": "Contiene la J. Mediocampista holandés del triplete del Inter.",
+   "answer": "Wesley Sneijder"
+  },
+  {
+   "text": "Contiene la J. Mediocampista francés campeón del mundo en 1998.",
+   "answer": "Youri Djorkaeff"
+  },
+  {
+   "text": "Contiene la J. Estadio del Sevilla.",
+   "answer": "Sánchez Pizjuán"
   }
  ],
  "K": [
   {
-   "text": "Empieza con K. Mediocampista brasileño, Balón de Oro 2007 con el Milan.",
+   "text": "Empieza con K. Brasileño Balón de Oro 2007 con el Milan.",
    "answer": "Kaká"
   },
   {
@@ -2521,7 +1421,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kane"
   },
   {
-   "text": "Empieza con K. Mediocampista alemán campeón del mundo en 2014.",
+   "text": "Empieza con K. Mediocampista alemán campeón del mundo en 2014 y del Real Madrid.",
    "answer": "Kroos"
   },
   {
@@ -2537,7 +1437,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kluivert"
   },
   {
-   "text": "Empieza con K. Holandés del tiro libre que dio al Barça su primera Copa de Europa en 1992.",
+   "text": "Empieza con K. Defensor holandés del tiro libre que dio al Barça su primera Copa de Europa en 1992.",
    "answer": "Koeman"
   },
   {
@@ -2553,32 +1453,20 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kompany"
   },
   {
-   "text": "Empieza con K. Francés campeón del mundo en 2018 con un hat-trick en la final de 2022.",
-   "answer": "Kylian Mbappé"
-  },
-  {
-   "text": "Empieza con K. Ciudad de la final de la Champions 2018, donde Bale hizo una chilena.",
+   "text": "Empieza con K. Ciudad de la final de la Champions 2018 donde Bale hizo una chilena.",
    "answer": "Kiev"
   },
   {
-   "text": "Empieza con K. Conjunto de camiseta, short y medias de un equipo.",
-   "answer": "Kit"
-  },
-  {
-   "text": "Empieza con K. Mediocampista francés campeón del mundo en 1998, nacido en Nueva Caledonia.",
+   "text": "Empieza con K. Mediocampista francés campeón del mundo en 1998 nacido en Nueva Caledonia.",
    "answer": "Karembeu"
   },
   {
-   "text": "Empieza con K. Portero costarricense, ídolo del Real Madrid.",
+   "text": "Empieza con K. Portero costarricense ídolo del Real Madrid.",
    "answer": "Keylor Navas"
   },
   {
    "text": "Empieza con K. Mediocampista belga del Manchester City.",
    "answer": "Kevin De Bruyne"
-  },
-  {
-   "text": "Empieza con K. Revista deportiva alemana de fútbol.",
-   "answer": "Kicker"
   },
   {
    "text": "Empieza con K. Delantero alemán campeón del mundo en 1990.",
@@ -2597,15 +1485,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kuwait"
   },
   {
-   "text": "Empieza con K. Club alemán del \"Diablo Rojo\".",
+   "text": "Empieza con K. Club alemán de los \"Diablos Rojos\".",
    "answer": "Kaiserslautern"
   },
   {
-   "text": "Empieza con K. Mediocampista griego campeón de la Eurocopa 2004.",
-   "answer": "Karagounis"
-  },
-  {
-   "text": "Empieza con K. Defensor marfileño del Arsenal \"Invencibles\".",
+   "text": "Empieza con K. Defensor marfileño de los \"Invencibles\" del Arsenal.",
    "answer": "Kolo Touré"
   },
   {
@@ -2621,43 +1505,55 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kuffour"
   },
   {
-   "text": "Empieza con K. Delantero inglés, Balón de Oro en 1978 y 1979.",
+   "text": "Empieza con K. Delantero inglés Balón de Oro 1978 y 1979.",
    "answer": "Kevin Keegan"
   },
   {
-   "text": "Contiene la K. Estadio de Estambul de la final de Champions 2005.",
+   "text": "Empieza con K. Mediocampista del Atlético de Madrid.",
+   "answer": "Koke"
+  },
+  {
+   "text": "Empieza con K. Mediocampista alemán del Bayern.",
+   "answer": "Kimmich"
+  },
+  {
+   "text": "Empieza con K. Mediocampista croata.",
+   "answer": "Kovacic"
+  },
+  {
+   "text": "Empieza con K. Mediocampista francés campeón del mundo en 2018.",
+   "answer": "Kanté"
+  },
+  {
+   "text": "Contiene la K. Estadio de Estambul donde el Liverpool remontó al Milan en la final de Champions 2005.",
    "answer": "Atatürk"
   },
   {
-   "text": "Contiene la K. Checo que inventó el penal de \"picadita\" en la Eurocopa 1976.",
-   "answer": "Antonín Panenka"
-  },
-  {
-   "text": "Contiene la K. Líbero alemán apodado \"El Káiser\", campeón del mundo como jugador y entrenador.",
-   "answer": "Franz Beckenbauer"
-  },
-  {
-   "text": "Contiene la K. Club alemán apodado \"Aspirinas\".",
+   "text": "Contiene la K. Club alemán campeón de la Bundesliga 2023-24 sin perder un partido.",
    "answer": "Bayer Leverkusen"
   },
   {
-   "text": "Contiene la K. Delantero neerlandés, ídolo del Arsenal, de pase y control exquisitos.",
+   "text": "Contiene la K. Delantero holandés del Arsenal que no viajaba en avión.",
    "answer": "Bergkamp"
   },
   {
-   "text": "Contiene la K. Mediocampista alemán que jugó en el Bayern y en el Chelsea.",
-   "answer": "Ballack"
-  },
-  {
-   "text": "Contiene la K. Mediocampista inglés famoso por sus tiros libres.",
+   "text": "Contiene la K. Mediocampista inglés famoso por sus tiros libres, de Manchester United y Real Madrid.",
    "answer": "Beckham"
   },
   {
-   "text": "Contiene la K. Mediocampista inglés del Manchester United y del Real Madrid.",
+   "text": "Contiene la K. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
+   "answer": "Beckenbauer"
+  },
+  {
+   "text": "Contiene la K. Delantero polaco de la Juventus de los años 80.",
+   "answer": "Boniek"
+  },
+  {
+   "text": "Contiene la K. Inglés de los tiros libres que fichó por LA Galaxy en 2007.",
    "answer": "David Beckham"
   },
   {
-   "text": "Contiene la K. Club ucraniano campeón de la Recopa de Europa 1975.",
+   "text": "Contiene la K. Club ucraniano campeón de la Recopa de Europa en 1975 y 1986.",
    "answer": "Dinamo de Kiev"
   },
   {
@@ -2665,15 +1561,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Eintracht Frankfurt"
   },
   {
+   "text": "Contiene la K. Mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
+   "answer": "Eriksen"
+  },
+  {
    "text": "Contiene la K. Mediocampista inglés, goleador histórico del Chelsea.",
    "answer": "Frank Lampard"
   },
   {
-   "text": "Contiene la K. Delantero húngaro, \"Cañoncito Pum\", del Real Madrid.",
-   "answer": "Ferenc Puskás"
-  },
-  {
-   "text": "Contiene la K. Extremo francés que brilló en el Bayern Múnich.",
+   "text": "Contiene la K. Extremo francés del Bayern Múnich.",
    "answer": "Franck Ribéry"
   },
   {
@@ -2681,8 +1577,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Gordon Banks"
   },
   {
-   "text": "Contiene la K. Tres goles marcados por un mismo jugador en un partido.",
-   "answer": "Hat-trick"
+   "text": "Contiene la K. Estadio del Everton.",
+   "answer": "Goodison Park"
   },
   {
    "text": "Contiene la K. Delantero búlgaro, Balón de Oro 1994, que jugó en el Barcelona.",
@@ -2693,7 +1589,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hampden Park"
   },
   {
-   "text": "Contiene la K. Mediocampista japonés que jugó en el Perugia y la Roma.",
+   "text": "Contiene la K. Mediocampista japonés que jugó en Perugia y Roma.",
    "answer": "Hidetoshi Nakata"
   },
   {
@@ -2705,7 +1601,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Harry Kane"
   },
   {
-   "text": "Contiene la K. Delantero sueco ídolo del Celtic.",
+   "text": "Contiene la K. Delantero sueco, ídolo del Celtic.",
    "answer": "Henrik Larsson"
   },
   {
@@ -2713,24 +1609,36 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hajduk Split"
   },
   {
-   "text": "Contiene la K. Delantero brasileño de gran físico, jugó en el Oporto y el Zenit.",
+   "text": "Contiene la K. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit.",
    "answer": "Hulk"
+  },
+  {
+   "text": "Contiene la K. Capital de Finlandia.",
+   "answer": "Helsinki"
   },
   {
    "text": "Contiene la K. Portero español campeón del mundo en Sudáfrica 2010.",
    "answer": "Iker Casillas"
   },
   {
-   "text": "Contiene la K. Entrenador alemán campeón de Champions con el Liverpool en 2019.",
+   "text": "Contiene la K. Técnico alemán campeón de Champions con el Liverpool en 2019.",
    "answer": "Jürgen Klopp"
+  },
+  {
+   "text": "Contiene la K. Técnico argentino de la selección colombiana en 2014.",
+   "answer": "José Pékerman"
+  },
+  {
+   "text": "Contiene la K. Arquero esloveno del Atlético de Madrid.",
+   "answer": "Jan Oblak"
+  },
+  {
+   "text": "Contiene la K. Mediocampista nigeriano ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
   },
   {
    "text": "Contiene la K. Delantero alemán campeón del mundo en 1990.",
    "answer": "Jürgen Klinsmann"
-  },
-  {
-   "text": "Contiene la K. Entrenador argentino de la selección colombiana 2014.",
-   "answer": "Jose Pékerman"
   },
   {
    "text": "Contiene la K. Mediocampista croata, Balón de Oro 2018.",
@@ -2743,24 +1651,12 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la K. Estadio de Moscú de la final del Mundial 2018.",
    "answer": "Luzhniki"
-  },
-  {
-   "text": "Contiene la K. Delantero polaco goleador del Bayern y del Barcelona.",
-   "answer": "Lewandowski"
-  },
-  {
-   "text": "Contiene la K. Delantero argentino goleador del Mundial de 1978.",
-   "answer": "Mario Kempes"
   }
  ],
  "L": [
   {
    "text": "Empieza con L. Argentino campeón del mundo en Catar 2022 con ocho Balones de Oro.",
    "answer": "Lionel Messi"
-  },
-  {
-   "text": "Empieza con L. Portero soviético apodado \"Araña Negra\", único arquero con Balón de Oro.",
-   "answer": "Lev Yashin"
   },
   {
    "text": "Empieza con L. Capitán alemán campeón del mundo en Italia 1990.",
@@ -2779,15 +1675,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lilian Thuram"
   },
   {
-   "text": "Empieza con L. Entrenador argentino campeón del mundo en Catar 2022.",
+   "text": "Empieza con L. Técnico argentino campeón del mundo en Catar 2022.",
    "answer": "Lionel Scaloni"
   },
   {
-   "text": "Empieza con L. Entrenador español del triplete del Barcelona en 2015.",
+   "text": "Empieza con L. Técnico español del triplete del Barcelona en 2015.",
    "answer": "Luis Enrique"
   },
   {
-   "text": "Empieza con L. Entrenador español que ganó la Eurocopa 2008.",
+   "text": "Empieza con L. Técnico español que ganó la Eurocopa 2008.",
    "answer": "Luis Aragonés"
   },
   {
@@ -2799,16 +1695,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lazio"
   },
   {
-   "text": "Empieza con L. Club inglés campeón sorpresa de la Premier 2015-16.",
+   "text": "Empieza con L. Club inglés campeón sorpresa de la Premier League 2015-16.",
    "answer": "Leicester City"
   },
   {
-   "text": "Empieza con L. Club inglés cuyo estadio histórico es Anfield.",
+   "text": "Empieza con L. Club inglés de Anfield.",
    "answer": "Liverpool"
-  },
-  {
-   "text": "Empieza con L. Apodo de la selección de Chile.",
-   "answer": "La Roja"
   },
   {
    "text": "Empieza con L. Primera división del fútbol español.",
@@ -2819,28 +1711,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ligue 1"
   },
   {
-   "text": "Empieza con L. Torneo sudamericano de clubes.",
-   "answer": "Libertadores"
-  },
-  {
-   "text": "Empieza con L. Torneo europeo de clubes de la UEFA.",
-   "answer": "Liga de Campeones"
-  },
-  {
-   "text": "Empieza con L. Tiro libre desde el que se puede marcar gol directamente.",
-   "answer": "Libre directo"
-  },
-  {
-   "text": "Empieza con L. Defensor que juega por las bandas.",
-   "answer": "Lateral"
-  },
-  {
-   "text": "Empieza con L. Defensor que juega detrás de la línea defensiva.",
-   "answer": "Líbero"
-  },
-  {
-   "text": "Empieza con L. Torneo en que todos los equipos juegan entre sí.",
-   "answer": "Liga"
+   "text": "Empieza con L. Primera división del fútbol mexicano.",
+   "answer": "Liga MX"
   },
   {
    "text": "Empieza con L. Inglés goleador del Mundial 1986.",
@@ -2851,20 +1723,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Leonel Sánchez"
   },
   {
-   "text": "Empieza con L. Delantero chileno apodado \"Pulga Atómica\".",
-   "answer": "Leonardo Monje"
-  },
-  {
    "text": "Empieza con L. Jugador con más partidos en la historia de la Universidad Católica.",
    "answer": "Lepe"
-  },
-  {
-   "text": "Empieza con L. Arquero apodado \"Sapo\", campeón con la UC.",
-   "answer": "Livingstone"
-  },
-  {
-   "text": "Empieza con L. Uruguayo apodado \"El Pistolero\", goleador del Barcelona.",
-   "answer": "Luis Suárez"
   },
   {
    "text": "Empieza con L. Danés que jugó en Barcelona y Real Madrid.",
@@ -2887,10 +1747,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lampard"
   },
   {
-   "text": "Empieza con L. Entrenador brasileño de Brasil en el Mundial 1990.",
-   "answer": "Lazaroni"
-  },
-  {
    "text": "Empieza con L. Club francés que ganó siete ligas seguidas.",
    "answer": "Lyon"
   },
@@ -2903,32 +1759,56 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lisboa"
   },
   {
-   "text": "Empieza con L. Primera división del fútbol mexicano.",
-   "answer": "Liga MX"
-  },
-  {
    "text": "Empieza con L. Ciudad con Arsenal, Chelsea, Tottenham y West Ham.",
    "answer": "Londres"
   },
   {
-   "text": "Empieza con L. Año en que la UC fue subcampeona de la Libertadores.",
-   "answer": "Libertadores 93"
+   "text": "Empieza con L. Torneo sudamericano de clubes.",
+   "answer": "Libertadores"
   },
   {
-   "text": "Empieza con L. Mediocampista argentino de River.",
-   "answer": "Leonardo Astrada"
+   "text": "Empieza con L. Mediocampista inglés que pasó casi toda su carrera en el Southampton.",
+   "answer": "Le Tissier"
+  },
+  {
+   "text": "Empieza con L. Estadio de Boca Juniors.",
+   "answer": "La Bombonera"
+  },
+  {
+   "text": "Empieza con L. Matthäus, campeón del mundo en 1990.",
+   "answer": "Lothar"
+  },
+  {
+   "text": "Empieza con L. Club inglés de Elland Road.",
+   "answer": "Leeds United"
+  },
+  {
+   "text": "Empieza con L. Club francés del norte.",
+   "answer": "Lens"
+  },
+  {
+   "text": "Empieza con L. Club francés campeón en 2021.",
+   "answer": "Lille"
+  },
+  {
+   "text": "Empieza con L. Club donde jugó Beckham.",
+   "answer": "Los Ángeles Galaxy"
   },
   {
    "text": "Empieza con L. Club ecuatoriano campeón de la Libertadores 2008.",
    "answer": "LDU Quito"
   },
   {
-   "text": "Empieza con L. Delantero argentino campeón del mundo en 2022.",
-   "answer": "Lautaro Martínez"
+   "text": "Empieza con L. Club argentino campeón de la Sudamericana 2013.",
+   "answer": "Lanús"
   },
   {
-   "text": "Empieza con L. Club inglés de Elland Road.",
-   "answer": "Leeds United"
+   "text": "Empieza con L. Extremo colombiano del Liverpool.",
+   "answer": "Luis Díaz"
+  },
+  {
+   "text": "Empieza con L. Delantero argentino campeón del mundo en 2022 e ídolo del Inter.",
+   "answer": "Lautaro Martínez"
   },
   {
    "text": "Empieza con L. Entrenador alemán campeón del mundo en 2014.",
@@ -2943,10 +1823,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luxemburgo"
   },
   {
-   "text": "Empieza con L. Club de Los Ángeles de Beckham.",
-   "answer": "LA Galaxy"
-  },
-  {
    "text": "Empieza con L. Lateral inglés del Arsenal.",
    "answer": "Lee Dixon"
   },
@@ -2955,117 +1831,45 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luis Eyzaguirre"
   },
   {
-   "text": "Empieza con L. Jugador que pasó a la historia.",
-   "answer": "Leyenda"
-  },
-  {
    "text": "Empieza con L. Lateral francés campeón del mundo en 1998.",
    "answer": "Lizarazu"
-  },
-  {
-   "text": "Empieza con L. Mediocampista inglés que pasó casi toda su carrera en el Southampton.",
-   "answer": "Le Tissier"
-  },
-  {
-   "text": "Contiene la L. Delantero chileno apodado \"Niño Maravilla\", figura de La Roja campeona de la Copa América 2015 y 2016.",
-   "answer": "Alexis"
-  },
-  {
-   "text": "Contiene la L. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la L. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la L. Delantero inglés, máximo goleador histórico de la Premier League.",
-   "answer": "Alan Shearer"
-  },
-  {
-   "text": "Contiene la L. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la L. Defensor italiano campeón del Mundial 2006.",
-   "answer": "Alessandro Nesta"
-  },
-  {
-   "text": "Contiene la L. Extremo uruguayo que marcó el gol decisivo del Maracanazo de 1950.",
-   "answer": "Alcides Ghiggia"
   }
  ],
  "M": [
   {
-   "text": "Empieza con M. Francés tres veces Balón de Oro seguidas en los años 80.",
-   "answer": "Michel Platini"
-  },
-  {
-   "text": "Empieza con M. Delantero neerlandés de tres Balones de Oro y un gol imposible en la Eurocopa 88.",
-   "answer": "Marco van Basten"
-  },
-  {
-   "text": "Empieza con M. Astro argentino que lideró a su selección al título mundial de 1986.",
-   "answer": "Maradona"
-  },
-  {
-   "text": "Empieza con M. Argentino campeón del mundo en Catar 2022.",
-   "answer": "Messi"
-  },
-  {
-   "text": "Empieza con M. Torneo de selecciones organizado por la FIFA cada cuatro años.",
-   "answer": "Mundial"
-  },
-  {
-   "text": "Empieza con M. Delantero francés campeón del mundo en Rusia 2018.",
-   "answer": "Mbappé"
-  },
-  {
-   "text": "Empieza con M. Mediocampista croata Balón de Oro 2018.",
+   "text": "Empieza con M. Mediocampista croata, Balón de Oro 2018 y subcampeón del mundo.",
    "answer": "Modrić"
   },
   {
-   "text": "Empieza con M. Estadio carioca donde Uruguay venció a Brasil en 1950.",
+   "text": "Empieza con M. Estadio de Río de Janeiro de la final de 1950 y de 2014.",
    "answer": "Maracaná"
   },
   {
-   "text": "Empieza con M. Triunfo de Uruguay sobre Brasil en la final del Mundial de 1950.",
-   "answer": "Maracanazo"
-  },
-  {
-   "text": "Empieza con M. Delantero argentino goleador del Mundial de 1978.",
+   "text": "Empieza con M. Delantero argentino goleador y figura del Mundial 1978.",
    "answer": "Mario Kempes"
   },
   {
-   "text": "Empieza con M. Futbolista brasileña, seis veces mejor jugadora del mundo según la FIFA.",
+   "text": "Empieza con M. Futbolista brasileña, seis veces mejor jugadora del mundo.",
    "answer": "Marta"
   },
   {
-   "text": "Empieza con M. Brasileño campeón del mundo como jugador y como técnico.",
-   "answer": "Mario Zagallo"
-  },
-  {
-   "text": "Empieza con M. Mediocampista alemán campeón del mundo en 2014.",
+   "text": "Empieza con M. Mediocampista alemán de origen turco campeón del mundo en 2014.",
    "answer": "Mesut Özil"
   },
   {
    "text": "Empieza con M. Defensor italiano con quien Zidane se enfrentó en la final de 2006.",
-   "answer": "Marco Materazzi"
+   "answer": "Materazzi"
   },
   {
-   "text": "Empieza con M. Alemán máximo goleador histórico de los Mundiales, con 16 goles.",
+   "text": "Empieza con M. Delantero alemán, máximo goleador histórico de los Mundiales con 16 goles.",
    "answer": "Miroslav Klose"
   },
   {
-   "text": "Empieza con M. Entrenador escocés que reconstruyó al Manchester United tras Múnich.",
+   "text": "Empieza con M. Técnico escocés que reconstruyó al Manchester United tras la tragedia de Múnich.",
    "answer": "Matt Busby"
   },
   {
-   "text": "Empieza con M. Delantero chileno apodado \"El Matador\", de River y Lazio.",
-   "answer": "Marcelo Salas"
-  },
-  {
-   "text": "Empieza con M. Primer campeón de la Primera División de Chile, en 1933.",
+   "text": "Empieza con M. Primer campeón del fútbol profesional chileno, en 1933.",
    "answer": "Magallanes"
   },
   {
@@ -3077,55 +1881,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Marruecos"
   },
   {
-   "text": "Empieza con M. Derrota de Brasil por 7-1 ante Alemania en 2014.",
-   "answer": "Mineirazo"
-  },
-  {
-   "text": "Empieza con M. Remontada de Alemania Occidental ante Hungría en la final de 1954.",
-   "answer": "Milagro de Berna"
-  },
-  {
-   "text": "Empieza con M. Gol irregular de Maradona ante Inglaterra en el Mundial 1986.",
-   "answer": "Mano de Dios"
-  },
-  {
-   "text": "Empieza con M. Remontada del Liverpool sobre el Milan en la final de la Champions 2005.",
-   "answer": "Milagro de Estambul"
-  },
-  {
-   "text": "Empieza con M. Prórroga en la que termina el partido con el primer gol.",
-   "answer": "Muerte súbita"
-  },
-  {
-   "text": "Empieza con M. Jugador que actúa entre la defensa y el ataque.",
-   "answer": "Mediocampista"
-  },
-  {
-   "text": "Empieza con M. Jugador ofensivo detrás de los delanteros.",
-   "answer": "Mediapunta"
-  },
-  {
-   "text": "Empieza con M. Vigilancia de un jugador sobre un rival.",
-   "answer": "Marcaje"
-  },
-  {
-   "text": "Empieza con M. Pausa de unos quince minutos entre las dos mitades.",
-   "answer": "Medio tiempo"
-  },
-  {
-   "text": "Empieza con M. Tablero o registro de goles del partido.",
-   "answer": "Marcador"
-  },
-  {
    "text": "Empieza con M. Club inglés de Old Trafford, los \"Diablos Rojos\".",
    "answer": "Manchester United"
   },
   {
-   "text": "Empieza con M. Club inglés del Etihad.",
+   "text": "Empieza con M. Club inglés del Etihad, dirigido por Guardiola.",
    "answer": "Manchester City"
   },
   {
-   "text": "Empieza con M. Club italiano rojinegro de San Siro.",
+   "text": "Empieza con M. Club italiano de camiseta rojinegra y San Siro.",
    "answer": "Milan"
   },
   {
@@ -3141,11 +1905,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mario Balotelli"
   },
   {
-   "text": "Empieza con M. Delantero salvadoreño que brilló en el Cádiz.",
+   "text": "Empieza con M. Delantero salvadoreño, ídolo del Cádiz.",
    "answer": "Mágico González"
   },
   {
-   "text": "Empieza con M. Mediocampista italiano famoso por su grito en la final de 1982.",
+   "text": "Empieza con M. Mediocampista italiano famoso por su grito de gol en la final de 1982.",
    "answer": "Marco Tardelli"
   },
   {
@@ -3165,80 +1929,28 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Manuel Pellegrini"
   },
   {
-   "text": "Empieza con M. Arco fuera del área, a 9,15 metros del punto penal.",
-   "answer": "Media luna"
-  },
-  {
-   "text": "Empieza con M. Selección y país sede de los Mundiales de 1970 y 1986.",
+   "text": "Empieza con M. País sede de los Mundiales de 1970 y 1986.",
    "answer": "México"
-  },
-  {
-   "text": "Empieza con M. Torneo de la FIFA entre campeones continentales de clubes.",
-   "answer": "Mundial de Clubes"
-  },
-  {
-   "text": "Empieza con M. Barrera de jugadores frente al arco en un tiro libre.",
-   "answer": "Muro"
-  },
-  {
-   "text": "Empieza con M. Mediocampista brasileño campeón del mundo en 1994.",
-   "answer": "Mauro Silva"
-  },
-  {
-   "text": "Empieza con M. Técnico argentino que dirigió al Tottenham y al PSG.",
-   "answer": "Mauricio Pochettino"
-  },
-  {
-   "text": "Empieza con M. Portugués apodado \"The Special One\".",
-   "answer": "Mourinho"
-  },
-  {
-   "text": "Empieza con M. Defensor del Milan, símbolo del club.",
-   "answer": "Maldini"
-  },
-  {
-   "text": "Empieza con M. Argentino apodado \"Jefecito\".",
-   "answer": "Mascherano"
-  },
-  {
-   "text": "Empieza con M. Apellido de Gerd en 1974 y de Thomas en 2014.",
-   "answer": "Müller"
   },
   {
    "text": "Empieza con M. Torneo sudamericano de clubes disputado entre 1998 y 2001.",
    "answer": "Mercosur"
   },
   {
-   "text": "Empieza con M. Delantero chileno apodado \"Pulga Atómica\".",
-   "answer": "Monje"
+   "text": "Empieza con M. Defensor del Milan, símbolo del club.",
+   "answer": "Maldini"
   },
   {
-   "text": "Empieza con M. Campeón del primer torneo profesional chileno.",
-   "answer": "Magallanes 1933"
+   "text": "Empieza con M. Apellido de Gerd en 1974 y de Thomas en 2014, campeones del mundo.",
+   "answer": "Müller"
   },
   {
-   "text": "Empieza con M. Delantero galés del Manchester United y el Barcelona.",
-   "answer": "Mark Hughes"
-  },
-  {
-   "text": "Empieza con M. Entrenador italiano campeón de la Eurocopa 2020.",
+   "text": "Empieza con M. Técnico italiano campeón de la Eurocopa 2020.",
    "answer": "Mancini"
-  },
-  {
-   "text": "Empieza con M. Mediocampista ítalo-argentino campeón del mundo en 2006.",
-   "answer": "Mauro Camoranesi"
-  },
-  {
-   "text": "Empieza con M. Delantero alemán ídolo del Dortmund.",
-   "answer": "Marco Reus"
   },
   {
    "text": "Empieza con M. Club francés campeón de Europa en 1993.",
    "answer": "Marsella"
-  },
-  {
-   "text": "Empieza con M. Estadio del \"Maracanazo\".",
-   "answer": "Maracaná 50"
   },
   {
    "text": "Empieza con M. Lateral brasileño muy ganador con el Real Madrid.",
@@ -3249,40 +1961,60 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mestalla"
   },
   {
-   "text": "Empieza con M. Torneo juvenil de la FIFA.",
-   "answer": "Mundial Sub-20"
+   "text": "Empieza con M. Mundial en que Chile fue sede y terminó tercero.",
+   "answer": "Mundial 1962"
   },
   {
-   "text": "Empieza con M. Técnico argentino que dirigió a Chile entre 2007 y 2011.",
-   "answer": "Marcelo Bielsa"
+   "text": "Empieza con M. Ciudad inglesa con dos clubes campeones de Europa.",
+   "answer": "Manchester"
+  },
+  {
+   "text": "Empieza con M. Ciudad alemana del Bayern.",
+   "answer": "Múnich"
+  },
+  {
+   "text": "Empieza con M. Ciudad de Peñarol y Nacional.",
+   "answer": "Montevideo"
+  },
+  {
+   "text": "Empieza con M. Ciudad colombiana de Atlético Nacional.",
+   "answer": "Medellín"
+  },
+  {
+   "text": "Empieza con M. Ciudad mexicana de Rayados y Tigres.",
+   "answer": "Monterrey"
+  },
+  {
+   "text": "Empieza con M. Delantero galés del Manchester United y del Barcelona.",
+   "answer": "Mark Hughes"
+  },
+  {
+   "text": "Empieza con M. Mediocampista ítalo-argentino campeón del mundo en 2006.",
+   "answer": "Mauro Camoranesi"
+  },
+  {
+   "text": "Empieza con M. Delantero alemán ídolo del Dortmund.",
+   "answer": "Marco Reus"
+  },
+  {
+   "text": "Empieza con M. Técnico argentino del Tottenham y el PSG.",
+   "answer": "Mauricio Pochettino"
   },
   {
    "text": "Empieza con M. Lateral chileno de la Juventus.",
    "answer": "Mauricio Isla"
   },
   {
-   "text": "Empieza con M. Volante chileno apodado \"Pitbull\", campeón de América con Chile.",
-   "answer": "Medel"
+   "text": "Empieza con M. Jugador con más partidos en la historia de la UC.",
+   "answer": "Mario Lepe"
   },
   {
-   "text": "Empieza con M. Mundial en que Chile fue sede y terminó tercero.",
-   "answer": "Mundial 1962"
+   "text": "Empieza con M. Torneo de la FIFA entre campeones continentales.",
+   "answer": "Mundial de Clubes"
   },
   {
    "text": "Empieza con M. Defensor brasileño del Paris Saint-Germain.",
    "answer": "Marquinhos"
-  },
-  {
-   "text": "Empieza con M. Apodo de la delantera de River Plate de los años 40.",
-   "answer": "Máquina"
-  },
-  {
-   "text": "Empieza con M. Portero alemán campeón del mundo en 2014.",
-   "answer": "Manuel Neuer"
-  },
-  {
-   "text": "Empieza con M. Mediocampista italiano del PSG.",
-   "answer": "Marco Verratti"
   },
   {
    "text": "Empieza con M. Inglés, Balón de Oro 2001.",
@@ -3293,37 +2025,29 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Maxi Rodríguez"
   },
   {
-   "text": "Empieza con M. Sistema defensivo por zonas.",
-   "answer": "Marcaje zonal"
+   "text": "Empieza con M. Lateral brasileño del PSG.",
+   "answer": "Maxwell"
   },
   {
-   "text": "Empieza con M. Roberto, entrenador español de Bélgica.",
-   "answer": "Martínez"
+   "text": "Empieza con M. Estadio de Belo Horizonte donde Alemania ganó 7-1 a Brasil en la semifinal del Mundial 2014.",
+   "answer": "Mineirão"
   },
   {
-   "text": "Empieza con M. Defensor italiano.",
-   "answer": "Materazzi"
-  },
-  {
-   "text": "Empieza con M. Salvadoreño apodado \"El Mágico\", ídolo del Cádiz.",
-   "answer": "Mago González"
-  },
-  {
-   "text": "Empieza con M. Jugador con más partidos en la historia de la UC, apodado \"El Gran Capitán\".",
-   "answer": "Mario Lepe"
+   "text": "Empieza con M. Ciudad rusa de la final del Mundial 2018.",
+   "answer": "Moscú"
   }
  ],
  "N": [
   {
-   "text": "Empieza con N. Delantero brasileño que ganó el oro olímpico en Río 2016.",
+   "text": "Empieza con N. Delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
    "answer": "Neymar"
   },
   {
-   "text": "Empieza con N. Club italiano campeón del scudetto en 1987 con Maradona.",
+   "text": "Empieza con N. Club italiano campeón de la Serie A en 1987 con Maradona.",
    "answer": "Napoli"
   },
   {
-   "text": "Empieza con N. Mediocampista checo, Balón de Oro 2003.",
+   "text": "Empieza con N. Mediocampista checo, Balón de Oro 2003, de la Juventus.",
    "answer": "Nedvěd"
   },
   {
@@ -3339,16 +2063,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nacional"
   },
   {
-   "text": "Empieza con N. Club inglés de St James' Park, apodado \"Urracas\".",
-   "answer": "Newcastle United"
-  },
-  {
    "text": "Empieza con N. Club inglés bicampeón de Europa en 1979 y 1980.",
    "answer": "Nottingham Forest"
-  },
-  {
-   "text": "Empieza con N. Defensor brasileño apodado \"La Enciclopedia del fútbol\".",
-   "answer": "Nilton Santos"
   },
   {
    "text": "Empieza con N. Capitán de Uruguay campeón del primer Mundial en 1930.",
@@ -3359,27 +2075,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nueva Zelanda"
   },
   {
-   "text": "Empieza con N. Jugador creativo que dirige el juego desde el mediocampo.",
-   "answer": "Número diez"
-  },
-  {
-   "text": "Empieza con N. Número clásico del delantero centro.",
-   "answer": "Nueve"
-  },
-  {
-   "text": "Empieza con N. Delantero que retrocede al mediocampo.",
-   "answer": "Nueve falso"
-  },
-  {
-   "text": "Empieza con N. Apodo de la selección de Holanda de los años setenta.",
-   "answer": "Naranja Mecánica"
-  },
-  {
-   "text": "Empieza con N. Mediocampista japonés que jugó los Mundiales de 1998 y 2002.",
+   "text": "Empieza con N. Mediocampista japonés de la Roma.",
    "answer": "Nakata"
   },
   {
-   "text": "Empieza con N. Selección que derrotó a Brasil en el Mundial de 1998.",
+   "text": "Empieza con N. Selección de Haaland.",
    "answer": "Noruega"
   },
   {
@@ -3395,11 +2095,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nápoles"
   },
   {
-   "text": "Empieza con N. Marca deportiva del \"swoosh\".",
-   "answer": "Nike"
-  },
-  {
-   "text": "Empieza con N. Club de Rosario, de camiseta rojinegra.",
+   "text": "Empieza con N. Club de Rosario de camiseta rojinegra donde empezó Messi.",
    "answer": "Newell's"
   },
   {
@@ -3407,7 +2103,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nueva York"
   },
   {
-   "text": "Empieza con N. Barrio de Buenos Aires donde está el Monumental de River.",
+   "text": "Empieza con N. Barrio de Buenos Aires del Monumental de River.",
    "answer": "Núñez"
   },
   {
@@ -3415,166 +2111,38 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nelson Tapia"
   },
   {
-   "text": "Empieza con N. Entrenador chileno del Mundial de Francia 1998.",
+   "text": "Empieza con N. Técnico chileno del Mundial de Francia 1998.",
    "answer": "Nelson Acosta"
   },
   {
-   "text": "Empieza con N. Estrella brasileña de PSG y Barcelona.",
-   "answer": "Neymar Jr"
-  },
-  {
-   "text": "Empieza con N. Defensor inglés del Arsenal de los 90.",
+   "text": "Empieza con N. Defensor inglés del Arsenal.",
    "answer": "Nigel Winterburn"
   },
   {
-   "text": "Empieza con N. Defensor serbio del United.",
-   "answer": "Nemanja Vidić"
+   "text": "Empieza con N. Ciudad de un club bicampeón de Europa.",
+   "answer": "Nottingham"
   },
   {
-   "text": "Empieza con N. Club inglés apodado \"Urracas\".",
+   "text": "Empieza con N. Club francés de camiseta amarilla.",
+   "answer": "Nantes"
+  },
+  {
+   "text": "Empieza con N. Club francés de Platini.",
+   "answer": "Nancy"
+  },
+  {
+   "text": "Empieza con N. Club inglés de las \"Urracas\".",
    "answer": "Newcastle"
-  },
-  {
-   "text": "Empieza con N. Club de Rosario donde jugó Messi de niño.",
-   "answer": "Newell's Old Boys"
-  },
-  {
-   "text": "Contiene la N. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la N. Mediocampista español que marcó el gol de la final del Mundial 2010.",
-   "answer": "Andrés Iniesta"
-  },
-  {
-   "text": "Contiene la N. Delantero inglés, máximo goleador histórico de la Premier League.",
-   "answer": "Alan Shearer"
-  },
-  {
-   "text": "Contiene la N. Entrenador francés que dirigió al Arsenal entre 1996 y 2018.",
-   "answer": "Arsène Wenger"
-  },
-  {
-   "text": "Contiene la N. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la N. Defensor italiano campeón del Mundial 2006.",
-   "answer": "Alessandro Nesta"
-  },
-  {
-   "text": "Contiene la N. Delantero brasileño apodado \"Imperador\", que jugó en el Inter de Milán.",
-   "answer": "Adriano"
-  },
-  {
-   "text": "Contiene la N. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
-   "answer": "Antonio Valencia"
-  },
-  {
-   "text": "Contiene la N. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
-  },
-  {
-   "text": "Contiene la N. Club londinense apodado \"The Gunners\".",
-   "answer": "Arsenal"
-  },
-  {
-   "text": "Contiene la N. Club inglés de Birmingham, campeón de Europa en 1982.",
-   "answer": "Aston Villa"
-  },
-  {
-   "text": "Contiene la N. Club de Bérgamo que ganó la Europa League en 2024.",
-   "answer": "Atalanta"
-  },
-  {
-   "text": "Contiene la N. Club belga con sede en Bruselas, el más laureado de su liga.",
-   "answer": "Anderlecht"
-  },
-  {
-   "text": "Contiene la N. Club de La Paternal donde debutó Maradona en 1976.",
-   "answer": "Argentinos Juniors"
-  },
-  {
-   "text": "Contiene la N. Club de Medellín campeón de la Copa Libertadores 1989.",
-   "answer": "Atlético Nacional"
-  },
-  {
-   "text": "Contiene la N. Club peruano de Lima, fundado en 1901.",
-   "answer": "Alianza Lima"
-  },
-  {
-   "text": "Contiene la N. Club chileno de La Florida, de colores verde y blanco.",
-   "answer": "Audax Italiano"
-  },
-  {
-   "text": "Contiene la N. Estadio del Liverpool donde se canta \"You'll Never Walk Alone\".",
-   "answer": "Anfield"
-  },
-  {
-   "text": "Contiene la N. Estadio del Bayern de Múnich, inaugurado en 2005.",
-   "answer": "Allianz Arena"
-  },
-  {
-   "text": "Contiene la N. Selección campeona del mundo en 1978, 1986 y 2022.",
-   "answer": "Argentina"
-  },
-  {
-   "text": "Contiene la N. Pase que permite al compañero anotar un gol.",
-   "answer": "Asistencia"
-  },
-  {
-   "text": "Contiene la N. Lista de los jugadores titulares que presenta cada equipo.",
-   "answer": "Alineación"
-  },
-  {
-   "text": "Contiene la N. Sanción de tarjeta amarilla por una falta leve.",
-   "answer": "Amonestación"
-  },
-  {
-   "text": "Contiene la N. Paso de un equipo a la categoría superior.",
-   "answer": "Ascenso"
-  },
-  {
-   "text": "Contiene la N. Defensor colombiano asesinado en 1994 tras un autogol en el Mundial.",
-   "answer": "Andrés Escobar"
-  },
-  {
-   "text": "Contiene la N. Defensor alemán que marcó el penal del título del Mundial 1990.",
-   "answer": "Andreas Brehme"
-  },
-  {
-   "text": "Contiene la N. Checo que inventó el penal de \"picadita\" en la Eurocopa 1976.",
-   "answer": "Antonín Panenka"
-  },
-  {
-   "text": "Contiene la N. Club milanés de camiseta rojinegra que juega en San Siro.",
-   "answer": "AC Milan"
-  },
-  {
-   "text": "Contiene la N. Club escocés que ganó la Recopa de Europa de 1983.",
-   "answer": "Aberdeen"
   }
  ],
  "O": [
-  {
-   "text": "Empieza con O. Mediocampista argentino campeón del Mundial 1978 y figura del Tottenham.",
-   "answer": "Osvaldo Ardiles"
-  },
   {
    "text": "Empieza con O. Club portugués campeón de Champions en 2004 con Mourinho.",
    "answer": "Oporto"
   },
   {
-   "text": "Empieza con O. Portero alemán \"El Titán\", mejor jugador del Mundial 2002.",
-   "answer": "Oliver Kahn"
-  },
-  {
    "text": "Empieza con O. Técnico alemán campeón de la Eurocopa 2004 con Grecia.",
    "answer": "Otto Rehhagel"
-  },
-  {
-   "text": "Empieza con O. Técnico uruguayo apodado \"El Maestro\".",
-   "answer": "Óscar Tabárez"
   },
   {
    "text": "Empieza con O. Club paraguayo de Asunción, campeón de la Libertadores.",
@@ -3589,26 +2157,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Olympique de Marsella"
   },
   {
-   "text": "Empieza con O. Confederación futbolística de Nueva Zelanda.",
-   "answer": "Oceanía"
-  },
-  {
-   "text": "Empieza con O. Equipo formado por los mejores jugadores de un torneo.",
-   "answer": "Once ideal"
-  },
-  {
-   "text": "Empieza con O. Oportunidad clara de marcar.",
-   "answer": "Ocasión de gol"
-  },
-  {
-   "text": "Empieza con O. Jugador que defiende a una selección distinta a la de su nacimiento.",
-   "answer": "Oriundo"
-  },
-  {
-   "text": "Empieza con O. Ronda eliminatoria con dieciséis equipos.",
-   "answer": "Octavos de final"
-  },
-  {
    "text": "Empieza con O. Noruego que marcó el gol del título de la Champions 1999.",
    "answer": "Ole Gunnar Solskjær"
   },
@@ -3617,7 +2165,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Obdulio Varela"
   },
   {
-   "text": "Empieza con O. Técnico alemán campeón de Champions con Dortmund y con Bayern.",
+   "text": "Empieza con O. Técnico alemán campeón de Champions con Dortmund y Bayern.",
    "answer": "Ottmar Hitzfeld"
   },
   {
@@ -3641,10 +2189,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Omar Sívori"
   },
   {
-   "text": "Empieza con O. Mediocampista creativo que dirige el juego.",
-   "answer": "Organizador"
-  },
-  {
    "text": "Empieza con O. Estadio del Manchester United, \"El Teatro de los Sueños\".",
    "answer": "Old Trafford"
   },
@@ -3653,161 +2197,45 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Oblak"
   },
   {
-   "text": "Empieza con O. Persona que busca nuevos talentos para un club.",
-   "answer": "Ojeador"
-  },
-  {
    "text": "Empieza con O. Club de Pamplona de camiseta roja.",
    "answer": "Osasuna"
-  },
-  {
-   "text": "Empieza con O. Torneo con medallas donde juega el fútbol.",
-   "answer": "Olimpíadas"
   },
   {
    "text": "Empieza con O. Extremo holandés del Arsenal.",
    "answer": "Overmars"
   },
   {
-   "text": "Empieza con O. Número del mediocampista de equilibrio.",
-   "answer": "Ocho"
-  },
-  {
-   "text": "Empieza con O. Medalla más alta de los Juegos Olímpicos.",
-   "answer": "Oro olímpico"
+   "text": "Empieza con O. Defensor argentino campeón del mundo en 2022.",
+   "answer": "Otamendi"
   },
   {
    "text": "Empieza con O. Club asturiano del Carlos Tartiere.",
    "answer": "Oviedo"
   },
   {
-   "text": "Empieza con O. Extremo argentino del Sevilla.",
-   "answer": "Ocampos"
-  },
-  {
    "text": "Empieza con O. Capitán noruego del Arsenal.",
    "answer": "Odegaard"
   },
   {
-   "text": "Empieza con O. Récord de Messi.",
-   "answer": "Ocho Balones"
+   "text": "Empieza con O. Ciudad portuguesa del Oporto.",
+   "answer": "Oporto Ciudad"
   },
   {
-   "text": "Empieza con O. Defensor argentino campeón del mundo en 2022.",
-   "answer": "Otamendi"
-  },
-  {
-   "text": "Empieza con O. Club francés de Lyon.",
-   "answer": "Olympique Lyonnais"
-  },
-  {
-   "text": "Empieza con O. Delantero español campeón de la Eurocopa 2024.",
-   "answer": "Oyarzabal"
+   "text": "Empieza con O. Capital de Noruega.",
+   "answer": "Oslo"
   },
   {
    "text": "Empieza con O. Mediocampista alemán campeón en 2014.",
    "answer": "Özil"
-  },
-  {
-   "text": "Empieza con O. Mediocampista nigeriano apodado \"Jay-Jay\", ídolo del Bolton.",
-   "answer": "Okocha"
-  },
-  {
-   "text": "Contiene la O. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la O. Delantero argentino del gol del título de la Premier League 2012 para el Manchester City.",
-   "answer": "Agüero"
-  },
-  {
-   "text": "Contiene la O. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
-  },
-  {
-   "text": "Contiene la O. Entrenador italiano del Milan de Van Basten, Gullit y Rijkaard.",
-   "answer": "Arrigo Sacchi"
-  },
-  {
-   "text": "Contiene la O. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la O. Defensor italiano campeón del Mundial 2006.",
-   "answer": "Alessandro Nesta"
-  },
-  {
-   "text": "Contiene la O. Delantero brasileño que reemplazó a Pelé en el Mundial de Chile 1962.",
-   "answer": "Amarildo"
-  },
-  {
-   "text": "Contiene la O. Delantero brasileño apodado \"Imperador\", que jugó en el Inter de Milán.",
-   "answer": "Adriano"
-  },
-  {
-   "text": "Contiene la O. Delantero argentino apodado \"Burrito\", formado en River Plate.",
-   "answer": "Ariel Ortega"
-  },
-  {
-   "text": "Contiene la O. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
-   "answer": "Antonio Valencia"
-  },
-  {
-   "text": "Contiene la O. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
-  },
-  {
-   "text": "Contiene la O. Club madrileño apodado \"Los Colchoneros\".",
-   "answer": "Atlético de Madrid"
-  },
-  {
-   "text": "Contiene la O. Club inglés de Birmingham, campeón de Europa en 1982.",
-   "answer": "Aston Villa"
-  },
-  {
-   "text": "Contiene la O. Club de La Paternal donde debutó Maradona en 1976.",
-   "answer": "Argentinos Juniors"
-  },
-  {
-   "text": "Contiene la O. Club de Medellín campeón de la Copa Libertadores 1989.",
-   "answer": "Atlético Nacional"
-  },
-  {
-   "text": "Contiene la O. Club chileno de La Florida, de colores verde y blanco.",
-   "answer": "Audax Italiano"
-  },
-  {
-   "text": "Contiene la O. Persona que dirige el partido y hace cumplir el reglamento.",
-   "answer": "Árbitro"
-  },
-  {
-   "text": "Contiene la O. Estructura de dos postes y un travesaño donde se anotan los goles.",
-   "answer": "Arco"
-  },
-  {
-   "text": "Contiene la O. Jugador que defiende el arco y puede usar las manos en su área.",
-   "answer": "Arquero"
-  },
-  {
-   "text": "Contiene la O. Lista de los jugadores titulares que presenta cada equipo.",
-   "answer": "Alineación"
-  },
-  {
-   "text": "Contiene la O. Gol anotado por un jugador en su propio arco.",
-   "answer": "Autogol"
   }
  ],
  "P": [
   {
-   "text": "Empieza con P. Brasileño tres veces campeón del mundo, apodado \"O Rei\".",
-   "answer": "Pelé"
-  },
-  {
-   "text": "Empieza con P. Técnico español que ganó la Champions con el Barcelona en 2009.",
+   "text": "Empieza con P. Técnico catalán campeón de Europa con el Barcelona en 2009.",
    "answer": "Pep Guardiola"
   },
   {
-   "text": "Empieza con P. Mediocampista español del Barcelona.",
+   "text": "Empieza con P. Mediocampista canario del Barcelona.",
    "answer": "Pedri"
   },
   {
@@ -3821,22 +2249,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con P. Defensor italiano, capitán histórico del Milan.",
    "answer": "Paolo Maldini"
-  },
-  {
-   "text": "Empieza con P. Tiro directo desde once metros tras una falta en el área.",
-   "answer": "Penal"
-  },
-  {
-   "text": "Empieza con P. Tiempo adicional de dos periodos de 15 minutos.",
-   "answer": "Prórroga"
-  },
-  {
-   "text": "Empieza con P. Jugador que defiende el arco.",
-   "answer": "Portero"
-  },
-  {
-   "text": "Empieza con P. Envío del balón a un compañero.",
-   "answer": "Pase"
   },
   {
    "text": "Empieza con P. Club uruguayo aurinegro, campeón de la primera Libertadores en 1960.",
@@ -3855,22 +2267,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "PSV Eindhoven"
   },
   {
-   "text": "Empieza con P. Segundo encuentro de una eliminatoria.",
-   "answer": "Partido de vuelta"
-  },
-  {
-   "text": "Empieza con P. Pase de ida y vuelta entre dos jugadores.",
-   "answer": "Pared"
-  },
-  {
-   "text": "Empieza con P. Mediocampista defensivo que protege la zona central.",
-   "answer": "Pivote"
-  },
-  {
-   "text": "Empieza con P. Estructura donde se anota el gol.",
-   "answer": "Portería"
-  },
-  {
    "text": "Empieza con P. Liga profesional de Inglaterra, creada en 1992.",
    "answer": "Premier League"
   },
@@ -3883,7 +2279,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Portugal"
   },
   {
-   "text": "Empieza con P. Selección tercera en el Mundial de 1974.",
+   "text": "Empieza con P. Selección tercera del Mundial 1974.",
    "answer": "Polonia"
   },
   {
@@ -3895,15 +2291,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Patrick Vieira"
   },
   {
-   "text": "Empieza con P. Arquero checo que jugó en el Chelsea y el Arsenal.",
+   "text": "Empieza con P. Arquero checo del Chelsea y del Arsenal.",
    "answer": "Petr Čech"
   },
   {
-   "text": "Empieza con P. Francés, tres Balones de Oro seguidos en los años 80.",
+   "text": "Empieza con P. Francés con tres Balones de Oro seguidos en los años 80.",
    "answer": "Platini"
   },
   {
-   "text": "Empieza con P. Delantero húngaro, \"Cañoncito Pum\", tres Copas de Europa con el Real Madrid.",
+   "text": "Empieza con P. Delantero húngaro \"Cañoncito Pum\", tres Copas de Europa con el Real Madrid.",
    "answer": "Puskás"
   },
   {
@@ -3919,11 +2315,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Piqué"
   },
   {
-   "text": "Empieza con P. Poste del arco.",
-   "answer": "Palo"
-  },
-  {
-   "text": "Empieza con P. Delantero chileno que remató al travesaño ante Brasil en 2014.",
+   "text": "Empieza con P. Delantero chileno que remató al travesaño ante Brasil en el Mundial 2014.",
    "answer": "Pinilla"
   },
   {
@@ -3931,15 +2323,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Palestino"
   },
   {
-   "text": "Empieza con P. Mediocampista italiano de pases largos y barba.",
+   "text": "Empieza con P. Mediocampista italiano de barba y pases largos.",
    "answer": "Pirlo"
   },
   {
-   "text": "Empieza con P. Ídolo cruzado: una tribuna del estadio de la UC lleva su nombre.",
+   "text": "Empieza con P. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Prieto"
   },
   {
-   "text": "Empieza con P. Técnico que dejó la UC en 2011.",
+   "text": "Empieza con P. Técnico que dejó la UC en 2011 para ir a Rosario Central.",
    "answer": "Pizzi"
   },
   {
@@ -3947,118 +2339,54 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Pichichi"
   },
   {
-   "text": "Empieza con P. Zamorano ganó el trofeo de goleador en 1994-95.",
-   "answer": "Pichichi Zamorano"
+   "text": "Empieza con P. Selección de Cubillas, Sotil y Pizarro.",
+   "answer": "Perú"
+  },
+  {
+   "text": "Empieza con P. Selección de Chilavert y de Roque Santa Cruz.",
+   "answer": "Paraguay"
+  },
+  {
+   "text": "Empieza con P. Club italiano de camiseta gualda.",
+   "answer": "Parma"
+  },
+  {
+   "text": "Empieza con P. Capital francesa del PSG.",
+   "answer": "París"
+  },
+  {
+   "text": "Empieza con P. Ciudad brasileña de Gremio e Internacional.",
+   "answer": "Porto Alegre"
   },
   {
    "text": "Empieza con P. Lateral argentino del Manchester City.",
    "answer": "Pablo Zabaleta"
   },
   {
-   "text": "Empieza con P. Selección sudamericana de Cubillas.",
-   "answer": "Perú"
-  },
-  {
-   "text": "Empieza con P. Selección sudamericana de Chilavert.",
-   "answer": "Paraguay"
-  },
-  {
-   "text": "Empieza con P. Duelo entre dos equipos.",
-   "answer": "Partido"
-  },
-  {
-   "text": "Empieza con P. Sonido del silbato del árbitro.",
-   "answer": "Pitazo"
-  },
-  {
-   "text": "Empieza con P. Balón.",
-   "answer": "Pelota"
-  },
-  {
-   "text": "Empieza con P. Penal tocado suavemente al medio del arco.",
-   "answer": "Panenka"
-  },
-  {
-   "text": "Empieza con P. Tanda de desempate desde los doce pasos.",
-   "answer": "Penales"
-  },
-  {
    "text": "Empieza con P. Mediocampista brasileño.",
    "answer": "Paquetá"
   },
   {
-   "text": "Empieza con P. Checo, Balón de Oro 2003.",
-   "answer": "Pavel Nedvěd"
-  },
-  {
-   "text": "Empieza con P. Envío del balón hacia el arco rival.",
-   "answer": "Pase vertical"
-  },
-  {
-   "text": "Empieza con P. Delantero argentino apodado \"La Joya\".",
+   "text": "Empieza con P. Delantero argentino de Juventus y Roma.",
    "answer": "Paulo Dybala"
   },
   {
-   "text": "Empieza con P. Delantero argentino apodado \"Titán\", máximo goleador histórico de Boca.",
-   "answer": "Palermo"
-  },
-  {
-   "text": "Contiene la P. Mediocampista italiano de pases largos, campeón del Mundial 2006.",
-   "answer": "Andrea Pirlo"
-  },
-  {
-   "text": "Contiene la P. Checo que inventó el penal de \"picadita\" en la Eurocopa 1976.",
-   "answer": "Antonín Panenka"
-  },
-  {
-   "text": "Contiene la P. Delantero italiano, símbolo de la Juventus y campeón del Mundial 2006.",
-   "answer": "Alessandro Del Piero"
-  },
-  {
-   "text": "Contiene la P. Barrio de Las Condes donde está el estadio de la Universidad Católica.",
-   "answer": "Apoquindo"
-  },
-  {
-   "text": "Contiene la P. Francés tres veces Balón de Oro seguidas en los años 80.",
-   "answer": "Michel Platini"
-  },
-  {
-   "text": "Contiene la P. Delantero neerlandés, ídolo del Arsenal, de pase y control exquisitos.",
-   "answer": "Bergkamp"
-  },
-  {
-   "text": "Contiene la P. Defensor español, capitán histórico del Barcelona.",
-   "answer": "Carles Puyol"
-  },
-  {
-   "text": "Contiene la P. Torneo de selecciones sudamericanas, el más antiguo del mundo.",
-   "answer": "Copa América"
-  },
-  {
-   "text": "Contiene la P. Torneo de clubes más importante de Sudamérica.",
-   "answer": "Copa Libertadores"
+   "text": "Empieza con P. Ciudad estadounidense de la final del Mundial 1994 entre Brasil e Italia.",
+   "answer": "Pasadena"
   }
  ],
  "Q": [
-  {
-   "text": "Empieza con Q. Club argentino apodado \"Cervecero\".",
-   "answer": "Quilmes"
-  },
   {
    "text": "Empieza con Q. Club mexicano de los \"Gallos Blancos\".",
    "answer": "Querétaro"
   },
   {
-   "text": "Empieza con Q. Capital de Ecuador, a más de 2.800 metros de altura.",
+   "text": "Empieza con Q. Capital de Ecuador a más de 2.800 metros de altura.",
    "answer": "Quito"
   },
   {
    "text": "Empieza con Q. País sede del Mundial 2022.",
    "answer": "Qatar"
-  },
-  {
-   "text": "Empieza con Q. Cambio brusco de dirección para eludir al rival.",
-   "answer": "Quiebre"
   },
   {
    "text": "Empieza con Q. Extremo portugués famoso por su \"trivela\".",
@@ -4081,95 +2409,35 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Quindío"
   },
   {
-   "text": "Empieza con Q. Mediocampista colombiano apodado \"Juanfer\".",
-   "answer": "Quintero"
-  },
-  {
    "text": "Contiene la Q. Defensor brasileño del Paris Saint-Germain.",
    "answer": "Marquinhos"
   },
   {
-   "text": "Contiene la Q. Defensor mexicano que jugó en el Barcelona.",
+   "text": "Contiene la Q. Defensor mexicano del Barcelona.",
    "answer": "Rafael Márquez"
   },
   {
-   "text": "Contiene la Q. Delantero paraguayo que jugó en Bayern.",
+   "text": "Contiene la Q. Delantero paraguayo del Bayern.",
    "answer": "Roque Santa Cruz"
-  },
-  {
-   "text": "Contiene la Q. Fase del juego en que se busca llegar al arco rival.",
-   "answer": "Ataque"
-  },
-  {
-   "text": "Contiene la Q. Recaudación por entradas de un partido.",
-   "answer": "Taquilla"
-  },
-  {
-   "text": "Contiene la Q. Estilo de toques cortos asociado al Barcelona de Guardiola.",
-   "answer": "Tiqui-taca"
-  },
-  {
-   "text": "Contiene la Q. Disposición táctica del equipo, por ejemplo el 4-4-2.",
-   "answer": "Esquema"
-  },
-  {
-   "text": "Contiene la Q. Conjunto de camiseta, short y medias.",
-   "answer": "Equipación"
-  },
-  {
-   "text": "Contiene la Q. Club chileno de la capital de Tarapacá.",
-   "answer": "Deportes Iquique"
   },
   {
    "text": "Contiene la Q. Club chileno de la ciudad portuaria del norte.",
    "answer": "Coquimbo Unido"
   },
   {
-   "text": "Contiene la Q. Club ecuatoriano campeón de la Libertadores 2008.",
-   "answer": "LDU Quito"
-  },
-  {
-   "text": "Contiene la Q. Evitar al rival con un regate.",
-   "answer": "Esquivar"
-  },
-  {
    "text": "Contiene la Q. Mediocampista brasileño.",
    "answer": "Paquetá"
   },
   {
-   "text": "Contiene la Q. Apodo de la delantera de River Plate de los años 40.",
-   "answer": "Máquina"
+   "text": "Contiene la Q. Club chileno de Tarapacá.",
+   "answer": "Deportes Iquique"
   },
   {
-   "text": "Contiene la Q. Conjunto de entrenadores y preparadores.",
-   "answer": "Equipo técnico"
-  },
-  {
-   "text": "Contiene la Q. Jugador que defiende el arco y puede usar las manos en su área.",
-   "answer": "Arquero"
-  },
-  {
-   "text": "Contiene la Q. Barrio de Las Condes donde está el estadio de la Universidad Católica.",
-   "answer": "Apoquindo"
-  },
-  {
-   "text": "Contiene la Q. Asientos de los suplentes junto a la cancha.",
-   "answer": "Banquillo"
-  },
-  {
-   "text": "Contiene la Q. Mediocampista del Barça, campeón del mundo en 2010.",
+   "text": "Contiene la Q. Mediocampista del Barcelona campeón del mundo con España en 2010.",
    "answer": "Busquets"
   },
   {
-   "text": "Contiene la Q. Movimiento de un jugador para liberarse de su marca.",
-   "answer": "Desmarque"
-  },
-  {
-   "text": "Contiene la Q. Lugar del campo desde donde se cobra el córner.",
-   "answer": "Esquina"
-  },
-  {
-   "text": "Contiene la Q. Ciudad ecuatoriana de Emelec y Barcelona SC.",
+   "text": "Contiene la Q. Ciudad ecuatoriana de Emelec y Barcelona.",
    "answer": "Guayaquil"
   },
   {
@@ -4177,8 +2445,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Juan Román Riquelme"
   },
   {
-   "text": "Contiene la Q. Entrenador español del triplete del Barcelona en 2015.",
+   "text": "Contiene la Q. Técnico español del triplete del Barcelona en 2015.",
    "answer": "Luis Enrique"
+  },
+  {
+   "text": "Contiene la Q. Club ecuatoriano campeón de la Libertadores 2008.",
+   "answer": "LDU Quito"
   },
   {
    "text": "Contiene la Q. Club francés campeón de la primera Champions en 1993.",
@@ -4197,35 +2469,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Riquelme"
   },
   {
-   "text": "Contiene la Q. Reinicio con las manos desde la línea lateral.",
-   "answer": "Saque de banda"
+   "text": "Contiene la Q. Extremo suizo del Bayern.",
+   "answer": "Shaqiri"
   },
   {
-   "text": "Contiene la Q. Reinicio desde el área chica tras salir el balón por la línea de fondo.",
-   "answer": "Saque de meta"
-  },
-  {
-   "text": "Contiene la Q. Tiro desde el ángulo del campo.",
-   "answer": "Saque de esquina"
-  },
-  {
-   "text": "Contiene la Q. Saque desde la esquina del campo.",
-   "answer": "Tiro de esquina"
-  },
-  {
-   "text": "Contiene la Q. Mediocampista ofensivo detrás de los delanteros.",
-   "answer": "Trequartista"
-  },
-  {
-   "text": "Contiene la Q. País tercero en el Mundial 2002.",
+   "text": "Contiene la Q. Selección tercera del Mundial 2002.",
    "answer": "Turquía"
   },
   {
-   "text": "Contiene la Q. Club francés de Lyon.",
-   "answer": "Olympique Lyonnais"
-  },
-  {
-   "text": "Contiene la Q. Entrenador español campeón del mundo en 2010.",
+   "text": "Contiene la Q. Técnico español campeón del mundo en 2010.",
    "answer": "Vicente del Bosque"
   },
   {
@@ -4235,39 +2487,19 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "R": [
   {
-   "text": "Empieza con R. Brasileño, Balón de Oro 1999 con el Barcelona.",
-   "answer": "Rivaldo"
-  },
-  {
-   "text": "Empieza con R. Delantero brasileño campeón del Mundial 1994.",
-   "answer": "Romário"
-  },
-  {
-   "text": "Empieza con R. Defensor mexicano que jugó en el Barcelona.",
+   "text": "Empieza con R. Defensor mexicano del Barcelona.",
    "answer": "Rafael Márquez"
   },
   {
-   "text": "Empieza con R. Delantero paraguayo que jugó en Bayern.",
+   "text": "Empieza con R. Delantero paraguayo del Bayern.",
    "answer": "Roque Santa Cruz"
   },
   {
-   "text": "Empieza con R. Club español de la capital, apodado \"Merengues\".",
+   "text": "Empieza con R. Club español de la capital, el más ganador de la Champions.",
    "answer": "Real Madrid"
   },
   {
-   "text": "Empieza con R. Club del barrio de Núñez, apodado \"Millonario\".",
-   "answer": "River Plate"
-  },
-  {
-   "text": "Empieza con R. Club de Avellaneda, apodado \"La Academia\".",
-   "answer": "Racing Club"
-  },
-  {
-   "text": "Empieza con R. Club de Rosario, apodado \"Canalla\".",
-   "answer": "Rosario Central"
-  },
-  {
-   "text": "Empieza con R. Club de la capital italiana, con una loba en su escudo.",
+   "text": "Empieza con R. Club de la capital italiana con una loba en su escudo.",
    "answer": "Roma"
   },
   {
@@ -4277,10 +2509,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con R. Club madrileño del barrio de Vallecas.",
    "answer": "Rayo Vallecano"
-  },
-  {
-   "text": "Empieza con R. Club noruego de Trondheim.",
-   "answer": "Rosenborg"
   },
   {
    "text": "Empieza con R. Club aragonés con La Romareda.",
@@ -4297,10 +2525,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con R. Club chileno de la ciudad de Talca.",
    "answer": "Rangers de Talca"
-  },
-  {
-   "text": "Empieza con R. Club ruso de Tartaristán.",
-   "answer": "Rubin Kazán"
   },
   {
    "text": "Empieza con R. Estadio de La Coruña.",
@@ -4323,108 +2547,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Río de Janeiro"
   },
   {
-   "text": "Empieza con R. Ciudad brasileña de Sport y Náutico.",
-   "answer": "Recife"
-  },
-  {
    "text": "Empieza con R. País sede del Mundial 2018.",
    "answer": "Rusia"
   },
   {
    "text": "Empieza con R. Partido entre campeones sudamericanos de la Libertadores y Sudamericana.",
    "answer": "Recopa"
-  },
-  {
-   "text": "Empieza con R. Partido de desempate para definir un clasificado.",
-   "answer": "Repechaje"
-  },
-  {
-   "text": "Empieza con R. Triunfo tras ir perdiendo por amplio marcador, como el 6-1 del Barça al PSG en 2017.",
-   "answer": "Remontada"
-  },
-  {
-   "text": "Empieza con R. Partido de desquite.",
-   "answer": "Revancha"
-  },
-  {
-   "text": "Empieza con R. Acción de sortear a un rival con el balón.",
-   "answer": "Regate"
-  },
-  {
-   "text": "Empieza con R. Remate o pase cruzando la pierna por detrás de la otra.",
-   "answer": "Rabona"
-  },
-  {
-   "text": "Empieza con R. Disparo al arco rival.",
-   "answer": "Remate"
-  },
-  {
-   "text": "Empieza con R. Balón que vuelve al juego tras chocar con el arco o un jugador.",
-   "answer": "Rebote"
-  },
-  {
-   "text": "Empieza con R. Despeje de un balón peligroso.",
-   "answer": "Rechazo"
-  },
-  {
-   "text": "Empieza con R. Conjunto de normas que rigen el juego.",
-   "answer": "Reglamento"
-  },
-  {
-   "text": "Empieza con R. Malla que cuelga detrás del arco.",
-   "answer": "Red"
-  },
-  {
-   "text": "Empieza con R. Marcador final del partido.",
-   "answer": "Resultado"
-  },
-  {
-   "text": "Empieza con R. Jugador que no es titular.",
-   "answer": "Reserva"
-  },
-  {
-   "text": "Empieza con R. Acción de quitarle el balón al rival.",
-   "answer": "Recuperación"
-  },
-  {
-   "text": "Empieza con R. Giro sobre el balón para zafarse del rival.",
-   "answer": "Ruleta"
-  },
-  {
-   "text": "Empieza con R. Expulsión inmediata por falta grave.",
-   "answer": "Roja directa"
-  },
-  {
-   "text": "Empieza con R. Cambio de titulares entre partidos.",
-   "answer": "Rotación"
-  },
-  {
-   "text": "Empieza con R. Enfrentamiento histórico entre dos clubes.",
-   "answer": "Rivalidad"
-  },
-  {
-   "text": "Empieza con R. Protesta de un jugador al árbitro.",
-   "answer": "Reclamo"
-  },
-  {
-   "text": "Empieza con R. Etapa de un torneo.",
-   "answer": "Ronda"
-  },
-  {
-   "text": "Empieza con R. Serie de resultados seguidos del mismo tipo.",
-   "answer": "Racha"
-  },
-  {
-   "text": "Empieza con R. Apodo del Atlético de Madrid.",
-   "answer": "Rojiblancos"
-  },
-  {
-   "text": "Empieza con R. Apodo del AC Milan.",
-   "answer": "Rossoneri"
-  },
-  {
-   "text": "Empieza con R. Apodo del Monterrey mexicano.",
-   "answer": "Rayados"
   },
   {
    "text": "Empieza con R. Técnico español campeón de Champions con el Liverpool en 2005.",
@@ -4435,12 +2563,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rinus Michels"
   },
   {
-   "text": "Empieza con R. Entrenador inglés de la Eurocopa 2012.",
+   "text": "Empieza con R. Técnico inglés de la Eurocopa 2012.",
    "answer": "Roy Hodgson"
-  },
-  {
-   "text": "Empieza con R. Arquero español apodado \"El Divino\".",
-   "answer": "Ricardo Zamora"
   },
   {
    "text": "Empieza con R. Mediocampista argentino, ídolo de Independiente.",
@@ -4459,12 +2583,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roberto Carlos"
   },
   {
-   "text": "Empieza con R. Brasileño apodado \"El Fenómeno\".",
-   "answer": "Ronaldo Nazário"
-  },
-  {
    "text": "Empieza con R. Brasileño, Balón de Oro 2005.",
    "answer": "Ronaldinho"
+  },
+  {
+   "text": "Empieza con R. Brasileño, Balón de Oro 1999.",
+   "answer": "Rivaldo"
+  },
+  {
+   "text": "Empieza con R. Delantero brasileño, mejor jugador del Mundial 1994.",
+   "answer": "Romário"
   },
   {
    "text": "Empieza con R. Mediocampista brasileño campeón del mundo en 1970.",
@@ -4535,7 +2663,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Romelu Lukaku"
   },
   {
-   "text": "Empieza con R. Delantero inglés de Liverpool.",
+   "text": "Empieza con R. Delantero inglés del Liverpool.",
    "answer": "Robbie Fowler"
   },
   {
@@ -4557,14 +2685,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con R. Mediocampista croata del Barcelona.",
    "answer": "Rakitić"
-  },
-  {
-   "text": "Empieza con R. Anotó en el primer partido internacional de la UC en su estadio.",
-   "answer": "Romero"
-  },
-  {
-   "text": "Empieza con R. Capitán de la UC tras Lepe.",
-   "answer": "Ramírez"
   },
   {
    "text": "Empieza con R. Club de Cantabria.",
@@ -4595,89 +2715,65 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rosaleda"
   },
   {
-   "text": "Empieza con R. Defensor portugués del Manchester City.",
-   "answer": "Rúben Dias"
-  },
-  {
-   "text": "Empieza con R. Delantero neerlandés del United y del Real Madrid.",
-   "answer": "Ruud van Nistelrooy"
+   "text": "Empieza con R. Club noruego de Trondheim.",
+   "answer": "Rosenborg"
   },
   {
    "text": "Empieza con R. Francés, Balón de Oro 1958.",
    "answer": "Raymond Kopa"
-  },
-  {
-   "text": "Empieza con R. Apodo de un club madrileño.",
-   "answer": "Rayo"
-  },
-  {
-   "text": "Empieza con R. Delantero chileno ídolo de la Universidad Católica.",
-   "answer": "Rozental"
   }
  ],
  "S": [
   {
-   "text": "Empieza con S. Delantero camerunés que ganó Champions con Barcelona e Inter.",
-   "answer": "Samuel Eto'o"
-  },
-  {
-   "text": "Empieza con S. Club andaluz fundado en 1890.",
+   "text": "Empieza con S. Club andaluz de camiseta blanca y roja, campeón de siete Europa League.",
    "answer": "Sevilla"
   },
   {
-   "text": "Empieza con S. Club paulista donde brilló Pelé.",
+   "text": "Empieza con S. Club paulista de la costa donde Pelé jugó casi toda su carrera.",
    "answer": "Santos"
   },
   {
-   "text": "Empieza con S. Club paulista con tres Copas Libertadores.",
+   "text": "Empieza con S. Club paulista tricampeón de la Copa Libertadores (1992, 1993 y 2005).",
    "answer": "São Paulo"
   },
   {
-   "text": "Empieza con S. Club de Lisboa con un león en su escudo.",
+   "text": "Empieza con S. Club de Lisboa donde debutó Cristiano Ronaldo.",
    "answer": "Sporting CP"
   },
   {
-   "text": "Empieza con S. Club de Asturias.",
-   "answer": "Sporting de Gijón"
-  },
-  {
-   "text": "Empieza con S. Club de Génova de Mancini y Vialli.",
+   "text": "Empieza con S. Club de Génova campeón de Italia en 1991 con Mancini y Vialli.",
    "answer": "Sampdoria"
   },
   {
-   "text": "Empieza con S. Club de Gelsenkirchen, rival del Dortmund.",
+   "text": "Empieza con S. Club de Gelsenkirchen rival del Borussia Dortmund en el derbi del Ruhr.",
    "answer": "Schalke 04"
   },
   {
-   "text": "Empieza con S. Club peruano de Lima, finalista de la Libertadores 1997.",
+   "text": "Empieza con S. Club limeño finalista de la Libertadores 1997.",
    "answer": "Sporting Cristal"
   },
   {
-   "text": "Empieza con S. Club de Pernambuco.",
-   "answer": "Sport Recife"
-  },
-  {
-   "text": "Empieza con S. Club del barrio de Boedo, apodado \"El Ciclón\".",
+   "text": "Empieza con S. Club del barrio de Boedo, ganó la Libertadores 2014.",
    "answer": "San Lorenzo"
   },
   {
-   "text": "Empieza con S. Club bogotano apodado \"El Cardenal\".",
+   "text": "Empieza con S. Club bogotano de camiseta roja y blanca.",
    "answer": "Santa Fe"
   },
   {
-   "text": "Empieza con S. Club de Valparaíso, el \"Decano\".",
+   "text": "Empieza con S. Club de Valparaíso, el más antiguo de Chile en la Primera División.",
    "answer": "Santiago Wanderers"
   },
   {
-   "text": "Empieza con S. Club de Yorkshire, apodado \"The Blades\".",
+   "text": "Empieza con S. Club de Yorkshire con camiseta rojiblanca.",
    "answer": "Sheffield United"
   },
   {
-   "text": "Empieza con S. Club galés apodado \"The Swans\".",
+   "text": "Empieza con S. Club galés que jugó en la Premier League entre 2011 y 2018.",
    "answer": "Swansea City"
   },
   {
-   "text": "Empieza con S. Club de la costa sur inglesa.",
+   "text": "Empieza con S. Club de la costa sur inglesa donde brilló Le Tissier.",
    "answer": "Southampton"
   },
   {
@@ -4693,7 +2789,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Shakhtar Donetsk"
   },
   {
-   "text": "Empieza con S. Club costarricense, el \"Monstruo Morado\".",
+   "text": "Empieza con S. Club costarricense de color morado.",
    "answer": "Saprissa"
   },
   {
@@ -4701,11 +2797,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Santos Laguna"
   },
   {
-   "text": "Empieza con S. Club de la MLS en el noroeste de Estados Unidos.",
-   "answer": "Seattle Sounders"
-  },
-  {
-   "text": "Empieza con S. Club inglés apodado \"The Potters\".",
+   "text": "Empieza con S. Club inglés de Staffordshire.",
    "answer": "Stoke City"
   },
   {
@@ -4725,16 +2817,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Stade de France"
   },
   {
-   "text": "Empieza con S. Estadio de Johannesburgo, sede de la final de 2010.",
+   "text": "Empieza con S. Estadio de Johannesburgo, sede de la final del Mundial 2010.",
    "answer": "Soccer City"
   },
   {
-   "text": "Empieza con S. Estadio del Athletic Club, \"La Catedral\".",
+   "text": "Empieza con S. Estadio del Athletic Club de Bilbao.",
    "answer": "San Mamés"
-  },
-  {
-   "text": "Empieza con S. Estadio de Viña del Mar, casa de Everton.",
-   "answer": "Sausalito"
   },
   {
    "text": "Empieza con S. Estadio santiaguino de Unión Española.",
@@ -4757,11 +2845,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Suiza"
   },
   {
-   "text": "Empieza con S. País subcampeón del Mundial 1958.",
+   "text": "Empieza con S. País subcampeón del Mundial 1958 como anfitrión.",
    "answer": "Suecia"
   },
   {
-   "text": "Empieza con S. País africano que derrotó a Francia en el Mundial 2002.",
+   "text": "Empieza con S. Selección africana que derrotó a Francia en el debut del Mundial 2002.",
    "answer": "Senegal"
   },
   {
@@ -4769,15 +2857,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Serie A"
   },
   {
-   "text": "Empieza con S. Segunda categoría del fútbol italiano.",
-   "answer": "Serie B"
-  },
-  {
-   "text": "Empieza con S. Copa de clubes de segundo nivel tras la Libertadores.",
-   "answer": "Sudamericana"
-  },
-  {
-   "text": "Empieza con S. Partido entre el campeón de la Champions y de la Europa League.",
+   "text": "Empieza con S. Partido entre el campeón de la Champions y el de la Europa League.",
    "answer": "Supercopa de Europa"
   },
   {
@@ -4785,79 +2865,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Superclásico"
   },
   {
-   "text": "Empieza con S. Reinicio con las manos desde la línea lateral.",
-   "answer": "Saque de banda"
-  },
-  {
-   "text": "Empieza con S. Reinicio desde el área chica tras salir el balón por la línea de fondo.",
-   "answer": "Saque de meta"
-  },
-  {
-   "text": "Empieza con S. Tiro desde el ángulo del campo.",
-   "answer": "Saque de esquina"
-  },
-  {
-   "text": "Empieza con S. Instrumento del árbitro.",
-   "answer": "Silbato"
-  },
-  {
-   "text": "Empieza con S. Castigo disciplinario.",
-   "answer": "Sanción"
-  },
-  {
-   "text": "Empieza con S. Jugador que entra desde el banquillo.",
-   "answer": "Suplente"
-  },
-  {
-   "text": "Empieza con S. Cambio de un jugador por otro.",
-   "answer": "Sustitución"
-  },
-  {
-   "text": "Empieza con S. Carrera muy rápida de alta intensidad.",
-   "answer": "Sprint"
-  },
-  {
-   "text": "Empieza con S. Acción de fingir una falta.",
-   "answer": "Simulación"
-  },
-  {
-   "text": "Empieza con S. Regate que levanta el balón por encima de un rival.",
-   "answer": "Sombrero"
-  },
-  {
-   "text": "Empieza con S. Equipo que pierde la final.",
-   "answer": "Subcampeón"
-  },
-  {
-   "text": "Empieza con S. Categoría inferior a la primera.",
-   "answer": "Segunda división"
-  },
-  {
-   "text": "Empieza con S. Defensor central de marca, término argentino.",
-   "answer": "Stopper"
-  },
-  {
-   "text": "Empieza con S. Categoría de selecciones menores de 20 años.",
-   "answer": "Sub-20"
-  },
-  {
-   "text": "Empieza con S. Equipo que representa a un país.",
-   "answer": "Selección"
-  },
-  {
-   "text": "Empieza con S. Entrenador de un equipo nacional.",
-   "answer": "Seleccionador"
-  },
-  {
-   "text": "Empieza con S. Castigo que impide jugar por un tiempo.",
-   "answer": "Suspensión"
-  },
-  {
-   "text": "Empieza con S. Mediocampista brasileño del Corinthians, que también era médico.",
+   "text": "Empieza con S. Mediocampista brasileño del Corinthians y de la selección de 1982 que también era médico.",
    "answer": "Sócrates"
   },
   {
-   "text": "Empieza con S. Defensor español del Real Madrid.",
+   "text": "Empieza con S. Defensor español del Real Madrid que marcó en el minuto 93 la final de Lisboa 2014.",
    "answer": "Sergio Ramos"
   },
   {
@@ -4865,19 +2877,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sammer"
   },
   {
-   "text": "Empieza con S. Búlgaro, Balón de Oro 1994.",
+   "text": "Empieza con S. Delantero búlgaro, Balón de Oro 1994.",
    "answer": "Stoichkov"
   },
   {
-   "text": "Empieza con S. Ucraniano, Balón de Oro 2004.",
+   "text": "Empieza con S. Delantero ucraniano, Balón de Oro 2004 con el Milan.",
    "answer": "Shevchenko"
   },
   {
-   "text": "Empieza con S. Holandés campeón de Champions con tres clubes.",
+   "text": "Empieza con S. Mediocampista holandés campeón de Champions con tres clubes distintos.",
    "answer": "Seedorf"
   },
   {
-   "text": "Empieza con S. Mediocampista holandés, subcampeón del mundo en 2010.",
+   "text": "Empieza con S. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
    "answer": "Sneijder"
   },
   {
@@ -4885,27 +2897,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Schmeichel"
   },
   {
-   "text": "Empieza con S. Argentino del gol del título de 2012 en la Premier.",
-   "answer": "Sergio Agüero"
-  },
-  {
-   "text": "Empieza con S. Arquero chileno apodado \"Sapo\".",
+   "text": "Empieza con S. Arquero chileno de Colo-Colo y de la selección de 1950.",
    "answer": "Sergio Livingstone"
   },
   {
-   "text": "Empieza con S. Mediocampista alemán campeón del mundo en 2014.",
+   "text": "Empieza con S. Mediocampista alemán campeón del mundo en 2014 y del Bayern.",
    "answer": "Schweinsteiger"
   },
   {
-   "text": "Empieza con S. Mediocampista inglés, capitán del Liverpool.",
+   "text": "Empieza con S. Mediocampista inglés, capitán del Liverpool campeón de Champions 2005.",
    "answer": "Steven Gerrard"
   },
   {
-   "text": "Empieza con S. Inglés, máximo goleador de la Premier.",
-   "answer": "Shearer"
-  },
-  {
-   "text": "Empieza con S. Extremo inglés, primer Balón de Oro en 1956.",
+   "text": "Empieza con S. Extremo inglés ganador del primer Balón de Oro en 1956.",
    "answer": "Stanley Matthews"
   },
   {
@@ -4917,7 +2921,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sepp Maier"
   },
   {
-   "text": "Empieza con S. Técnico italiano del gran Milan.",
+   "text": "Empieza con S. Técnico italiano del gran Milan de los años 80.",
    "answer": "Sacchi"
   },
   {
@@ -4925,7 +2929,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Scolari"
   },
   {
-   "text": "Empieza con S. Técnico argentino del Atlético de Madrid.",
+   "text": "Empieza con S. Técnico argentino del Atlético de Madrid desde 2011.",
    "answer": "Simeone"
   },
   {
@@ -4933,7 +2937,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sampaoli"
   },
   {
-   "text": "Empieza con S. Técnico escocés del Manchester United.",
+   "text": "Empieza con S. Técnico escocés con trece Premier League con el Manchester United.",
    "answer": "Sir Alex Ferguson"
   },
   {
@@ -4941,15 +2945,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sven-Göran Eriksson"
   },
   {
-   "text": "Empieza con S. Egipcio, goleador del Liverpool.",
+   "text": "Empieza con S. Delantero egipcio del Liverpool, ex de la Roma.",
    "answer": "Salah"
   },
   {
-   "text": "Empieza con S. Continente de la Conmebol.",
-   "answer": "Sudamérica"
-  },
-  {
-   "text": "Empieza con S. Chileno \"El Matador\", campeón de Chile con la U.",
+   "text": "Empieza con S. Delantero chileno campeón de Chile con la U en 1994 y 1995.",
    "answer": "Salas"
   },
   {
@@ -4957,125 +2957,37 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Swett"
   },
   {
-   "text": "Empieza con S. Estadio del Olympique de Marsella.",
-   "answer": "Stade Vélodrome"
+   "text": "Empieza con S. Delantero uruguayo del Barcelona y del Liverpool.",
+   "answer": "Suárez"
   },
   {
-   "text": "Empieza con S. Club inglés apodado \"The Owls\".",
-   "answer": "Sheffield Wednesday"
+   "text": "Empieza con S. Extremo suizo del Bayern.",
+   "answer": "Shaqiri"
   },
   {
    "text": "Empieza con S. Estadio del Sevilla.",
    "answer": "Sánchez Pizjuán"
+  },
+  {
+   "text": "Empieza con S. Ciudad francesa del estadio donde Francia ganó el Mundial de 1998.",
+   "answer": "Saint-Denis"
   }
  ],
  "T": [
   {
-   "text": "Empieza con T. Recaudación por entradas de un partido.",
-   "answer": "Taquilla"
-  },
-  {
-   "text": "Empieza con T. Estilo de toques cortos asociado al Barcelona de Guardiola.",
-   "answer": "Tiqui-taca"
-  },
-  {
-   "text": "Empieza con T. Sanción de expulsión que muestra el árbitro.",
-   "answer": "Tarjeta roja"
-  },
-  {
-   "text": "Empieza con T. Amonestación del árbitro.",
-   "answer": "Tarjeta amarilla"
-  },
-  {
-   "text": "Empieza con T. Lanzamiento directo tras una falta.",
-   "answer": "Tiro libre"
-  },
-  {
-   "text": "Empieza con T. Lanzamiento desde el punto penal.",
-   "answer": "Tiro penal"
-  },
-  {
-   "text": "Empieza con T. Saque desde la esquina del campo.",
-   "answer": "Tiro de esquina"
-  },
-  {
-   "text": "Empieza con T. Saque desde el área chica.",
-   "answer": "Tiro de meta"
-  },
-  {
-   "text": "Empieza con T. Periodo adicional en eliminación directa.",
-   "answer": "Tiempo extra"
-  },
-  {
-   "text": "Empieza con T. Minutos que añade el árbitro al final.",
-   "answer": "Tiempo de descuento"
-  },
-  {
-   "text": "Empieza con T. Desempate con lanzamientos desde el punto penal.",
-   "answer": "Tanda de penales"
-  },
-  {
-   "text": "Empieza con T. Copa que se quedó Brasil en 1970.",
-   "answer": "Trofeo Jules Rimet"
-  },
-  {
-   "text": "Empieza con T. Club londinense rival del Arsenal.",
-   "answer": "Tottenham"
-  },
-  {
-   "text": "Empieza con T. Club de Turín, el de la tragedia aérea de 1949.",
-   "answer": "Torino"
-  },
-  {
-   "text": "Empieza con T. Club mexicano del Estado de México.",
-   "answer": "Toluca"
-  },
-  {
-   "text": "Empieza con T. Club turco del mar Negro.",
-   "answer": "Trabzonspor"
-  },
-  {
-   "text": "Empieza con T. Club de Córdoba, Argentina.",
-   "answer": "Talleres"
-  },
-  {
-   "text": "Empieza con T. Estadio de Edimburgo del Heart of Midlothian.",
-   "answer": "Tynecastle"
-  },
-  {
-   "text": "Empieza con T. Mediocampista ofensivo detrás de los delanteros.",
-   "answer": "Trequartista"
-  },
-  {
-   "text": "Empieza con T. Jugada de pasar el balón entre las piernas del rival.",
-   "answer": "Túnel"
-  },
-  {
-   "text": "Empieza con T. Tres títulos en una misma temporada.",
-   "answer": "Triplete"
-  },
-  {
-   "text": "Empieza con T. Delantero italiano goleador del Mundial de 1990.",
-   "answer": "Totò Schillaci"
-  },
-  {
-   "text": "Empieza con T. Mediocampista australiano goleador en tres Mundiales.",
-   "answer": "Tim Cahill"
-  },
-  {
-   "text": "Empieza con T. Francés del gol de oro de la Eurocopa 2000.",
+   "text": "Empieza con T. Delantero francés del gol de oro de la Eurocopa 2000.",
    "answer": "Trezeguet"
   },
   {
-   "text": "Empieza con T. Entrenador alemán campeón de Champions con el Chelsea en 2021.",
+   "text": "Empieza con T. Técnico alemán campeón de Champions con el Chelsea en 2021.",
    "answer": "Thomas Tuchel"
   },
   {
-   "text": "Empieza con T. Entrenador turco.",
+   "text": "Empieza con T. Técnico turco de Galatasaray.",
    "answer": "Terim"
   },
   {
-   "text": "Empieza con T. Entrenador brasileño.",
+   "text": "Empieza con T. Técnico brasileño de la selección en Rusia 2018.",
    "answer": "Tite"
   },
   {
@@ -5083,28 +2995,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Túnez"
   },
   {
-   "text": "Empieza con T. País tercero en el Mundial 2002.",
+   "text": "Empieza con T. Selección tercera del Mundial 2002.",
    "answer": "Turquía"
-  },
-  {
-   "text": "Empieza con T. Sector de asientos del estadio.",
-   "answer": "Tribuna"
   },
   {
    "text": "Empieza con T. Ciudad de la Juventus.",
    "answer": "Turín"
-  },
-  {
-   "text": "Empieza con T. Pase entre tres jugadores.",
-   "answer": "Triangulación"
-  },
-  {
-   "text": "Empieza con T. Partido de los perdedores de semifinales.",
-   "answer": "Tercer puesto"
-  },
-  {
-   "text": "Empieza con T. Delantero inglés del United y del Tottenham.",
-   "answer": "Teddy Sheringham"
   },
   {
    "text": "Empieza con T. Delantero brasileño campeón del mundo en 1970.",
@@ -5131,19 +3027,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Thuram"
   },
   {
-   "text": "Empieza con T. Argentino \"El Apache\".",
+   "text": "Empieza con T. Delantero argentino de Boca y Manchester United.",
    "answer": "Tévez"
   },
   {
-   "text": "Empieza con T. Mediocampista alemán campeón en 2014.",
+   "text": "Empieza con T. Mediocampista alemán campeón del mundo en 2014.",
    "answer": "Toni Kroos"
   },
   {
-   "text": "Empieza con T. Entrenador italiano de la Juventus y el Bayern.",
+   "text": "Empieza con T. Técnico italiano de la Juventus y el Bayern.",
    "answer": "Trapattoni"
   },
   {
-   "text": "Empieza con T. Entrenador uruguayo apodado \"El Maestro\".",
+   "text": "Empieza con T. Técnico uruguayo de la selección durante quince años.",
    "answer": "Tabárez"
   },
   {
@@ -5167,28 +3063,28 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Teófilo Cubillas"
   },
   {
-   "text": "Empieza con T. Estilo de pases cortos y posesión.",
-   "answer": "Tiki-taka"
+   "text": "Empieza con T. Club londinense rival del Arsenal.",
+   "answer": "Tottenham"
   },
   {
-   "text": "Empieza con T. Golpeo con el borde externo del pie.",
-   "answer": "Trivela"
+   "text": "Empieza con T. Club de Turín de la tragedia aérea de 1949.",
+   "answer": "Torino"
   },
   {
-   "text": "Empieza con T. Golpe con la parte trasera del pie.",
-   "answer": "Tacón"
+   "text": "Empieza con T. Club mexicano del Estado de México.",
+   "answer": "Toluca"
   },
   {
-   "text": "Empieza con T. Acción defensiva de quitar el balón deslizándose.",
-   "answer": "Tacle"
+   "text": "Empieza con T. Club turco del mar Negro.",
+   "answer": "Trabzonspor"
   },
   {
-   "text": "Empieza con T. Grupo de tres árbitros.",
-   "answer": "Terna arbitral"
+   "text": "Empieza con T. Club de Córdoba, Argentina.",
+   "answer": "Talleres"
   },
   {
-   "text": "Empieza con T. Apodo de Old Trafford.",
-   "answer": "Teatro de los Sueños"
+   "text": "Empieza con T. Estadio de Edimburgo del Heart of Midlothian.",
+   "answer": "Tynecastle"
   },
   {
    "text": "Empieza con T. Capitán de la UC antes de Mario Lepe.",
@@ -5203,12 +3099,36 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Tapia"
   },
   {
-   "text": "Contiene la T. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
+   "text": "Empieza con T. Delantero inglés del United y del Tottenham.",
+   "answer": "Teddy Sheringham"
   },
   {
-   "text": "Contiene la T. Delantero argentino, figura del Real Madrid de las cinco Copas de Europa seguidas.",
-   "answer": "Alfredo Di Stéfano"
+   "text": "Empieza con T. Mediocampista australiano goleador en tres Mundiales.",
+   "answer": "Tim Cahill"
+  },
+  {
+   "text": "Empieza con T. Selección oceánica de la Copa Confederaciones 2013.",
+   "answer": "Tahití"
+  },
+  {
+   "text": "Empieza con T. Ciudad japonesa de finales del Mundial de Clubes.",
+   "answer": "Tokio"
+  },
+  {
+   "text": "Empieza con T. Club francés de camiseta violeta.",
+   "answer": "Toulouse"
+  },
+  {
+   "text": "Empieza con T. Selección caribeña del Mundial 2006.",
+   "answer": "Trinidad y Tobago"
+  },
+  {
+   "text": "Empieza con T. Selección africana del Mundial 2006.",
+   "answer": "Togo"
+  },
+  {
+   "text": "Empieza con T. Estado de Estados Unidos con equipos de la MLS.",
+   "answer": "Texas"
   }
  ],
  "U": [
@@ -5221,11 +3141,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "UEFA"
   },
   {
-   "text": "Empieza con U. Club chileno apodado \"Los Hispanos\".",
+   "text": "Empieza con U. Club chileno de los \"Hispanos\".",
    "answer": "Unión Española"
   },
   {
-   "text": "Empieza con U. Club santiaguino conocido como \"La U\".",
+   "text": "Empieza con U. Club santiaguino campeón de la Copa Sudamericana 2011.",
    "answer": "Universidad de Chile"
   },
   {
@@ -5237,14 +3157,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Udinese"
   },
   {
-   "text": "Empieza con U. Club peruano de Lima, conocido como \"la U\".",
-   "answer": "Universitario"
-  },
-  {
-   "text": "Empieza con U. Club argentino apodado \"Tatengue\".",
-   "answer": "Unión de Santa Fe"
-  },
-  {
    "text": "Empieza con U. Club chileno del Biobío.",
    "answer": "Universidad de Concepción"
   },
@@ -5253,7 +3165,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Umtiti"
   },
   {
-   "text": "Empieza con U. Entrenador español de varias Europa League.",
+   "text": "Empieza con U. Técnico español de varias Europa League.",
    "answer": "Unai Emery"
   },
   {
@@ -5261,201 +3173,33 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Unión Soviética"
   },
   {
-   "text": "Empieza con U. Camiseta, short y medias de los jugadores.",
-   "answer": "Uniforme"
-  },
-  {
-   "text": "Empieza con U. Hinchas radicalizados que alientan con fervor.",
-   "answer": "Ultras"
-  },
-  {
-   "text": "Empieza con U. Club chileno apodado \"Los Cementeros\".",
-   "answer": "Unión La Calera"
-  },
-  {
    "text": "Empieza con U. País de Shevchenko.",
    "answer": "Ucrania"
-  },
-  {
-   "text": "Empieza con U. Club peruano apodado \"los cremas\".",
-   "answer": "Universitario de Deportes"
-  },
-  {
-   "text": "Empieza con U. Sede y campeón del primer Mundial.",
-   "answer": "Uruguay 1930"
   },
   {
    "text": "Empieza con U. Club japonés de camiseta roja.",
    "answer": "Urawa Reds"
   },
   {
-   "text": "Empieza con U. Marca británica de ropa deportiva.",
-   "answer": "Umbro"
-  },
-  {
    "text": "Empieza con U. Club chileno del valle de Aconcagua.",
    "answer": "Unión San Felipe"
-  },
-  {
-   "text": "Empieza con U. Torneo europeo de clubes.",
-   "answer": "Uefa Champions"
-  },
-  {
-   "text": "Empieza con U. Jornada final de un torneo.",
-   "answer": "Ultima fecha"
   },
   {
    "text": "Empieza con U. Mediocampista uruguayo del PSG.",
    "answer": "Ugarte"
   },
   {
-   "text": "Contiene la U. Alemán campeón del mundo como capitán y como entrenador.",
-   "answer": "Beckenbauer"
+   "text": "Empieza con U. Sede y campeón del primer Mundial.",
+   "answer": "Uruguay 1930"
   },
   {
-   "text": "Contiene la U. Delantero argentino campeón del mundo en 2022.",
-   "answer": "Lautaro Martínez"
-  },
-  {
-   "text": "Contiene la U. Club inglés de Elland Road.",
-   "answer": "Leeds United"
-  },
-  {
-   "text": "Contiene la U. Club chileno de la región del Maule.",
-   "answer": "Curicó Unido"
-  },
-  {
-   "text": "Contiene la U. Estadio del Barcelona.",
-   "answer": "Camp Nou"
-  },
-  {
-   "text": "Contiene la U. Variante de fútbol en cancha pequeña.",
-   "answer": "Futsal"
-  },
-  {
-   "text": "Contiene la U. Club francés de Lyon.",
-   "answer": "Olympique Lyonnais"
-  },
-  {
-   "text": "Contiene la U. Delantero mexicano del América.",
-   "answer": "Cuauhtémoc Blanco"
-  },
-  {
-   "text": "Contiene la U. Portero uruguayo del Galatasaray.",
-   "answer": "Fernando Muslera"
-  },
-  {
-   "text": "Contiene la U. Defensor portugués del Manchester City.",
-   "answer": "Rúben Dias"
-  },
-  {
-   "text": "Contiene la U. Delantero neerlandés del United y del Real Madrid.",
-   "answer": "Ruud van Nistelrooy"
-  },
-  {
-   "text": "Contiene la U. Portero alemán campeón del mundo en 2014.",
-   "answer": "Manuel Neuer"
-  },
-  {
-   "text": "Contiene la U. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la U. Delantero argentino del gol del título de la Premier League 2012 para el Manchester City.",
-   "answer": "Agüero"
-  },
-  {
-   "text": "Contiene la U. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
-  },
-  {
-   "text": "Contiene la U. Club de Bilbao que solo alinea jugadores de origen vasco.",
-   "answer": "Athletic Club"
-  },
-  {
-   "text": "Contiene la U. Club de La Paternal donde debutó Maradona en 1976.",
-   "answer": "Argentinos Juniors"
-  },
-  {
-   "text": "Contiene la U. Club chileno de La Florida, de colores verde y blanco.",
-   "answer": "Audax Italiano"
-  },
-  {
-   "text": "Contiene la U. Estadio de Estambul de la final de Champions 2005.",
-   "answer": "Atatürk"
-  },
-  {
-   "text": "Contiene la U. Selección asiática que derrotó 2-1 a Argentina en el Mundial 2022.",
-   "answer": "Arabia Saudita"
-  },
-  {
-   "text": "Contiene la U. Jugador que defiende el arco y puede usar las manos en su área.",
-   "answer": "Arquero"
-  },
-  {
-   "text": "Contiene la U. Tiempo extra de 30 minutos tras un empate en eliminatorias.",
-   "answer": "Alargue"
-  },
-  {
-   "text": "Contiene la U. Gol anotado por un jugador en su propio arco.",
-   "answer": "Autogol"
-  },
-  {
-   "text": "Contiene la U. Movimiento engañoso para dejar atrás al defensor.",
-   "answer": "Amague"
-  },
-  {
-   "text": "Contiene la U. Delantero argentino, ídolo histórico de River Plate.",
-   "answer": "Ángel Labruna"
-  },
-  {
-   "text": "Contiene la U. Apodo de la selección de Italia por el color de su camiseta.",
-   "answer": "Azzurri"
-  },
-  {
-   "text": "Contiene la U. Delantero de Colo-Colo que marcó 32 goles en 24 partidos en 1939.",
-   "answer": "Alfonso Domínguez"
-  },
-  {
-   "text": "Contiene la U. Barrio de Las Condes donde está el estadio de la Universidad Católica.",
-   "answer": "Apoquindo"
-  },
-  {
-   "text": "Contiene la U. Mediocampista chileno campeón de la Copa América 2015 y 2016.",
-   "answer": "Aránguiz"
-  },
-  {
-   "text": "Contiene la U. Líbero alemán apodado \"El Káiser\", campeón del mundo como jugador y entrenador.",
-   "answer": "Franz Beckenbauer"
-  },
-  {
-   "text": "Contiene la U. Delantero camerunés que ganó Champions con Barcelona e Inter.",
-   "answer": "Samuel Eto'o"
-  },
-  {
-   "text": "Contiene la U. Estadio del Real Madrid.",
-   "answer": "Bernabéu"
-  },
-  {
-   "text": "Contiene la U. Club alemán más ganador de la Bundesliga.",
-   "answer": "Bayern Múnich"
-  },
-  {
-   "text": "Contiene la U. Club de Buenos Aires de camiseta azul y oro, apodado \"Xeneize\".",
-   "answer": "Boca Juniors"
-  },
-  {
-   "text": "Contiene la U. Selección que llegó a semifinales del Mundial de 1994.",
-   "answer": "Bulgaria"
-  },
-  {
-   "text": "Contiene la U. Club alemán del \"Muro Amarillo\".",
-   "answer": "Borussia Dortmund"
+   "text": "Empieza con U. Selección asiática del Mundial 2026.",
+   "answer": "Uzbekistán"
   }
  ],
  "V": [
   {
-   "text": "Empieza con V. Volante argentino apodado \"La Brujita\".",
+   "text": "Empieza con V. Volante argentino de la Lazio y el Manchester United.",
    "answer": "Verón"
   },
   {
@@ -5475,11 +3219,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Van Persie"
   },
   {
-   "text": "Empieza con V. Club español apodado \"Los Murciélagos\".",
+   "text": "Empieza con V. Club español de camiseta blanca y negra.",
    "answer": "Valencia"
   },
   {
-   "text": "Empieza con V. Club español apodado \"El Submarino Amarillo\".",
+   "text": "Empieza con V. Club español de camiseta amarilla.",
    "answer": "Villarreal"
   },
   {
@@ -5515,28 +3259,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Villa"
   },
   {
-   "text": "Empieza con V. Entrenador español campeón del mundo en 2010.",
+   "text": "Empieza con V. Técnico español campeón del mundo en 2010.",
    "answer": "Vicente del Bosque"
   },
   {
    "text": "Empieza con V. Club neerlandés de Arnhem.",
    "answer": "Vitesse"
-  },
-  {
-   "text": "Empieza con V. Apodo de la Fiorentina.",
-   "answer": "Viola"
-  },
-  {
-   "text": "Empieza con V. Vuelta al campo de los campeones.",
-   "answer": "Vuelta olímpica"
-  },
-  {
-   "text": "Empieza con V. Sala donde se cambian los jugadores.",
-   "answer": "Vestuario"
-  },
-  {
-   "text": "Empieza con V. Término chileno para el mediocampista.",
-   "answer": "Volante"
   },
   {
    "text": "Empieza con V. Antiguo estadio del Atlético de Madrid.",
@@ -5551,26 +3279,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Valdés"
   },
   {
-   "text": "Empieza con V. Sistema de revisión por video.",
-   "answer": "VAR"
-  },
-  {
-   "text": "Empieza con V. Disparo antes de que el balón toque el suelo.",
-   "answer": "Volea"
-  },
-  {
-   "text": "Empieza con V. Remate suave por encima del arquero.",
-   "answer": "Vaselina"
-  },
-  {
-   "text": "Empieza con V. Equipo que juega fuera de su estadio.",
-   "answer": "Visitante"
-  },
-  {
-   "text": "Empieza con V. Defensor belga del Manchester City.",
-   "answer": "Vincent Kompany"
-  },
-  {
    "text": "Empieza con V. Puerto donde juega Santiago Wanderers.",
    "answer": "Valparaíso"
   },
@@ -5583,19 +3291,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Venezuela"
   },
   {
-   "text": "Empieza con V. Mediocampista defensivo.",
-   "answer": "Volante de contención"
-  },
-  {
    "text": "Empieza con V. Delantero chileno goleador de la Copa América 2015.",
    "answer": "Vargas"
   },
   {
-   "text": "Empieza con V. Mediocampista chileno apodado \"El Mago\".",
+   "text": "Empieza con V. Mediocampista chileno de Colo-Colo y Palmeiras.",
    "answer": "Valdivia"
   },
   {
-   "text": "Empieza con V. Volante chileno campeón de la Copa América 2015.",
+   "text": "Empieza con V. Volante chileno de la Juventus, Bayern y Barcelona.",
    "answer": "Vidal"
   },
   {
@@ -5603,96 +3307,48 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vélez"
   },
   {
-   "text": "Empieza con V. Mediocampista chileno apodado \"Chamaco\".",
-   "answer": "Valdés Francisco"
+   "text": "Empieza con V. Capital de Austria.",
+   "answer": "Viena"
   },
   {
-   "text": "Contiene la V. Delantero inglés, Balón de Oro en 1978 y 1979.",
-   "answer": "Kevin Keegan"
+   "text": "Empieza con V. Ciudad italiana del Hellas.",
+   "answer": "Verona"
   },
   {
-   "text": "Contiene la V. Delantero búlgaro del United.",
-   "answer": "Dimitar Berbatov"
+   "text": "Empieza con V. Ciudad del Celta.",
+   "answer": "Vigo"
   },
   {
-   "text": "Contiene la V. Delantero italiano de la Sampdoria y la Juventus.",
-   "answer": "Gianluca Vialli"
+   "text": "Empieza con V. Estadio del Aston Villa.",
+   "answer": "Villa Park"
   },
   {
-   "text": "Contiene la V. Checo, Balón de Oro 2003.",
-   "answer": "Pavel Nedvěd"
+   "text": "Empieza con V. Extremo brasileño del Real Madrid.",
+   "answer": "Vinicius"
   },
   {
-   "text": "Contiene la V. Chileno goleador de la Copa América 2015.",
-   "answer": "Eduardo Vargas"
+   "text": "Empieza con V. Mediocampista colombiano de melena rubia.",
+   "answer": "Valderrama"
   },
   {
-   "text": "Contiene la V. Estadio del Olympique de Marsella.",
-   "answer": "Stade Vélodrome"
+   "text": "Empieza con V. Delantero italiano de la Sampdoria y la Juventus.",
+   "answer": "Vialli"
   },
   {
-   "text": "Contiene la V. Defensor serbio del United.",
-   "answer": "Nemanja Vidić"
+   "text": "Empieza con V. Defensor serbio del Manchester United.",
+   "answer": "Vidić"
   },
   {
-   "text": "Contiene la V. Portero holandés del Ajax y del United.",
-   "answer": "Edwin van der Sar"
+   "text": "Empieza con V. Mediocampista italiano del PSG.",
+   "answer": "Verratti"
   },
   {
-   "text": "Contiene la V. Delantero croata goleador del Mundial 1998.",
-   "answer": "Davor Šuker"
+   "text": "Empieza con V. Portero holandés del Ajax y del United.",
+   "answer": "Van der Sar"
   },
   {
-   "text": "Contiene la V. Mediocampista italiano del PSG.",
-   "answer": "Marco Verratti"
-  },
-  {
-   "text": "Contiene la V. Envío del balón hacia el arco rival.",
-   "answer": "Pase vertical"
-  },
-  {
-   "text": "Contiene la V. Argentino, capitán del Inter.",
-   "answer": "Javier Zanetti"
-  },
-  {
-   "text": "Contiene la V. Volante chileno apodado \"El Rey Arturo\", campeón de América con La Roja.",
-   "answer": "Arturo Vidal"
-  },
-  {
-   "text": "Contiene la V. Lateral ecuatoriano que jugó muchos años en el Manchester United.",
-   "answer": "Antonio Valencia"
-  },
-  {
-   "text": "Contiene la V. Club inglés de Birmingham, campeón de Europa en 1982.",
-   "answer": "Aston Villa"
-  },
-  {
-   "text": "Contiene la V. Mediocampista argentino campeón del Mundial 1978 y figura del Tottenham.",
-   "answer": "Osvaldo Ardiles"
-  },
-  {
-   "text": "Contiene la V. Club argentino de Mar del Plata apodado \"El Tiburón\".",
-   "answer": "Aldosivi"
-  },
-  {
-   "text": "Contiene la V. Mediocampista del Barça de Guardiola, campeón del mundo en 2010.",
-   "answer": "Xavi"
-  },
-  {
-   "text": "Contiene la V. Delantero neerlandés de tres Balones de Oro y un gol imposible en la Eurocopa 88.",
-   "answer": "Marco van Basten"
-  },
-  {
-   "text": "Contiene la V. Brasileño, Balón de Oro 1999 con el Barcelona.",
-   "answer": "Rivaldo"
-  },
-  {
-   "text": "Contiene la V. Volante argentino apodado \"Jefecito\".",
-   "answer": "Javier Mascherano"
-  },
-  {
-   "text": "Contiene la V. Club alemán apodado \"Aspirinas\".",
-   "answer": "Bayer Leverkusen"
+   "text": "Empieza con V. Estadio del Olympique de Marsella.",
+   "answer": "Vélodrome"
   }
  ],
  "W": [
@@ -5701,7 +3357,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wembley"
   },
   {
-   "text": "Empieza con W. Entrenador francés del Arsenal entre 1996 y 2018.",
+   "text": "Empieza con W. Técnico francés del Arsenal entre 1996 y 2018.",
    "answer": "Wenger"
   },
   {
@@ -5717,23 +3373,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wrexham"
   },
   {
-   "text": "Empieza con W. Club londinense apodado \"The Hammers\".",
-   "answer": "West Ham United"
-  },
-  {
-   "text": "Empieza con W. Club inglés apodado \"Wolves\".",
-   "answer": "Wolverhampton"
-  },
-  {
-   "text": "Empieza con W. Estadio del Atlético de Madrid.",
-   "answer": "Wanda Metropolitano"
-  },
-  {
    "text": "Empieza con W. Liberiano, primer africano Balón de Oro (1995).",
    "answer": "Weah"
   },
   {
-   "text": "Empieza con W. Defensor argentino apodado \"El Muro\".",
+   "text": "Empieza con W. Defensor argentino del Inter del triplete.",
    "answer": "Walter Samuel"
   },
   {
@@ -5745,16 +3389,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wigan Athletic"
   },
   {
-   "text": "Empieza con W. Club inglés apodado \"The Hornets\".",
-   "answer": "Watford"
-  },
-  {
-   "text": "Empieza con W. Apodo de la selección austríaca de los años 30.",
+   "text": "Empieza con W. Selección austríaca de los años 30.",
    "answer": "Wunderteam"
-  },
-  {
-   "text": "Empieza con W. Club inglés apodado \"The Baggies\".",
-   "answer": "West Bromwich Albion"
   },
   {
    "text": "Empieza con W. Mediocampista inglés formado en el Arsenal.",
@@ -5773,16 +3409,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wimbledon"
   },
   {
-   "text": "Empieza con W. Club alemán campeón de la Bundesliga 2009.",
-   "answer": "Wolfsburg"
-  },
-  {
    "text": "Empieza con W. Selección de Gales, semifinalista de la Eurocopa 2016.",
    "answer": "Wales"
-  },
-  {
-   "text": "Empieza con W. Delantero francés campeón de la Eurocopa 2000.",
-   "answer": "Wiltord"
   },
   {
    "text": "Empieza con W. Extremo inglés que falló un penal en 1990.",
@@ -5805,12 +3433,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wanderers"
   },
   {
-   "text": "Contiene la W. Club inglés apodado \"Urracas\".",
+   "text": "Contiene la W. Club inglés de las \"Urracas\".",
    "answer": "Newcastle"
-  },
-  {
-   "text": "Contiene la W. Club de Rosario donde jugó Messi de niño.",
-   "answer": "Newell's Old Boys"
   },
   {
    "text": "Contiene la W. Inglés, Balón de Oro 2001.",
@@ -5825,16 +3449,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dwight Yorke"
   },
   {
-   "text": "Contiene la W. Club inglés apodado \"The Owls\".",
-   "answer": "Sheffield Wednesday"
-  },
-  {
    "text": "Contiene la W. Club inglés de Okocha.",
    "answer": "Bolton Wanderers"
   },
   {
-   "text": "Contiene la W. Entrenador francés que dirigió al Arsenal entre 1996 y 2018.",
+   "text": "Contiene la W. Técnico francés que dirigió 22 años al Arsenal y lo llevó a la temporada invicta 2003-04.",
    "answer": "Arsène Wenger"
+  },
+  {
+   "text": "Contiene la W. Ciudad escocesa de Celtic y Rangers.",
+   "answer": "Glasgow"
   },
   {
    "text": "Contiene la W. Selección asiática del Mundial de España 1982.",
@@ -5845,15 +3469,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lewandowski"
   },
   {
-   "text": "Contiene la W. Club inglés de St James' Park, apodado \"Urracas\".",
-   "answer": "Newcastle United"
-  },
-  {
-   "text": "Contiene la W. Club de Rosario, de camiseta rojinegra.",
+   "text": "Contiene la W. Club de Rosario de camiseta rojinegra donde empezó Messi.",
    "answer": "Newell's"
   },
   {
-   "text": "Contiene la W. Defensor inglés del Arsenal de los 90.",
+   "text": "Contiene la W. Defensor inglés del Arsenal.",
    "answer": "Nigel Winterburn"
   },
   {
@@ -5861,23 +3481,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rose Bowl"
   },
   {
-   "text": "Contiene la W. Delantero inglés de Liverpool.",
+   "text": "Contiene la W. Delantero inglés del Liverpool.",
    "answer": "Robbie Fowler"
   },
   {
-   "text": "Contiene la W. Club de Valparaíso, el \"Decano\".",
+   "text": "Contiene la W. Club de Valparaíso, el más antiguo de Chile en la Primera División.",
    "answer": "Santiago Wanderers"
   },
   {
-   "text": "Contiene la W. Club galés apodado \"The Swans\".",
+   "text": "Contiene la W. Club galés que jugó en la Premier League entre 2011 y 2018.",
    "answer": "Swansea City"
   },
   {
-   "text": "Contiene la W. Mediocampista alemán campeón del mundo en 2014.",
+   "text": "Contiene la W. Mediocampista alemán campeón del mundo en 2014 y del Bayern.",
    "answer": "Schweinsteiger"
   },
   {
-   "text": "Contiene la W. Extremo inglés, primer Balón de Oro en 1956.",
+   "text": "Contiene la W. Extremo inglés ganador del primer Balón de Oro en 1956.",
    "answer": "Stanley Matthews"
   },
   {
@@ -5893,12 +3513,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vancouver Whitecaps"
   },
   {
-   "text": "Contiene la W. Portero holandés del Ajax y del United.",
-   "answer": "Edwin van der Sar"
-  },
-  {
    "text": "Contiene la W. Mediocampista belga.",
    "answer": "Axel Witsel"
+  },
+  {
+   "text": "Contiene la W. Lateral brasileño del PSG.",
+   "answer": "Maxwell"
   },
   {
    "text": "Contiene la W. Delantero ghanés.",
@@ -5907,7 +3527,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "X": [
   {
-   "text": "Empieza con X. Mediocampista del Barça de Guardiola, campeón del mundo en 2010.",
+   "text": "Empieza con X. Mediocampista campeón del mundo en 2010 con España.",
    "answer": "Xavi"
   },
   {
@@ -5921,18 +3541,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con X. Extremo suizo que jugó en el Bayern.",
    "answer": "Xherdan Shaqiri"
-  },
-  {
-   "text": "Empieza con X. Apodo de los hinchas de Boca Juniors.",
-   "answer": "Xeneize"
-  },
-  {
-   "text": "Empieza con X. Apodo del Tijuana mexicano.",
-   "answer": "Xolos"
-  },
-  {
-   "text": "Contiene la X. Delantero chileno del Barcelona, Arsenal y Udinese.",
-   "answer": "Alexis Sánchez"
   },
   {
    "text": "Contiene la X. Mediocampista argentino campeón en 2022.",
@@ -5953,14 +3561,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la X. País pequeño de Europa.",
    "answer": "Luxemburgo"
-  },
-  {
-   "text": "Contiene la X. Salida del campo con tarjeta roja.",
-   "answer": "Expulsión"
-  },
-  {
-   "text": "Contiene la X. Club de Los Ángeles de Beckham.",
-   "answer": "LA Galaxy"
   },
   {
    "text": "Contiene la X. Técnico escocés del Manchester United.",
@@ -5991,23 +3591,27 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alex Sandro"
   },
   {
-   "text": "Contiene la X. Jugador que ataca por las bandas.",
-   "answer": "Extremo"
+   "text": "Contiene la X. Lateral brasileño del PSG.",
+   "answer": "Maxwell"
   },
   {
-   "text": "Contiene la X. Delantero chileno apodado \"Niño Maravilla\", figura de La Roja campeona de la Copa América 2015 y 2016.",
-   "answer": "Alexis"
+   "text": "Contiene la X. Estado de Estados Unidos con equipos de la MLS.",
+   "answer": "Texas"
   },
   {
-   "text": "Contiene la X. Club de Ámsterdam, cuna del \"fútbol total\".",
+   "text": "Contiene la X. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
+   "answer": "Alexis Sánchez"
+  },
+  {
+   "text": "Contiene la X. Club de Ámsterdam campeón de Europa en 1971, 1972, 1973 y 1995.",
    "answer": "Ajax"
   },
   {
-   "text": "Contiene la X. Club chileno de La Florida, de colores verde y blanco.",
+   "text": "Contiene la X. Club chileno de La Florida de camiseta verde y blanca, fundado por inmigrantes italianos.",
    "answer": "Audax Italiano"
   },
   {
-   "text": "Contiene la X. Ídolo cruzado: una tribuna del estadio de la UC lleva su nombre.",
+   "text": "Contiene la X. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Fouillioux"
   },
   {
@@ -6015,24 +3619,20 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Liga MX"
   },
   {
-   "text": "Contiene la X. Selección y país sede de los Mundiales de 1970 y 1986.",
+   "text": "Contiene la X. Club donde jugó Beckham.",
+   "answer": "Los Ángeles Galaxy"
+  },
+  {
+   "text": "Contiene la X. País sede de los Mundiales de 1970 y 1986.",
    "answer": "México"
   },
   {
-   "text": "Contiene la X. Técnico escocés del Manchester United.",
+   "text": "Contiene la X. Técnico escocés con trece Premier League con el Manchester United.",
    "answer": "Sir Alex Ferguson"
-  },
-  {
-   "text": "Contiene la X. Periodo adicional en eliminación directa.",
-   "answer": "Tiempo extra"
   },
   {
    "text": "Contiene la X. Club galés de dueños famosos de Hollywood.",
    "answer": "Wrexham"
-  },
-  {
-   "text": "Contiene la X. Espacio donde la prensa habla con los jugadores.",
-   "answer": "Zona mixta"
   }
  ],
  "Y": [
@@ -6061,6 +3661,10 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Yamal"
   },
   {
+   "text": "Empieza con Y. Ciudad japonesa de la final del Mundial 2002 entre Brasil y Alemania.",
+   "answer": "Yokohama"
+  },
+  {
    "text": "Contiene la Y. Francés, Balón de Oro 1958.",
    "answer": "Raymond Kopa"
   },
@@ -6081,15 +3685,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Gary Neville"
   },
   {
-   "text": "Contiene la Y. Apodo de un club madrileño.",
-   "answer": "Rayo"
-  },
-  {
    "text": "Contiene la Y. Club alemán campeón de Europa en 2020.",
    "answer": "Bayern de Múnich"
   },
   {
-   "text": "Contiene la Y. Delantero argentino apodado \"La Joya\".",
+   "text": "Contiene la Y. Delantero argentino de Juventus y Roma.",
    "answer": "Paulo Dybala"
   },
   {
@@ -6097,47 +3697,35 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "André Ayew"
   },
   {
-   "text": "Contiene la Y. Jugador que pasó a la historia.",
-   "answer": "Leyenda"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista inglés campeón del mundo en 1966 y sobreviviente de Múnich 1958.",
-   "answer": "Bobby Charlton"
-  },
-  {
-   "text": "Contiene la Y. Club alemán más ganador de la Bundesliga.",
+   "text": "Contiene la Y. Club alemán campeón de Europa en 1974, 1975 y 1976 con Beckenbauer.",
    "answer": "Bayern Múnich"
   },
   {
-   "text": "Contiene la Y. Club alemán apodado \"Aspirinas\".",
+   "text": "Contiene la Y. Club alemán campeón de la Bundesliga 2023-24 sin perder un partido.",
    "answer": "Bayer Leverkusen"
   },
   {
-   "text": "Contiene la Y. Defensor inglés, capitán del campeón del Mundial 1966.",
+   "text": "Contiene la Y. Capitán de Inglaterra campeón del mundo en 1966.",
    "answer": "Bobby Moore"
   },
   {
-   "text": "Contiene la Y. Club alemán campeón de Europa en 1974, 1975 y 1976.",
-   "answer": "Bayern"
+   "text": "Contiene la Y. Mediocampista inglés del Manchester United, sobreviviente de la tragedia de Múnich.",
+   "answer": "Bobby Charlton"
   },
   {
-   "text": "Contiene la Y. Holandés apodado \"El Flaco\", líder del Ajax y del fútbol total.",
-   "answer": "Cruyff"
-  },
-  {
-   "text": "Contiene la Y. Delantero chileno \"El Chino\", máximo goleador de Colo-Colo.",
+   "text": "Contiene la Y. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
-   "text": "Contiene la Y. Defensor español, capitán histórico del Barcelona.",
+   "text": "Contiene la Y. Holandés tres veces Balón de Oro, estrella del Ajax y del Barcelona, creador del \"fútbol total\".",
+   "answer": "Cruyff"
+  },
+  {
+   "text": "Contiene la Y. Defensor español de melena, capitán del Barcelona.",
    "answer": "Carles Puyol"
   },
   {
-   "text": "Contiene la Y. Delantero argentino apodado \"La Joya\".",
-   "answer": "Dybala"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista belga del Manchester City, famoso por sus pases.",
+   "text": "Contiene la Y. Mediocampista belga del Manchester City famoso por sus pases.",
    "answer": "De Bruyne"
   },
   {
@@ -6145,27 +3733,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Espanyol"
   },
   {
-   "text": "Contiene la Y. Conducta deportiva respetuosa con rivales y árbitro.",
-   "answer": "Fair play"
-  },
-  {
-   "text": "Contiene la Y. Extremo francés que brilló en el Bayern Múnich.",
+   "text": "Contiene la Y. Extremo francés del Bayern Múnich.",
    "answer": "Franck Ribéry"
   },
   {
-   "text": "Contiene la Y. Club neerlandés de Róterdam campeón de Europa en 1970.",
+   "text": "Contiene la Y. Club de Róterdam campeón de Europa en 1970.",
    "answer": "Feyenoord"
   },
   {
-   "text": "Contiene la Y. Club turco de Estambul, de colores amarillo y rojo.",
+   "text": "Contiene la Y. Club de Estambul de colores amarillo y rojo.",
    "answer": "Galatasaray"
   },
   {
-   "text": "Contiene la Y. Arquero argentino héroe de los penales en el Mundial 1990.",
+   "text": "Contiene la Y. Arquero argentino héroe de los penales en el Mundial de 1990.",
    "answer": "Goycochea"
   },
   {
-   "text": "Contiene la Y. Ciudad ecuatoriana de Emelec y Barcelona SC.",
+   "text": "Contiene la Y. Ciudad ecuatoriana de Emelec y Barcelona.",
    "answer": "Guayaquil"
   },
   {
@@ -6177,23 +3761,31 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Harry Kane"
   },
   {
-   "text": "Contiene la Y. Thierry, delantero francés, ídolo del Arsenal.",
+   "text": "Contiene la Y. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
+  },
+  {
+   "text": "Contiene la Y. Antiguo estadio del Arsenal.",
+   "answer": "Highbury"
   },
   {
    "text": "Contiene la Y. Holandés, tres Balones de Oro y creador del fútbol total.",
    "answer": "Johan Cruyff"
   },
   {
+   "text": "Contiene la Y. Capitán y defensor del Chelsea.",
+   "answer": "John Terry"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista nigeriano ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
+  },
+  {
    "text": "Contiene la Y. Defensor belga, capitán del Manchester City.",
    "answer": "Kompany"
   },
   {
-   "text": "Contiene la Y. Francés campeón del mundo en 2018 con un hat-trick en la final de 2022.",
-   "answer": "Kylian Mbappé"
-  },
-  {
-   "text": "Contiene la Y. Portero costarricense, ídolo del Real Madrid.",
+   "text": "Contiene la Y. Portero costarricense ídolo del Real Madrid.",
    "answer": "Keylor Navas"
   },
   {
@@ -6205,15 +3797,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kuyt"
   },
   {
-   "text": "Contiene la Y. Portero soviético apodado \"Araña Negra\", único arquero con Balón de Oro.",
-   "answer": "Lev Yashin"
-  },
-  {
    "text": "Contiene la Y. Extremo español campeón de la Eurocopa 2024 siendo adolescente.",
    "answer": "Lamine Yamal"
   },
   {
-   "text": "Contiene la Y. Club inglés campeón sorpresa de la Premier 2015-16.",
+   "text": "Contiene la Y. Club inglés campeón sorpresa de la Premier League 2015-16.",
    "answer": "Leicester City"
   },
   {
@@ -6221,15 +3809,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lyon"
   },
   {
-   "text": "Contiene la Y. Entrenador escocés que reconstruyó al Manchester United tras Múnich.",
+   "text": "Contiene la Y. Club donde jugó Beckham.",
+   "answer": "Los Ángeles Galaxy"
+  },
+  {
+   "text": "Contiene la Y. Técnico escocés que reconstruyó al Manchester United tras la tragedia de Múnich.",
    "answer": "Matt Busby"
   },
   {
-   "text": "Contiene la Y. Club inglés del Etihad.",
+   "text": "Contiene la Y. Club inglés del Etihad, dirigido por Guardiola.",
    "answer": "Manchester City"
   },
   {
-   "text": "Contiene la Y. Delantero brasileño que ganó el oro olímpico en Río 2016.",
+   "text": "Contiene la Y. Ciudad mexicana de Rayados y Tigres.",
+   "answer": "Monterrey"
+  },
+  {
+   "text": "Contiene la Y. Delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
    "answer": "Neymar"
   },
   {
@@ -6237,8 +3833,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nueva York"
   },
   {
-   "text": "Contiene la Y. Estrella brasileña de PSG y Barcelona.",
-   "answer": "Neymar Jr"
+   "text": "Contiene la Y. Club francés de Platini.",
+   "answer": "Nancy"
   },
   {
    "text": "Contiene la Y. Club francés campeón de la primera Champions en 1993.",
@@ -6253,7 +3849,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Olympiastadion"
   },
   {
-   "text": "Contiene la Y. Selección sudamericana de Chilavert.",
+   "text": "Contiene la Y. Selección de Chilavert y de Roque Santa Cruz.",
    "answer": "Paraguay"
   },
   {
@@ -6261,11 +3857,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rayo Vallecano"
   },
   {
-   "text": "Contiene la Y. Apodo del Monterrey mexicano.",
-   "answer": "Rayados"
-  },
-  {
-   "text": "Contiene la Y. Entrenador inglés de la Eurocopa 2012.",
+   "text": "Contiene la Y. Técnico inglés de la Eurocopa 2012.",
    "answer": "Roy Hodgson"
   },
   {
@@ -6275,6 +3867,14 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la Y. Mediocampista irlandés, capitán del Manchester United.",
    "answer": "Roy Keane"
+  },
+  {
+   "text": "Contiene la Y. Extremo galés de toda la carrera en el United.",
+   "answer": "Ryan Giggs"
+  },
+  {
+   "text": "Contiene la Y. Extremo francés del Bayern.",
+   "answer": "Ribéry"
   }
  ],
  "Z": [
@@ -6295,7 +3895,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zubizarreta"
   },
   {
-   "text": "Empieza con Z. Delantero chileno apodado \"Bam Bam\".",
+   "text": "Empieza con Z. Delantero chileno del Real Madrid y el Inter.",
    "answer": "Zamorano"
   },
   {
@@ -6315,7 +3915,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zamalek"
   },
   {
-   "text": "Empieza con Z. País africano de la selección \"Chipolopolo\".",
+   "text": "Empieza con Z. Selección africana campeona de la Copa Africana 2012.",
    "answer": "Zambia"
   },
   {
@@ -6323,35 +3923,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zorros del Desierto"
   },
   {
-   "text": "Empieza con Z. Defensor que juega en la zona central de la defensa.",
-   "answer": "Zaguero"
-  },
-  {
-   "text": "Empieza con Z. Disparo potente con la pierna izquierda.",
-   "answer": "Zurdazo"
-  },
-  {
-   "text": "Empieza con Z. Espacio donde la prensa habla con los jugadores.",
-   "answer": "Zona mixta"
-  },
-  {
    "text": "Empieza con Z. Delantero sueco Ibrahimović.",
    "answer": "Zlatan"
   },
   {
-   "text": "Empieza con Z. Entrenador croata finalista del Mundial 2018.",
+   "text": "Empieza con Z. Técnico croata finalista del Mundial 2018.",
    "answer": "Zlatko Dalić"
   },
   {
-   "text": "Empieza con Z. Entrenador checo de fútbol ofensivo.",
+   "text": "Empieza con Z. Técnico checo de fútbol ofensivo.",
    "answer": "Zeman"
   },
   {
-   "text": "Empieza con Z. Delantero de la UC, goleador en el estadio reinaugurado.",
+   "text": "Empieza con Z. Delantero de la UC goleador en el estadio reinaugurado.",
    "answer": "Zampedri"
   },
   {
-   "text": "Empieza con Z. Argentino, capitán del Inter del triplete.",
+   "text": "Empieza con Z. Argentino, capitán del Inter.",
    "answer": "Zanetti"
   },
   {
@@ -6365,10 +3953,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con Z. Club aragonés.",
    "answer": "Zaragoza"
-  },
-  {
-   "text": "Empieza con Z. Sistema defensivo que asigna áreas.",
-   "answer": "Zona"
   },
   {
    "text": "Empieza con Z. Lateral italiano campeón del mundo en 2006.",
@@ -6391,7 +3975,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Cazorla"
   },
   {
-   "text": "Contiene la Z. Entrenador italiano campeón en 1982.",
+   "text": "Contiene la Z. Técnico italiano campeón en 1982.",
    "answer": "Bearzot"
   },
   {
@@ -6403,22 +3987,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Azpilicueta"
   },
   {
-   "text": "Contiene la Z. Sistema defensivo por zonas.",
-   "answer": "Marcaje zonal"
-  },
-  {
-   "text": "Contiene la Z. Roberto, entrenador español de Bélgica.",
-   "answer": "Martínez"
-  },
-  {
-   "text": "Contiene la Z. Delantero español campeón de la Eurocopa 2024.",
-   "answer": "Oyarzabal"
-  },
-  {
-   "text": "Contiene la Z. Defensor italiano.",
-   "answer": "Materazzi"
-  },
-  {
    "text": "Contiene la Z. Balón del Mundial 2014.",
    "answer": "Brazuca"
   },
@@ -6427,79 +3995,47 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Özil"
   },
   {
-   "text": "Contiene la Z. Portero español histórico del FC Barcelona.",
-   "answer": "Andoni Zubizarreta"
+   "text": "Contiene la Z. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
+   "answer": "Alexis Sánchez"
   },
   {
-   "text": "Contiene la Z. Club peruano de Lima, fundado en 1901.",
+   "text": "Contiene la Z. Club limeño de camiseta azul y blanca, rival de Universitario.",
    "answer": "Alianza Lima"
   },
   {
-   "text": "Contiene la Z. Estadio del Bayern de Múnich, inaugurado en 2005.",
+   "text": "Contiene la Z. Estadio del Bayern de Múnich, famoso por su fachada que cambia de color.",
    "answer": "Allianz Arena"
   },
   {
-   "text": "Contiene la Z. Estadio de Ciudad de México sede de las finales de 1970 y 1986.",
+   "text": "Contiene la Z. Estadio de Ciudad de México donde Maradona anotó la \"Mano de Dios\" en 1986.",
    "answer": "Azteca"
   },
   {
-   "text": "Contiene la Z. Apodo de la selección de Italia por el color de su camiseta.",
-   "answer": "Azzurri"
-  },
-  {
-   "text": "Contiene la Z. Delantero de Colo-Colo que marcó 32 goles en 24 partidos en 1939.",
-   "answer": "Alfonso Domínguez"
-  },
-  {
-   "text": "Contiene la Z. Mediocampista chileno campeón de la Copa América 2015 y 2016.",
+   "text": "Contiene la Z. Mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
    "answer": "Aránguiz"
   },
   {
-   "text": "Contiene la Z. Líbero alemán apodado \"El Káiser\", campeón del mundo como jugador y entrenador.",
-   "answer": "Franz Beckenbauer"
-  },
-  {
-   "text": "Contiene la Z. Banda que identifica al capitán del equipo.",
-   "answer": "Brazalete"
-  },
-  {
-   "text": "Contiene la Z. Delantero francés, Balón de Oro 2022 con el Real Madrid.",
+   "text": "Contiene la Z. Delantero francés del Real Madrid, Balón de Oro 2022.",
    "answer": "Benzema"
   },
   {
-   "text": "Contiene la Z. Delantero chileno \"El Chino\", máximo goleador de Colo-Colo.",
+   "text": "Contiene la Z. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
-   "text": "Contiene la Z. Club de Belo Horizonte campeón de la Libertadores 1976.",
+   "text": "Contiene la Z. Club de Belo Horizonte campeón de la Copa Libertadores en 1976 y 1997.",
    "answer": "Cruzeiro"
   },
   {
-   "text": "Contiene la Z. Club mexicano apodado \"La Máquina\".",
-   "answer": "Cruz Azul"
+   "text": "Contiene la Z. Club andaluz donde brilló el \"Mágico\" González.",
+   "answer": "Cádiz"
   },
   {
-   "text": "Contiene la Z. Remate con la frente.",
-   "answer": "Cabezazo"
-  },
-  {
-   "text": "Contiene la Z. Apodo de los hinchas de la Universidad Católica.",
-   "answer": "Cruzado"
-  },
-  {
-   "text": "Contiene la Z. Apodo del Club Deportivo Universidad Católica.",
-   "answer": "Cruzados"
-  },
-  {
-   "text": "Contiene la Z. Disparo muy fuerte y potente desde lejos.",
-   "answer": "Cañonazo"
-  },
-  {
-   "text": "Contiene la Z. Arquero italiano, capitán del campeón del Mundial 1982.",
+   "text": "Contiene la Z. Arquero italiano que fue campeón del mundo en 1982 con 40 años.",
    "answer": "Dino Zoff"
   },
   {
-   "text": "Contiene la Z. Recinto de Ciudad de México, sede de las finales de 1970 y 1986.",
+   "text": "Contiene la Z. Recinto de Ciudad de México, sede de las finales mundialistas de 1970 y 1986.",
    "answer": "Estadio Azteca"
   },
   {
@@ -6507,16 +4043,80 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Enzo Fernández"
   },
   {
-   "text": "Contiene la Z. Arquero argentino apodado \"Dibu\", campeón del mundo en 2022.",
-   "answer": "Emiliano Martínez"
-  },
-  {
-   "text": "Contiene la Z. Mediocampista uruguayo apodado \"El Príncipe\", ídolo de River.",
-   "answer": "Enzo Francescoli"
-  },
-  {
    "text": "Contiene la Z. Extremo belga que jugó en el Chelsea y el Real Madrid.",
    "answer": "Eden Hazard"
+  },
+  {
+   "text": "Contiene la Z. Arquero francés calvo campeón del mundo en 1998.",
+   "answer": "Fabien Barthez"
+  },
+  {
+   "text": "Contiene la Z. Delantero italiano que da nombre al estadio de San Siro.",
+   "answer": "Giuseppe Meazza"
+  },
+  {
+   "text": "Contiene la Z. Delantero italiano, ídolo del Chelsea.",
+   "answer": "Gianfranco Zola"
+  },
+  {
+   "text": "Contiene la Z. Delantero francés campeón del mundo en 2018.",
+   "answer": "Griezmann"
+  },
+  {
+   "text": "Contiene la Z. Defensor argentino del Manchester United.",
+   "answer": "Gabriel Heinze"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino del Real Madrid, Napoli y Juventus.",
+   "answer": "Gonzalo Higuaín"
+  },
+  {
+   "text": "Contiene la Z. Delantero mexicano campeón de goleo con el Real Madrid.",
+   "answer": "Hugo Sánchez"
+  },
+  {
+   "text": "Contiene la Z. Extremo belga que brilló en el Chelsea.",
+   "answer": "Hazard"
+  },
+  {
+   "text": "Contiene la Z. Técnico italiano del Inter.",
+   "answer": "Inzaghi Simone"
+  },
+  {
+   "text": "Contiene la Z. Extremo brasileño que marcó en todos los partidos del Mundial 1970.",
+   "answer": "Jairzinho"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino campeón del mundo en 2022.",
+   "answer": "Julián Álvarez"
+  },
+  {
+   "text": "Contiene la Z. Colombiano, Botín de Oro del Mundial 2014.",
+   "answer": "James Rodríguez"
+  },
+  {
+   "text": "Contiene la Z. Club sudafricano de Johannesburgo.",
+   "answer": "Kaizer Chiefs"
+  },
+  {
+   "text": "Contiene la Z. Club romano de camiseta celeste.",
+   "answer": "Lazio"
+  },
+  {
+   "text": "Contiene la Z. Chileno goleador del Mundial de 1962.",
+   "answer": "Leonel Sánchez"
+  },
+  {
+   "text": "Contiene la Z. Estadio de Moscú de la final del Mundial 2018.",
+   "answer": "Luzhniki"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino del Napoli.",
+   "answer": "Lavezzi"
+  },
+  {
+   "text": "Contiene la Z. Extremo colombiano del Liverpool.",
+   "answer": "Luis Díaz"
   }
  ]
 };

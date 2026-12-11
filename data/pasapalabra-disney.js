@@ -99,66 +99,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con A. Compañera de Buzz en Lightyear.",
    "answer": "Alisha Hawthorne"
-  },
-  {
-   "text": "Contiene la A. Chef fallecido cuyo lema es \"cualquiera puede cocinar\".",
-   "answer": "Gusteau"
-  },
-  {
-   "text": "Contiene la A. Leona amiga de la infancia de Simba.",
-   "answer": "Nala"
-  },
-  {
-   "text": "Contiene la A. Rey de las Tierras del Orgullo y padre de Simba.",
-   "answer": "Mufasa"
-  },
-  {
-   "text": "Contiene la A. Tío villano de Simba en El Rey León.",
-   "answer": "Scar"
-  },
-  {
-   "text": "Contiene la A. Mandril sabio que guía a Simba.",
-   "answer": "Rafiki"
-  },
-  {
-   "text": "Contiene la A. Ave consejera de Mufasa.",
-   "answer": "Zazú"
-  },
-  {
-   "text": "Contiene la A. Reina de la manada y madre de Simba.",
-   "answer": "Sarabi"
-  },
-  {
-   "text": "Contiene la A. Visir villano de Aladdin.",
-   "answer": "Jafar"
-  },
-  {
-   "text": "Contiene la A. Loro bocón de Jafar.",
-   "answer": "Iago"
-  },
-  {
-   "text": "Contiene la A. Capitán de la guardia del sultán de Agrabah.",
-   "answer": "Razoul"
-  },
-  {
-   "text": "Contiene la A. Campesino que ayuda a Kuzco.",
-   "answer": "Pacha"
-  },
-  {
-   "text": "Contiene la A. Joven cocinera de Nueva Orleans que sueña con su restaurante.",
-   "answer": "Tiana"
-  },
-  {
-   "text": "Contiene la A. Príncipe que se convierte en sapo.",
-   "answer": "Naveen"
-  },
-  {
-   "text": "Contiene la A. Princesa de cabello mágico que vive en una torre.",
-   "answer": "Rapunzel"
-  },
-  {
-   "text": "Contiene la A. Caballo de la guardia real en Enredados.",
-   "answer": "Maximus"
   }
  ],
  "B": [
@@ -259,68 +199,24 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Bayou"
   },
   {
-   "text": "Contiene la B. Cachorro que se convierte en rey.",
-   "answer": "Simba"
+   "text": "Empieza con B. Madre de Wade en Elemental.",
+   "answer": "Brook Ripple"
   },
   {
-   "text": "Contiene la B. Jabalí amigo de Timón.",
-   "answer": "Pumba"
+   "text": "Empieza con B. Caballo de juguete de Woody y Jessie.",
+   "answer": "Bullseye"
   },
   {
-   "text": "Contiene la B. Cangrejo músico que cuida de Ariel.",
-   "answer": "Sebastián"
+   "text": "Empieza con B. Unicornio de peluche de Bonnie.",
+   "answer": "Buttercup"
   },
   {
-   "text": "Contiene la B. Científico alienígena que crea a Stitch.",
-   "answer": "Jumba"
+   "text": "Empieza con B. Conejo de peluche de Toy Story 4.",
+   "answer": "Bunny"
   },
   {
-   "text": "Contiene la B. Muñeca de Toy Story 4 con voz defectuosa.",
-   "answer": "Gabby Gabby"
-  },
-  {
-   "text": "Contiene la B. Jefe mafioso de Zootopia, una musaraña.",
-   "answer": "Mr. Big"
-  },
-  {
-   "text": "Contiene la B. Mono travieso y mejor amigo de Aladdin.",
-   "answer": "Abu"
-  },
-  {
-   "text": "Contiene la B. Ciudad del desierto donde vive Aladdin.",
-   "answer": "Agrabah"
-  },
-  {
-   "text": "Contiene la B. Matriarca de los Madrigal que protege la Casita.",
-   "answer": "Abuela Alma"
-  },
-  {
-   "text": "Contiene la B. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Contiene la B. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la B. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la B. Reina de la manada y madre de Simba.",
-   "answer": "Sarabi"
-  },
-  {
-   "text": "Contiene la B. Única Madrigal sin don mágico.",
-   "answer": "Mirabel"
-  },
-  {
-   "text": "Contiene la B. Hermana de Mirabel que hace florecer plantas.",
-   "answer": "Isabela"
-  },
-  {
-   "text": "Contiene la B. Perro de tres cabezas que guarda el inframundo.",
-   "answer": "Cerbero"
+   "text": "Empieza con B. Muñeca novia de Ken en Toy Story 3.",
+   "answer": "Barbie"
   }
  ],
  "C": [
@@ -447,42 +343,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con C. Piedra verde de Moana.",
    "answer": "Corazón de Te Fiti"
-  },
-  {
-   "text": "Contiene la C. Emperador convertido en llama.",
-   "answer": "Kuzco"
-  },
-  {
-   "text": "Contiene la C. Gobernador codicioso de Pocahontas.",
-   "answer": "Ratcliffe"
-  },
-  {
-   "text": "Contiene la C. Semidiós hijo de Zeus.",
-   "answer": "Hércules"
-  },
-  {
-   "text": "Contiene la C. Experimento 626 azul de pelaje.",
-   "answer": "Stitch"
-  },
-  {
-   "text": "Contiene la C. Esqueleto amigo de Miguel.",
-   "answer": "Héctor"
-  },
-  {
-   "text": "Contiene la C. Gárgola de Notre Dame.",
-   "answer": "Víctor"
-  },
-  {
-   "text": "Contiene la C. Canción de Coco ganadora del Óscar.",
-   "answer": "Recuérdame"
-  },
-  {
-   "text": "Contiene la C. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la C. Reino submarino del rey Tritón.",
-   "answer": "Atlántica"
   }
  ],
  "D": [
@@ -545,106 +405,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con D. Hormiga joven de Bichos.",
    "answer": "Dot"
-  },
-  {
-   "text": "Contiene la D. Esposo de Alma en Encanto.",
-   "answer": "Pedro"
-  },
-  {
-   "text": "Contiene la D. Vecino destructor de juguetes en Toy Story.",
-   "answer": "Sid"
-  },
-  {
-   "text": "Contiene la D. Hiena que ríe sin parar.",
-   "answer": "Ed"
-  },
-  {
-   "text": "Contiene la D. Joven callejero de Agrabah que encuentra una lámpara mágica.",
-   "answer": "Aladdin"
-  },
-  {
-   "text": "Contiene la D. Reino nevado donde viven Elsa y Anna.",
-   "answer": "Arendelle"
-  },
-  {
-   "text": "Contiene la D. Niño dueño de Woody y Buzz en Toy Story.",
-   "answer": "Andy"
-  },
-  {
-   "text": "Contiene la D. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la D. Nueva emoción de Riley en Intensa-Mente 2.",
-   "answer": "Ansiedad"
-  },
-  {
-   "text": "Contiene la D. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
-   "text": "Contiene la D. Dios del inframundo y villano de Hércules.",
-   "answer": "Hades"
-  },
-  {
-   "text": "Contiene la D. Campanero jorobado de Notre Dame.",
-   "answer": "Quasimodo"
-  },
-  {
-   "text": "Contiene la D. Gitana de Notre Dame que se enamora de Quasimodo.",
-   "answer": "Esmeralda"
-  },
-  {
-   "text": "Contiene la D. Princesa escocesa de Valiente.",
-   "answer": "Mérida"
-  },
-  {
-   "text": "Contiene la D. Joven prodigio de la robótica en Big Hero 6.",
-   "answer": "Hiro Hamada"
-  },
-  {
-   "text": "Contiene la D. Hermano mayor de Hiro que creó a Baymax.",
-   "answer": "Tadashi"
-  },
-  {
-   "text": "Contiene la D. Maestro de música que sueña con tocar jazz en Soul.",
-   "answer": "Joe Gardner"
-  },
-  {
-   "text": "Contiene la D. Viudo gruñón que vuela su casa con globos.",
-   "answer": "Carl Fredricksen"
-  },
-  {
-   "text": "Contiene la D. Camaleón villano de Monsters S.A.",
-   "answer": "Randall"
-  },
-  {
-   "text": "Contiene la D. Osezno amigo de Kenai.",
-   "answer": "Koda"
-  },
-  {
-   "text": "Contiene la D. Diseñadora de trajes de superhéroes.",
-   "answer": "Edna Moda"
-  },
-  {
-   "text": "Contiene la D. Emoción de Intensa-Mente 2 que desea lo ajeno.",
-   "answer": "Envidia"
-  },
-  {
-   "text": "Contiene la D. Película de la princesa de cabello mágico.",
-   "answer": "Enredados"
-  },
-  {
-   "text": "Contiene la D. Precuela donde Mike y Sulley se conocen.",
-   "answer": "Universidad de Monstruos"
-  },
-  {
-   "text": "Contiene la D. Película de dos hermanos elfos.",
-   "answer": "Onward"
-  },
-  {
-   "text": "Contiene la D. Película de un pez payaso que cruza el océano.",
-   "answer": "Buscando a Nemo"
   }
  ],
  "E": [
@@ -737,76 +497,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Ernesto"
   },
   {
-   "text": "Contiene la E. Espíritu de la lámpara de Aladdin.",
-   "answer": "Genio"
-  },
-  {
-   "text": "Contiene la E. Hiena líder del trío de Scar.",
-   "answer": "Shenzi"
-  },
-  {
-   "text": "Contiene la E. Reno de Kristoff.",
-   "answer": "Sven"
-  },
-  {
-   "text": "Contiene la E. Comerciante con sauna en Frozen.",
-   "answer": "Oaken"
-  },
-  {
-   "text": "Contiene la E. Troll anciano que cura a Anna.",
-   "answer": "Pabbie"
-  },
-  {
-   "text": "Contiene la E. Matriarca que prohibió la música en Coco.",
-   "answer": "Imelda"
-  },
-  {
-   "text": "Contiene la E. Niño que viaja al Mundo de los Muertos.",
-   "answer": "Miguel"
-  },
-  {
-   "text": "Contiene la E. Mapache amigo de Pocahontas.",
-   "answer": "Meeko"
-  },
-  {
-   "text": "Contiene la E. Zorro estafador de Zootopia.",
-   "answer": "Nick Wilde"
-  },
-  {
-   "text": "Contiene la E. Villana que secuestra a Rapunzel.",
-   "answer": "Madre Gothel"
-  },
-  {
-   "text": "Contiene la E. Gorila amiga de Tarzán.",
-   "answer": "Terk"
-  },
-  {
-   "text": "Contiene la E. Diosa de la isla cuyo corazón roba Maui.",
-   "answer": "Te Fiti"
-  },
-  {
-   "text": "Contiene la E. Gallo despistado de Moana.",
-   "answer": "Heihei"
-  },
-  {
-   "text": "Contiene la E. Monstruo azul peludo de Monsters S.A.",
-   "answer": "Sulley"
-  },
-  {
-   "text": "Contiene la E. Monstruo verde de un solo ojo.",
-   "answer": "Mike Wazowski"
-  },
-  {
-   "text": "Contiene la E. Director de Monsters S.A.",
-   "answer": "Waternoose"
-  },
-  {
-   "text": "Contiene la E. Pez payaso hijo de Marlin.",
-   "answer": "Nemo"
-  },
-  {
-   "text": "Contiene la E. Rata chef de Ratatouille.",
-   "answer": "Remy"
+   "text": "Empieza con E. Hermano de Remy que come sin parar.",
+   "answer": "Emile"
   }
  ],
  "F": [
@@ -899,76 +591,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Fa Zhou"
   },
   {
-   "text": "Contiene la F. Secuaz de Gastón.",
-   "answer": "LeFou"
-  },
-  {
-   "text": "Contiene la F. Policía de Radiador Springs.",
-   "answer": "Sheriff"
-  },
-  {
-   "text": "Contiene la F. Agente secreta de Cars 2.",
-   "answer": "Holley Shiftwell"
-  },
-  {
-   "text": "Contiene la F. Corredora de Sugar Rush.",
-   "answer": "Taffyta"
-  },
-  {
-   "text": "Contiene la F. Elfo protagonista de Onward.",
-   "answer": "Ian Lightfoot"
-  },
-  {
-   "text": "Contiene la F. Villano de Cars 2.",
-   "answer": "Profesor Z"
-  },
-  {
-   "text": "Contiene la F. Altar con fotos y flores en Coco.",
-   "answer": "Ofrenda"
-  },
-  {
-   "text": "Contiene la F. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la F. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la F. Rey de las Tierras del Orgullo y padre de Simba.",
-   "answer": "Mufasa"
-  },
-  {
-   "text": "Contiene la F. Mandril sabio que guía a Simba.",
-   "answer": "Rafiki"
-  },
-  {
-   "text": "Contiene la F. Visir villano de Aladdin.",
-   "answer": "Jafar"
-  },
-  {
-   "text": "Contiene la F. Muñeco de nieve que sueña con el verano.",
-   "answer": "Olaf"
-  },
-  {
-   "text": "Contiene la F. Viudo gruñón que vuela su casa con globos.",
-   "answer": "Carl Fredricksen"
-  },
-  {
-   "text": "Contiene la F. Lugar donde las hienas acechan a Simba.",
-   "answer": "Cementerio de elefantes"
-  },
-  {
-   "text": "Contiene la F. Gobernador codicioso de Pocahontas.",
-   "answer": "Ratcliffe"
-  },
-  {
-   "text": "Contiene la F. Hechicero vudú villano de La princesa y el sapo.",
-   "answer": "Doctor Facilier"
-  },
-  {
-   "text": "Contiene la F. Diosa de la isla cuyo corazón roba Maui.",
-   "answer": "Te Fiti"
+   "text": "Empieza con F. Madre de Mulan.",
+   "answer": "Fa Li"
   }
  ],
  "G": [
@@ -1045,92 +669,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Gaviota"
   },
   {
-   "text": "Contiene la G. Jefe de soldados de plástico.",
-   "answer": "Sargento"
-  },
-  {
-   "text": "Contiene la G. Búfalo jefe de policía.",
-   "answer": "Jefe Bogo"
-  },
-  {
-   "text": "Contiene la G. Villano de Toy Story.",
-   "answer": "Zurg"
-  },
-  {
-   "text": "Contiene la G. Empresario de Cars 3.",
-   "answer": "Sterling"
-  },
-  {
-   "text": "Contiene la G. Muñeco de aspecto enorme en Toy Story 3.",
-   "answer": "Big Baby"
-  },
-  {
-   "text": "Contiene la G. Capitán que entrena a Mulan.",
-   "answer": "Shang"
-  },
-  {
-   "text": "Contiene la G. Dueño de la tienda de neumáticos.",
-   "answer": "Luigi"
-  },
-  {
-   "text": "Contiene la G. Ciudad del desierto donde vive Aladdin.",
-   "answer": "Agrabah"
-  },
-  {
-   "text": "Contiene la G. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Contiene la G. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la G. Temido crítico gastronómico de Ratatouille.",
-   "answer": "Anton Ego"
-  },
-  {
-   "text": "Contiene la G. Caballo fiel de Mérida en Valiente.",
-   "answer": "Angus"
-  },
-  {
-   "text": "Contiene la G. Emoción amarilla y optimista de Intensa-Mente.",
-   "answer": "Alegría"
-  },
-  {
-   "text": "Contiene la G. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la G. Loro bocón de Jafar.",
-   "answer": "Iago"
-  },
-  {
-   "text": "Contiene la G. Mujer que hizo un trato con Hades.",
-   "answer": "Megara"
-  },
-  {
-   "text": "Contiene la G. Caballo alado de Hércules.",
-   "answer": "Pegaso"
-  },
-  {
-   "text": "Contiene la G. Jeep militar veterano de Radiador Springs.",
-   "answer": "Sarge"
-  },
-  {
-   "text": "Contiene la G. Maestro de música que sueña con tocar jazz en Soul.",
-   "answer": "Joe Gardner"
-  },
-  {
-   "text": "Contiene la G. Emoción de Intensa-Mente 2 que cuida la imagen de Riley.",
-   "answer": "Vergüenza"
-  },
-  {
-   "text": "Contiene la G. Emoción de Intensa-Mente 2 que recuerda el pasado.",
-   "answer": "Nostalgia"
-  },
-  {
-   "text": "Contiene la G. Película sobre el héroe que inspiró al juguete Buzz.",
-   "answer": "Lightyear"
+   "text": "Empieza con G. Troll anciano que cura a Anna.",
+   "answer": "Gran Pabbie"
   }
  ],
  "H": [
@@ -1237,62 +777,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con H. Madre elástica de la familia.",
    "answer": "Helen Parr"
-  },
-  {
-   "text": "Contiene la H. Palabra hawaiana que significa familia.",
-   "answer": "Ohana"
-  },
-  {
-   "text": "Contiene la H. Ciudad del desierto donde vive Aladdin.",
-   "answer": "Agrabah"
-  },
-  {
-   "text": "Contiene la H. Río mágico de Frozen 2 que guarda los recuerdos.",
-   "answer": "Ahtohallan"
-  },
-  {
-   "text": "Contiene la H. Campesino que ayuda a Kuzco.",
-   "answer": "Pacha"
-  },
-  {
-   "text": "Contiene la H. Líder de los hunos y villano de Mulan.",
-   "answer": "Shan Yu"
-  },
-  {
-   "text": "Contiene la H. Villano de videojuego que quiere ser héroe.",
-   "answer": "Ralph"
-  },
-  {
-   "text": "Contiene la H. Sargento de Hero's Duty en ¡Ralph el demoledor!.",
-   "answer": "Calhoun"
-  },
-  {
-   "text": "Contiene la H. Hermano mayor de Hiro que creó a Baymax.",
-   "answer": "Tadashi"
-  },
-  {
-   "text": "Contiene la H. Perezoso empleado del tránsito en Zootopia.",
-   "answer": "Flash"
-  },
-  {
-   "text": "Contiene la H. Guepardo recepcionista fan de Gazelle.",
-   "answer": "Clawhauser"
-  },
-  {
-   "text": "Contiene la H. Médico de Radiador Springs y antiguo campeón de la Copa Pistón.",
-   "answer": "Doc Hudson"
-  },
-  {
-   "text": "Contiene la H. Explorador villano de Up.",
-   "answer": "Charles Muntz"
-  },
-  {
-   "text": "Contiene la H. Hijo veloz de los Increíbles.",
-   "answer": "Dash"
-  },
-  {
-   "text": "Contiene la H. Película sobre una nativa y un colono inglés.",
-   "answer": "Pocahontas"
   }
  ],
  "I": [
@@ -1329,132 +813,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Isla Motunui"
   },
   {
-   "text": "Contiene la I. Mujer que contrata al Sr. Increíble.",
-   "answer": "Mirage"
+   "text": "Empieza con I. Madre de Elsa y Anna en Frozen 2.",
+   "answer": "Iduna"
   },
   {
-   "text": "Contiene la I. Candelabro parlante.",
-   "answer": "Lumière"
-  },
-  {
-   "text": "Contiene la I. Repartidor de hielo.",
-   "answer": "Kristoff"
-  },
-  {
-   "text": "Contiene la I. Perro de resorte de Toy Story.",
-   "answer": "Slinky"
-  },
-  {
-   "text": "Contiene la I. Restaurante al que va Andy.",
-   "answer": "Pizza Planeta"
-  },
-  {
-   "text": "Contiene la I. Suricata amigo de Pumba.",
-   "answer": "Timón"
-  },
-  {
-   "text": "Contiene la I. Pelícano amigo de Dory.",
-   "answer": "Nigel"
-  },
-  {
-   "text": "Contiene la I. Oruga glotona de Bichos.",
-   "answer": "Heimlich"
-  },
-  {
-   "text": "Contiene la I. Emoción morada de Intensa-Mente.",
-   "answer": "Miedo"
-  },
-  {
-   "text": "Contiene la I. Niña de once años protagonista de Intensa-Mente.",
-   "answer": "Riley"
-  },
-  {
-   "text": "Contiene la I. Joven callejero de Agrabah que encuentra una lámpara mágica.",
-   "answer": "Aladdin"
-  },
-  {
-   "text": "Contiene la I. Sirena protagonista de La Sirenita que sueña con vivir en la superficie.",
-   "answer": "Ariel"
-  },
-  {
-   "text": "Contiene la I. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Contiene la I. Niño de Encanto que recibe el don de hablar con animales.",
-   "answer": "Antonio"
-  },
-  {
-   "text": "Contiene la I. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la I. Emoción amarilla y optimista de Intensa-Mente.",
-   "answer": "Alegría"
-  },
-  {
-   "text": "Contiene la I. Nueva emoción de Riley en Intensa-Mente 2.",
-   "answer": "Ansiedad"
-  },
-  {
-   "text": "Contiene la I. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la I. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la I. Reino submarino del rey Tritón.",
-   "answer": "Atlántica"
-  },
-  {
-   "text": "Contiene la I. Mandril sabio que guía a Simba.",
-   "answer": "Rafiki"
-  },
-  {
-   "text": "Contiene la I. Reina de la manada y madre de Simba.",
-   "answer": "Sarabi"
-  },
-  {
-   "text": "Contiene la I. Joven cocinera de Nueva Orleans que sueña con su restaurante.",
-   "answer": "Tiana"
-  },
-  {
-   "text": "Contiene la I. Caballo de la guardia real en Enredados.",
-   "answer": "Maximus"
-  },
-  {
-   "text": "Contiene la I. Campanero jorobado de Notre Dame.",
-   "answer": "Quasimodo"
-  },
-  {
-   "text": "Contiene la I. Princesa escocesa de Valiente.",
-   "answer": "Mérida"
-  },
-  {
-   "text": "Contiene la I. Joven prodigio de la robótica en Big Hero 6.",
-   "answer": "Hiro Hamada"
-  },
-  {
-   "text": "Contiene la I. Hermano mayor de Hiro que creó a Baymax.",
-   "answer": "Tadashi"
-  },
-  {
-   "text": "Contiene la I. Semidiós tatuado que ayuda a Moana.",
-   "answer": "Maui"
-  },
-  {
-   "text": "Contiene la I. Entrenadora de Rayo McQueen en Cars 3.",
-   "answer": "Cruz Ramírez"
-  },
-  {
-   "text": "Contiene la I. Viudo gruñón que vuela su casa con globos.",
-   "answer": "Carl Fredricksen"
-  },
-  {
-   "text": "Contiene la I. Recepcionista de Monsters S.A. y novia de Mike.",
-   "answer": "Celia"
+   "text": "Empieza con I. Secuela con Ansiedad, Envidia y Aburrimiento.",
+   "answer": "Intensa-Mente 2"
   }
  ],
  "J": [
@@ -1525,6 +889,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con J. Camarón limpiador del acuario.",
    "answer": "Jacques"
+  },
+  {
+   "text": "Empieza con J. Padre de Moana.",
+   "answer": "Jefe Tui"
   },
   {
    "text": "Contiene la J. Canción del cangrejo Sebastián.",
@@ -1787,84 +1155,28 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Lin-Manuel Miranda"
   },
   {
-   "text": "Contiene la L. Joven callejero de Agrabah que encuentra una lámpara mágica.",
-   "answer": "Aladdin"
+   "text": "Empieza con L. Película del castillo encantado y la rosa.",
+   "answer": "La Bella y la Bestia"
   },
   {
-   "text": "Contiene la L. Sirena protagonista de La Sirenita que sueña con vivir en la superficie.",
-   "answer": "Ariel"
+   "text": "Empieza con L. Película de Tiana en Nueva Orleans.",
+   "answer": "La princesa y el sapo"
   },
   {
-   "text": "Contiene la L. Reino nevado donde viven Elsa y Anna.",
-   "answer": "Arendelle"
+   "text": "Empieza con L. Secuela de 2018 en la que Helen sale a combatir el crimen.",
+   "answer": "Los Increíbles 2"
   },
   {
-   "text": "Contiene la L. Matriarca de los Madrigal que protege la Casita.",
-   "answer": "Abuela Alma"
+   "text": "Empieza con L. Película de Kuzco y Pacha.",
+   "answer": "Las locuras del emperador"
   },
   {
-   "text": "Contiene la L. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
+   "text": "Empieza con L. Gárgola de Notre Dame que tiene un humor sarcástico.",
+   "answer": "Laverne"
   },
   {
-   "text": "Contiene la L. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Contiene la L. Emoción amarilla y optimista de Intensa-Mente.",
-   "answer": "Alegría"
-  },
-  {
-   "text": "Contiene la L. Río mágico de Frozen 2 que guarda los recuerdos.",
-   "answer": "Ahtohallan"
-  },
-  {
-   "text": "Contiene la L. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la L. Reino submarino del rey Tritón.",
-   "answer": "Atlántica"
-  },
-  {
-   "text": "Contiene la L. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
-   "text": "Contiene la L. Abuela y matriarca de los Madrigal en Encanto.",
-   "answer": "Alma"
-  },
-  {
-   "text": "Contiene la L. Leona amiga de la infancia de Simba.",
-   "answer": "Nala"
-  },
-  {
-   "text": "Contiene la L. Capitán de la guardia del sultán de Agrabah.",
-   "answer": "Razoul"
-  },
-  {
-   "text": "Contiene la L. Princesa de cabello mágico que vive en una torre.",
-   "answer": "Rapunzel"
-  },
-  {
-   "text": "Contiene la L. Camaleón fiel de Rapunzel.",
-   "answer": "Pascal"
-  },
-  {
-   "text": "Contiene la L. Joven que se disfraza de soldado para sustituir a su padre.",
-   "answer": "Mulan"
-  },
-  {
-   "text": "Contiene la L. Cazador villano de Tarzán.",
-   "answer": "Clayton"
-  },
-  {
-   "text": "Contiene la L. Gorila que adopta a Tarzán.",
-   "answer": "Kala"
-  },
-  {
-   "text": "Contiene la L. Gitana de Notre Dame que se enamora de Quasimodo.",
-   "answer": "Esmeralda"
+   "text": "Empieza con L. Nombre civil de Frozono.",
+   "answer": "Lucius Best"
   }
  ],
  "M": [
@@ -2083,116 +1395,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Notre Dame"
   },
   {
-   "text": "Contiene la N. Joven callejero de Agrabah que encuentra una lámpara mágica.",
-   "answer": "Aladdin"
+   "text": "Empieza con N. Tierra a la que llegan los colonos ingleses en Pocahontas.",
+   "answer": "Nuevo Mundo"
   },
   {
-   "text": "Contiene la N. Reino nevado donde viven Elsa y Anna.",
-   "answer": "Arendelle"
-  },
-  {
-   "text": "Contiene la N. Princesa de Arendelle que busca a su hermana Elsa.",
-   "answer": "Anna"
-  },
-  {
-   "text": "Contiene la N. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Contiene la N. Niño de Encanto que recibe el don de hablar con animales.",
-   "answer": "Antonio"
-  },
-  {
-   "text": "Contiene la N. Niño dueño de Woody y Buzz en Toy Story.",
-   "answer": "Andy"
-  },
-  {
-   "text": "Contiene la N. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la N. Temido crítico gastronómico de Ratatouille.",
-   "answer": "Anton Ego"
-  },
-  {
-   "text": "Contiene la N. Caballo fiel de Mérida en Valiente.",
-   "answer": "Angus"
-  },
-  {
-   "text": "Contiene la N. Nueva emoción de Riley en Intensa-Mente 2.",
-   "answer": "Ansiedad"
-  },
-  {
-   "text": "Contiene la N. Río mágico de Frozen 2 que guarda los recuerdos.",
-   "answer": "Ahtohallan"
-  },
-  {
-   "text": "Contiene la N. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la N. Reino submarino del rey Tritón.",
-   "answer": "Atlántica"
-  },
-  {
-   "text": "Contiene la N. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
-   "text": "Contiene la N. Joven cocinera de Nueva Orleans que sueña con su restaurante.",
-   "answer": "Tiana"
-  },
-  {
-   "text": "Contiene la N. Princesa de cabello mágico que vive en una torre.",
-   "answer": "Rapunzel"
-  },
-  {
-   "text": "Contiene la N. Joven que se disfraza de soldado para sustituir a su padre.",
-   "answer": "Mulan"
-  },
-  {
-   "text": "Contiene la N. Líder de los hunos y villano de Mulan.",
-   "answer": "Shan Yu"
-  },
-  {
-   "text": "Contiene la N. Hombre criado por gorilas.",
-   "answer": "Tarzán"
-  },
-  {
-   "text": "Contiene la N. Elefante amigo de Tarzán.",
-   "answer": "Tantor"
-  },
-  {
-   "text": "Contiene la N. Cazador villano de Tarzán.",
-   "answer": "Clayton"
-  },
-  {
-   "text": "Contiene la N. Cazador vanidoso que quiere casarse con Bella.",
-   "answer": "Gastón"
-  },
-  {
-   "text": "Contiene la N. Perro xoloitzcuintle que acompaña a Miguel en Coco.",
-   "answer": "Dante"
-  },
-  {
-   "text": "Contiene la N. Pequeña corredora de Sugar Rush.",
-   "answer": "Vanellope"
-  },
-  {
-   "text": "Contiene la N. Sargento de Hero's Duty en ¡Ralph el demoledor!.",
-   "answer": "Calhoun"
-  },
-  {
-   "text": "Contiene la N. Príncipe que traiciona a Anna.",
-   "answer": "Hans"
-  },
-  {
-   "text": "Contiene la N. Joven navegante que desafía al océano.",
-   "answer": "Moana"
-  },
-  {
-   "text": "Contiene la N. Auto de carreras rojo número 95.",
-   "answer": "Rayo McQueen"
+   "text": "Empieza con N. Crucero espacial donde viven los humanos en WALL-E.",
+   "answer": "Nave Axiom"
   }
  ],
  "O": [
@@ -2233,128 +1441,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Orlando"
   },
   {
-   "text": "Contiene la O. Vaquero de juguete.",
-   "answer": "Woody"
-  },
-  {
-   "text": "Contiene la O. Hermanos bandidos de Enredados.",
-   "answer": "Stabbington"
-  },
-  {
-   "text": "Contiene la O. Trabajador social de Lilo.",
-   "answer": "Cobra Bubbles"
-  },
-  {
-   "text": "Contiene la O. Gigante de nieve.",
-   "answer": "Marshmallow"
-  },
-  {
-   "text": "Contiene la O. Película de un profesor de música.",
-   "answer": "Soul"
-  },
-  {
-   "text": "Contiene la O. Nave de los humanos en WALL-E.",
-   "answer": "Axiom"
-  },
-  {
-   "text": "Contiene la O. Isla de Moana.",
-   "answer": "Motunui"
-  },
-  {
-   "text": "Contiene la O. Reino de Rapunzel.",
-   "answer": "Corona"
-  },
-  {
-   "text": "Contiene la O. Hormiga joven de Bichos.",
-   "answer": "Dot"
-  },
-  {
-   "text": "Contiene la O. Gato robot de Lightyear.",
-   "answer": "Sox"
-  },
-  {
-   "text": "Contiene la O. Hermano de Ian.",
-   "answer": "Barley Lightfoot"
-  },
-  {
-   "text": "Contiene la O. Oso gigante de Valiente.",
-   "answer": "Mor'du"
-  },
-  {
-   "text": "Contiene la O. Duque de Frozen.",
-   "answer": "Weselton"
-  },
-  {
-   "text": "Contiene la O. Pueblo del bosque encantado de Frozen 2.",
-   "answer": "Northuldra"
-  },
-  {
-   "text": "Contiene la O. Canción de Aladdin.",
-   "answer": "Un mundo ideal"
-  },
-  {
-   "text": "Contiene la O. Niño de Encanto que recibe el don de hablar con animales.",
-   "answer": "Antonio"
-  },
-  {
-   "text": "Contiene la O. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la O. Temido crítico gastronómico de Ratatouille.",
-   "answer": "Anton Ego"
-  },
-  {
-   "text": "Contiene la O. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Contiene la O. Río mágico de Frozen 2 que guarda los recuerdos.",
-   "answer": "Ahtohallan"
-  },
-  {
-   "text": "Contiene la O. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la O. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la O. Loro bocón de Jafar.",
-   "answer": "Iago"
-  },
-  {
-   "text": "Contiene la O. Capitán de la guardia del sultán de Agrabah.",
-   "answer": "Razoul"
-  },
-  {
-   "text": "Contiene la O. Elefante amigo de Tarzán.",
-   "answer": "Tantor"
-  },
-  {
-   "text": "Contiene la O. Cazador villano de Tarzán.",
-   "answer": "Clayton"
-  },
-  {
-   "text": "Contiene la O. Caballo alado de Hércules.",
-   "answer": "Pegaso"
-  },
-  {
-   "text": "Contiene la O. Campanero jorobado de Notre Dame.",
-   "answer": "Quasimodo"
-  },
-  {
-   "text": "Contiene la O. Cazador vanidoso que quiere casarse con Bella.",
-   "answer": "Gastón"
-  },
-  {
-   "text": "Contiene la O. Pequeña corredora de Sugar Rush.",
-   "answer": "Vanellope"
-  },
-  {
-   "text": "Contiene la O. Sargento de Hero's Duty en ¡Ralph el demoledor!.",
-   "answer": "Calhoun"
+   "text": "Empieza con O. Robot gigante de Síndrome.",
+   "answer": "Omnidroide"
   }
  ],
  "P": [
@@ -2467,56 +1555,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Pixar"
   },
   {
-   "text": "Contiene la P. Película del anciano con globos.",
-   "answer": "Up"
-  },
-  {
-   "text": "Contiene la P. Madre elástica de la familia.",
-   "answer": "Helen Parr"
-  },
-  {
-   "text": "Contiene la P. Princesa de cabello mágico que vive en una torre.",
-   "answer": "Rapunzel"
-  },
-  {
-   "text": "Contiene la P. Pequeña corredora de Sugar Rush.",
-   "answer": "Vanellope"
-  },
-  {
-   "text": "Contiene la P. Villano de videojuego que quiere ser héroe.",
-   "answer": "Ralph"
-  },
-  {
-   "text": "Contiene la P. Película de la coneja policía Judy.",
-   "answer": "Zootopia"
-  },
-  {
-   "text": "Contiene la P. Pastora de porcelana, amiga de Woody.",
-   "answer": "Bo Peep"
-  },
-  {
-   "text": "Contiene la P. Nombre real del Sr. Increíble.",
-   "answer": "Bob Parr"
-  },
-  {
-   "text": "Contiene la P. Flor naranja que forma el puente entre vivos y muertos.",
-   "answer": "Cempasúchil"
-  },
-  {
-   "text": "Contiene la P. Pequeña taza parlante, hijo de la señora Potts.",
-   "answer": "Chip"
-  },
-  {
-   "text": "Contiene la P. Narrador gitano de El Jorobado de Notre Dame.",
-   "answer": "Clopin"
-  },
-  {
-   "text": "Contiene la P. Musa de la poesía épica que narra Hércules.",
-   "answer": "Calíope"
-  },
-  {
-   "text": "Contiene la P. Hada de polvo mágico amiga de Peter Pan.",
-   "answer": "Campanita"
+   "text": "Empieza con P. Plumero que se enamora de Lumière.",
+   "answer": "Plumette"
   }
  ],
  "Q": [
@@ -2649,54 +1689,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con R. Padre de Ariel.",
    "answer": "Rey Tritón"
-  },
-  {
-   "text": "Contiene la R. Sirena protagonista de La Sirenita que sueña con vivir en la superficie.",
-   "answer": "Ariel"
-  },
-  {
-   "text": "Contiene la R. Ciudad del desierto donde vive Aladdin.",
-   "answer": "Agrabah"
-  },
-  {
-   "text": "Contiene la R. Reino nevado donde viven Elsa y Anna.",
-   "answer": "Arendelle"
-  },
-  {
-   "text": "Contiene la R. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la R. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Contiene la R. Emoción amarilla y optimista de Intensa-Mente.",
-   "answer": "Alegría"
-  },
-  {
-   "text": "Contiene la R. Objeto volador de Aladdin.",
-   "answer": "Alfombra mágica"
-  },
-  {
-   "text": "Contiene la R. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la R. Tío villano de Simba en El Rey León.",
-   "answer": "Scar"
-  },
-  {
-   "text": "Contiene la R. Reina de la manada y madre de Simba.",
-   "answer": "Sarabi"
-  },
-  {
-   "text": "Contiene la R. Visir villano de Aladdin.",
-   "answer": "Jafar"
-  },
-  {
-   "text": "Contiene la R. Hombre criado por gorilas.",
-   "answer": "Tarzán"
   }
  ],
  "S": [
@@ -2851,14 +1843,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con S. Cantante colombiana que dio voz a Gazelle.",
    "answer": "Shakira"
-  },
-  {
-   "text": "Contiene la S. Pez amarillo del acuario.",
-   "answer": "Bubbles"
-  },
-  {
-   "text": "Contiene la S. Camarón limpiador del acuario.",
-   "answer": "Jacques"
   }
  ],
  "T": [
@@ -2949,78 +1933,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con T. Emoción morada de Intensa-Mente.",
    "answer": "Temor"
-  },
-  {
-   "text": "Contiene la T. Robot piloto de WALL-E.",
-   "answer": "Auto"
-  },
-  {
-   "text": "Contiene la T. Catedral de Quasimodo.",
-   "answer": "Notre Dame"
-  },
-  {
-   "text": "Contiene la T. Pueblo italiano de Luca.",
-   "answer": "Portorosso"
-  },
-  {
-   "text": "Contiene la T. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Contiene la T. Niño de Encanto que recibe el don de hablar con animales.",
-   "answer": "Antonio"
-  },
-  {
-   "text": "Contiene la T. Temido crítico gastronómico de Ratatouille.",
-   "answer": "Anton Ego"
-  },
-  {
-   "text": "Contiene la T. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Contiene la T. Río mágico de Frozen 2 que guarda los recuerdos.",
-   "answer": "Ahtohallan"
-  },
-  {
-   "text": "Contiene la T. Chef fallecido cuyo lema es \"cualquiera puede cocinar\".",
-   "answer": "Gusteau"
-  },
-  {
-   "text": "Contiene la T. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la T. Reino submarino del rey Tritón.",
-   "answer": "Atlántica"
-  },
-  {
-   "text": "Contiene la T. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
-   "text": "Contiene la T. Cazador villano de Tarzán.",
-   "answer": "Clayton"
-  },
-  {
-   "text": "Contiene la T. Cazador vanidoso que quiere casarse con Bella.",
-   "answer": "Gastón"
-  },
-  {
-   "text": "Contiene la T. Perro xoloitzcuintle que acompaña a Miguel en Coco.",
-   "answer": "Dante"
-  },
-  {
-   "text": "Contiene la T. Grúa oxidada, mejor amigo de Rayo McQueen.",
-   "answer": "Mate"
-  },
-  {
-   "text": "Contiene la T. Joven auto de última generación rival de Rayo.",
-   "answer": "Jackson Storm"
-  },
-  {
-   "text": "Contiene la T. Explorador villano de Up.",
-   "answer": "Charles Muntz"
   }
  ],
  "U": [
@@ -3051,138 +1963,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con U. Título latinoamericano de Frozen.",
    "answer": "Una aventura congelada"
-  },
-  {
-   "text": "Contiene la U. Padre de Bella.",
-   "answer": "Maurice"
-  },
-  {
-   "text": "Contiene la U. Mono travieso y mejor amigo de Aladdin.",
-   "answer": "Abu"
-  },
-  {
-   "text": "Contiene la U. Matriarca de los Madrigal que protege la Casita.",
-   "answer": "Abuela Alma"
-  },
-  {
-   "text": "Contiene la U. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Contiene la U. Joven cocinero al que Remy controla desde su gorro.",
-   "answer": "Alfredo Linguini"
-  },
-  {
-   "text": "Contiene la U. Caballo fiel de Mérida en Valiente.",
-   "answer": "Angus"
-  },
-  {
-   "text": "Contiene la U. Chef fallecido cuyo lema es \"cualquiera puede cocinar\".",
-   "answer": "Gusteau"
-  },
-  {
-   "text": "Contiene la U. Emoción de Intensa-Mente 2 que hace que todo parezca tedioso.",
-   "answer": "Aburrimiento"
-  },
-  {
-   "text": "Contiene la U. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
-   "text": "Contiene la U. Rey de las Tierras del Orgullo y padre de Simba.",
-   "answer": "Mufasa"
-  },
-  {
-   "text": "Contiene la U. Ave consejera de Mufasa.",
-   "answer": "Zazú"
-  },
-  {
-   "text": "Contiene la U. Capitán de la guardia del sultán de Agrabah.",
-   "answer": "Razoul"
-  },
-  {
-   "text": "Contiene la U. Princesa de cabello mágico que vive en una torre.",
-   "answer": "Rapunzel"
-  },
-  {
-   "text": "Contiene la U. Caballo de la guardia real en Enredados.",
-   "answer": "Maximus"
-  },
-  {
-   "text": "Contiene la U. Joven que se disfraza de soldado para sustituir a su padre.",
-   "answer": "Mulan"
-  },
-  {
-   "text": "Contiene la U. Líder de los hunos y villano de Mulan.",
-   "answer": "Shan Yu"
-  },
-  {
-   "text": "Contiene la U. Campanero jorobado de Notre Dame.",
-   "answer": "Quasimodo"
-  },
-  {
-   "text": "Contiene la U. Sargento de Hero's Duty en ¡Ralph el demoledor!.",
-   "answer": "Calhoun"
-  },
-  {
-   "text": "Contiene la U. Semidiós tatuado que ayuda a Moana.",
-   "answer": "Maui"
-  },
-  {
-   "text": "Contiene la U. Cerdito mascota de Moana.",
-   "answer": "Pua"
-  },
-  {
-   "text": "Contiene la U. Guepardo recepcionista fan de Gazelle.",
-   "answer": "Clawhauser"
-  },
-  {
-   "text": "Contiene la U. Auto de carreras rojo número 95.",
-   "answer": "Rayo McQueen"
-  },
-  {
-   "text": "Contiene la U. Médico de Radiador Springs y antiguo campeón de la Copa Pistón.",
-   "answer": "Doc Hudson"
-  },
-  {
-   "text": "Contiene la U. Entrenadora de Rayo McQueen en Cars 3.",
-   "answer": "Cruz Ramírez"
-  },
-  {
-   "text": "Contiene la U. Explorador villano de Up.",
-   "answer": "Charles Muntz"
-  },
-  {
-   "text": "Contiene la U. Hermana de Mirabel con superfuerza.",
-   "answer": "Luisa"
-  },
-  {
-   "text": "Contiene la U. Madre de Mirabel que cura con su comida.",
-   "answer": "Julieta"
-  },
-  {
-   "text": "Contiene la U. Emoción de Intensa-Mente 2 que cuida la imagen de Riley.",
-   "answer": "Vergüenza"
-  },
-  {
-   "text": "Contiene la U. Película de la rata chef en París.",
-   "answer": "Ratatouille"
-  },
-  {
-   "text": "Contiene la U. Película del monstruo marino en la Riviera italiana.",
-   "answer": "Luca"
-  },
-  {
-   "text": "Contiene la U. Guardián espacial de juguete que rivaliza con Woody.",
-   "answer": "Buzz Lightyear"
-  },
-  {
-   "text": "Contiene la U. Tío de Mirabel del que \"no se habla\".",
-   "answer": "Bruno"
-  },
-  {
-   "text": "Contiene la U. Tiburón blanco que intenta no comer peces.",
-   "answer": "Bruce"
   }
  ],
  "V": [
@@ -3231,76 +2011,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Visir"
   },
   {
-   "text": "Contiene la V. Consejero de Aladdin.",
-   "answer": "Gran Visir"
-  },
-  {
-   "text": "Contiene la V. Ave que aconseja a Ariel.",
-   "answer": "Gaviota"
-  },
-  {
-   "text": "Contiene la V. Príncipe que se convierte en sapo.",
-   "answer": "Naveen"
-  },
-  {
-   "text": "Contiene la V. Robot sonda que busca vida vegetal en WALL-E.",
-   "answer": "Eva"
-  },
-  {
-   "text": "Contiene la V. Emoción de Intensa-Mente 2 que desea lo ajeno.",
-   "answer": "Envidia"
-  },
-  {
-   "text": "Contiene la V. Precuela donde Mike y Sulley se conocen.",
-   "answer": "Universidad de Monstruos"
-  },
-  {
-   "text": "Contiene la V. Canción ganadora del Óscar de Pocahontas.",
-   "answer": "Colores del viento"
-  },
-  {
-   "text": "Contiene la V. Ídolo musical de Lilo.",
-   "answer": "Elvis"
-  },
-  {
-   "text": "Contiene la V. Reno de Kristoff.",
-   "answer": "Sven"
-  },
-  {
-   "text": "Contiene la V. Aves que gritan \"mío\" en Buscando a Nemo.",
-   "answer": "Gaviotas"
-  },
-  {
-   "text": "Contiene la V. Científico villano de Lilo & Stitch.",
-   "answer": "Hämsterviel"
-  },
-  {
-   "text": "Contiene la V. Ave gigante de Up.",
-   "answer": "Kevin"
-  },
-  {
-   "text": "Contiene la V. Apellido de la familia de Miguel.",
-   "answer": "Rivera"
-  },
-  {
-   "text": "Contiene la V. Gigante de nieve de Frozen.",
-   "answer": "Malvavisco"
-  },
-  {
-   "text": "Contiene la V. Ciudad de La princesa y el sapo.",
-   "answer": "Nueva Orleans"
-  },
-  {
-   "text": "Contiene la V. Película de Jack Skellington.",
-   "answer": "Pesadilla antes de Navidad"
-  },
-  {
-   "text": "Contiene la V. Título latinoamericano de Frozen.",
-   "answer": "Una aventura congelada"
-  },
-  {
-   "text": "Contiene la V. Empresario de Los Increíbles 2.",
-   "answer": "Winston Deavor"
+   "text": "Empieza con V. Título de Moana en España.",
+   "answer": "Vaiana"
   }
  ],
  "W": [
@@ -3461,6 +2173,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la X. Yak hippie de Zootopia.",
    "answer": "Yax"
+  },
+  {
+   "text": "Contiene la X. Crucero espacial donde viven los humanos en WALL-E.",
+   "answer": "Nave Axiom"
   }
  ],
  "Y": [
