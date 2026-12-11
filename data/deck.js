@@ -3017,7 +3017,7 @@ window.DECK = {
         },
         {
           "text": "En How I Met Your Mother, ¿cuál es la palabra de seguridad universal y secreta que tienen Marshall y Lily para detener peleas?",
-          "answer": "Marshmallow (Malvavisco)"
+          "answer": "Pausa (Pause)"
         },
         {
           "text": "En How I Met Your Mother, ¿dónde esconde Lily compulsivamente su inmensa deuda de tarjetas de crédito?",
@@ -3604,7 +3604,7 @@ window.DECK = {
           "answer": "Un autolavado (A1A Car Wash)"
         },
         {
-          "text": "En Breaking Bad, ¿cómo se llama la empresa que Walter fundó con Gretchen y Elliott y que abandonó años atrás?",
+          "text": "En Breaking Bad, ¿cómo se llama la empresa que Walter fundó con su antiguo socio Elliott Schwartz y que abandonó años atrás?",
           "answer": "Gray Matter"
         },
         {
@@ -3621,14 +3621,14 @@ window.DECK = {
         },
         {
           "text": "En Breaking Bad, ¿qué objeto usa Héctor Salamanca para comunicarse?",
-          "answer": "Una campanilla de mostrador"
+          "answer": "Una campanilla"
         },
         {
-          "text": "En Breaking Bad, ¿qué sustancia usan Walter y Jesse para disolver un cuerpo en la bañera, y que termina atravesando el piso?",
+          "text": "En Breaking Bad, ¿qué sustancia usa Jesse para disolver un cuerpo en su bañera, y que termina atravesando el piso?",
           "answer": "Ácido fluorhídrico"
         },
         {
-          "text": "En Breaking Bad, ¿qué narcotraficante compra la primera producción de Walter y Jesse y golpea brutalmente a uno de sus hombres?",
+          "text": "En Breaking Bad, ¿qué narcotraficante mata a golpes a su propio hombre, No-Doze, en la primera temporada?",
           "answer": "Tuco Salamanca"
         },
         {
@@ -3640,7 +3640,7 @@ window.DECK = {
           "answer": "Mr. Lambert"
         },
         {
-          "text": "En Breaking Bad, ¿cómo se llama la casera y novia de Jesse que muere de sobredosis?",
+          "text": "En Breaking Bad, ¿cómo se llama la casera y novia de Jesse que muere tras consumir heroína?",
           "answer": "Jane Margolis"
         },
         {
@@ -3649,7 +3649,7 @@ window.DECK = {
         },
         {
           "text": "En Breaking Bad, ¿qué objeto rosa aparece flotando en la piscina de Walter durante la segunda temporada?",
-          "answer": "Un peluche (oso rosa) con un ojo dañado"
+          "answer": "Un peluche rosa (quemado)"
         },
         {
           "text": "En Breaking Bad, ¿qué relación familiar tiene Todd Alquist con Jack Welker?",
@@ -3796,8 +3796,8 @@ window.DECK = {
           "answer": "Wexler"
         },
         {
-          "text": "En Better Call Saul, ¿qué trabajo tiene Mike en el estacionamiento del juzgado?",
-          "answer": "Cobrador de la caseta de estacionamiento"
+          "text": "En Better Call Saul, ¿qué hace Mike en el estacionamiento del juzgado?",
+          "answer": "Es el encargado de la caseta de cobro"
         },
         {
           "text": "En Better Call Saul, ¿qué apodo tenía Jimmy como estafador en su juventud?",
@@ -3832,7 +3832,7 @@ window.DECK = {
           "answer": "Mesa Verde"
         },
         {
-          "text": "En Better Call Saul, ¿para qué bufete trabaja Kim al comienzo de la serie?",
+          "text": "En Better Call Saul, ¿en qué bufete llega a ser socia Kim?",
           "answer": "Schweikart & Cokely"
         },
         {
@@ -3853,7 +3853,7 @@ window.DECK = {
         },
         {
           "text": "En Better Call Saul, ¿cómo se llamaba el hijo fallecido de Mike?",
-          "answer": "Matty"
+          "answer": "Matt (Matty)"
         },
         {
           "text": "En Better Call Saul, ¿qué modelo de auto conduce Jimmy en las primeras temporadas?",
@@ -3884,15 +3884,15 @@ window.DECK = {
           "answer": "Universidad de Samoa Americana"
         },
         {
-          "text": "En Better Call Saul, ¿cómo muere Chuck?",
-          "answer": "En un incendio causado por una lámpara de gas que derriba él mismo"
+          "text": "En Better Call Saul, ¿cómo termina la vida de Chuck?",
+          "answer": "Se suicida: derriba una lámpara de gas e incendia su casa"
         },
         {
           "text": "En Better Call Saul, ¿en qué local tiene Jimmy su primera oficina?",
           "answer": "En la trastienda de un salón de manicura"
         },
         {
-          "text": "En Better Call Saul, ¿cómo se llama la recepcionista de Saul Goodman?",
+          "text": "En Better Call Saul, ¿cómo se llama la asistente administrativa de Saul Goodman?",
           "answer": "Francesca"
         },
         {
@@ -3948,7 +3948,7 @@ window.DECK = {
           "answer": "Davis & Main"
         },
         {
-          "text": "En Better Call Saul, ¿cómo se llama el dueño del banco Mesa Verde?",
+          "text": "En Better Call Saul, ¿quién es el presidente del banco Mesa Verde?",
           "answer": "Kevin Wachtell"
         }
       ]
@@ -4008,7 +4008,7 @@ window.DECK = {
           "answer": "Jan Levinson"
         },
         {
-          "text": "En The Office, ¿cómo se llama la novia de Michael que trabaja en recursos humanos y llega desde otra sucursal?",
+          "text": "En The Office, ¿cómo se llama la novia de Michael que trabaja en recursos humanos?",
           "answer": "Holly Flax"
         },
         {
@@ -4052,7 +4052,7 @@ window.DECK = {
           "answer": "Relaciones con proveedores"
         },
         {
-          "text": "En The Office, ¿en qué instituto de Nueva York estudia arte Pam?",
+          "text": "En The Office, ¿en qué instituto de Nueva York hace Pam un curso de diseño gráfico?",
           "answer": "Pratt Institute"
         },
         {
@@ -4064,8 +4064,8 @@ window.DECK = {
           "answer": "Cece (Cecelia)"
         },
         {
-          "text": "En The Office, ¿cómo se llama la empresa deportiva que Jim cofunda en Filadelfia?",
-          "answer": "Athleap"
+          "text": "En The Office, ¿cómo se llama la empresa deportiva de Filadelfia donde Jim consigue trabajo?",
+          "answer": "Athlead (luego Athleap)"
         },
         {
           "text": "En The Office, ¿cómo se llama el primo de Dwight?",
@@ -4080,8 +4080,8 @@ window.DECK = {
           "answer": "\"That's what she said\""
         },
         {
-          "text": "En The Office, ¿qué pinta Pam en la pared del almacén?",
-          "answer": "Un mural de la fachada del edificio"
+          "text": "En The Office, ¿qué pinta Pam en el almacén al final de la serie?",
+          "answer": "Un mural con la historia de la sucursal"
         },
         {
           "text": "En The Office, ¿adónde se va Michael al dejar Dunder Mifflin?",
@@ -4117,7 +4117,7 @@ window.DECK = {
         },
         {
           "text": "En The Office, ¿quién es el padrino de boda de Dwight?",
-          "answer": "Mose"
+          "answer": "Michael Scott (que regresa para la boda)"
         },
         {
           "text": "En The Office, ¿cómo se llama la película que escribió Michael?",
@@ -4301,7 +4301,7 @@ window.DECK = {
         },
         {
           "text": "En Stranger Things, ¿cómo se llamaba la hija de Hopper que murió?",
-          "answer": "Sara"
+          "answer": "Sara (Sarah)"
         },
         {
           "text": "En Stranger Things, ¿qué le sale a Eleven por la nariz cuando usa sus poderes?",
@@ -4352,7 +4352,7 @@ window.DECK = {
           "answer": "1986"
         },
         {
-          "text": "En Stranger Things, ¿cómo se llama el investigador conspiranoico que ayuda a Joyce y Hopper?",
+          "text": "En Stranger Things, ¿cómo se llama el investigador privado conspiranoico que ayuda a Joyce y Hopper?",
           "answer": "Murray Bauman"
         },
         {
@@ -4532,8 +4532,8 @@ window.DECK = {
           "answer": "Christian Shephard"
         },
         {
-          "text": "En Lost, ¿en qué trabajaba Hurley antes del accidente?",
-          "answer": "En una cadena de pollo frito"
+          "text": "En Lost, ¿en qué tipo de negocio trabajaba Hurley antes del accidente?",
+          "answer": "En un restaurante de comida rápida"
         },
         {
           "text": "En Lost, ¿cuántas temporadas tiene Lost?",
@@ -4544,7 +4544,7 @@ window.DECK = {
           "answer": "Se revela que las escenas son flashforwards, no flashbacks"
         },
         {
-          "text": "En Lost, ¿cómo se llama la aerolínea del vuelo que Jack, Kate, Hurley y Sayid toman de regreso a la isla?",
+          "text": "En Lost, ¿cómo se llama la aerolínea del vuelo 316 en el que varios de los Seis de Oceanic regresan a la isla en la quinta temporada?",
           "answer": "Ajira Airways"
         },
         {
@@ -4704,15 +4704,7 @@ window.DECK = {
           "answer": "2011"
         },
         {
-          "text": "En Suits, ¿cómo se llama el fiscal federal que investiga el fraude de Mike?",
-          "answer": "Cameron Dennis"
-        },
-        {
-          "text": "En Suits, ¿cómo se llama el fiscal que persigue a Harvey en la quinta temporada?",
-          "answer": "Travis Tanner"
-        },
-        {
-          "text": "En Suits, ¿a qué ciudad se mudan Mike y Rachel en el final?",
+          "text": "En Suits, ¿a qué ciudad se mudan Mike y Rachel tras casarse para abrir un bufete de interés público?",
           "answer": "Seattle"
         },
         {
@@ -4752,8 +4744,8 @@ window.DECK = {
           "answer": "\"You just got Litt up\""
         },
         {
-          "text": "En Suits, ¿qué acto cometió Daniel Hardman en el bufete que originó su caída?",
-          "answer": "Malversó fondos del bufete"
+          "text": "En Suits, ¿qué hizo Daniel Hardman que provocó su salida del bufete?",
+          "answer": "Se apropió de dinero de clientes"
         },
         {
           "text": "En Suits, ¿qué pena recibe Mike al final de la quinta temporada, tras su juicio?",
@@ -4768,7 +4760,7 @@ window.DECK = {
           "answer": "Rindiendo exámenes de admisión por otras personas"
         },
         {
-          "text": "En Suits, ¿cómo se llama la prometida de Louis, con quien se compromete en la serie?",
+          "text": "En Suits, ¿con quién se casa Louis en el final de la serie?",
           "answer": "Sheila Sazs"
         },
         {
@@ -4790,6 +4782,14 @@ window.DECK = {
         {
           "text": "En Suits, ¿qué actor interpreta a Daniel Hardman?",
           "answer": "David Costabile"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la fiscal federal que persigue a Mike en la quinta temporada?",
+          "answer": "Anita Gibbs"
+        },
+        {
+          "text": "En Suits, ¿qué cargo tuvo Cameron Dennis antes de volver como fiscal especial?",
+          "answer": "Fue fiscal de distrito de Manhattan y mentor de Harvey"
         }
       ]
     },
@@ -4840,7 +4840,7 @@ window.DECK = {
           "answer": "Gerri Kellman"
         },
         {
-          "text": "En Succession, ¿cómo se llama el jefe de seguridad de Logan?",
+          "text": "En Succession, ¿cómo se llama el hombre de confianza (body man) de Logan?",
           "answer": "Colin"
         },
         {
@@ -4852,7 +4852,7 @@ window.DECK = {
           "answer": "ATN"
         },
         {
-          "text": "En Succession, ¿cómo se llama el empresario sueco dueño de GoJo?",
+          "text": "En Succession, ¿cómo se llama el CEO sueco de GoJo?",
           "answer": "Lukas Matsson"
         },
         {
@@ -4860,7 +4860,7 @@ window.DECK = {
           "answer": "Pierce Global Media (PGM)"
         },
         {
-          "text": "En Succession, ¿qué le ocurre a Logan al inicio de la primera temporada?",
+          "text": "En Succession, Sufre un derrame cerebral",
           "answer": "Sufre una hemorragia cerebral"
         },
         {
@@ -4873,7 +4873,7 @@ window.DECK = {
         },
         {
           "text": "En Succession, ¿dónde muere Logan Roy?",
-          "answer": "En un avión privado, de un ataque"
+          "answer": "En su avión privado"
         },
         {
           "text": "En Succession, ¿qué actor interpreta a Logan Roy?",
@@ -4914,10 +4914,6 @@ window.DECK = {
         {
           "text": "En Succession, ¿cuántas temporadas tiene Succession?",
           "answer": "Cuatro"
-        },
-        {
-          "text": "En Succession, ¿cómo se llama la fiesta de cumpleaños que organiza Logan en la primera temporada, famosa por un juego de humillación?",
-          "answer": "Boar on the Floor"
         },
         {
           "text": "En Succession, ¿cómo se llama la ex esposa de Kendall?",
@@ -4964,7 +4960,7 @@ window.DECK = {
           "answer": "Es consultora política"
         },
         {
-          "text": "En Succession, ¿cómo se llama el candidato presidencial progresista al que Shiv asesora?",
+          "text": "En Succession, ¿cómo se llama el candidato presidencial para el que trabaja Shiv al inicio de la serie?",
           "answer": "Gil Eavis"
         },
         {
@@ -4996,8 +4992,16 @@ window.DECK = {
           "answer": "Alexander Skarsgård"
         },
         {
-          "text": "En Succession, ¿qué actor interpreta a Colin, el jefe de seguridad de Logan?",
+          "text": "En Succession, ¿qué actor interpreta a Colin, el hombre de confianza de Logan?",
           "answer": "Scott Nicholson"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la esposa de Logan en la serie?",
+          "answer": "Marcia"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la primera esposa de Logan y madre de Kendall, Roman y Shiv?",
+          "answer": "Caroline Collingwood"
         }
       ]
     },
