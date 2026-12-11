@@ -3128,16 +3128,8 @@ window.DECK = {
           "answer": "Bob Saget"
         },
         {
-          "text": "En How I Met Your Mother, ¿quiénes son los creadores de la serie?",
-          "answer": "Carter Bays y Craig Thomas"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cómo se llama el libro de reglas de amistad masculina que escribe Barney?",
           "answer": "The Bro Code (El Código Bro)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es la frase de Barney que se completa con \"...wait for it...\"?",
-          "answer": "\"Legen... wait for it... dary\""
         },
         {
           "text": "En How I Met Your Mother, ¿cómo se llama el padre biológico de Barney?",
@@ -3162,18 +3154,6 @@ window.DECK = {
         {
           "text": "En How I Met Your Mother, ¿en qué canal de noticias trabaja Robin al comienzo de la serie?",
           "answer": "Metro News 1"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué actriz interpreta a Tracy McConnell, la Madre?",
-          "answer": "Cristin Milioti"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuántas temporadas tiene How I Met Your Mother?",
-          "answer": "Nueve"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿en qué país nació Robin Scherbatsky?",
-          "answer": "Canadá"
         }
       ]
     },
@@ -3524,36 +3504,12 @@ window.DECK = {
           "answer": "Giancarlo Esposito"
         },
         {
-          "text": "En Breaking Bad, ¿cómo se llama el hijo adolescente de Walter y Skyler, que tiene parálisis cerebral?",
-          "answer": "Walter Jr. (Flynn)"
-        },
-        {
-          "text": "En Breaking Bad, ¿qué enfermedad le diagnostican a Walter White en el primer episodio?",
-          "answer": "Cáncer de pulmón"
-        },
-        {
-          "text": "En Breaking Bad, ¿qué asignatura enseña Walter White en el colegio?",
-          "answer": "Química"
-        },
-        {
           "text": "En Breaking Bad, ¿qué porcentaje de pureza tiene la metanfetamina que cocinan Walter y Jesse?",
           "answer": "99,1 %"
         },
         {
-          "text": "En Breaking Bad, ¿de qué color es la metanfetamina de Walter y Jesse?",
-          "answer": "Azul"
-        },
-        {
-          "text": "En Breaking Bad, ¿cómo se llama la cadena de pollo frito que Gus Fring usa como fachada?",
-          "answer": "Los Pollos Hermanos"
-        },
-        {
           "text": "En Breaking Bad, ¿qué colecciona Hank Schrader?",
           "answer": "Minerales"
-        },
-        {
-          "text": "En Breaking Bad, ¿qué parentesco tiene Marie con Skyler?",
-          "answer": "Son hermanas"
         },
         {
           "text": "En Breaking Bad, ¿qué negocio compra Walter para lavar su dinero?",
@@ -3562,10 +3518,6 @@ window.DECK = {
         {
           "text": "En Breaking Bad, ¿cómo se llama la empresa que Walter fundó con su antiguo socio Elliott Schwartz y que abandonó años atrás?",
           "answer": "Gray Matter"
-        },
-        {
-          "text": "En Breaking Bad, ¿en qué ciudad de Estados Unidos transcurre la serie?",
-          "answer": "Albuquerque (Nuevo México)"
         },
         {
           "text": "En Breaking Bad, ¿qué frase dice Walter a Skyler para dejarle claro que él es quien da miedo y no quien lo recibe?",
@@ -3624,14 +3576,6 @@ window.DECK = {
           "answer": "Todd"
         },
         {
-          "text": "En Breaking Bad, ¿qué actor interpreta a Walter White?",
-          "answer": "Bryan Cranston"
-        },
-        {
-          "text": "En Breaking Bad, ¿qué actor interpreta a Jesse Pinkman?",
-          "answer": "Aaron Paul"
-        },
-        {
           "text": "En Breaking Bad, ¿en qué tipo de lugar muere Walter White en el final de la serie?",
           "answer": "En un laboratorio de metanfetamina"
         },
@@ -3656,24 +3600,12 @@ window.DECK = {
           "answer": "Hojas de hierba (Walt Whitman)"
         },
         {
-          "text": "En Breaking Bad, ¿cómo se llama la hija pequeña de Walter y Skyler?",
-          "answer": "Holly"
-        },
-        {
-          "text": "En Breaking Bad, ¿en qué vehículo cocinan Walter y Jesse sus primeros lotes?",
-          "answer": "Una autocaravana (RV)"
-        },
-        {
           "text": "En Breaking Bad, ¿con qué planta envenena Walter a Brock?",
           "answer": "Lirio de los valles"
         },
         {
           "text": "En Breaking Bad, ¿a qué se dedica Ed, el hombre al que Walter recurre para desaparecer?",
           "answer": "Da nuevas identidades y hace desaparecer a personas"
-        },
-        {
-          "text": "En Breaking Bad, ¿cuántas temporadas tiene Breaking Bad?",
-          "answer": "Cinco"
         },
         {
           "text": "En Breaking Bad, ¿cómo mata Walter a Krazy-8?",
@@ -3688,16 +3620,56 @@ window.DECK = {
           "answer": "Un sombrero pork pie"
         },
         {
-          "text": "En Breaking Bad, ¿qué hace Walter con una pizza cuando se frustra en su casa?",
-          "answer": "La lanza al techo"
-        },
-        {
           "text": "En Breaking Bad, ¿cómo se llaman los primos Salamanca, los gemelos sicarios del cártel?",
           "answer": "Leonel y Marco"
         },
         {
-          "text": "En Breaking Bad, ¿cuántos años cumple Walter en el primer episodio?",
-          "answer": "50"
+          "text": "En Breaking Bad, ¿qué hace Walt al notar que se le cae el pelo por la quimioterapia?",
+          "answer": "Se afeita la cabeza"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué regalo le hace Marie a Skyler en su baby shower?",
+          "answer": "Una tiara de diamantes"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué trastorno de Marie la lleva a robar en tiendas?",
+          "answer": "Cleptomanía"
+        },
+        {
+          "text": "En Breaking Bad, ¿sobre qué animal aparece montada la cabeza de un informante que encuentra el equipo de Hank?",
+          "answer": "Una tortuga"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué admite Walt cuando Skyler lo acusa de vender marihuana?",
+          "answer": "Que fabrica metanfetamina"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué le ofrece Gus a Walt en su último intento por convencerlo de volver?",
+          "answer": "Un superlaboratorio de alta tecnología"
+        },
+        {
+          "text": "En Breaking Bad, ¿con qué herramienta le corta la garganta Gus a Victor?",
+          "answer": "Un cúter (box cutter)"
+        },
+        {
+          "text": "En Breaking Bad, ¿con qué bebida envenena Gus a Don Eladio y a sus hombres?",
+          "answer": "Con tequila envenenado"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué usa Walt para destruir las pruebas del portátil de Gus en el depósito policial?",
+          "answer": "Un imán gigante"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué empresa de control de plagas proponen como tapadera para cocinar?",
+          "answer": "Vamonos Pest"
+        },
+        {
+          "text": "En Breaking Bad, ¿cuánto dinero le ofrece Walt a Jack por la vida de Hank?",
+          "answer": "80 millones de dólares"
+        },
+        {
+          "text": "En Breaking Bad, ¿dónde deja Walt a su hija Holly antes de asumir una nueva identidad?",
+          "answer": "En una estación de bomberos"
         }
       ]
     },
@@ -3732,24 +3704,12 @@ window.DECK = {
           "answer": "Tony Dalton"
         },
         {
-          "text": "En Better Call Saul, ¿cuál es el nombre real de Saul Goodman?",
-          "answer": "James Morgan \"Jimmy\" McGill"
-        },
-        {
-          "text": "En Better Call Saul, ¿cómo se llama el hermano mayor de Jimmy?",
-          "answer": "Chuck McGill"
-        },
-        {
           "text": "En Better Call Saul, ¿qué enfermedad dice sufrir Chuck?",
           "answer": "Hipersensibilidad electromagnética (electrosensibilidad)"
         },
         {
           "text": "En Better Call Saul, ¿cómo se llama el bufete donde trabaja Chuck?",
           "answer": "Hamlin, Hamlin & McGill (HHM)"
-        },
-        {
-          "text": "En Better Call Saul, ¿cómo se apellida Kim, la abogada y pareja de Jimmy?",
-          "answer": "Wexler"
         },
         {
           "text": "En Better Call Saul, ¿qué hace Mike en el estacionamiento del juzgado?",
@@ -3856,38 +3816,6 @@ window.DECK = {
           "answer": "Howard Hamlin"
         },
         {
-          "text": "En Better Call Saul, ¿qué actor interpreta a Jimmy McGill?",
-          "answer": "Bob Odenkirk"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué actriz interpreta a Kim Wexler?",
-          "answer": "Rhea Seehorn"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué actor interpreta a Chuck McGill?",
-          "answer": "Michael McKean"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué actor interpreta a Mike Ehrmantraut?",
-          "answer": "Jonathan Banks"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué actor interpreta a Nacho Varga?",
-          "answer": "Michael Mando"
-        },
-        {
-          "text": "En Better Call Saul, ¿qué actor interpreta a Howard Hamlin?",
-          "answer": "Patrick Fabian"
-        },
-        {
-          "text": "En Better Call Saul, ¿cuántas temporadas tiene Better Call Saul?",
-          "answer": "Seis"
-        },
-        {
-          "text": "En Better Call Saul, ¿quiénes son los creadores de la serie?",
-          "answer": "Vince Gilligan y Peter Gould"
-        },
-        {
           "text": "En Better Call Saul, ¿cómo se llama el ingeniero alemán que construye el superlaboratorio de Gus?",
           "answer": "Werner Ziegler"
         },
@@ -3906,6 +3834,50 @@ window.DECK = {
         {
           "text": "En Better Call Saul, ¿quién es el presidente del banco Mesa Verde?",
           "answer": "Kevin Wachtell"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué castigo logra Jimmy que Tuco imponga a los gemelos Lars y Cal en lugar de matarlos?",
+          "answer": "Romperles una pierna a cada uno"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué error cometen los gemelos Lars y Cal al elegir a su víctima?",
+          "answer": "Atacan por error el auto de una anciana"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo advierte Jimmy por teléfono del asalto que se avecina?",
+          "answer": "Desde un teléfono público, disfrazando su voz"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué colección le roban a Daniel \"Pryce\" en su casa?",
+          "answer": "Una colección de cartas de béisbol"
+        },
+        {
+          "text": "En Better Call Saul, ¿a qué tarea rebaja Howard a Kim tras el anuncio de Jimmy?",
+          "answer": "A revisión básica de documentos"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué avión usa Jimmy para grabar anuncios de su bufete?",
+          "answer": "El bombardero B-29 FIFI"
+        },
+        {
+          "text": "En Better Call Saul, ¿dónde estaban escondidos los 250.000 dólares que Mike le roba a Héctor?",
+          "answer": "Dentro de un neumático"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué objeto valioso intenta robar Jimmy en Neff Copiers?",
+          "answer": "Una figurita Hummel"
+        },
+        {
+          "text": "En Better Call Saul, ¿dónde esconde Mike la cocaína para que los perros la detecten?",
+          "answer": "En la punta de unas zapatillas colgadas de un cable"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué medicamento le roba Nacho a Héctor?",
+          "answer": "Cápsulas de nitroglicerina"
+        },
+        {
+          "text": "En Better Call Saul, ¿quién sigue a Nacho y lo descubre desechando pastillas defectuosas?",
+          "answer": "Víctor, enviado por Gus"
         }
       ]
     },
@@ -3932,44 +3904,12 @@ window.DECK = {
           "answer": "Dwight Schrute"
         },
         {
-          "text": "En The Office, ¿en qué ciudad de Pensilvania está la sucursal de Dunder Mifflin donde transcurre la serie?",
-          "answer": "Scranton"
-        },
-        {
-          "text": "En The Office, ¿qué cargo tiene Michael Scott?",
-          "answer": "Gerente regional"
-        },
-        {
-          "text": "En The Office, ¿qué cargo se atribuye Dwight Schrute con orgullo?",
-          "answer": "Asistente del gerente regional"
-        },
-        {
-          "text": "En The Office, ¿cómo se llama la recepcionista que trabaja en la entrada de la oficina al comienzo de la serie?",
-          "answer": "Pam Beesly"
-        },
-        {
-          "text": "En The Office, ¿dónde mete Jim la grapadora de Dwight como broma?",
-          "answer": "En gelatina"
-        },
-        {
-          "text": "En The Office, ¿qué cultivo produce la granja de la familia de Dwight?",
-          "answer": "Remolachas"
-        },
-        {
-          "text": "En The Office, ¿qué leyenda tiene la taza de Michael?",
-          "answer": "\"World's Best Boss\""
-        },
-        {
           "text": "En The Office, ¿cómo se llama la ejecutiva de Corporativo que tiene un romance con Michael?",
           "answer": "Jan Levinson"
         },
         {
           "text": "En The Office, ¿cómo se llama la novia de Michael que trabaja en recursos humanos?",
           "answer": "Holly Flax"
-        },
-        {
-          "text": "En The Office, ¿cómo se llama el encargado de recursos humanos al que Michael desprecia?",
-          "answer": "Toby Flenderson"
         },
         {
           "text": "En The Office, ¿qué actividad hace Stanley casi siempre durante las reuniones?",
@@ -3984,10 +3924,6 @@ window.DECK = {
           "answer": "La olla de chili que llevaba"
         },
         {
-          "text": "En The Office, ¿qué animal adora Angela?",
-          "answer": "Los gatos"
-        },
-        {
           "text": "En The Office, ¿a qué universidad asistió Andy Bernard?",
           "answer": "Cornell"
         },
@@ -3998,10 +3934,6 @@ window.DECK = {
         {
           "text": "En The Office, ¿qué apodo se pone Andy a sí mismo?",
           "answer": "Nard Dog"
-        },
-        {
-          "text": "En The Office, ¿en qué área trabaja Darryl?",
-          "answer": "En el almacén"
         },
         {
           "text": "En The Office, ¿qué área atiende Meredith Palmer?",
@@ -4028,14 +3960,6 @@ window.DECK = {
           "answer": "Mose"
         },
         {
-          "text": "En The Office, ¿cómo se llaman los premios anuales que Michael entrega a sus empleados?",
-          "answer": "Los Dundies"
-        },
-        {
-          "text": "En The Office, ¿cuál es la frase recurrente con que Michael hace chistes de doble sentido?",
-          "answer": "\"That's what she said\""
-        },
-        {
           "text": "En The Office, ¿qué pinta Pam en el almacén al final de la serie?",
           "answer": "Un mural con la historia de la sucursal"
         },
@@ -4044,16 +3968,8 @@ window.DECK = {
           "answer": "A Colorado, con Holly"
         },
         {
-          "text": "En The Office, ¿qué actor interpreta a Deangelo Vickers?",
-          "answer": "Will Ferrell"
-        },
-        {
           "text": "En The Office, ¿qué empresa compra Dunder Mifflin en las últimas temporadas?",
           "answer": "Sabre"
-        },
-        {
-          "text": "En The Office, ¿qué actriz interpreta a Jo Bennett, la dueña de Sabre?",
-          "answer": "Kathy Bates"
         },
         {
           "text": "En The Office, ¿cómo se llama el jefe de Michael, director financiero de Dunder Mifflin?",
@@ -4092,26 +4008,6 @@ window.DECK = {
           "answer": "Erin Hannon"
         },
         {
-          "text": "En The Office, ¿qué actor interpreta a Michael Scott?",
-          "answer": "Steve Carell"
-        },
-        {
-          "text": "En The Office, ¿qué actor interpreta a Dwight Schrute?",
-          "answer": "Rainn Wilson"
-        },
-        {
-          "text": "En The Office, ¿qué actor interpreta a Jim Halpert?",
-          "answer": "John Krasinski"
-        },
-        {
-          "text": "En The Office, ¿qué actriz interpreta a Pam Beesly?",
-          "answer": "Jenna Fischer"
-        },
-        {
-          "text": "En The Office, ¿en qué serie británica se basa The Office de Estados Unidos?",
-          "answer": "The Office (Reino Unido), de Ricky Gervais y Stephen Merchant"
-        },
-        {
           "text": "En The Office, ¿en qué evento Jim le confiesa a Pam que está enamorado de ella?",
           "answer": "En la noche de casino"
         },
@@ -4122,6 +4018,74 @@ window.DECK = {
         {
           "text": "En The Office, ¿en qué trabaja Oscar Martinez?",
           "answer": "Contabilidad"
+        },
+        {
+          "text": "En The Office, ¿a quién termina despidiendo Michael en lugar de Creed?",
+          "answer": "A Devon White"
+        },
+        {
+          "text": "En The Office, ¿qué animal recibe el funeral que organiza Michael en \"Grief Counseling\"?",
+          "answer": "Un pájaro que chocó contra una ventana"
+        },
+        {
+          "text": "En The Office, ¿adónde lleva Dwight a Ryan para su sesión de iniciación?",
+          "answer": "A la granja de remolachas de la familia Schrute"
+        },
+        {
+          "text": "En The Office, ¿en qué lago acaba Michael con su auto de alquiler por seguir el GPS?",
+          "answer": "En el lago Scranton"
+        },
+        {
+          "text": "En The Office, ¿a bordo de qué embarcación se casan en secreto Jim y Pam antes de la boda oficial?",
+          "answer": "Del Maid of the Mist"
+        },
+        {
+          "text": "En The Office, ¿qué roba Dwight para obtener ADN del bebé de Angela?",
+          "answer": "Un pañal"
+        },
+        {
+          "text": "En The Office, ¿a qué ciudad se traslada Jim temporalmente al comienzo de la serie?",
+          "answer": "Stamford"
+        },
+        {
+          "text": "En The Office, ¿qué promete Michael a los niños de su programa \"Scott's Tots\"?",
+          "answer": "Pagarles la universidad"
+        },
+        {
+          "text": "En The Office, ¿a quién atropella Michael con su auto antes de organizar la carrera benéfica?",
+          "answer": "A Meredith"
+        },
+        {
+          "text": "En The Office, ¿qué finge hacer Michael en \"Safety Training\" para enseñar seguridad?",
+          "answer": "Saltar desde el techo"
+        },
+        {
+          "text": "En The Office, ¿con qué electrodoméstico se quema el pie Michael en \"The Injury\"?",
+          "answer": "Una parrilla George Foreman"
+        },
+        {
+          "text": "En The Office, ¿qué le ocurre a Stanley en \"Stress Relief\"?",
+          "answer": "Sufre un ataque al corazón"
+        },
+        {
+          "text": "En The Office, ¿a quién besa Michael en \"Gay Witch Hunt\"?",
+          "answer": "A Oscar"
+        },
+        {
+          "text": "En The Office, ¿qué premio gana Pam en los primeros Dundies?",
+          "answer": "Las zapatillas más blancas (Whitest Sneakers)"
+        },
+        {
+          "text": "En The Office, ¿a qué cómico imita Michael en \"Diversity Day\"?",
+          "answer": "Chris Rock"
+        },
+        {
+          "text": "En The Office, ¿en qué restaurante se celebran los Dundies?",
+          "answer": "En Chili's"
+        },
+        {
+          "text": "En The Office, ¿qué cultivo produce la granja de la familia de Dwight?",
+          "answer": "Remolachas"
         }
       ]
     },
@@ -4148,72 +4112,16 @@ window.DECK = {
           "answer": "Eleven"
         },
         {
-          "text": "En Stranger Things, ¿cómo se llama el pueblo de Indiana donde transcurre la serie?",
-          "answer": "Hawkins"
-        },
-        {
-          "text": "En Stranger Things, ¿qué niño desaparece al comienzo de la primera temporada?",
-          "answer": "Will Byers"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama la madre de Will?",
-          "answer": "Joyce Byers"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama el jefe de policía de Hawkins?",
-          "answer": "Jim Hopper"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo llama Eleven al doctor Brenner?",
-          "answer": "Papá"
-        },
-        {
-          "text": "En Stranger Things, ¿qué comida es la favorita de Eleven?",
-          "answer": "Waffles Eggo"
-        },
-        {
           "text": "En Stranger Things, ¿cómo se llama la criatura que Dustin cría en la segunda temporada?",
           "answer": "Dart"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se apellida Mike, uno de los amigos del grupo?",
-          "answer": "Wheeler"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama la hermana mayor de Mike?",
-          "answer": "Nancy"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama el novio de Nancy al comienzo de la serie?",
-          "answer": "Steve Harrington"
         },
         {
           "text": "En Stranger Things, ¿cómo se llama la mejor amiga de Nancy que desaparece en la primera temporada?",
           "answer": "Barb"
         },
         {
-          "text": "En Stranger Things, ¿qué juego de rol juegan los chicos?",
-          "answer": "Dungeons & Dragons"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama el monstruo de la primera temporada?",
-          "answer": "El Demogorgon"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama el centro comercial de la tercera temporada?",
-          "answer": "Starcourt Mall"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se apellida Max, la chica que se une al grupo?",
-          "answer": "Mayfield"
-        },
-        {
           "text": "En Stranger Things, ¿qué canción de Kate Bush ayuda a Max a resistir a Vecna?",
           "answer": "\"Running Up That Hill\""
-        },
-        {
-          "text": "En Stranger Things, ¿quién es el líder del Club Hellfire?",
-          "answer": "Eddie Munson"
         },
         {
           "text": "En Stranger Things, ¿qué canción de Metallica toca Eddie en la guitarra sobre el Upside Down?",
@@ -4224,16 +4132,8 @@ window.DECK = {
           "answer": "Scoops Ahoy"
         },
         {
-          "text": "En Stranger Things, ¿cómo se llama la hermana menor de Lucas?",
-          "answer": "Erica"
-        },
-        {
           "text": "En Stranger Things, ¿cómo se comunica Joyce con Will en la primera temporada?",
           "answer": "Con luces de Navidad"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama el hermano mayor de Will?",
-          "answer": "Jonathan"
         },
         {
           "text": "En Stranger Things, ¿cómo se llama el novio de Joyce en la segunda temporada, interpretado por Sean Astin?",
@@ -4242,10 +4142,6 @@ window.DECK = {
         {
           "text": "En Stranger Things, ¿cómo se llama la hermana de Eleven con poderes, conocida como Ocho?",
           "answer": "Kali"
-        },
-        {
-          "text": "En Stranger Things, ¿en qué año comienza la historia de la primera temporada?",
-          "answer": "1983"
         },
         {
           "text": "En Stranger Things, ¿qué canción canta Dustin con Suzie por radio?",
@@ -4258,10 +4154,6 @@ window.DECK = {
         {
           "text": "En Stranger Things, ¿cómo se llamaba la hija de Hopper que murió?",
           "answer": "Sara (Sarah)"
-        },
-        {
-          "text": "En Stranger Things, ¿qué le sale a Eleven por la nariz cuando usa sus poderes?",
-          "answer": "Sangre"
         },
         {
           "text": "En Stranger Things, ¿qué sonido anuncia la llegada de Vecna a sus víctimas?",
@@ -4278,26 +4170,6 @@ window.DECK = {
         {
           "text": "En Stranger Things, ¿qué frase repiten los amigos como lema de lealtad?",
           "answer": "\"Friends don't lie\""
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llaman los hermanos creadores de la serie?",
-          "answer": "Los hermanos Duffer"
-        },
-        {
-          "text": "En Stranger Things, ¿qué actriz interpreta a Eleven?",
-          "answer": "Millie Bobby Brown"
-        },
-        {
-          "text": "En Stranger Things, ¿qué actriz interpreta a Joyce Byers?",
-          "answer": "Winona Ryder"
-        },
-        {
-          "text": "En Stranger Things, ¿qué actor interpreta a Jim Hopper?",
-          "answer": "David Harbour"
-        },
-        {
-          "text": "En Stranger Things, ¿cómo se llama la dimensión paralela de la serie?",
-          "answer": "El Upside Down (el Mundo del Revés)"
         },
         {
           "text": "En Stranger Things, ¿en qué lugar trabaja Steve en la cuarta temporada?",
@@ -4330,6 +4202,98 @@ window.DECK = {
         {
           "text": "En Stranger Things, ¿en qué laboratorio fue criada Eleven?",
           "answer": "Laboratorio Nacional de Hawkins"
+        },
+        {
+          "text": "En Stranger Things, ¿qué número lleva tatuado en el brazo Eleven?",
+          "answer": "011"
+        },
+        {
+          "text": "En Stranger Things, ¿a quién matan los agentes del laboratorio en el restaurante?",
+          "answer": "A Benny, el dueño"
+        },
+        {
+          "text": "En Stranger Things, ¿qué objeto de juego usa Eleven para mostrar dónde está Will?",
+          "answer": "El tablero de Dungeons & Dragons"
+        },
+        {
+          "text": "En Stranger Things, ¿qué destruye Steve tras ver las fotos que Jonathan sacó en la fiesta?",
+          "answer": "La cámara de Jonathan"
+        },
+        {
+          "text": "En Stranger Things, ¿qué descubre Hopper en la morgue sobre el cuerpo hallado en la cantera?",
+          "answer": "Que el cuerpo es falso"
+        },
+        {
+          "text": "En Stranger Things, ¿qué devora una misteriosa plaga en la segunda temporada, en plena época de Halloween?",
+          "answer": "Los campos de calabazas"
+        },
+        {
+          "text": "En Stranger Things, ¿a qué ciudad viaja Eleven para buscar a otra chica como ella?",
+          "answer": "Chicago"
+        },
+        {
+          "text": "En Stranger Things, ¿qué impide que Eleven mate a Ray en Chicago?",
+          "answer": "Una foto de sus dos hijas pequeñas"
+        },
+        {
+          "text": "En Stranger Things, ¿qué código usan los chicos para comunicarse con Will desde el Otro Lado?",
+          "answer": "El código Morse"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el baile de invierno donde Max y Lucas se besan?",
+          "answer": "El Snow Ball"
+        },
+        {
+          "text": "En Stranger Things, ¿qué quieren quemar los chicos en los túneles de la segunda temporada?",
+          "answer": "El núcleo de la red de túneles"
+        },
+        {
+          "text": "En Stranger Things, ¿qué destruye Will en la tercera temporada tras recordar su infancia con sus amigos?",
+          "answer": "Castle Byers, su fuerte"
+        },
+        {
+          "text": "En Stranger Things, ¿qué nombre le ponen Eddie y Dustin a la entidad que mata a las víctimas?",
+          "answer": "Vecna"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el tanque de aislamiento que desarrolla Owens en un silo de misiles en Nevada?",
+          "answer": "El tanque NINA"
+        },
+        {
+          "text": "En Stranger Things, ¿qué número de sujeto era Henry en los experimentos del laboratorio?",
+          "answer": "Sujeto 001"
+        },
+        {
+          "text": "En Stranger Things, ¿qué usa Eleven para localizar a Will en la primera temporada?",
+          "answer": "Un tanque de privación sensorial con agua"
+        },
+        {
+          "text": "En Stranger Things, ¿en qué lugar está preso Hopper en la cuarta temporada?",
+          "answer": "En una prisión en Kamchatka, Rusia"
+        },
+        {
+          "text": "En Stranger Things, ¿qué ocurre con los poderes de Eleven al comienzo de la cuarta temporada?",
+          "answer": "Los ha perdido"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la pizzería donde trabaja Argyle?",
+          "answer": "Surfer Boy Pizza"
+        },
+        {
+          "text": "En Stranger Things, ¿de qué se disfrazan los chicos en Halloween en la segunda temporada?",
+          "answer": "De Cazafantasmas"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el tío que cría a Eddie Munson?",
+          "answer": "Wayne"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el padre de Henry Creel?",
+          "answer": "Victor Creel"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el campamento de ciencia al que va Suzie?",
+          "answer": "Camp Know Where"
         }
       ]
     },
@@ -4356,22 +4320,6 @@ window.DECK = {
           "answer": "James Ford"
         },
         {
-          "text": "En Lost, ¿cómo se llama el vuelo que se estrella en la isla?",
-          "answer": "Oceanic 815"
-        },
-        {
-          "text": "En Lost, ¿entre qué ciudades volaba el Oceanic 815?",
-          "answer": "De Sídney a Los Ángeles"
-        },
-        {
-          "text": "En Lost, ¿qué profesión tiene Jack Shephard?",
-          "answer": "Cirujano"
-        },
-        {
-          "text": "En Lost, ¿qué discapacidad tenía John Locke antes del accidente?",
-          "answer": "Estaba en silla de ruedas"
-        },
-        {
           "text": "En Lost, ¿por qué delito era trasladada Kate Austen en el avión?",
           "answer": "Por asesinar a su padrastro"
         },
@@ -4388,28 +4336,12 @@ window.DECK = {
           "answer": "Cada 108 minutos"
         },
         {
-          "text": "En Lost, ¿cómo se llama la organización científica que construyó estaciones en la isla?",
-          "answer": "La Iniciativa DHARMA"
-        },
-        {
-          "text": "En Lost, ¿cómo se llama el grupo de habitantes hostiles de la isla?",
-          "answer": "Los Otros"
-        },
-        {
           "text": "En Lost, ¿qué profesión tenía Charlie Pace?",
           "answer": "Bajista de la banda Driveshaft"
         },
         {
-          "text": "En Lost, ¿cómo se llama el bebé de Claire?",
-          "answer": "Aaron"
-        },
-        {
           "text": "En Lost, ¿en qué trabajaba Sayid antes del accidente?",
           "answer": "Soldado y torturador de la Guardia Republicana iraquí"
-        },
-        {
-          "text": "En Lost, ¿cómo se llama el hijo de Michael?",
-          "answer": "Walt"
         },
         {
           "text": "En Lost, ¿qué parentesco tienen Shannon y Boone?",
@@ -4452,16 +4384,8 @@ window.DECK = {
           "answer": "La detonación de una bomba de hidrógeno para neutralizar el electromagnetismo de la isla"
         },
         {
-          "text": "En Lost, ¿cómo se llama el perro de Jack que aparece en el último episodio?",
-          "answer": "Vincent"
-        },
-        {
           "text": "En Lost, ¿cómo se llama el hijo de Jack en el universo paralelo?",
           "answer": "David"
-        },
-        {
-          "text": "En Lost, ¿cómo se llama la hija de Ben?",
-          "answer": "Alex"
         },
         {
           "text": "En Lost, ¿quién mata a Alex?",
@@ -4492,10 +4416,6 @@ window.DECK = {
           "answer": "En un restaurante de comida rápida"
         },
         {
-          "text": "En Lost, ¿cuántas temporadas tiene Lost?",
-          "answer": "Seis"
-        },
-        {
           "text": "En Lost, ¿qué hecho destaca en el final de la tercera temporada?",
           "answer": "Se revela que las escenas son flashforwards, no flashbacks"
         },
@@ -4520,24 +4440,68 @@ window.DECK = {
           "answer": "Henry Gale"
         },
         {
-          "text": "En Lost, ¿cómo se llama el director que dirige el primer capítulo?",
-          "answer": "J. J. Abrams"
-        },
-        {
-          "text": "En Lost, ¿cómo se llama la esposa de Jin?",
-          "answer": "Sun"
-        },
-        {
-          "text": "En Lost, ¿de qué nacionalidad son Sun y Jin?",
-          "answer": "Coreana"
-        },
-        {
           "text": "En Lost, ¿quién es el padre de Claire?",
           "answer": "Christian Shephard"
         },
         {
           "text": "En Lost, ¿quién mata a Shannon?",
           "answer": "Ana Lucía"
+        },
+        {
+          "text": "En Lost, ¿qué encuentra Jack dentro de una cueva en la primera temporada?",
+          "answer": "Dos esqueletos"
+        },
+        {
+          "text": "En Lost, ¿quién escribió la carta que Sawyer lee una y otra vez?",
+          "answer": "El propio Sawyer"
+        },
+        {
+          "text": "En Lost, ¿qué hace Sayid en lugar de torturar a su amiga de la infancia Nadia?",
+          "answer": "Mata a su superior y simula su fuga"
+        },
+        {
+          "text": "En Lost, ¿qué mal obliga a operar a Jack en la cuarta temporada?",
+          "answer": "Apendicitis"
+        },
+        {
+          "text": "En Lost, ¿quién abandona a John Locke al nacer?",
+          "answer": "Su madre adolescente"
+        },
+        {
+          "text": "En Lost, ¿cuánto dinero le pide Miles a Ben que reúna en una semana?",
+          "answer": "3,2 millones de dólares"
+        },
+        {
+          "text": "En Lost, ¿a qué era adicto Charlie?",
+          "answer": "A la heroína"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el \"Otro\" infiltrado entre los sobrevivientes que secuestra a Claire?",
+          "answer": "Ethan Rom"
+        },
+        {
+          "text": "En Lost, ¿qué enfermedad tenía Rose antes del accidente?",
+          "answer": "Cáncer"
+        },
+        {
+          "text": "En Lost, ¿en qué estación retienen los Otros a Jack, Kate y Sawyer?",
+          "answer": "En la estación Hydra"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el carguero que se acerca a la isla en la cuarta temporada?",
+          "answer": "Kahana"
+        },
+        {
+          "text": "En Lost, ¿en qué año quedan atrapados Sawyer, Juliet y otros viajando en el tiempo, durante la época DHARMA?",
+          "answer": "En 1977"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el amigo imaginario que le dice a Hurley que salte de un acantilado?",
+          "answer": "Dave"
+        },
+        {
+          "text": "En Lost, ¿quién resulta ser el infértil de la pareja Kwon?",
+          "answer": "Jin"
         }
       ]
     },
@@ -4556,14 +4520,6 @@ window.DECK = {
           "answer": "Rachel Zane"
         },
         {
-          "text": "En Suits, ¿en qué ciudad de Estados Unidos transcurre la serie?",
-          "answer": "Nueva York"
-        },
-        {
-          "text": "En Suits, ¿cómo se llama el bufete donde trabajan Harvey y Mike al inicio de la serie?",
-          "answer": "Pearson Hardman"
-        },
-        {
           "text": "En Suits, ¿qué cargo tiene Harvey Specter al comienzo de la serie?",
           "answer": "Socio principal y \"cerrador\" del bufete"
         },
@@ -4574,22 +4530,6 @@ window.DECK = {
         {
           "text": "En Suits, ¿qué requisito esencial para ser abogado no cumple Mike al ser contratado?",
           "answer": "No fue a la facultad de derecho ni tiene título"
-        },
-        {
-          "text": "En Suits, ¿cómo se llama la socia gerente del bufete al inicio de la serie?",
-          "answer": "Jessica Pearson"
-        },
-        {
-          "text": "En Suits, ¿cómo se llama el socio de rostro nervioso y carácter explosivo que rivaliza con Harvey?",
-          "answer": "Louis Litt"
-        },
-        {
-          "text": "En Suits, ¿cómo se llama la secretaria de Harvey?",
-          "answer": "Donna Paulsen"
-        },
-        {
-          "text": "En Suits, ¿qué puesto tiene Rachel Zane al comienzo de la serie?",
-          "answer": "Asistente legal (paralegal)"
         },
         {
           "text": "En Suits, ¿cómo se llama el mejor amigo de Mike, que lo mete en problemas con drogas?",
@@ -4624,48 +4564,8 @@ window.DECK = {
           "answer": "Katrina Bennett"
         },
         {
-          "text": "En Suits, ¿qué actor interpreta a Harvey Specter?",
-          "answer": "Gabriel Macht"
-        },
-        {
-          "text": "En Suits, ¿qué actor interpreta a Mike Ross?",
-          "answer": "Patrick J. Adams"
-        },
-        {
-          "text": "En Suits, ¿qué actriz interpreta a Rachel Zane?",
-          "answer": "Meghan Markle"
-        },
-        {
-          "text": "En Suits, ¿qué actriz interpreta a Jessica Pearson?",
-          "answer": "Gina Torres"
-        },
-        {
-          "text": "En Suits, ¿qué actor interpreta a Louis Litt?",
-          "answer": "Rick Hoffman"
-        },
-        {
-          "text": "En Suits, ¿qué actriz interpreta a Donna Paulsen?",
-          "answer": "Sarah Rafferty"
-        },
-        {
-          "text": "En Suits, ¿en qué cadena de televisión se emitió originalmente la serie?",
-          "answer": "USA Network"
-        },
-        {
-          "text": "En Suits, ¿cuántas temporadas tiene Suits?",
-          "answer": "Nueve"
-        },
-        {
-          "text": "En Suits, ¿en qué año se estrenó Suits?",
-          "answer": "2011"
-        },
-        {
           "text": "En Suits, ¿a qué ciudad se mudan Mike y Rachel tras casarse para abrir un bufete de interés público?",
           "answer": "Seattle"
-        },
-        {
-          "text": "En Suits, ¿qué apodo usa Harvey para llamar a Mike?",
-          "answer": "Kid (\"chico\")"
         },
         {
           "text": "En Suits, ¿cómo se llama el spin-off de la serie protagonizado por Gina Torres?",
@@ -4720,32 +4620,96 @@ window.DECK = {
           "answer": "Sheila Sazs"
         },
         {
-          "text": "En Suits, ¿qué actor interpreta a Robert Zane?",
-          "answer": "Wendell Pierce"
-        },
-        {
-          "text": "En Suits, ¿qué actriz interpreta a Samantha Wheeler?",
-          "answer": "Katherine Heigl"
-        },
-        {
-          "text": "En Suits, ¿qué actor interpreta a Alex Williams?",
-          "answer": "Dulé Hill"
-        },
-        {
-          "text": "En Suits, ¿qué actriz interpreta a Katrina Bennett?",
-          "answer": "Amanda Schull"
-        },
-        {
-          "text": "En Suits, ¿qué actor interpreta a Daniel Hardman?",
-          "answer": "David Costabile"
-        },
-        {
           "text": "En Suits, ¿cómo se llama la fiscal federal que persigue a Mike en la quinta temporada?",
           "answer": "Anita Gibbs"
         },
         {
           "text": "En Suits, ¿qué cargo tuvo Cameron Dennis antes de volver como fiscal especial?",
           "answer": "Fue fiscal de distrito de Manhattan y mentor de Harvey"
+        },
+        {
+          "text": "En Suits, ¿con quién pasa a trabajar Donna al final de la cuarta temporada?",
+          "answer": "Con Louis"
+        },
+        {
+          "text": "En Suits, ¿qué le ocurre a Mike poco después de entregar su carta de renuncia en la quinta temporada?",
+          "answer": "Lo arrestan agentes federales"
+        },
+        {
+          "text": "En Suits, ¿por qué retrasa Mike un día su propia liberación de prisión?",
+          "answer": "Para grabar a Gallo amenazándolo y atacándolo"
+        },
+        {
+          "text": "En Suits, ¿a qué firma estuvo a punto de irse Harvey cuando Louis se hizo socio antes que él?",
+          "answer": "Bratton Gould"
+        },
+        {
+          "text": "En Suits, ¿quién toma el control del bufete como representante del colegio de abogados en la última temporada?",
+          "answer": "Faye Richardson"
+        },
+        {
+          "text": "En Suits, ¿cómo descubre Donna que Stephen ocultó páginas de un testimonio?",
+          "answer": "Por el contador de la fotocopiadora"
+        },
+        {
+          "text": "En Suits, ¿de qué delito se declara culpable Darby para testificar contra Stephen?",
+          "answer": "Obstrucción de la justicia"
+        },
+        {
+          "text": "En Suits, ¿de qué se investiga al profesor Gerard, cuyo caso acepta Harvey?",
+          "answer": "De soborno"
+        },
+        {
+          "text": "En Suits, ¿por qué condenó Harvey a Gallo a 15 años de prisión?",
+          "answer": "Porque no pudo probarle un cargo de asesinato"
+        },
+        {
+          "text": "En Suits, ¿qué pregunta de las solicitudes de empleo frustra a Mike al salir de prisión?",
+          "answer": "Si es un delincuente convicto"
+        },
+        {
+          "text": "En Suits, ¿por qué despide Faye a Katrina en la última temporada?",
+          "answer": "Por conspirar contra el bufete"
+        },
+        {
+          "text": "En Suits, ¿con qué amenaza Malick a Jessica por encubrir el fraude de Mike?",
+          "answer": "Con inhabilitarla para ejercer la abogacía"
+        },
+        {
+          "text": "En Suits, ¿cómo consiguen Harvey y Louis a un cliente llamado Steve?",
+          "answer": "Con una partida de póker"
+        },
+        {
+          "text": "En Suits, ¿qué contenía el maletín que Mike debía entregar al comienzo del piloto?",
+          "answer": "Marihuana"
+        },
+        {
+          "text": "En Suits, ¿quién encabeza el comité de compensaciones que presiona a Harvey en la quinta temporada?",
+          "answer": "Jack Soloff"
+        },
+        {
+          "text": "En Suits, ¿quién pagaba en secreto el salario de Donna?",
+          "answer": "Harvey"
+        },
+        {
+          "text": "En Suits, ¿qué hace Harvey a Louis cuando se entera de su asunto con Esther?",
+          "answer": "Lo golpea"
+        },
+        {
+          "text": "En Suits, ¿a qué socio sénior recurre Harvey para ayudarlo en un caso de quiebra?",
+          "answer": "Paul Porter"
+        },
+        {
+          "text": "En Suits, ¿quién lidera la demanda de exsocios contra el bufete en la séptima temporada?",
+          "answer": "Stanley Gordon"
+        },
+        {
+          "text": "En Suits, ¿a quién despide Louis delante de todos tras perder un caso asignado?",
+          "answer": "A Harold"
+        },
+        {
+          "text": "En Suits, ¿a quién vende Forstman sus acciones, traicionando a Mike?",
+          "answer": "A Logan"
         }
       ]
     },
@@ -4772,22 +4736,6 @@ window.DECK = {
           "answer": "Logan Roy"
         },
         {
-          "text": "En Succession, ¿cómo se llaman los cuatro hijos de Logan Roy?",
-          "answer": "Connor, Kendall, Roman y Siobhan (Shiv)"
-        },
-        {
-          "text": "En Succession, ¿qué cargo tiene Roman Roy en Waystar?",
-          "answer": "Director de operaciones (COO)"
-        },
-        {
-          "text": "En Succession, ¿qué cargo aspira a ocupar Connor, el hijo mayor?",
-          "answer": "Presidente de Estados Unidos"
-        },
-        {
-          "text": "En Succession, ¿cómo se llama el esposo de Shiv?",
-          "answer": "Tom Wambsgans"
-        },
-        {
           "text": "En Succession, ¿cómo se llama el primo lejano que trabaja para la familia?",
           "answer": "Greg Hirsch (Cousin Greg)"
         },
@@ -4802,10 +4750,6 @@ window.DECK = {
         {
           "text": "En Succession, ¿cómo se llama la mujer con la que se casa Connor?",
           "answer": "Willa Ferreyra"
-        },
-        {
-          "text": "En Succession, ¿cómo se llama la cadena de noticias de Waystar?",
-          "answer": "ATN"
         },
         {
           "text": "En Succession, ¿cómo se llama el CEO sueco de GoJo?",
@@ -4830,46 +4774,6 @@ window.DECK = {
         {
           "text": "En Succession, ¿dónde muere Logan Roy?",
           "answer": "En su avión privado"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Logan Roy?",
-          "answer": "Brian Cox"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Kendall Roy?",
-          "answer": "Jeremy Strong"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Roman Roy?",
-          "answer": "Kieran Culkin"
-        },
-        {
-          "text": "En Succession, ¿qué actriz interpreta a Shiv Roy?",
-          "answer": "Sarah Snook"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Tom Wambsgans?",
-          "answer": "Matthew Macfadyen"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Cousin Greg?",
-          "answer": "Nicholas Braun"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Connor Roy?",
-          "answer": "Alan Ruck"
-        },
-        {
-          "text": "En Succession, ¿quién creó la serie?",
-          "answer": "Jesse Armstrong"
-        },
-        {
-          "text": "En Succession, ¿en qué cadena se emite Succession?",
-          "answer": "HBO"
-        },
-        {
-          "text": "En Succession, ¿cuántas temporadas tiene Succession?",
-          "answer": "Cuatro"
         },
         {
           "text": "En Succession, ¿cómo se llama la ex esposa de Kendall?",
@@ -4900,14 +4804,6 @@ window.DECK = {
           "answer": "Lukas Matsson"
         },
         {
-          "text": "En Succession, ¿cómo se llama el hijo mayor de Logan?",
-          "answer": "Connor Roy"
-        },
-        {
-          "text": "En Succession, ¿a qué ciudad pertenece la sede de Waystar Royco?",
-          "answer": "Nueva York"
-        },
-        {
           "text": "En Succession, ¿cómo se llaman los hijos de Kendall?",
           "answer": "Iverson y Sophie"
         },
@@ -4932,32 +4828,96 @@ window.DECK = {
           "answer": "Los cruceros"
         },
         {
-          "text": "En Succession, ¿qué actriz interpreta a Gerri Kellman?",
-          "answer": "J. Smith-Cameron"
-        },
-        {
-          "text": "En Succession, ¿qué actriz interpreta a Willa Ferreyra?",
-          "answer": "Justine Lupe"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Stewy Hosseini?",
-          "answer": "Arian Moayed"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Lukas Matsson?",
-          "answer": "Alexander Skarsgård"
-        },
-        {
-          "text": "En Succession, ¿qué actor interpreta a Colin, el hombre de confianza de Logan?",
-          "answer": "Scott Nicholson"
-        },
-        {
           "text": "En Succession, ¿cómo se llama la esposa de Logan en la serie?",
           "answer": "Marcia"
         },
         {
           "text": "En Succession, ¿cómo se llama la primera esposa de Logan y madre de Kendall, Roman y Shiv?",
           "answer": "Caroline Collingwood"
+        },
+        {
+          "text": "En Succession, ¿qué COO despide Logan durante el partido familiar de softbol?",
+          "answer": "Frank Vernon"
+        },
+        {
+          "text": "En Succession, ¿cuánto dinero está dispuesto a inyectar Stewy en Waystar a cambio de acciones y un puesto en el consejo?",
+          "answer": "4.000 millones de dólares"
+        },
+        {
+          "text": "En Succession, ¿qué revelan las cicatrices en la espalda de Logan cuando nada solo?",
+          "answer": "El abuso que sufrió de niño a manos de su tío"
+        },
+        {
+          "text": "En Succession, ¿en qué tipo de lugar se celebra la fiesta secreta de despedida de soltero de Tom?",
+          "answer": "En una estación de tren abandonada de Nueva York"
+        },
+        {
+          "text": "En Succession, ¿a quién expulsa Tom de la boda tras perdonar la infidelidad de Shiv?",
+          "answer": "A Nate Sofrelli"
+        },
+        {
+          "text": "En Succession, ¿en qué país sacan a Kendall de un centro de rehabilitación para una declaración pública?",
+          "answer": "Islandia"
+        },
+        {
+          "text": "En Succession, ¿qué asesor de Logan le sugiere vender la empresa y nombrar sucesor?",
+          "answer": "Jamie Laird"
+        },
+        {
+          "text": "En Succession, ¿qué condición pone Nan Pierce para vender PGM a los Roy?",
+          "answer": "Que Shiv sea nombrada sucesora de Logan"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el ritual de humillación que Logan impone a Greg, Tom y Karl en la cena de caza?",
+          "answer": "\"Boar on the Floor\""
+        },
+        {
+          "text": "En Succession, ¿qué expresión usa Logan para decir que hay que hacer un sacrificio ante los accionistas?",
+          "answer": "\"Sacrificio de sangre\" (blood sacrifice)"
+        },
+        {
+          "text": "En Succession, ¿por qué le dice Logan a Kendall que no puede dirigir la empresa?",
+          "answer": "Porque no lo ve como un \"killer\""
+        },
+        {
+          "text": "En Succession, ¿en qué ciudad se esconde el equipo de Logan para evitar ser extraditado a EE. UU.?",
+          "answer": "Sarajevo"
+        },
+        {
+          "text": "En Succession, ¿quién es nombrada CEO interina tras el fracaso atribuido a Shiv?",
+          "answer": "Gerri Kellman"
+        },
+        {
+          "text": "En Succession, ¿quién se ofrece a ir a la cárcel para cargar con la culpa de todos?",
+          "answer": "Tom Wambsgans"
+        },
+        {
+          "text": "En Succession, ¿qué infección sufre Logan durante la reunión anual de accionistas?",
+          "answer": "Una infección urinaria"
+        },
+        {
+          "text": "En Succession, ¿cuántos años cumple Kendall en su lujosa fiesta de cumpleaños?",
+          "answer": "40"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la comunidad de vida asistida de lujo que presenta Kendall?",
+          "answer": "Living+"
+        },
+        {
+          "text": "En Succession, ¿en qué ciudad incendian un centro de votación y destruyen miles de papeletas?",
+          "answer": "Milwaukee"
+        },
+        {
+          "text": "En Succession, ¿qué gigante mediático intenta adquirir Logan en contra del consejo de su familia?",
+          "answer": "Pierce Global Media (PGM)"
+        },
+        {
+          "text": "En Succession, ¿en qué tipo de local se reúne Logan con sus hijos para convencerlos de aceptar la venta?",
+          "answer": "En un bar de karaoke"
+        },
+        {
+          "text": "En Succession, ¿qué documento decide Greg no llevarse del apartamento de Logan?",
+          "answer": "Los papeles de cambio del fideicomiso"
         }
       ]
     },
@@ -10034,10 +9994,6 @@ window.DECK = {
           "answer": "Ocho días (al octavo día sube tres y llega a la cima antes de resbalar)"
         },
         {
-          "text": "En una carrera de relevos de cuatro personas, el segundo corredor le entrega la posta al tercero, el tercero al cuarto, y el cuarto cruza la meta. ¿Quién recorrió exactamente la mayor distancia acumulada en la pista?",
-          "answer": "El segundo corredor (porque corrió su tramo y además tuvo que cargar la posta estática esperando o avanzando)"
-        },
-        {
           "text": "Si tienes un reloj de arena que mide exactamente 7 minutos y otro que mide 4 minutos, ¿cómo puedes hacer para medir con precisión exacta un tiempo transcurrido de 9 minutos?",
           "answer": "Pones ambos en marcha a la vez; cuando se acabe el de 4, lo vuelves a girar inmediatamente. Al acabarse de nuevo, habrán pasado 8 minutos, y te queda 1 minuto exacto en el de 7 para completar los 9."
         },
@@ -11230,131 +11186,131 @@ window.DECK = {
           "answer": "Archaea (Arqueas), Bacteria (Bacterias) y Eukarya (Eucariontes)"
         },
         {
-          "text": "¿Qué propiedad fisiológica profunda de los organismos biológicos consiste en su capacidad crítica de mantener una condición interna estable y constante compensando los cambios severos en su entorno externo?",
+          "text": "¿Cómo se llama la capacidad de un organismo de mantener estable su medio interno pese a los cambios del exterior?",
           "answer": "La homeostasis"
         },
         {
-          "text": "En el sistema inmunológico adaptativo, ¿qué tipo específico de células sanguíneas, desarrolladas originalmente en la médula ósea, son las fábricas encargadas de producir activamente anticuerpos circulantes?",
-          "answer": "Los Linfocitos B (Células B)"
+          "text": "¿Qué células, producidas en la médula ósea, fabrican los anticuerpos?",
+          "answer": "Los linfocitos B (células B)"
         },
         {
-          "text": "¿Cómo se llama la estructura de contacto especializado y minúsculo espacio de comunicación funcional que permite la transmisión del impulso químico o eléctrico de una neurona a la siguiente?",
+          "text": "¿Cómo se llama el punto de comunicación entre una neurona y la siguiente?",
           "answer": "La sinapsis"
         },
         {
-          "text": "¿Qué rama autónoma vital del sistema nervioso central prepara inconscientemente al cuerpo humano para situaciones crónicas de estrés, alerta extrema, ataque o respuesta de lucha y huida?",
+          "text": "¿Qué parte del sistema nervioso prepara al cuerpo para la reacción de lucha o huida?",
           "answer": "El sistema nervioso simpático"
         },
         {
-          "text": "¿Qué proteína compleja conjugada rica en hierro, contenida abundantemente en el interior de los glóbulos rojos, transporta el oxígeno vital desde los pulmones hasta los lejanos tejidos celulares del cuerpo?",
+          "text": "¿Qué proteína de los glóbulos rojos transporta el oxígeno desde los pulmones a los tejidos?",
           "answer": "La hemoglobina"
         },
         {
-          "text": "¿Qué dos hormonas antagónicas principales y esenciales reguladoras del nivel de azúcar secreta el páncreas en los islotes de Langerhans para mantener la glucemia en equilibrio celular?",
+          "text": "¿Qué dos hormonas del páncreas regulan el nivel de glucosa en la sangre?",
           "answer": "Insulina y glucagón"
         },
         {
-          "text": "¿Cuál es el nombre biológico y médico de la minúscula y compleja unidad estructural y funcional básica responsable del filtrado activo de la sangre y la producción de orina en el riñón humano?",
+          "text": "¿Cuál es la unidad funcional del riñón que filtra la sangre y produce la orina?",
           "answer": "La nefrona"
         },
         {
-          "text": "¿Cómo se llama el proceso biológico fisiológico por el cual el disolvente (generalmente agua) fluye pasivamente a través de una fina membrana semipermeable desde una zona de menor a una de mayor concentración de solutos tóxicos?",
+          "text": "¿Cómo se llama el paso de agua a través de una membrana semipermeable hacia la zona con más solutos?",
           "answer": "Ósmosis"
         },
         {
-          "text": "¿Qué tipo celular de transporte directo a través de la membrana biológica requiere siempre forzosamente de un gran gasto energético metabólico (uso directo de ATP) para mover moléculas peligrosas en contra total de su gradiente de concentración?",
+          "text": "¿Qué tipo de transporte celular gasta ATP para mover sustancias contra su gradiente de concentración?",
           "answer": "El transporte activo"
         },
         {
-          "text": "¿Qué singulares y letales agentes infecciosos biológicos anómalos carecen por completo de ácidos nucleicos y están compuestos exclusivamente por simples proteínas patológicas mal plegadas, causando graves y fatales enfermedades neurodegenerativas cerebrales?",
+          "text": "¿Qué agentes infecciosos, sin ácidos nucleicos y formados solo por proteínas mal plegadas, causan enfermedades neurodegenerativas?",
           "answer": "Los priones"
         },
         {
-          "text": "¿Cómo se les llama médicamente y en biología experimental a los virus específicos que tienen la habilidad genética e inyectan y atacan o infectan mortalmente y en exclusiva a las bacterias?",
+          "text": "¿Cómo se llama a los virus que infectan bacterias?",
           "answer": "Bacteriófagos (o fagos)"
         },
         {
-          "text": "¿Qué revolucionaria técnica de biotecnología celular y laboratorio inventada por Kary Mullis permite la rápida, dirigida y masiva amplificación in vitro repetitiva y exponencial de fragmentos microscópicos mínimos de ADN extraído?",
-          "answer": "La PCR (Reacción en Cadena de la Polimerasa)"
+          "text": "¿Qué técnica, inventada por Kary Mullis, permite amplificar fragmentos de ADN?",
+          "answer": "La PCR (reacción en cadena de la polimerasa)"
         },
         {
-          "text": "¿Qué moderna, rápida y famosa herramienta genética revolucionaria descubierta a partir del primitivo sistema inmunológico propio de las bacterias permite editar el genoma y \"cortar\" y \"pegar\" genes en células de manera muy precisa?",
+          "text": "¿Qué herramienta de edición genética, basada en un sistema inmune de las bacterias, permite cortar y pegar genes?",
           "answer": "CRISPR-Cas9"
         },
         {
-          "text": "¿Cómo se clasifica a las células madre indiferenciadas primitivas que tienen la increíble capacidad potencial absoluta y total de llegar a diferenciarse para generar a largo plazo un organismo vivo adulto completo y todos y cada uno de los tipos celulares embrionarios y extraembrionarios?",
+          "text": "¿Cómo se llaman las células madre capaces de originar un organismo completo y todos los tipos celulares?",
           "answer": "Células totipotentes"
         },
         {
-          "text": "¿Qué complejo proceso bioquímico vegetal y ciclo metabólico reductivo ocurre en el estroma profundo de los oscuros cloroplastos para fijar bioquímicamente el gas de dióxido de carbono orgánico y lograr formar moléculas biológicas de glucosa en su fase oscura?",
-          "answer": "El Ciclo de Calvin"
+          "text": "¿Qué ciclo, que ocurre en el estroma del cloroplasto, fija el CO2 para formar glucosa en la fase oscura de la fotosíntesis?",
+          "answer": "El ciclo de Calvin"
         },
         {
-          "text": "¿Qué microscópicos orificios o grandes poros biológicos ajustables se abren ubicados estratégicamente en la gruesa epidermis inferior basal de las hojas vivas de las plantas y controlan activamente el pesado intercambio general de gases oxigenados y la enorme transpiración hídrica?",
+          "text": "¿Qué poros de las hojas controlan el intercambio de gases y la transpiración?",
           "answer": "Los estomas"
         },
         {
-          "text": "¿Qué tejido conductor y tubular vascular vegetal leñoso y especializado y fuertemente lignificado transporta activamente la gran masa de agua cruda fluida y largas sales minerales disueltas directamente y exclusivamente desde profundas las raíces hacia grandes las altas hojas secas de la planta?",
+          "text": "¿Qué tejido de las plantas transporta agua y sales minerales desde las raíces hacia las hojas?",
           "answer": "El xilema"
         },
         {
-          "text": "¿Qué tejido biológico conductor fibroso y vascular vivo en las densas plantas mayores transporta los lejanos compuestos orgánicos vitales nutritivos fotosintetizados y mucha savia elaborada fluida lentamente desde los verdes sumideros fotosintéticos maduros hacia todo grueso el resto del organismo vegetal oscuro?",
+          "text": "¿Qué tejido de las plantas distribuye los compuestos orgánicos producidos en la fotosíntesis?",
           "answer": "El floema"
         },
         {
-          "text": "¿Cómo se llama la profunda disciplina emergente moderna genética que realiza el complejo estudio biológico de la fuerte alteración celular de cambios genéticos expresivos activados modificables de los organismos y su fenotipo final celular mediante silenciosas pero fuertes modificaciones y marcas de metilación externas vitales y de histonas pero que en absoluto y en ningún momento no llegan alterar profundamente ni cambiar absolutamente para nada la larga y principal rígida clásica larga secuencia genética original primaria del ADN heredado base codificante?",
+          "text": "¿Cómo se llama el estudio de los cambios en la expresión de los genes que no alteran la secuencia del ADN?",
           "answer": "La epigenética"
         },
         {
-          "text": "En la teoría clásica evolucionista genética de base de poblaciones que explica la biodiversidad divergente real, ¿qué extenso y fundamental nombre general histórico formal biológico de proceso de aislamiento de mutación genética a largo plazo recibe todo el proceso formativo por el cual lentamente nuevas poblaciones antiguas desarrollan de pronto formaciones en evolución creando finalmente una raza o en resumen generando divergencia y creando de verdad formalmente y netamente una auténtica nueva especie biológica diferenciada evolutiva?",
+          "text": "¿Cómo se llama el proceso por el cual una población da origen a nuevas especies?",
           "answer": "Especiación"
         },
         {
-          "text": "¿Qué órgano linfoide e inmunológico grande del cuerpo humano adulto maduro pero altamente vascularizado, oculto y situado en el hueco superior gran izquierdo duro de la amplia cavidad abdominal debajo alta del diafragma izquierdo grande tiene como profunda meta destruir, reciclar masivamente los viejos gruesos eritrocitos o desgastados los viejos envejecidos maduros y rojos glóbulos dañados sanguíneos del flujo vital para purificar?",
+          "text": "¿Qué órgano del lado izquierdo del abdomen filtra la sangre y destruye glóbulos rojos viejos?",
           "answer": "El bazo"
         },
         {
-          "text": "¿Qué grupo celular de microorganismos antiquísimos arqueanos de un solo dominio que en bioquímica extremo celular metanogénica de lodo extremófilo tienen en sus fuertes y resistentes pero singulares membranas lípidas bioquímicas con muy raros grandes y puros densos pero extraños fuertes muy grandes enlaces tipo éter estables con isoprenoides largos que les separan evolutivamente y diferencian tajantemente en base y en todo aspecto molecular a las demás bacterias clásicas?",
-          "answer": "Las Arqueas (Archaea)"
+          "text": "¿Cómo se llama el dominio de microorganismos unicelulares, distinto de las bacterias, que incluye muchos extremófilos y metanógenos?",
+          "answer": "Las arqueas (Archaea)"
         },
         {
-          "text": "¿Qué tipo de enzima o gran compleja proteína específica muy especializada rompe catalíticamente los duros enlaces densos fosfodiéster densos internos largos y rompe y cortando el hilo hebra o uniendo un gen del material nuclear interno ácido en las oscuras hélices del ADN interno para aliviar tensas y duras profundas presiones físicas biológicas moleculares del hilo pesado desenrollando y girando las apretadas dobles estructuras retorcidas en el momento exacto y lugar preciso de toda biológica y extensa profunda replicación celular?",
-          "answer": "La Topoisomerasa (ADN topoisomerasa)"
+          "text": "¿Qué enzima corta y vuelve a unir el ADN para aliviar su tensión durante la replicación?",
+          "answer": "La topoisomerasa"
         },
         {
-          "text": "¿Cómo se llama biológicamente a las peculiares y diversas enzimas bacterianas muy letales de restricción molecular química que actúan y que se utilizan intensivamente en todo gran trabajo como si de filosas verdaderas y minúsculas pero eficaces químicas complejas rápidas cortantes y tijeras o cuchillos genéticos biológicas moleculares que cortan genomas se tratase, seccionando en laboratorio eficientemente limpiando largas las profundas complejas e internas cadenas pesadas secuencias precisas del ADN extraño bacteriófago?",
-          "answer": "Enzimas de restricción (Endonucleasas de restricción)"
+          "text": "¿Cómo se llaman las enzimas bacterianas que cortan el ADN en secuencias específicas y se usan como \"tijeras\" en el laboratorio?",
+          "answer": "Enzimas de restricción"
         },
         {
-          "text": "En la gran fisiología del oído biológico del cuerpo humano nervioso, ¿cómo se llama verdaderamente el largo y complejo pequeño líquido o gran caracol hueco canal espiralado líquido tubo espiralado interno grande óseo y duro hueco tubular óseo en forma profunda de la concha de una caracola lleno de un líquido orgánico hídrico denso que convierte y donde nacen los minúsculos fuertes sonidos vibratorios y ondas del medio que mecánicamente finalmente se transforman fisiológicamente enviando a los puros grandes e intensos verdaderos y profundos eléctricos internos fuertes precisos e impulsos fuertes nerviosos auditivos de alta precisión al área del gran gran cerebro superior para dar paso a toda gran profunda experiencia biológica sensorial del sonido?",
-          "answer": "La cóclea (o caracol)"
+          "text": "¿Cómo se llama la estructura del oído interno, con forma de caracol, responsable de la audición?",
+          "answer": "La cóclea"
         },
         {
-          "text": "¿Cuál es el único hueso libre biológicamente independiente fuerte estructural de soporte del alto cuello corporal esquelético principal denso duro y anterior del frágil cuerpo del ser humano bípedo solitario que por extraño fenómeno biológico particular no está biológicamente fisiológicamente ni anatómica articulado biológica y para nada con ningún sólido ni ningún otro tipo o estructura unida biológicamente a otro hueso sólido óseo real del gran esqueleto superior?",
+          "text": "¿Cuál es el único hueso del cuerpo humano que no se articula con ningún otro hueso?",
           "answer": "El hueso hioides"
         },
         {
-          "text": "¿Qué estructura química celular subatómica cuántica subyacente que rige todo es descrita fielmente físicamente y caracterizada profundamente y a gran escala general muy teórica de manera abstracta teóricamente muy pura matemática pero que visual y en gráficos de base general probabilística teórica determina las distintas complejas formas visuales matemáticas difusas extrañas abstractas que limitan al puro y gran espacio vacío teórico difuso o forma matemática región del denso espacio duro que nos señala donde existe verdaderamente de manera real casi con exactitud con y la más gran grandísima pura probabilidad cuántica del al menos noventa por ciento de máxima probabilidad cuántica de hallar a oscuras en un momento vacío o visualizar verdaderamente un electrón atómico cuántico girando oscuras o posicionado?",
+          "text": "¿Cómo se llama la región alrededor del núcleo donde es más probable encontrar a un electrón?",
           "answer": "El orbital atómico"
         },
         {
-          "text": "¿Qué ley de la física química clásica de gases macroscópicos del calor volumen de estado nos dicta invariablemente pura presión afirma que el duro fuerte presión química macroscópica de una fuerte masa determinada densa real gaseosa dura gran fija y real gaseosa mezclada gas inerte general pura es directa dura físicamente siempre pero directamente constante y puramente siempre directamente la gran presión es absolutamente un valor químico directamente proporcional numéricamente a física temperatura constante al siempre directo nivel a toda y a su absoluta y propia de verdad siempre pura temperatura del absoluta o temperatura kelvin si por experimentación siempre pero siempre el gran fuerte el denso fuerte un volumen espacial se mantiene invariablemente duro confinado duro cerrado y sin fluctuar siempre constante puro?",
-          "answer": "La Ley de Gay-Lussac"
+          "text": "¿Qué ley establece que, a volumen constante, la presión de un gas es directamente proporcional a su temperatura absoluta?",
+          "answer": "La ley de Gay-Lussac"
         },
         {
-          "text": "En la teoría base termodinámica de las altas complejas entalpías puras en soluciones puras teóricas reacciones duras reacciones químicas de las puras altas fuertes combustiones violentas y físicas oscuras profundas reales de equilibrio cómo formalmente se le denomina físicamente formalmente o qué clásico o que tipo general o a qué categoría general termoquímica pura pertenece de lleno biológica teórica de termodinámica cualquier clásica dura densa transformación tipo de química pura de fuerte general reacción pura de laboratorio u oxidación u que en su desarrollo natural al unirse enlaces químicos internos reales que libera o siempre expulsa fuerte desprendiendo y siempre liberando dura calor puramente fuerte mucha ardiente energía calórica externa pura caliente real fuerte térmica siempre la gran hacia fuerte a todo de verdad calor al gran exterior físico ambiente?",
+          "text": "¿Cómo se llama la reacción química que libera calor al entorno, como una combustión?",
           "answer": "Reacción exotérmica"
         },
         {
-          "text": "En mecánica general astrofísica moderna gravitatoria cosmológica, ¿qué inmenso físico y enorme tipo misteriosa forma muy densa invisible gravitacional y gigante tipo de densa misteriosa materia astronómica o un ente que compone la gran la colosal fuerte vasta gigante una abrumadora mayor alta masa de todos los galácticos enormes viejos cúmulos inmensos lejanos grandes cúmulos cósmicos profundos que por pura gravedad masiva es capaz de mantener y sostiene en forma y retiene firmes estables a miles galaxias evitando su pura fuga o pura destrucción pero que paradójica y oscuramente para todos extraña nunca ni a luz pura u onda emite un rastro puramente y no emite nunca jamás ninguna luz onda ni tampoco puede nunca interactuar bajo ningún método de espectro lumínico electromagnético con fotones de energía luminosa tradicional?",
-          "answer": "Materia oscura"
+          "text": "¿Qué tipo de materia invisible, que no emite luz y forma gran parte de la masa del universo, se detecta por su efecto gravitatorio?",
+          "answer": "La materia oscura"
         },
         {
-          "text": "¿Qué particular satélite o que luna astronómica luna lejana joviana gran helada lisa la gran gruesa luna extraña enorme luna joviana gran gruesa satélite gigante mayor joviano joviana luna oceánica o luna lisa muy fría distante y del enigmático del colosal frío grande colosal sistema solar externo masivo sistema puro distante lejano o del de todo masivo oscuro y lejano gran sistema de Júpiter tiene una cubierta puramente de gran hielo profundo duro gran pero agrietado pero muy lisa densa resplandeciente capa corteza de duro agua fría externa un cascarón duro sólido corteza fisurada gran y rayada blanca helada pero se asume con alta ciencia certeza fuerte pura de que alberga oscuras fluidas corrientes profundas internas que bajo toda esa costra blanca esconde y existe de agua fluida en un profundo e inmenso gran oculto vasto océano oscuro gran global cálido de real pura pero pura profunda pero pura agua inmensa y gran muy salada líquida oceánica puramente salada profunda en su todo inmenso hondo interior biológicamente un lugar esperanzador profundo abismal oscuro líquido?",
+          "text": "¿Qué luna de Júpiter tiene una corteza de hielo y se cree que oculta un océano de agua líquida?",
           "answer": "Europa"
         },
         {
-          "text": "En una explosión de la violenta y final fase estelar muerte final oscura física muerte pura cósmica de las gigantes altas puras rojas enormes gigantes mayores cósmicas azules cuando estallan puramente como supernovas tipo ll masivas y masivas altas inmensas densas que terminan y en que tras grandes estrellas viejas qué oscuro extraño extraño denso ultracompacto exótico físico remanente estelar ultradenso masivo pequeño núcleo cósmico colapsado masivo pesado puro astronómico extremo denso estelar puramente y pequeño estelar o un extremadamente compacto puramente y pesado un ultradenso pequeño y oscuro residuo magnético súper cadáver núcleo queda astronómico pero puramente de pura colapsada que es soportado puro físicamente puramente contra puro un colapso en caída fuerte puramente mayor gravedad contra pura masiva final física gravedad dura exclusivamente físicamente puro que se sostiene vivo sólo y pero exclusivamente soportado duro y sostenido contra colapso firme por grande pura enorme pura alta o por presión extrema de degeneración de los puros propios puros e internas puras fermiones degeneración de partículas neutrones muy pura neutra presión neutrónica de gran pesada degenerada puramente y neutra?",
+          "text": "¿Qué objeto ultradenso queda tras la supernova de una estrella masiva y se sostiene por la presión de degeneración de los neutrones?",
           "answer": "Una estrella de neutrones"
         },
         {
@@ -11386,8 +11342,8 @@ window.DECK = {
           "answer": "Los Rayos X"
         },
         {
-          "text": "¿Qué ley física afirma que la fuerza electrostática entre dos cargas puntuales es directamente proporcional al producto de las cargas e inversamente proporcional al cuadrado de la distancia que las separa?",
-          "answer": "La Ley de Coulomb"
+          "text": "¿Qué ley establece que la fuerza entre dos cargas puntuales es proporcional al producto de las cargas e inversa al cuadrado de la distancia?",
+          "answer": "La ley de Coulomb"
         },
         {
           "text": "¿Qué estado de la materia se caracteriza por ser un gas altamente ionizado en el que los electrones han sido despojados de sus núcleos atómicos, siendo el más abundante en el universo?",
@@ -11414,7 +11370,7 @@ window.DECK = {
           "answer": "En la fase S (Fase de Síntesis)"
         },
         {
-          "text": "¿Qué grupo de compuestos orgánicos derivados del ácido araquidónico, que actúan como mediadores inflamatorios y del dolor locales en el cuerpo, son bloqueados químicamente por medicamentos como el ibuprofeno o la aspirina?",
+          "text": "¿Qué compuestos, mediadores del dolor y la inflamación, son bloqueados por el ibuprofeno y la aspirina?",
           "answer": "Las prostaglandinas"
         },
         {
@@ -11422,36 +11378,36 @@ window.DECK = {
           "answer": "Stephen Hawking (Radiación de Hawking)"
         },
         {
-          "text": "¿Qué nombre recibe la unidad fundamental funcional de la contracción en el músculo estriado esquelético humano, compuesta por densos filamentos paralelos interconectados de gruesa y delgada miosina de proteína y fina actina en bandas?",
+          "text": "¿Cómo se llama la unidad básica de contracción del músculo esquelético, formada por filamentos de actina y miosina?",
           "answer": "El sarcómero"
         },
         {
-          "text": "¿Qué clase de proteínas estructurales pequeñas del núcleo eucariota actúan como diminutos carretes para enrollar, condensar o compactar densamente las largas y finas hebras o grandes cadenas largas filamentosas empaquetando todo el pesado del largo y del del del muy ácido hebras del genoma material biológico o hebras cromatínicas largas material y genoma humano y formar del y conformar pesadamente empaquetado del nucleosoma del cromatina en de puro el la base genético nuclear de del hilo ADN?",
+          "text": "¿Qué proteínas del núcleo celular enrollan el ADN para compactarlo?",
           "answer": "Las histonas"
         },
         {
-          "text": "¿Qué nombre recibe el efecto gravitatorio y aceleración que experimenta cualquier objeto en un marco rotatorio respecto a otro fijo y que afecta a la dinámica atmosférica terrestre como la formación espiral de ciclones o tornados?",
-          "answer": "El efecto Coriolis (fuerza de Coriolis)"
+          "text": "¿Qué efecto, causado por la rotación de la Tierra, desvía vientos y corrientes y da forma espiral a los ciclones?",
+          "answer": "El efecto Coriolis"
         },
         {
-          "text": "¿En física teórica de simetrías, cómo se denomina el postulado revolucionario demostrado matemáticamente por Emmy Noether en 1915 que establece que a toda simetría continua de un sistema físico le corresponde estrictamente una ley de conservación (como tiempo a energía)?",
-          "answer": "El Teorema de Noether"
+          "text": "¿Qué teorema de Emmy Noether relaciona cada simetría continua de un sistema físico con una ley de conservación?",
+          "answer": "El teorema de Noether"
         },
         {
-          "text": "¿Qué proceso físico transforma o cambia puramente el denso estado general sólido natural directamente del frío a un material sin previo sin estado pasando previamente transicionalmente y directamente al un estado puro físico volátil puro al general estado o vapor muy denso vapor físico caliente el gran y estado general puro gaseoso estado directo saltando del sólido a gas evaporado del o sin tocar hielo seco directo sublimado sin al o del de ser estado físico previo gaseoso sin derretirse sin el fase al transitar estado sin fase líquido a un nunca jamás al fluido transitar del fluido líquido denso?",
+          "text": "¿Cómo se llama el paso directo de un sólido a gas sin pasar por el estado líquido?",
           "answer": "Sublimación"
         },
         {
-          "text": "En química de ácidos, ¿cómo se le conoce a la teoría y modelo donde cualquier sustancia biológica o especie molecular química pura en reacción que actúa o se define pura y se cataloga duramente como actuando y un ácido fuerte real molecular se describe por ser capaz es siempre la que de que en gran agua u reacciona capaz de pura y actuar exclusivamente se describe la dura y funciona por su de única en disolución que capaz y única capacidad fundamental para aportar fuertemente capaz de soltar ceder duro para emitir capaz donar y transferir capaz y duro ceder duro perder protones puros soltar o soltar un donar y entregar emitir puramente de y ceder donando puros entregar fuertemente protones reales e iones hidrógeno hidrones puros soltar soltar emitir y entregar químicamente entregar donar y donador puramente puros protones iones (H+) donar para soltar hidrógeno ceder soltar iones H+ y en que en base y el que de protón disolución y protones puro?",
-          "answer": "La Teoría ácido-base de Brønsted-Lowry"
+          "text": "¿Qué teoría define a un ácido como una sustancia que dona protones (H+)?",
+          "answer": "La teoría ácido-base de Brønsted-Lowry"
         },
         {
-          "text": "¿Cómo se le denomina biológicamente a las peculiares de mutación enfermedades hereditarias puras y enfermedades profundas trastornos en raras genéticas y recesivas grandes y fallas ligadas oscuras biológicamente muy ligados que afectan muy recesivas severas y donde recesivas duras recesivo puramente exclusivamente asociadas netamente duro netamente asociadas al al al en gran ligado en gen gen puramente ligado ligadas duro duro al único puro muy único y duro al puro único al único gran y y muy único en su puramente gran ligado ligadas al humano al cromosoma al sexual en sexo puro ligado recesivas y humano al ligado ligado cromosoma sexual puramente en X del cromosoma a cromosoma X del a portador cromosómico que afecta cromosómico ligadas puramente pero cromosoma X de cromosoma que sufren portador X severas que de casi en X a de puramente pero casi de sexual exclusivo varones sexo a varones humano ligadas puramente pero de portadoras casi en mujeres a puro como la puramente a puro de o portadoras casi de puro hemofilia de portadoras o a puro daltonismo varones?",
-          "answer": "Enfermedades genéticas ligadas al cromosoma X (o ligadas al sexo)"
+          "text": "¿Cómo se llaman las enfermedades hereditarias recesivas, como la hemofilia o el daltonismo, que afectan sobre todo a varones?",
+          "answer": "Enfermedades ligadas al cromosoma X"
         },
         {
-          "text": "En astronomía cosmológica, ¿qué extraño fenómeno hipotético derivado directamente puramente de la gran Relatividad profunda de Relatividad duro Relatividad de de pura física General predice General la pura una estructura y permite predice que predice pura una predice una y predice permite una permite pura hipotética gran posible física real puramente espacio física puente una o topológica de extraña y temporal del de pura del forma conexión puente topológico puente puente físico atajo rasgadura física de estructura puente de gran de en rasgadura físico espacial uniendo puente teórico en espacial pura el que puente espacial teórica el en túnel corto que une cósmico espacial que atajo en del cósmico que atajo dos puente lugares en de universo corto puntos de dos en cortos muy dos de pura separados en de de dos de en cosmos distantes de de puntos distantes del cósmicos túnel distantes muy dos de puramente puntos a puntos puntos lejanos del espacio-tiempo o muy de dos puntos en un atajo espacio-temporal cósmico como de de en separados puntos a corto de cortos puntos unidos túnel de de de atajo puntos en dos universo lugares atajo de distantes cortos de túnel cosmos agujero?",
-          "answer": "Agujero de gusano (o Puente de Einstein-Rosen)"
+          "text": "¿Qué estructura hipotética, predicha por la relatividad general, sería un atajo que une dos puntos lejanos del espacio-tiempo?",
+          "answer": "Agujero de gusano (puente de Einstein-Rosen)"
         }
       ]
     },
