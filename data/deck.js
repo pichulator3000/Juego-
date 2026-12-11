@@ -3566,6 +3566,182 @@ window.DECK = {
         {
           "text": "¿Qué actor interpretó a Gus Fring tanto en Breaking Bad como en Better Call Saul? ",
           "answer": "Giancarlo Esposito"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llama el hijo adolescente de Walter y Skyler, que tiene parálisis cerebral?",
+          "answer": "Walter Jr. (Flynn)"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué enfermedad le diagnostican a Walter White en el primer episodio?",
+          "answer": "Cáncer de pulmón"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué asignatura enseña Walter White en el colegio?",
+          "answer": "Química"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué porcentaje de pureza tiene la metanfetamina que cocinan Walter y Jesse?",
+          "answer": "99,1 %"
+        },
+        {
+          "text": "En Breaking Bad, ¿de qué color es la metanfetamina de Walter y Jesse?",
+          "answer": "Azul"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llama la cadena de pollo frito que Gus Fring usa como fachada?",
+          "answer": "Los Pollos Hermanos"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué colecciona Hank Schrader?",
+          "answer": "Minerales"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué parentesco tiene Marie con Skyler?",
+          "answer": "Son hermanas"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué negocio compra Walter para lavar su dinero?",
+          "answer": "Un autolavado (A1A Car Wash)"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llama la empresa que Walter fundó con Gretchen y Elliott y que abandonó años atrás?",
+          "answer": "Gray Matter"
+        },
+        {
+          "text": "En Breaking Bad, ¿en qué ciudad de Estados Unidos transcurre la serie?",
+          "answer": "Albuquerque (Nuevo México)"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué frase dice Walter a Skyler para dejarle claro que él es quien da miedo y no quien lo recibe?",
+          "answer": "\"Yo soy el que llama a la puerta\" (I am the one who knocks)"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo mata Héctor Salamanca a Gus Fring?",
+          "answer": "Con una bomba colocada en su silla de ruedas"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué objeto usa Héctor Salamanca para comunicarse?",
+          "answer": "Una campanilla de mostrador"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué sustancia usan Walter y Jesse para disolver un cuerpo en la bañera, y que termina atravesando el piso?",
+          "answer": "Ácido fluorhídrico"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué narcotraficante compra la primera producción de Walter y Jesse y golpea brutalmente a uno de sus hombres?",
+          "answer": "Tuco Salamanca"
+        },
+        {
+          "text": "En Breaking Bad, ¿de qué ciudad era policía Mike Ehrmantraut antes de trabajar para Gus?",
+          "answer": "Filadelfia"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué nombre falso usa Walter mientras vive escondido en una cabaña de New Hampshire?",
+          "answer": "Mr. Lambert"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llama la casera y novia de Jesse que muere de sobredosis?",
+          "answer": "Jane Margolis"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué trabajo tiene Donald Margolis, el padre de Jane, cuyo estado emocional provoca un accidente aéreo?",
+          "answer": "Controlador aéreo"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué objeto rosa aparece flotando en la piscina de Walter durante la segunda temporada?",
+          "answer": "Un peluche (oso rosa) con un ojo dañado"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué relación familiar tiene Todd Alquist con Jack Welker?",
+          "answer": "Es su sobrino"
+        },
+        {
+          "text": "En Breaking Bad, ¿para qué empresa alemana trabaja Lydia Rodarte-Quayle?",
+          "answer": "Madrigal Electromotive"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué precursor químico roban Walter, Jesse y Mike de un tren?",
+          "answer": "Metilamina"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién mata al niño en moto que presencia el robo del tren?",
+          "answer": "Todd"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué actor interpreta a Walter White?",
+          "answer": "Bryan Cranston"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué actor interpreta a Jesse Pinkman?",
+          "answer": "Aaron Paul"
+        },
+        {
+          "text": "En Breaking Bad, ¿en qué tipo de lugar muere Walter White en el final de la serie?",
+          "answer": "En un laboratorio de metanfetamina"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué arma, montada en el maletero de su auto, usa Walter para enfrentarse a los neonazis?",
+          "answer": "Una ametralladora M60 accionada a distancia"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién mata a Todd en el final de la serie?",
+          "answer": "Jesse Pinkman"
+        },
+        {
+          "text": "En Breaking Bad, ¿quién mata a Gale Boetticher?",
+          "answer": "Jesse Pinkman"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué bebida prepara Gale con enorme esmero en su laboratorio?",
+          "answer": "Café"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué libro, con una dedicatoria de Gale, revela a Hank que Walter es Heisenberg?",
+          "answer": "Hojas de hierba (Walt Whitman)"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llama la hija pequeña de Walter y Skyler?",
+          "answer": "Holly"
+        },
+        {
+          "text": "En Breaking Bad, ¿en qué vehículo cocinan Walter y Jesse sus primeros lotes?",
+          "answer": "Una autocaravana (RV)"
+        },
+        {
+          "text": "En Breaking Bad, ¿con qué planta envenena Walter a Brock?",
+          "answer": "Lirio de los valles"
+        },
+        {
+          "text": "En Breaking Bad, ¿a qué se dedica Ed, el hombre al que Walter recurre para desaparecer?",
+          "answer": "Da nuevas identidades y hace desaparecer a personas"
+        },
+        {
+          "text": "En Breaking Bad, ¿cuántas temporadas tiene Breaking Bad?",
+          "answer": "Cinco"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo mata Walter a Krazy-8?",
+          "answer": "Estrangulándolo con un candado de bicicleta"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué gas tóxico mata a Emilio en el primer episodio?",
+          "answer": "Fosfina"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué tipo de sombrero adopta Walter como parte de su identidad de Heisenberg?",
+          "answer": "Un sombrero pork pie"
+        },
+        {
+          "text": "En Breaking Bad, ¿qué hace Walter con una pizza cuando se frustra en su casa?",
+          "answer": "La lanza al techo"
+        },
+        {
+          "text": "En Breaking Bad, ¿cómo se llaman los primos Salamanca, los gemelos sicarios del cártel?",
+          "answer": "Leonel y Marco"
+        },
+        {
+          "text": "En Breaking Bad, ¿cuántos años cumple Walter en el primer episodio?",
+          "answer": "50"
         }
       ]
     },
@@ -3598,6 +3774,182 @@ window.DECK = {
         {
           "text": "¿Qué actor interpreta a Lalo Salamanca en Better Call Saul? ",
           "answer": "Tony Dalton"
+        },
+        {
+          "text": "En Better Call Saul, ¿cuál es el nombre real de Saul Goodman?",
+          "answer": "James Morgan \"Jimmy\" McGill"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama el hermano mayor de Jimmy?",
+          "answer": "Chuck McGill"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué enfermedad dice sufrir Chuck?",
+          "answer": "Hipersensibilidad electromagnética (electrosensibilidad)"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama el bufete donde trabaja Chuck?",
+          "answer": "Hamlin, Hamlin & McGill (HHM)"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se apellida Kim, la abogada y pareja de Jimmy?",
+          "answer": "Wexler"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué trabajo tiene Mike en el estacionamiento del juzgado?",
+          "answer": "Cobrador de la caseta de estacionamiento"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué apodo tenía Jimmy como estafador en su juventud?",
+          "answer": "Slippin' Jimmy"
+        },
+        {
+          "text": "En Better Call Saul, ¿en qué ciudad de Illinois se crió Jimmy y hacía sus estafas?",
+          "answer": "Cicero"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué identidad usa Jimmy mientras se esconde en Omaha, Nebraska?",
+          "answer": "Gene Takavic"
+        },
+        {
+          "text": "En Better Call Saul, ¿en qué negocio trabaja Gene Takavic en Omaha?",
+          "answer": "Una tienda Cinnabon"
+        },
+        {
+          "text": "En Better Call Saul, ¿a cuántos años de prisión es condenado Jimmy al final de la serie?",
+          "answer": "86 años"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué oficio tiene el padre de Nacho Varga?",
+          "answer": "Tapicero"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama la residencia de ancianos de la demanda colectiva que lleva Jimmy?",
+          "answer": "Sandpiper Crossing"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué banco es el gran cliente de Kim y origen del conflicto con Chuck?",
+          "answer": "Mesa Verde"
+        },
+        {
+          "text": "En Better Call Saul, ¿para qué bufete trabaja Kim al comienzo de la serie?",
+          "answer": "Schweikart & Cokely"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué juego de palabras da origen al nombre \"Saul Goodman\"?",
+          "answer": "\"S'all good, man\""
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llamaba el compañero de estafas de Jimmy en Cicero?",
+          "answer": "Marco"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama la nieta de Mike?",
+          "answer": "Kaylee"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama la nuera de Mike?",
+          "answer": "Stacey"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llamaba el hijo fallecido de Mike?",
+          "answer": "Matty"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué modelo de auto conduce Jimmy en las primeras temporadas?",
+          "answer": "Un Suzuki Esteem"
+        },
+        {
+          "text": "En Better Call Saul, ¿en qué lugar de Florida trabaja Kim al final de la serie, en una empresa de riego?",
+          "answer": "Palm Coast (Palm Coast Sprinklers)"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se apellida el tesorero del condado al que Jimmy defiende por malversación?",
+          "answer": "Kettleman"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué usa Chuck para iluminar su casa, que no tiene electricidad?",
+          "answer": "Lámparas de gas"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué envuelve a Chuck cuando sale de su casa, para protegerse de la electricidad?",
+          "answer": "Una manta térmica"
+        },
+        {
+          "text": "En Better Call Saul, ¿en qué área de HHM empiezan trabajando Jimmy y Kim?",
+          "answer": "En la sala de correo"
+        },
+        {
+          "text": "En Better Call Saul, ¿de qué universidad obtiene Jimmy su título de abogado?",
+          "answer": "Universidad de Samoa Americana"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo muere Chuck?",
+          "answer": "En un incendio causado por una lámpara de gas que derriba él mismo"
+        },
+        {
+          "text": "En Better Call Saul, ¿en qué local tiene Jimmy su primera oficina?",
+          "answer": "En la trastienda de un salón de manicura"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama la recepcionista de Saul Goodman?",
+          "answer": "Francesca"
+        },
+        {
+          "text": "En Better Call Saul, ¿a quién arruinan Kim y Jimmy en su plan contra HHM?",
+          "answer": "Howard Hamlin"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actor interpreta a Jimmy McGill?",
+          "answer": "Bob Odenkirk"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actriz interpreta a Kim Wexler?",
+          "answer": "Rhea Seehorn"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actor interpreta a Chuck McGill?",
+          "answer": "Michael McKean"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actor interpreta a Mike Ehrmantraut?",
+          "answer": "Jonathan Banks"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actor interpreta a Nacho Varga?",
+          "answer": "Michael Mando"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué actor interpreta a Howard Hamlin?",
+          "answer": "Patrick Fabian"
+        },
+        {
+          "text": "En Better Call Saul, ¿cuántas temporadas tiene Better Call Saul?",
+          "answer": "Seis"
+        },
+        {
+          "text": "En Better Call Saul, ¿quiénes son los creadores de la serie?",
+          "answer": "Vince Gilligan y Peter Gould"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama el ingeniero alemán que construye el superlaboratorio de Gus?",
+          "answer": "Werner Ziegler"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué cargo tiene Jimmy al comienzo de la serie en los tribunales?",
+          "answer": "Defensor público"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama la exesposa de Chuck?",
+          "answer": "Rebecca"
+        },
+        {
+          "text": "En Better Call Saul, ¿qué bufete rival ofrece trabajo a Jimmy en la primera temporada?",
+          "answer": "Davis & Main"
+        },
+        {
+          "text": "En Better Call Saul, ¿cómo se llama el dueño del banco Mesa Verde?",
+          "answer": "Kevin Wachtell"
         }
       ]
     },
@@ -3622,6 +3974,198 @@ window.DECK = {
         {
           "text": "¿Qué personaje de The Office se convierte finalmente en gerente regional de Dunder Mifflin en Scranton? ",
           "answer": "Dwight Schrute"
+        },
+        {
+          "text": "En The Office, ¿en qué ciudad de Pensilvania está la sucursal de Dunder Mifflin donde transcurre la serie?",
+          "answer": "Scranton"
+        },
+        {
+          "text": "En The Office, ¿qué cargo tiene Michael Scott?",
+          "answer": "Gerente regional"
+        },
+        {
+          "text": "En The Office, ¿qué cargo se atribuye Dwight Schrute con orgullo?",
+          "answer": "Asistente del gerente regional"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la recepcionista que trabaja en la entrada de la oficina al comienzo de la serie?",
+          "answer": "Pam Beesly"
+        },
+        {
+          "text": "En The Office, ¿dónde mete Jim la grapadora de Dwight como broma?",
+          "answer": "En gelatina"
+        },
+        {
+          "text": "En The Office, ¿qué cultivo produce la granja de la familia de Dwight?",
+          "answer": "Remolachas"
+        },
+        {
+          "text": "En The Office, ¿qué leyenda tiene la taza de Michael?",
+          "answer": "\"World's Best Boss\""
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la ejecutiva de Corporativo que tiene un romance con Michael?",
+          "answer": "Jan Levinson"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la novia de Michael que trabaja en recursos humanos y llega desde otra sucursal?",
+          "answer": "Holly Flax"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el encargado de recursos humanos al que Michael desprecia?",
+          "answer": "Toby Flenderson"
+        },
+        {
+          "text": "En The Office, ¿qué actividad hace Stanley casi siempre durante las reuniones?",
+          "answer": "Crucigramas"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el esposo de Phyllis?",
+          "answer": "Bob Vance (de Vance Refrigeration)"
+        },
+        {
+          "text": "En The Office, ¿qué se le cae a Kevin en la oficina en el episodio del chili?",
+          "answer": "La olla de chili que llevaba"
+        },
+        {
+          "text": "En The Office, ¿qué animal adora Angela?",
+          "answer": "Los gatos"
+        },
+        {
+          "text": "En The Office, ¿a qué universidad asistió Andy Bernard?",
+          "answer": "Cornell"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el grupo a cappella de Andy?",
+          "answer": "Here Comes Treble"
+        },
+        {
+          "text": "En The Office, ¿qué apodo se pone Andy a sí mismo?",
+          "answer": "Nard Dog"
+        },
+        {
+          "text": "En The Office, ¿en qué área trabaja Darryl?",
+          "answer": "En el almacén"
+        },
+        {
+          "text": "En The Office, ¿qué área atiende Meredith Palmer?",
+          "answer": "Relaciones con proveedores"
+        },
+        {
+          "text": "En The Office, ¿en qué instituto de Nueva York estudia arte Pam?",
+          "answer": "Pratt Institute"
+        },
+        {
+          "text": "En The Office, ¿dónde se casan Jim y Pam?",
+          "answer": "En las cataratas del Niágara"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la primera hija de Jim y Pam?",
+          "answer": "Cece (Cecelia)"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la empresa deportiva que Jim cofunda en Filadelfia?",
+          "answer": "Athleap"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el primo de Dwight?",
+          "answer": "Mose"
+        },
+        {
+          "text": "En The Office, ¿cómo se llaman los premios anuales que Michael entrega a sus empleados?",
+          "answer": "Los Dundies"
+        },
+        {
+          "text": "En The Office, ¿cuál es la frase recurrente con que Michael hace chistes de doble sentido?",
+          "answer": "\"That's what she said\""
+        },
+        {
+          "text": "En The Office, ¿qué pinta Pam en la pared del almacén?",
+          "answer": "Un mural de la fachada del edificio"
+        },
+        {
+          "text": "En The Office, ¿adónde se va Michael al dejar Dunder Mifflin?",
+          "answer": "A Colorado, con Holly"
+        },
+        {
+          "text": "En The Office, ¿qué actor interpreta a Deangelo Vickers?",
+          "answer": "Will Ferrell"
+        },
+        {
+          "text": "En The Office, ¿qué empresa compra Dunder Mifflin en las últimas temporadas?",
+          "answer": "Sabre"
+        },
+        {
+          "text": "En The Office, ¿qué actriz interpreta a Jo Bennett, la dueña de Sabre?",
+          "answer": "Kathy Bates"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el jefe de Michael, director financiero de Dunder Mifflin?",
+          "answer": "David Wallace"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el exprometido de Pam?",
+          "answer": "Roy Anderson"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la ex de Jim, con la que sale tras irse a Stamford?",
+          "answer": "Karen Filippelli"
+        },
+        {
+          "text": "En The Office, ¿con quién se casa Dwight en el final de la serie?",
+          "answer": "Con Angela"
+        },
+        {
+          "text": "En The Office, ¿quién es el padrino de boda de Dwight?",
+          "answer": "Mose"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la película que escribió Michael?",
+          "answer": "Threat Level Midnight"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el agente secreto protagonista de la película de Michael?",
+          "answer": "Michael Scarn"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama el hijo de Jim y Pam?",
+          "answer": "Phillip"
+        },
+        {
+          "text": "En The Office, ¿cómo se llama la recepcionista que reemplaza a Pam?",
+          "answer": "Erin Hannon"
+        },
+        {
+          "text": "En The Office, ¿qué actor interpreta a Michael Scott?",
+          "answer": "Steve Carell"
+        },
+        {
+          "text": "En The Office, ¿qué actor interpreta a Dwight Schrute?",
+          "answer": "Rainn Wilson"
+        },
+        {
+          "text": "En The Office, ¿qué actor interpreta a Jim Halpert?",
+          "answer": "John Krasinski"
+        },
+        {
+          "text": "En The Office, ¿qué actriz interpreta a Pam Beesly?",
+          "answer": "Jenna Fischer"
+        },
+        {
+          "text": "En The Office, ¿en qué serie británica se basa The Office de Estados Unidos?",
+          "answer": "The Office (Reino Unido), de Ricky Gervais y Stephen Merchant"
+        },
+        {
+          "text": "En The Office, ¿en qué evento Jim le confiesa a Pam que está enamorado de ella?",
+          "answer": "En la noche de casino"
+        },
+        {
+          "text": "En The Office, ¿por qué es arrestado Ryan Howard?",
+          "answer": "Por fraude"
+        },
+        {
+          "text": "En The Office, ¿en qué trabaja Oscar Martinez?",
+          "answer": "Contabilidad"
         }
       ]
     },
@@ -3646,6 +4190,190 @@ window.DECK = {
         {
           "text": "En Stranger Things, ¿quién abre originalmente el portal al Upside Down? ",
           "answer": "Eleven"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el pueblo de Indiana donde transcurre la serie?",
+          "answer": "Hawkins"
+        },
+        {
+          "text": "En Stranger Things, ¿qué niño desaparece al comienzo de la primera temporada?",
+          "answer": "Will Byers"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la madre de Will?",
+          "answer": "Joyce Byers"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el jefe de policía de Hawkins?",
+          "answer": "Jim Hopper"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo llama Eleven al doctor Brenner?",
+          "answer": "Papá"
+        },
+        {
+          "text": "En Stranger Things, ¿qué comida es la favorita de Eleven?",
+          "answer": "Waffles Eggo"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la criatura que Dustin cría en la segunda temporada?",
+          "answer": "Dart"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se apellida Mike, uno de los amigos del grupo?",
+          "answer": "Wheeler"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la hermana mayor de Mike?",
+          "answer": "Nancy"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el novio de Nancy al comienzo de la serie?",
+          "answer": "Steve Harrington"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la mejor amiga de Nancy que desaparece en la primera temporada?",
+          "answer": "Barb"
+        },
+        {
+          "text": "En Stranger Things, ¿qué juego de rol juegan los chicos?",
+          "answer": "Dungeons & Dragons"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el monstruo de la primera temporada?",
+          "answer": "El Demogorgon"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el centro comercial de la tercera temporada?",
+          "answer": "Starcourt Mall"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se apellida Max, la chica que se une al grupo?",
+          "answer": "Mayfield"
+        },
+        {
+          "text": "En Stranger Things, ¿qué canción de Kate Bush ayuda a Max a resistir a Vecna?",
+          "answer": "\"Running Up That Hill\""
+        },
+        {
+          "text": "En Stranger Things, ¿quién es el líder del Club Hellfire?",
+          "answer": "Eddie Munson"
+        },
+        {
+          "text": "En Stranger Things, ¿qué canción de Metallica toca Eddie en la guitarra sobre el Upside Down?",
+          "answer": "\"Master of Puppets\""
+        },
+        {
+          "text": "En Stranger Things, ¿en qué heladería trabajan Steve y Robin en la tercera temporada?",
+          "answer": "Scoops Ahoy"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la hermana menor de Lucas?",
+          "answer": "Erica"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se comunica Joyce con Will en la primera temporada?",
+          "answer": "Con luces de Navidad"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el hermano mayor de Will?",
+          "answer": "Jonathan"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el novio de Joyce en la segunda temporada, interpretado por Sean Astin?",
+          "answer": "Bob Newby"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la hermana de Eleven con poderes, conocida como Ocho?",
+          "answer": "Kali"
+        },
+        {
+          "text": "En Stranger Things, ¿en qué año comienza la historia de la primera temporada?",
+          "answer": "1983"
+        },
+        {
+          "text": "En Stranger Things, ¿qué canción canta Dustin con Suzie por radio?",
+          "answer": "\"The NeverEnding Story\""
+        },
+        {
+          "text": "En Stranger Things, ¿en qué tienda trabaja Joyce al comienzo de la serie?",
+          "answer": "Melvald's General Store"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llamaba la hija de Hopper que murió?",
+          "answer": "Sara"
+        },
+        {
+          "text": "En Stranger Things, ¿qué le sale a Eleven por la nariz cuando usa sus poderes?",
+          "answer": "Sangre"
+        },
+        {
+          "text": "En Stranger Things, ¿qué sonido anuncia la llegada de Vecna a sus víctimas?",
+          "answer": "Un reloj de péndulo"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la primera víctima de Vecna en la cuarta temporada?",
+          "answer": "Chrissy Cunningham"
+        },
+        {
+          "text": "En Stranger Things, ¿qué criaturas matan a Eddie Munson?",
+          "answer": "Murciélagos demoníacos (demo-bats)"
+        },
+        {
+          "text": "En Stranger Things, ¿qué frase repiten los amigos como lema de lealtad?",
+          "answer": "\"Friends don't lie\""
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llaman los hermanos creadores de la serie?",
+          "answer": "Los hermanos Duffer"
+        },
+        {
+          "text": "En Stranger Things, ¿qué actriz interpreta a Eleven?",
+          "answer": "Millie Bobby Brown"
+        },
+        {
+          "text": "En Stranger Things, ¿qué actriz interpreta a Joyce Byers?",
+          "answer": "Winona Ryder"
+        },
+        {
+          "text": "En Stranger Things, ¿qué actor interpreta a Jim Hopper?",
+          "answer": "David Harbour"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama la dimensión paralela de la serie?",
+          "answer": "El Upside Down (el Mundo del Revés)"
+        },
+        {
+          "text": "En Stranger Things, ¿en qué lugar trabaja Steve en la cuarta temporada?",
+          "answer": "En un videoclub (Family Video)"
+        },
+        {
+          "text": "En Stranger Things, ¿en qué año transcurre la cuarta temporada?",
+          "answer": "1986"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el investigador conspiranoico que ayuda a Joyce y Hopper?",
+          "answer": "Murray Bauman"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el amigo de Jonathan que reparte pizzas?",
+          "answer": "Argyle"
+        },
+        {
+          "text": "En Stranger Things, ¿cómo se llama el doctor que dirige el laboratorio de Hawkins en las primeras temporadas?",
+          "answer": "Martin Brenner"
+        },
+        {
+          "text": "En Stranger Things, ¿qué hace Bob para salvar a sus amigos en la segunda temporada?",
+          "answer": "Se sacrifica; lo matan los demoperros"
+        },
+        {
+          "text": "En Stranger Things, ¿qué fuerza controla a Billy en la tercera temporada?",
+          "answer": "El Azotamentes (Mind Flayer)"
+        },
+        {
+          "text": "En Stranger Things, ¿en qué laboratorio fue criada Eleven?",
+          "answer": "Laboratorio Nacional de Hawkins"
         }
       ]
     },
@@ -3670,6 +4398,190 @@ window.DECK = {
         {
           "text": "En Lost, ¿qué nombre real tiene Sawyer? ",
           "answer": "James Ford"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el vuelo que se estrella en la isla?",
+          "answer": "Oceanic 815"
+        },
+        {
+          "text": "En Lost, ¿entre qué ciudades volaba el Oceanic 815?",
+          "answer": "De Sídney a Los Ángeles"
+        },
+        {
+          "text": "En Lost, ¿qué profesión tiene Jack Shephard?",
+          "answer": "Cirujano"
+        },
+        {
+          "text": "En Lost, ¿qué discapacidad tenía John Locke antes del accidente?",
+          "answer": "Estaba en silla de ruedas"
+        },
+        {
+          "text": "En Lost, ¿por qué delito era trasladada Kate Austen en el avión?",
+          "answer": "Por asesinar a su padrastro"
+        },
+        {
+          "text": "En Lost, ¿qué números le dan la mala suerte a Hurley?",
+          "answer": "4, 8, 15, 16, 23 y 42"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la estación donde Desmond debe introducir los números?",
+          "answer": "El Cisne (The Swan)"
+        },
+        {
+          "text": "En Lost, ¿cada cuántos minutos debía introducirse la secuencia de números?",
+          "answer": "Cada 108 minutos"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la organización científica que construyó estaciones en la isla?",
+          "answer": "La Iniciativa DHARMA"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el grupo de habitantes hostiles de la isla?",
+          "answer": "Los Otros"
+        },
+        {
+          "text": "En Lost, ¿qué profesión tenía Charlie Pace?",
+          "answer": "Bajista de la banda Driveshaft"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el bebé de Claire?",
+          "answer": "Aaron"
+        },
+        {
+          "text": "En Lost, ¿en qué trabajaba Sayid antes del accidente?",
+          "answer": "Soldado y torturador de la Guardia Republicana iraquí"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el hijo de Michael?",
+          "answer": "Walt"
+        },
+        {
+          "text": "En Lost, ¿qué parentesco tienen Shannon y Boone?",
+          "answer": "Son hermanastros"
+        },
+        {
+          "text": "En Lost, ¿qué ocupación finge tener Mr. Eko?",
+          "answer": "Sacerdote"
+        },
+        {
+          "text": "En Lost, ¿qué profesión tenía Ana Lucía antes del accidente?",
+          "answer": "Policía"
+        },
+        {
+          "text": "En Lost, ¿qué especialidad médica tiene Juliet?",
+          "answer": "Fertilidad"
+        },
+        {
+          "text": "En Lost, ¿qué profesión tiene Daniel Faraday?",
+          "answer": "Físico"
+        },
+        {
+          "text": "En Lost, ¿quién es el padre de Penny y rival de Desmond?",
+          "answer": "Charles Widmore"
+        },
+        {
+          "text": "En Lost, ¿qué característica especial tiene Richard Alpert?",
+          "answer": "No envejece"
+        },
+        {
+          "text": "En Lost, ¿quiénes son los dos hermanos que se enfrentan en la historia de la isla?",
+          "answer": "Jacob y el Hombre de Negro"
+        },
+        {
+          "text": "En Lost, ¿cómo se conoce al grupo de personas que logran salir de la isla en la cuarta temporada?",
+          "answer": "Los Seis de Oceanic"
+        },
+        {
+          "text": "En Lost, ¿qué es \"la Incidencia\"?",
+          "answer": "La detonación de una bomba de hidrógeno para neutralizar el electromagnetismo de la isla"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el perro de Jack que aparece en el último episodio?",
+          "answer": "Vincent"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el hijo de Jack en el universo paralelo?",
+          "answer": "David"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la hija de Ben?",
+          "answer": "Alex"
+        },
+        {
+          "text": "En Lost, ¿quién mata a Alex?",
+          "answer": "Martin Keamy"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la pareja de ancianos que vive aparte en la isla?",
+          "answer": "Rose y Bernard"
+        },
+        {
+          "text": "En Lost, ¿quién mata a Ana Lucía y a Libby?",
+          "answer": "Michael"
+        },
+        {
+          "text": "En Lost, ¿dónde muere Charlie?",
+          "answer": "En la estación Looking Glass, ahogado"
+        },
+        {
+          "text": "En Lost, ¿quién mata a Mr. Eko?",
+          "answer": "El monstruo de humo"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el padre de Jack?",
+          "answer": "Christian Shephard"
+        },
+        {
+          "text": "En Lost, ¿en qué trabajaba Hurley antes del accidente?",
+          "answer": "En una cadena de pollo frito"
+        },
+        {
+          "text": "En Lost, ¿cuántas temporadas tiene Lost?",
+          "answer": "Seis"
+        },
+        {
+          "text": "En Lost, ¿qué hecho destaca en el final de la tercera temporada?",
+          "answer": "Se revela que las escenas son flashforwards, no flashbacks"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la aerolínea del vuelo que Jack, Kate, Hurley y Sayid toman de regreso a la isla?",
+          "answer": "Ajira Airways"
+        },
+        {
+          "text": "En Lost, ¿cuál es el fenómeno que afecta a los personajes en la quinta temporada?",
+          "answer": "Saltos en el tiempo"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la bomba que se usa en el pasado?",
+          "answer": "Jughead"
+        },
+        {
+          "text": "En Lost, ¿cómo mueren Sun y Jin?",
+          "answer": "Atrapados en un submarino que se inunda"
+        },
+        {
+          "text": "En Lost, ¿qué alias usa Ben cuando los supervivientes lo capturan?",
+          "answer": "Henry Gale"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama el director que dirige el primer capítulo?",
+          "answer": "J. J. Abrams"
+        },
+        {
+          "text": "En Lost, ¿cómo se llama la esposa de Jin?",
+          "answer": "Sun"
+        },
+        {
+          "text": "En Lost, ¿de qué nacionalidad son Sun y Jin?",
+          "answer": "Coreana"
+        },
+        {
+          "text": "En Lost, ¿quién es el padre de Claire?",
+          "answer": "Christian Shephard"
+        },
+        {
+          "text": "En Lost, ¿quién mata a Shannon?",
+          "answer": "Ana Lucía"
         }
       ]
     },
@@ -3686,6 +4598,198 @@ window.DECK = {
         {
           "text": "En Suits, ¿quién se casa con Mike Ross? ",
           "answer": "Rachel Zane"
+        },
+        {
+          "text": "En Suits, ¿en qué ciudad de Estados Unidos transcurre la serie?",
+          "answer": "Nueva York"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el bufete donde trabajan Harvey y Mike al inicio de la serie?",
+          "answer": "Pearson Hardman"
+        },
+        {
+          "text": "En Suits, ¿qué cargo tiene Harvey Specter al comienzo de la serie?",
+          "answer": "Socio principal y \"cerrador\" del bufete"
+        },
+        {
+          "text": "En Suits, ¿qué habilidad especial tiene Mike Ross?",
+          "answer": "Memoria fotográfica (memoria eidética)"
+        },
+        {
+          "text": "En Suits, ¿qué requisito esencial para ser abogado no cumple Mike al ser contratado?",
+          "answer": "No fue a la facultad de derecho ni tiene título"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la socia gerente del bufete al inicio de la serie?",
+          "answer": "Jessica Pearson"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el socio de rostro nervioso y carácter explosivo que rivaliza con Harvey?",
+          "answer": "Louis Litt"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la secretaria de Harvey?",
+          "answer": "Donna Paulsen"
+        },
+        {
+          "text": "En Suits, ¿qué puesto tiene Rachel Zane al comienzo de la serie?",
+          "answer": "Asistente legal (paralegal)"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el mejor amigo de Mike, que lo mete en problemas con drogas?",
+          "answer": "Trevor"
+        },
+        {
+          "text": "En Suits, ¿quién crió a Mike tras la muerte de sus padres?",
+          "answer": "Su abuela"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el socio fundador del bufete cuyo regreso causa conflictos con Jessica?",
+          "answer": "Daniel Hardman"
+        },
+        {
+          "text": "En Suits, ¿a qué ciudad se traslada Jessica Pearson al dejar el bufete?",
+          "answer": "Chicago"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la terapeuta de Harvey?",
+          "answer": "Paula Agard"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el padre de Rachel, un socio de otro bufete?",
+          "answer": "Robert Zane"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la abogada de carácter fuerte que se une al bufete en las últimas temporadas?",
+          "answer": "Samantha Wheeler"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la abogada joven del bufete que ayuda a Louis y Harvey?",
+          "answer": "Katrina Bennett"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Harvey Specter?",
+          "answer": "Gabriel Macht"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Mike Ross?",
+          "answer": "Patrick J. Adams"
+        },
+        {
+          "text": "En Suits, ¿qué actriz interpreta a Rachel Zane?",
+          "answer": "Meghan Markle"
+        },
+        {
+          "text": "En Suits, ¿qué actriz interpreta a Jessica Pearson?",
+          "answer": "Gina Torres"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Louis Litt?",
+          "answer": "Rick Hoffman"
+        },
+        {
+          "text": "En Suits, ¿qué actriz interpreta a Donna Paulsen?",
+          "answer": "Sarah Rafferty"
+        },
+        {
+          "text": "En Suits, ¿en qué cadena de televisión se emitió originalmente la serie?",
+          "answer": "USA Network"
+        },
+        {
+          "text": "En Suits, ¿cuántas temporadas tiene Suits?",
+          "answer": "Nueve"
+        },
+        {
+          "text": "En Suits, ¿en qué año se estrenó Suits?",
+          "answer": "2011"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el fiscal federal que investiga el fraude de Mike?",
+          "answer": "Cameron Dennis"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el fiscal que persigue a Harvey en la quinta temporada?",
+          "answer": "Travis Tanner"
+        },
+        {
+          "text": "En Suits, ¿a qué ciudad se mudan Mike y Rachel en el final?",
+          "answer": "Seattle"
+        },
+        {
+          "text": "En Suits, ¿qué apodo usa Harvey para llamar a Mike?",
+          "answer": "Kid (\"chico\")"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el spin-off de la serie protagonizado por Gina Torres?",
+          "answer": "Pearson"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama el spin-off de 2025 ambientado en Los Ángeles?",
+          "answer": "Suits LA"
+        },
+        {
+          "text": "En Suits, ¿en qué prisión cumple condena Mike?",
+          "answer": "Danbury"
+        },
+        {
+          "text": "En Suits, ¿quién fue el mentor de Harvey?",
+          "answer": "Jessica Pearson"
+        },
+        {
+          "text": "En Suits, ¿qué frase suele decir Harvey sobre sus metas?",
+          "answer": "\"No tengo sueños, tengo metas\""
+        },
+        {
+          "text": "En Suits, ¿cuál es el nombre del bufete tras sumarse Louis como socio principal?",
+          "answer": "Pearson Specter Litt"
+        },
+        {
+          "text": "En Suits, ¿qué cargo ocupa Donna Paulsen en el bufete en las últimas temporadas?",
+          "answer": "Directora de operaciones (COO)"
+        },
+        {
+          "text": "En Suits, ¿cuál es la frase característica de Louis cuando derrota a alguien?",
+          "answer": "\"You just got Litt up\""
+        },
+        {
+          "text": "En Suits, ¿qué acto cometió Daniel Hardman en el bufete que originó su caída?",
+          "answer": "Malversó fondos del bufete"
+        },
+        {
+          "text": "En Suits, ¿qué pena recibe Mike al final de la quinta temporada, tras su juicio?",
+          "answer": "Prisión"
+        },
+        {
+          "text": "En Suits, ¿de qué huye Mike cuando entra por accidente a la entrevista de trabajo de Harvey?",
+          "answer": "De una redada antidrogas"
+        },
+        {
+          "text": "En Suits, ¿cómo ganaba dinero Mike antes de entrar al bufete?",
+          "answer": "Rindiendo exámenes de admisión por otras personas"
+        },
+        {
+          "text": "En Suits, ¿cómo se llama la prometida de Louis, con quien se compromete en la serie?",
+          "answer": "Sheila Sazs"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Robert Zane?",
+          "answer": "Wendell Pierce"
+        },
+        {
+          "text": "En Suits, ¿qué actriz interpreta a Samantha Wheeler?",
+          "answer": "Katherine Heigl"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Alex Williams?",
+          "answer": "Dulé Hill"
+        },
+        {
+          "text": "En Suits, ¿qué actriz interpreta a Katrina Bennett?",
+          "answer": "Amanda Schull"
+        },
+        {
+          "text": "En Suits, ¿qué actor interpreta a Daniel Hardman?",
+          "answer": "David Costabile"
         }
       ]
     },
@@ -3710,6 +4814,190 @@ window.DECK = {
         {
           "text": "¿Qué personaje de Succession es el fundador de Waystar Royco? ",
           "answer": "Logan Roy"
+        },
+        {
+          "text": "En Succession, ¿cómo se llaman los cuatro hijos de Logan Roy?",
+          "answer": "Connor, Kendall, Roman y Siobhan (Shiv)"
+        },
+        {
+          "text": "En Succession, ¿qué cargo tiene Roman Roy en Waystar?",
+          "answer": "Director de operaciones (COO)"
+        },
+        {
+          "text": "En Succession, ¿qué cargo aspira a ocupar Connor, el hijo mayor?",
+          "answer": "Presidente de Estados Unidos"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el esposo de Shiv?",
+          "answer": "Tom Wambsgans"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el primo lejano que trabaja para la familia?",
+          "answer": "Greg Hirsch (Cousin Greg)"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la abogada general de Waystar?",
+          "answer": "Gerri Kellman"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el jefe de seguridad de Logan?",
+          "answer": "Colin"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la mujer con la que se casa Connor?",
+          "answer": "Willa Ferreyra"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la cadena de noticias de Waystar?",
+          "answer": "ATN"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el empresario sueco dueño de GoJo?",
+          "answer": "Lukas Matsson"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la empresa de medios que la familia Pierce controla?",
+          "answer": "Pierce Global Media (PGM)"
+        },
+        {
+          "text": "En Succession, ¿qué le ocurre a Logan al inicio de la primera temporada?",
+          "answer": "Sufre una hemorragia cerebral"
+        },
+        {
+          "text": "En Succession, ¿qué hace Kendall en la rueda de prensa de la segunda temporada?",
+          "answer": "Acusa públicamente a Logan"
+        },
+        {
+          "text": "En Succession, ¿en qué episodio muere Logan Roy?",
+          "answer": "\"Connor's Wedding\""
+        },
+        {
+          "text": "En Succession, ¿dónde muere Logan Roy?",
+          "answer": "En un avión privado, de un ataque"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Logan Roy?",
+          "answer": "Brian Cox"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Kendall Roy?",
+          "answer": "Jeremy Strong"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Roman Roy?",
+          "answer": "Kieran Culkin"
+        },
+        {
+          "text": "En Succession, ¿qué actriz interpreta a Shiv Roy?",
+          "answer": "Sarah Snook"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Tom Wambsgans?",
+          "answer": "Matthew Macfadyen"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Cousin Greg?",
+          "answer": "Nicholas Braun"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Connor Roy?",
+          "answer": "Alan Ruck"
+        },
+        {
+          "text": "En Succession, ¿quién creó la serie?",
+          "answer": "Jesse Armstrong"
+        },
+        {
+          "text": "En Succession, ¿en qué cadena se emite Succession?",
+          "answer": "HBO"
+        },
+        {
+          "text": "En Succession, ¿cuántas temporadas tiene Succession?",
+          "answer": "Cuatro"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la fiesta de cumpleaños que organiza Logan en la primera temporada, famosa por un juego de humillación?",
+          "answer": "Boar on the Floor"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la ex esposa de Kendall?",
+          "answer": "Rava"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el apodo cariñoso con el que se conoce a Tom y Greg?",
+          "answer": "Los hermanos asquerosos (Disgusting Brothers)"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la asistente personal de Logan?",
+          "answer": "Kerry Castellabate"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el hermano de Logan?",
+          "answer": "Ewan Roy"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el inversor que intenta comprar Waystar y es aliado de Kendall?",
+          "answer": "Stewy Hosseini"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la jefa de la familia Pierce?",
+          "answer": "Nan Pierce"
+        },
+        {
+          "text": "En Succession, ¿quién es el CEO de GoJo?",
+          "answer": "Lukas Matsson"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el hijo mayor de Logan?",
+          "answer": "Connor Roy"
+        },
+        {
+          "text": "En Succession, ¿a qué ciudad pertenece la sede de Waystar Royco?",
+          "answer": "Nueva York"
+        },
+        {
+          "text": "En Succession, ¿cómo se llaman los hijos de Kendall?",
+          "answer": "Iverson y Sophie"
+        },
+        {
+          "text": "En Succession, ¿a qué se dedica Shiv al comienzo de la serie?",
+          "answer": "Es consultora política"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el candidato presidencial progresista al que Shiv asesora?",
+          "answer": "Gil Eavis"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama el candidato ultraderechista que gana protagonismo en la elección presidencial?",
+          "answer": "Jeryd Mencken"
+        },
+        {
+          "text": "En Succession, ¿cómo se llama la novia de Roman?",
+          "answer": "Tabitha"
+        },
+        {
+          "text": "En Succession, ¿qué división de Waystar se ve envuelta en un escándalo de abusos y encubrimiento?",
+          "answer": "Los cruceros"
+        },
+        {
+          "text": "En Succession, ¿qué actriz interpreta a Gerri Kellman?",
+          "answer": "J. Smith-Cameron"
+        },
+        {
+          "text": "En Succession, ¿qué actriz interpreta a Willa Ferreyra?",
+          "answer": "Justine Lupe"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Stewy Hosseini?",
+          "answer": "Arian Moayed"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Lukas Matsson?",
+          "answer": "Alexander Skarsgård"
+        },
+        {
+          "text": "En Succession, ¿qué actor interpreta a Colin, el jefe de seguridad de Logan?",
+          "answer": "Scott Nicholson"
         }
       ]
     },
