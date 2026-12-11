@@ -2968,10 +2968,6 @@ window.DECK = {
           "answer": "Jed Mosley"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es la única regla de oro, aparte del nombre, para pertenecer a la banda musical de Marshall en la universidad?",
-          "answer": "Todos deben ser bajistas"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cómo se llama la banda universitaria de Marshall y Brad?",
           "answer": "The Funk, The Whole Funk, and Nothing But The Funk"
         },
@@ -2988,27 +2984,19 @@ window.DECK = {
           "answer": "Superfreakonomics"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre del edificio en Nueva York que Ted Mosby finalmente logra diseñar y construir para GNB?",
-          "answer": "GNB Tower (Torre GNB)"
+          "text": "En How I Met Your Mother, ¿qué edificio diseña Ted y logra construir para el banco GNB?",
+          "answer": "El edificio de Goliath National Bank (GNB)"
         },
         {
           "text": "En How I Met Your Mother, ¿cómo se llama el histórico y deteriorado edificio que Zoey intenta salvar de la demolición de GNB?",
           "answer": "The Arcadian (El Arcadian)"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es el apodo de la mujer con la que Barney se \"casa\" falsamente para complacer a su madre?",
-          "answer": "Betty"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cuál es el nombre del hermano afroamericano y gay de Barney?",
           "answer": "James Stinson"
         },
         {
-          "text": "En How I Met Your Mother, ¿en qué lugar exacto se hace Ted el tatuaje de la mariposa azul tras una noche de borrachera?",
-          "answer": "En la espalda baja (un tramp stamp)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué objeto roba Ted del restaurante \"Carmichael's\" en su primera cita con Robin?",
+          "text": "En How I Met Your Mother, ¿qué objeto roba Ted durante su primera cita con Robin?",
           "answer": "Un corno francés azul"
         },
         {
@@ -3020,10 +3008,6 @@ window.DECK = {
           "answer": "Pausa (Pause)"
         },
         {
-          "text": "En How I Met Your Mother, ¿dónde esconde Lily compulsivamente su inmensa deuda de tarjetas de crédito?",
-          "answer": "En el clóset secreto (Caja de la vergüenza)"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cómo se llama la stripper rusa que resulta ser la doppelganger idéntica de Lily?",
           "answer": "Jasmine"
         },
@@ -3032,28 +3016,12 @@ window.DECK = {
           "answer": "Ginecólogo / Especialista en fertilidad (Dr. John Stangel)"
         },
         {
-          "text": "En How I Met Your Mother, ¿cómo se llama el bar y negocio que Ted y Barney deciden abrir temporalmente en el departamento?",
-          "answer": "Puzzles"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cuál es el nombre del pub irlandés debajo del apartamento donde siempre se juntan?",
           "answer": "MacLaren's Pub"
         },
         {
-          "text": "En How I Met Your Mother, ¿cómo se llama la cabra que Ted encuentra en el baño en su cumpleaños?",
-          "answer": "Missy"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cuál es el título del exitoso primer y único hit pop adolescente de Robin Sparkles en Canadá?",
           "answer": "Let's Go to the Mall"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el compañero adolescente de televisión de Robin que resuelve misterios matemáticos en el espacio?",
-          "answer": "Alan Thicke (y Jessica Glitter)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué canción épica y antigua suena infinitamente cada vez que Marshall maneja su amado auto Fiero?",
-          "answer": "I'm Gonna Be (500 Miles) de The Proclaimers"
         },
         {
           "text": "En How I Met Your Mother, ¿cuál es el nombre completo del primer hijo de Marshall y Lily?",
@@ -3068,28 +3036,12 @@ window.DECK = {
           "answer": "William Zabka"
         },
         {
-          "text": "En How I Met Your Mother, ¿qué famoso presentador de televisión estadounidense organiza la boda oficial entre Barney y Robin?",
-          "answer": "Ninguno oficial, los casa el propio Barney (y luego en la serie la ceremonia es oficiada por un ministro, pero la primera \"boda\" falsa en Atlantic City es oficiada por el capitán de un barco falso... En la verdadera los casa Barney y Marshall). Corrección de seguridad: ¿Quién oficia legalmente la boda de Marshall y Lily? (Barney Stinson)."
-        },
-        {
           "text": "En How I Met Your Mother, ¿cuál es el nombre de la firma de arquitectura independiente que Ted funda en su propio apartamento?",
           "answer": "Mosbius Designs"
         },
         {
           "text": "En How I Met Your Mother, ¿quién de los protagonistas es designado legalmente como el \"Comisionado de la Apuesta de Cachetadas (Slap Bet)\"?",
           "answer": "Lily Aldrin"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el número exacto, casi estadísticamente imposible, que Barney usa para todas sus estadísticas inventadas?",
-          "answer": "83"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el nombre de la chica con \"ojos de loca\" (Crazy Eyes) que rompe los premios de Marshall?",
-          "answer": "Chloe"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la jugada maestra y engañosa del Playbook que Barney usa para proponerle matrimonio a Robin?",
-          "answer": "The Robin"
         },
         {
           "text": "En How I Met Your Mother, ¿cuál es el nombre del alter ego millonario y aventurero que Barney usa y que tiene su propia página web en internet?",
@@ -3100,16 +3052,12 @@ window.DECK = {
           "answer": "Wesleyan University"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es la extravagante y ridícula prenda de vestir que Barney es forzado a usar durante un año tras perder una apuesta?",
-          "answer": "La Corbata de Patitos (Ducky Tie)"
+          "text": "En How I Met Your Mother, ¿qué prenda ridícula debe usar Barney durante una semana tras perder una apuesta?",
+          "answer": "La corbata de patitos (Ducky Tie)"
         },
         {
-          "text": "En How I Met Your Mother, ¿cómo se llama el \"Hombre Desnudo\", el chico que inventó la técnica de desnudarse en la primera cita?",
-          "answer": "Mitch"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el excéntrico millonario ex esposo de Zoey que está obsesionado con los barcos?",
-          "answer": "El Capitán (George van Smoot)"
+          "text": "En How I Met Your Mother, ¿cómo se conoce al ex esposo millonario de Zoey, obsesionado con los barcos?",
+          "answer": "El Capitán"
         },
         {
           "text": "En How I Met Your Mother, ¿qué bebida alcohólica exclusiva y carísima exige Robin beber siempre sin hielo?",
@@ -3128,68 +3076,28 @@ window.DECK = {
           "answer": "You Just Got Slapped"
         },
         {
-          "text": "En How I Met Your Mother, ¿cómo se llama la antigua novia del instituto con la que Ted se reencuentra cíclicamente y siempre termina mal?",
+          "text": "En How I Met Your Mother, ¿cómo se llama la antigua novia de Ted de la universidad con la que se reencuentra una y otra vez?",
           "answer": "Karen"
         },
         {
-          "text": "En How I Met Your Mother, ¿cuál es la fobia irracional que sufre el jefe de Marshall, Arthur Hobbs, que lo hace gritar incontrolablemente?",
-          "answer": "Gritar a sus empleados (o su obsesión por su perro Tugboat)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué famosa figura del pop femenino fue atacada físicamente por Stella en un centro comercial, dejándola vetada?",
-          "answer": "Ninguna (Dato corregido de seguridad). ¿Quién fue la famosa invitada especial que interpretó a Abby, la recepcionista de la clínica de Stella? (Britney Spears)."
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué película de acción ven sagradamente Ted, Marshall y Barney cada vez que están deprimidos o es el Día de San Valentín?",
-          "answer": "Depredador (Predator)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el título del enorme cartel rojo que cuelgan en el departamento cada vez que el grupo debe confrontar a alguien?",
-          "answer": "Intervention (Intervención)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el padre de Lily, que es un creador de juegos de mesa fracasados?",
+          "text": "En How I Met Your Mother, ¿cómo se llama el padre de Lily?",
           "answer": "Mickey Aldrin"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cuál es el número original de cachetadas que Marshall gana el derecho a darle a Barney tras descubrir que Robin era Robin Sparkles?",
-          "answer": "5 cachetadas"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la panadería o repostería en Victoria donde trabaja cuando conoce a Ted?",
-          "answer": "Buttercup Bake Shop"
         },
         {
           "text": "En How I Met Your Mother, ¿cuál es el segundo éxito musical que graba Robin Sparkles en la playa, revelado en la tercera temporada?",
           "answer": "Sandcastles in the Sand"
         },
         {
-          "text": "En How I Met Your Mother, ¿qué idioma habla secretamente Carl el cantinero, lo que le permite entender los insultos de los clientes?",
-          "answer": "Líbano/Árabe"
-        },
-        {
           "text": "En How I Met Your Mother, ¿cómo se llama el \"manual\" de estafas y trucos para ligar mujeres que escribe Barney Stinson?",
           "answer": "The Playbook (El Libro de Jugadas)"
         },
         {
-          "text": "En How I Met Your Mother, ¿qué tipo de comida chatarra está buscando Marshall desesperadamente por todo Nueva York durante un episodio entero?",
-          "answer": "La mejor hamburguesa del mundo"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué frase o regla inmortal inventa Barney que prohíbe las citas con mujeres mayores a una cierta edad si la relación edad/belleza no coincide?",
-          "answer": "La regla de platino"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama el juego inventado por el grupo que consiste en beber cada vez que Robin dice la palabra \"Pero um\" (But um) en su programa de televisión?",
-          "answer": "El juego de beber de Robin Scherbatsky"
+          "text": "En How I Met Your Mother, ¿qué frase de Robin en su programa de televisión da origen a un juego de beber?",
+          "answer": "\"But, um\" (Pero, um)"
         },
         {
           "text": "En How I Met Your Mother, ¿cómo se llama el presentador de noticias compañero de Robin, egocéntrico y famoso por siempre usar frases cliché?",
           "answer": "Sandy Rivers"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿cómo se llama la obra de teatro insufrible y vanguardista que monta Lily para torturar emocionalmente a Barney?",
-          "answer": "Suck It, Lily (Chúpate esa, Lily)"
         },
         {
           "text": "En How I Met Your Mother, ¿cómo se llama la canción principal y grandiosa que Barney interpreta en el episodio especial número 100 defendiendo su vestuario?",
@@ -3198,10 +3106,6 @@ window.DECK = {
         {
           "text": "En How I Met Your Mother, ¿dónde viaja finalmente Lily cuando abandona a Marshall antes de su primera boda y cancela el compromiso?",
           "answer": "A San Francisco (a un programa de arte)"
-        },
-        {
-          "text": "En How I Met Your Mother, ¿qué actor o estrella del pop aparece sorpresivamente como el acompañante de Robin al matrimonio de Barney en la boda imaginaria/chiste?",
-          "answer": "Enrique Iglesias (como Gael)"
         },
         {
           "text": "En How I Met Your Mother, ¿quién es la madre de los hijos de Ted? ",
@@ -3218,6 +3122,58 @@ window.DECK = {
         {
           "text": "En How I Met Your Mother, ¿cuál es el nombre artístico que usaba Robin Scherbatsky cuando era una estrella pop adolescente en Canadá? ",
           "answer": "Robin Sparkles"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quién es el narrador de la historia, que da voz a Ted en el futuro?",
+          "answer": "Bob Saget"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿quiénes son los creadores de la serie?",
+          "answer": "Carter Bays y Craig Thomas"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el libro de reglas de amistad masculina que escribe Barney?",
+          "answer": "The Bro Code (El Código Bro)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuál es la frase de Barney que se completa con \"...wait for it...\"?",
+          "answer": "\"Legen... wait for it... dary\""
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el padre biológico de Barney?",
+          "answer": "Jerome Whittaker"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama la madre de Barney?",
+          "answer": "Loretta Stinson"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué apodo recibe la chica que Ted conoce en una fiesta de Halloween y a la que busca durante años?",
+          "answer": "La Calabaza Sexy (The Slutty Pumpkin)"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué profesión tiene Stella, la prometida de Ted que lo deja en el altar?",
+          "answer": "Dermatóloga"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cómo se llama el padre de Marshall?",
+          "answer": "Marvin Eriksen"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿en qué canal de noticias trabaja Robin al comienzo de la serie?",
+          "answer": "Metro News 1"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿qué actriz interpreta a Tracy McConnell, la Madre?",
+          "answer": "Cristin Milioti"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿cuántas temporadas tiene How I Met Your Mother?",
+          "answer": "Nueve"
+        },
+        {
+          "text": "En How I Met Your Mother, ¿en qué país nació Robin Scherbatsky?",
+          "answer": "Canadá"
         }
       ]
     },
