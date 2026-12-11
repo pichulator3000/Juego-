@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8" />
-<title>Copetapp</title>
+<title>Cabezapp</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#0C0D16" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -346,6 +346,7 @@
   }
   .rosco-letter.correct{ background:var(--success); color:var(--success-ink); border-color:transparent; }
   .rosco-letter.error{ background:var(--danger); color:var(--danger-ink); border-color:transparent; text-decoration:line-through; }
+  .rosco-letter.passed{ background:#FACC15; color:#1B1405; border-color:transparent; }
   .rosco-letter.current{ box-shadow:0 0 0 2px var(--bg), 0 0 0 4px var(--accent); color:var(--text); }
   .rosco-center{ position:absolute; inset:24%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:2px; }
   .rosco-center .who{ font-family:var(--font-display); font-size:1.25rem; font-weight:750; line-height:1.15; }
@@ -399,6 +400,8 @@
 
 <script src="data/deck.js"></script>
 <script src="data/pasapalabra.js"></script>
+<script src="data/pasapalabra-futbol.js"></script>
+<script src="data/pasapalabra-disney.js"></script>
 <script>
 (function(){
   'use strict';
@@ -406,6 +409,13 @@
   var DECK = window.DECK || {};
   var TRIVIA = DECK.trivia || {};
   var PASAPALABRA_WORDS = window.PASAPALABRA_WORDS || {};
+  var PASA_SETS = { normal: PASAPALABRA_WORDS, futbol: window.PASAPALABRA_FUTBOL || {}, disney: window.PASAPALABRA_DISNEY || {} };
+  var PASA_TYPES = [
+    { key: 'normal', name: 'Normal', icon: '🔤', color: 'var(--cyan)' },
+    { key: 'futbol', name: 'Fútbol', icon: '⚽', color: 'var(--success)' },
+    { key: 'disney', name: 'Disney y Pixar', icon: '🏰', color: 'var(--violet)' }
+  ];
+  function pasaTypeName(k){ var t = PASA_TYPES.filter(function(x){ return x.key === k; })[0]; return t ? t.name : ''; }
   var LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   var AVATAR_COLORS = ['var(--accent)', 'var(--cyan)', 'var(--pink)', 'var(--violet)', 'var(--lime)', '#F59E73'];
   var MAX_TOPICS = 6;
@@ -424,7 +434,8 @@
     screen: 'home',            // home | setup | ajustes | play
     selectedMode: null,        // cultura | pasapalabra
     players: [],
-    settings: { culturaDamage: 20, pasapalabraTime: 120 },
+    settings: { culturaDamage: 20, pasapalabraTime: 180 },
+    pasaType: 'normal',        // normal | futbol | disney
     modoHistoria: false,
     modoPapu: false,
     trucoMensaje: '',
@@ -504,14 +515,15 @@
     return String(answer || '').trim().toLowerCase()
       .replace(/ñ/g, '\u0001').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\u0001/g, 'ñ');
   }
+  function pasaUsedKey(){ return PASA_USED_KEY + (state.pasaType && state.pasaType !== 'normal' ? '_' + state.pasaType : ''); }
   function loadPasaUsed(){
     try {
-      var raw = JSON.parse(localStorage.getItem(PASA_USED_KEY) || '{}');
+      var raw = JSON.parse(localStorage.getItem(pasaUsedKey()) || '{}');
       return (raw && typeof raw === 'object') ? raw : {};
     } catch(e){ return {}; }
   }
   function savePasaUsed(used){
-    try { localStorage.setItem(PASA_USED_KEY, JSON.stringify(used)); } catch(e){}
+    try { localStorage.setItem(pasaUsedKey(), JSON.stringify(used)); } catch(e){}
   }
   // Devuelve { letra: [palabra jugador 0, palabra jugador 1, ...] }. Prioriza palabras
   // nunca jugadas en este dispositivo; al agotarse una letra, reinicia solo esa letra.
@@ -520,7 +532,7 @@
     var result = {};
     letters.forEach(function(l){
       var seen = {};
-      var pool = (PASAPALABRA_WORDS[l] || []).filter(function(q){
+      var pool = ((PASA_SETS[state.pasaType] || PASAPALABRA_WORDS)[l] || []).filter(function(q){
         var k = pasaWordKey(q && q.answer);
         if (!k || seen[k]) return false;
         seen[k] = true;
@@ -575,7 +587,7 @@
     var r = state.roscos[state.turn];
     for (var i = 1; i <= r.questions.length; i++){
       var idx = (r.currentIndex + i) % r.questions.length;
-      if (r.questions[idx].status === 'pending'){ r.currentIndex = idx; return true; }
+      if (r.questions[idx].status === 'pending'){ r.currentIndex = idx; r.questions[idx].passed = false; return true; }
     }
     return false;
   }
@@ -679,7 +691,7 @@
       '<section class="screen home">' +
         '<div class="brand">' +
           '<div class="brand-mark" aria-hidden="true">C</div>' +
-          '<h1>Copetapp</h1>' +
+          '<h1>Cabezapp</h1>' +
         '</div>' +
         '<div><h2 class="section-title" style="margin-bottom:10px;">Elige un modo</h2><div class="mode-list">' + cards + '</div></div>' +
       '</section>';
@@ -738,6 +750,24 @@
     '</fieldset>';
   }
 
+  function renderPasaTypePicker(){
+    var tiles = PASA_TYPES.map(function(t){
+      var set = PASA_SETS[t.key] || {};
+      var n = Object.keys(set).reduce(function(sum, k){ return sum + (set[k] ? set[k].length : 0); }, 0);
+      var checked = state.pasaType === t.key;
+      return '<label class="topic" style="--topic-color:' + t.color + '">' +
+        '<input class="visually-hidden" type="radio" name="pasa-type" data-action="set-pasa-type" data-type="' + t.key + '"' + (checked ? ' checked' : '') + ' />' +
+        '<span class="topic-icon" aria-hidden="true">' + t.icon + '</span>' +
+        '<span class="topic-name">' + esc(t.name) + '<span class="topic-count">' + n + ' palabras</span></span>' +
+        '<span class="topic-check" aria-hidden="true">' + icon('check') + '</span>' +
+      '</label>';
+    }).join('');
+    return '<fieldset class="section" style="border:0; padding:0; margin-inline:0; min-width:0;">' +
+      '<legend class="section-head" style="width:100%; padding:0;"><span class="section-title">Tipo de pasapalabra</span></legend>' +
+      '<div class="topics" style="grid-template-columns:repeat(1, minmax(0,1fr));">' + tiles + '</div>' +
+    '</fieldset>';
+  }
+
   function renderSetup(){
     var mode = MODES[state.selectedMode];
     var chips = state.players.map(function(p, i){
@@ -760,6 +790,7 @@
           (chips ? '<ul class="chips" style="list-style:none; padding:0; margin-block-end:0;">' + chips + '</ul>' : '<p class="help">Escribe un nombre y toca + para sumar jugadores.</p>') +
         '</div>' +
         (state.selectedMode === 'cultura' ? renderTopicPicker() : '') +
+        (state.selectedMode === 'pasapalabra' ? renderPasaTypePicker() : '') +
         (state.selectedMode === 'pasapalabra'
           ? '<p class="mode-note">Cada jugador tiene su propio rosco de 26 letras y <strong>' + formatTime(state.settings.pasapalabraTime) + '</strong> de tiempo. Quien sostiene el teléfono lee la definición y marca la respuesta.</p>'
           : '') +
@@ -881,6 +912,7 @@
     var letters = r.questions.map(function(q, i){
       var cls = q.status === 'correct' ? ' correct' : q.status === 'error' ? ' error' : '';
       if (i === r.currentIndex && q.status === 'pending') cls += ' current';
+      else if (q.status === 'pending' && q.passed) cls += ' passed';
       return '<span class="rosco-letter' + cls + '" style="--a:' + (i / r.questions.length * 360 - 90) + 'deg">' + q.letter + '</span>';
     }).join('');
     return '<div class="rosco" role="img" aria-label="Rosco: ' + c.correct + ' aciertos, ' + c.error + ' errores, ' + c.pending + ' pendientes">' + letters +
@@ -890,7 +922,7 @@
   }
 
   function renderPasapalabraPlay(){
-    var bar = topbar({ back: 'leave-game', backLabel: 'Salir de la partida', pill: 'Pasapalabra' });
+    var bar = topbar({ back: 'leave-game', backLabel: 'Salir de la partida', pill: 'Pasapalabra' + (state.pasaType !== 'normal' ? ' · ' + esc(pasaTypeName(state.pasaType)) : '') });
     var allFinished = state.roscos.every(function(r){ return r.finished; });
     if (allFinished){
       var board = state.roscos.map(function(r, i){
@@ -1004,7 +1036,7 @@
           currentIndex: 0, active: false, finished: false
         };
       });
-      var time = Number(state.settings.pasapalabraTime) || 120;
+      var time = Number(state.settings.pasapalabraTime) || 180;
       state.playerTimers = state.players.map(function(){ return time; });
     }
     go('play');
@@ -1039,6 +1071,9 @@
       var min = Number(t.min), max = Number(t.max);
       if (Number.isFinite(v)) state.settings[field] = Math.min(max, Math.max(min, v));
       t.value = state.settings[field];
+    } else if (action === 'set-pasa-type'){
+      state.pasaType = t.getAttribute('data-type');
+      render();
     } else if (action === 'toggle-topic'){
       var topic = t.getAttribute('data-topic');
       if (t.checked && state.selectedTopics.length < MAX_TOPICS) state.selectedTopics.push(topic);
@@ -1093,6 +1128,7 @@
     else if (action === 'pasa-error' || action === 'pasa-pasapalabra'){
       var r2 = state.roscos[state.turn];
       r2.questions[r2.currentIndex].status = action === 'pasa-error' ? 'error' : 'pending';
+      r2.questions[r2.currentIndex].passed = action === 'pasa-pasapalabra';
       if (action === 'pasa-error') checkRoscoEnd();
       nextRoscoPlayer();
     }

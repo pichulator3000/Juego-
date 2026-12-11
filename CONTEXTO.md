@@ -1,10 +1,10 @@
-# Copetapp — contexto técnico
+# Cabezapp — contexto técnico
 
 Este documento explica cómo está construida la app y cómo mantenerla. Está pensado para que cualquiera (tú, otra sesión de Claude, otra persona) pueda retomar el proyecto sin tener que releer todo el historial de chat.
 
 ## Qué es
 
-Copetapp es una web app de juegos para previas/fiestas, pensada para iPhone. Flujo: se agregan jugadores, se activan modos (Fútbol / Disco) y se indica si hay cartas, y luego se juega por turnos tocando una carta que se voltea y revela un reto, pregunta o juego.
+Cabezapp es una web app de juegos para previas/fiestas, pensada para iPhone. Flujo: se agregan jugadores, se activan modos (Fútbol / Disco) y se indica si hay cartas, y luego se juega por turnos tocando una carta que se voltea y revela un reto, pregunta o juego.
 
 ## Estructura de archivos
 
