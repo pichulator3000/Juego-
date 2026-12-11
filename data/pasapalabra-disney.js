@@ -81,10 +81,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Atlántica"
   },
   {
-   "text": "Empieza con A. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
    "text": "Empieza con A. Abuela y matriarca de los Madrigal en Encanto.",
    "answer": "Alma"
   },
@@ -399,10 +395,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Daisy"
   },
   {
-   "text": "Empieza con D. Estudio fundado por Walt, hogar de Mickey.",
-   "answer": "Disney"
-  },
-  {
    "text": "Empieza con D. Hormiga joven de Bichos.",
    "answer": "Dot"
   }
@@ -449,10 +441,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Eric"
   },
   {
-   "text": "Empieza con E. Cantante legendario de Coco, ídolo de Miguel.",
-   "answer": "Ernesto de la Cruz"
-  },
-  {
    "text": "Empieza con E. Película de 1994 sobre Simba.",
    "answer": "El Rey León"
   },
@@ -491,10 +479,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con E. Nombre real de Flynn Rider.",
    "answer": "Eugene"
-  },
-  {
-   "text": "Empieza con E. Cantante ídolo de Miguel.",
-   "answer": "Ernesto"
   },
   {
    "text": "Empieza con E. Hermano de Remy que come sin parar.",
@@ -605,14 +589,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Gastón"
   },
   {
-   "text": "Empieza con G. Cantante pop de Zootopia.",
-   "answer": "Gazelle"
-  },
-  {
-   "text": "Empieza con G. Muñeca de Toy Story 4 con voz defectuosa.",
-   "answer": "Gabby Gabby"
-  },
-  {
    "text": "Empieza con G. Espíritu de la lámpara de Aladdin.",
    "answer": "Genio"
   },
@@ -639,6 +615,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con G. Auto villano de Cars 2.",
    "answer": "Grem"
+  },
+  {
+   "text": "Empieza con G. Muñeca antigua de Toy Story 4.",
+   "answer": "Gabby Gabby"
   },
   {
    "text": "Empieza con G. Pez líder del acuario del dentista.",
@@ -997,10 +977,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Skinner"
   },
   {
-   "text": "Contiene la K. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
    "text": "Contiene la K. Mandril sabio que guía a Simba.",
    "answer": "Rafiki"
   },
@@ -1071,6 +1047,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la K. Juguete hecho de un tenedor.",
    "answer": "Forky"
+  },
+  {
+   "text": "Contiene la K. Hormiga inventora de Bichos.",
+   "answer": "Flik"
   }
  ],
  "L": [
@@ -1097,10 +1077,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con L. Candelabro parlante.",
    "answer": "Lumière"
-  },
-  {
-   "text": "Empieza con L. Película de 1989 sobre una joven que cambia su voz por piernas.",
-   "answer": "La Sirenita"
   },
   {
    "text": "Empieza con L. Película Pixar de una familia de superhéroes.",
@@ -1149,10 +1125,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con L. Auto antiguo de Radiador Springs.",
    "answer": "Lizzie"
-  },
-  {
-   "text": "Empieza con L. Compositor de las canciones de Moana y Encanto.",
-   "answer": "Lin-Manuel Miranda"
   },
   {
    "text": "Empieza con L. Película del castillo encantado y la rosa.",
@@ -1437,10 +1409,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Oogie Boogie"
   },
   {
-   "text": "Empieza con O. Ciudad de Florida de Walt Disney World.",
-   "answer": "Orlando"
-  },
-  {
    "text": "Empieza con O. Robot gigante de Síndrome.",
    "answer": "Omnidroide"
   }
@@ -1549,10 +1517,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con P. Pueblo italiano de Luca.",
    "answer": "Portorosso"
-  },
-  {
-   "text": "Empieza con P. Estudio de Toy Story, Up y Coco.",
-   "answer": "Pixar"
   },
   {
    "text": "Empieza con P. Plumero que se enamora de Lumière.",
@@ -1839,10 +1803,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con S. Nutria cuyo marido desaparece en Zootopia.",
    "answer": "Sra. Nutriales"
-  },
-  {
-   "text": "Empieza con S. Cantante colombiana que dio voz a Gazelle.",
-   "answer": "Shakira"
   }
  ],
  "T": [
@@ -1923,23 +1883,11 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Trixie"
   },
   {
-   "text": "Empieza con T. Actor que da voz a Woody en inglés.",
-   "answer": "Tom Hanks"
-  },
-  {
-   "text": "Empieza con T. Actor que da voz a Buzz en inglés.",
-   "answer": "Tim Allen"
-  },
-  {
    "text": "Empieza con T. Emoción morada de Intensa-Mente.",
    "answer": "Temor"
   }
  ],
  "U": [
-  {
-   "text": "Empieza con U. Bruja del mar que le quita la voz a Ariel.",
-   "answer": "Úrsula"
-  },
   {
    "text": "Empieza con U. Precuela donde Mike y Sulley se conocen.",
    "answer": "Universidad de Monstruos"
@@ -1951,6 +1899,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con U. Película del anciano con globos.",
    "answer": "Up"
+  },
+  {
+   "text": "Empieza con U. Bruja del mar.",
+   "answer": "Úrsula"
   },
   {
    "text": "Empieza con U. Canción de Ernesto de la Cruz en Coco.",
@@ -2017,10 +1969,6 @@ window.PASAPALABRA_DISNEY = {
  ],
  "W": [
   {
-   "text": "Empieza con W. Director de Monsters S.A.",
-   "answer": "Waternoose"
-  },
-  {
    "text": "Empieza con W. Joven de agua de Elemental.",
    "answer": "Wade Ripple"
   },
@@ -2043,10 +1991,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con W. Pingüino de juguete de Toy Story 2.",
    "answer": "Wheezy"
-  },
-  {
-   "text": "Empieza con W. Fundador del estudio de Mickey.",
-   "answer": "Walt Disney"
   },
   {
    "text": "Empieza con W. Empresario de Los Increíbles 2.",
@@ -2117,10 +2061,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con X. Raza de perro mexicana de Dante.",
    "answer": "Xoloitzcuintle"
-  },
-  {
-   "text": "Contiene la X. Estudio de Toy Story, Up y Coco.",
-   "answer": "Pixar"
   },
   {
    "text": "Contiene la X. Villano de Cars 2.",
@@ -2213,10 +2153,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Andy"
   },
   {
-   "text": "Contiene la Y. Actor que dio voz a Heihei en Moana.",
-   "answer": "Alan Tudyk"
-  },
-  {
    "text": "Contiene la Y. Líder de los hunos y villano de Mulan.",
    "answer": "Shan Yu"
   },
@@ -2257,10 +2193,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Barley"
   },
   {
-   "text": "Contiene la Y. Muñeca de Toy Story 4 con voz defectuosa.",
-   "answer": "Gabby Gabby"
-  },
-  {
    "text": "Contiene la Y. Pez azul de memoria muy corta.",
    "answer": "Dory"
   },
@@ -2271,10 +2203,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Y. Novia de Donald.",
    "answer": "Daisy"
-  },
-  {
-   "text": "Contiene la Y. Estudio fundado por Walt, hogar de Mickey.",
-   "answer": "Disney"
   },
   {
    "text": "Contiene la Y. Película de 1994 sobre Simba.",
@@ -2313,6 +2241,10 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Taffyta"
   },
   {
+   "text": "Contiene la Y. Muñeca antigua de Toy Story 4.",
+   "answer": "Gabby Gabby"
+  },
+  {
    "text": "Contiene la Y. Perro torpe amigo de Mickey.",
    "answer": "Goofy"
   },
@@ -2339,6 +2271,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Y. Ratón símbolo de Disney, creado en 1928.",
    "answer": "Mickey"
+  },
+  {
+   "text": "Contiene la Y. Ciudad de Big Hero 6.",
+   "answer": "San Fransokyo"
+  },
+  {
+   "text": "Contiene la Y. Canción de Elsa en Frozen.",
+   "answer": "Libre soy"
   }
  ],
  "Z": [
@@ -2387,10 +2327,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Tarzán"
   },
   {
-   "text": "Contiene la Z. Cantante pop de Zootopia.",
-   "answer": "Gazelle"
-  },
-  {
    "text": "Contiene la Z. Entrenadora de Rayo McQueen en Cars 3.",
    "answer": "Cruz Ramírez"
   },
@@ -2417,10 +2353,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Z. Emperador convertido en llama.",
    "answer": "Kuzco"
-  },
-  {
-   "text": "Contiene la Z. Cantante legendario de Coco, ídolo de Miguel.",
-   "answer": "Ernesto de la Cruz"
   },
   {
    "text": "Contiene la Z. Joven monarca convertido en llama.",
