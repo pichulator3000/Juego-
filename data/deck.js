@@ -2340,8 +2340,8 @@ window.DECK = {
           "answer": "Samuel L. Jackson"
         },
         {
-          "text": "En Jurassic Park, ¿qué icónico dinosaurio salva accidental pero espectacularmente a los protagonistas humanos de ser devorados por los raptores en la sala principal de fósiles en el final de la película?",
-          "answer": "El Tiranosaurio Rex (T-Rex)"
+          "text": "En Jurassic Park, ¿qué dinosaurio irrumpe en la sala de fósiles y salva a los protagonistas de los raptores en el final?",
+          "answer": "El Tiranosaurio Rex"
         },
         {
           "text": "En Jurassic Park, ¿qué enorme y desprendida pancarta de lona pintada cae lentamente al suelo sobre los dinosaurios peleando en el clímax final del centro de visitantes?",
@@ -2356,60 +2356,36 @@ window.DECK = {
           "answer": "Colocando gotas de agua con la mano en su brazo desnudo para ver cómo tomaban rutas impredecibles por el caos microscópico"
         },
         {
-          "text": "En Jurassic Park, ¿cómo logra Dennis Nedry esquivar las sospechas inmediatas de los demás empleados sobre su desconexión de seguridad al salir hacia el puerto robando los embriones por la noche y en la tormenta oscura?",
-          "answer": "Grabó un mensaje y un loop en la computadora del centro principal diciendo que debía comprar un snack por unos minutos"
+          "text": "En Jurassic Park, ¿dentro de qué objeto camufla Dennis Nedry los embriones que roba?",
+          "answer": "Un bote de crema de afeitar"
         },
         {
           "text": "En Jurassic Park, ¿qué objeto del Dr. Grant cae frente a los raptores para despistarlos en el techo de ventilación interior del Centro de Visitantes mientras Lex se arrastra para escapar?",
           "answer": "Su bota resbalando por la trampilla del techo falso hacia los dientes"
         },
         {
-          "text": "En Jurassic Park, ¿cuál es el pequeño animal que se escurre sobre los asientos y parabrisas del helicóptero de InGen del empresario Hammond al inicio volando hacia Isla Nublar causando mareos nerviosos en el asustadizo abogado en el viaje?",
-          "answer": "Son vacas siendo llevadas atadas y suspendidas para alimentar al T-Rex (Nota: es un chiste de redacción, la respuesta de helicóptero no hay, es una pregunta falsa de prueba, lo que hay es el abogado Gennaro en balsa, la verdadera es que al inicio del viaje a isla Nublar vuelan en helicóptero y los cinturones de Grant son dos hembras)"
+          "text": "En Jurassic Park, ¿qué frase repite Ian Malcolm durante la persecución del T-Rex en el jeep?",
+          "answer": "\"Must go faster\" (más rápido)"
         },
         {
-          "text": "En Jurassic Park, ¿qué gracioso y premonitorio problema descubre el paleontólogo Alan Grant con las hebillas de su cinturón de seguridad en el helicóptero descendiendo al parque, que lo obliga a atarlos en un nudo manual?",
-          "answer": "Se da cuenta de que le dieron dos extremos \"hembra\" y no tienen cierre de unión (prefigurando que la naturaleza se abre camino a pesar de ser todos hembras)"
+          "text": "En Jurassic Park, ¿cómo se llaman los dinosaurios en estampida que ven Grant, Tim y Lex mientras el T-Rex caza?",
+          "answer": "Gallimimus"
         },
         {
-          "text": "En Jurassic Park, ¿qué criatura extinta y prehistórica no es un dinosaurio real, sino un gran saurio volador escamoso primitivo, pero que en esta película primera se ve brevemente cruzar el atardecer marítimo volando a lo lejos cuando escapan?",
-          "answer": "Un Pteranodon (o Pterodáctilo)"
+          "text": "En Jurassic Park, ¿quién aparece en la pantalla diciendo \"Ah ah ah, no dijiste la palabra mágica\"?",
+          "answer": "Dennis Nedry"
         },
         {
-          "text": "En Jurassic Park, ¿qué hace Ian Malcolm mientras está acostado dolorido y convaleciente atrás del jeep durante la violenta persecución de alta velocidad con el Tiranosaurio corriendo tras ellos gruñendo al vidrio?",
-          "answer": "Sufre desesperado gritando e indicándole a Muldoon apuradamente \"Must go faster\" (\"Debemos ir más rápido\") a través de los espejos"
+          "text": "En Jurassic Park, ¿qué fenómeno climático se acerca a la isla la noche del robo de Nedry?",
+          "answer": "Una tormenta tropical"
         },
         {
-          "text": "En Jurassic Park, ¿cómo averigua la pálida joven Lex que un raptor feroz que ven detrás de un cristal metálico de cocina no era el real en posición ataque si no su simple y falso reflejo de acrílico liso?",
-          "answer": "Ve el reflejo distorsionado y luego el real choca torpemente su cuerpo ciego estrellándose bruscamente contra las chapas metálicas lisas brillantes"
+          "text": "En Jurassic Park, ¿a quiénes protege Alan Grant al final, pese a que al principio no le gustaban los niños?",
+          "answer": "A Tim y Lex"
         },
         {
-          "text": "En Jurassic Park, ¿qué inmenso árbol y alta planta prehistórica le sorprende profundamente identificar de un vistazo y tocar asombrada la paleobotánica Sattler en la primera toma bajando del todoterreno porque sabe que está extinta desde la época mesozoica?",
-          "answer": "Un helecho prehistórico extinto (Veriforman)"
-        },
-        {
-          "text": "En Jurassic Park, ¿qué gran grupo de ágiles y rápidos dinosaurios omnívoros que corren en gran manada cruzando despavoridos pastizales verdes observan aterrados y saltan los niños frente a ellos escapando con pánico por un gran y hambriento depredador cazando en el claro?",
-          "answer": "Los Gallimimus"
-        },
-        {
-          "text": "En Jurassic Park, ¿quién dice burlonamente en una famosa grabación de computadora la icónica línea arrogante y grosera de \"Ah ah ah, no dijiste la palabra mágica\" como pantalla de denegación de sistema y burla de password para frenar de enojo a Ray Arnold?",
-          "answer": "El gordo informático saboteador Dennis Nedry en la pantalla animada riendo"
-        },
-        {
-          "text": "En Jurassic Park, ¿cómo logra salir de su trampa paralizada por pánico Timmy de la inmensa valla metálica de miles de voltios luego que se electrifica casi matándolo al reinicio del sistema letal de los fusibles encendidos desde lejos por la angustiada doctora Sattler?",
-          "answer": "Recibe una fuerte descarga eléctrica masiva volando despedido a varios metros al vacío quemado y con el pelo erizado humeante casi perdiendo pulso cayendo sobre el pecho asustado del paleontólogo protector que estaba abajo con la pequeña niña gritando"
-        },
-        {
-          "text": "En Jurassic Park, ¿cuál es el gran desastre y huracán destructivo climatológico tropical violento real de lluvia oscura que en la trama de la historia se desata para causar la evacuación prematura del equipo y acelerar el caos trágico para huir a los barcos?",
-          "answer": "Un ciclón/tormenta tropical profunda con vientos (Ciclón o tifón costero del pacífico sur tropical muy violento categoría alta en Centroamérica llamado el Tifón o tormenta)"
-        },
-        {
-          "text": "En Jurassic Park, ¿a quién rescata y abraza protectoramente de nuevo para cuidarlos en el avión el gruñón paleontólogo que, paradójicamente al inicio odiaba, mostrando un final paternal y con compasión heroica mientras vuela la vista por la ventana a los hermosos pájaros reales descendiendo de dinosaurios evolutivos en mar libre pacífico al atardecer escapando sanos del desastre?",
-          "answer": "A los niños (Tim y Lex)"
-        },
-        {
-          "text": "En Jurassic Park, ¿qué icónico objeto natural redondo fosilizado de colección y de color ámbar en la punta gruesa de un elegante y fino bastón usa para apoyar su cojera cansada el rico anciano Hammond para presentarse todo el film?",
-          "answer": "Un trozo ámbar puro resinoso cristalizado dorado con un pequeño insecto prehistórico mosquito visible inmerso atrapado al interior del báculo viejo del millonario blanco"
+          "text": "En Jurassic Park, ¿qué lleva en la punta de su bastón John Hammond?",
+          "answer": "Un mosquito atrapado en ámbar"
         }
       ]
     },
@@ -3284,7 +3260,7 @@ window.DECK = {
           "answer": "Nora Tyler Bing"
         },
         {
-          "text": "En Friends, ¿qué profesión falsa usa Chandler para impresionar a un chico para Phoebe que resulta estar casado? (Corrección) ¿Cuál era el trabajo original e incomprensible de Chandler antes de renunciar en la temporada 9?",
+          "text": "En Friends, ¿en qué trabajaba Chandler antes de renunciar en la temporada 9?",
           "answer": "Análisis estadístico y reconfiguración de datos"
         },
         {
@@ -3414,10 +3390,6 @@ window.DECK = {
         {
           "text": "En Friends, ¿qué animal del zoológico de San Diego obligan a transportar en un vuelo a Ross como castigo tras perder los estribos por su sándwich?",
           "answer": "Ninguno (es suspendido). Dato exacto: ¿Qué le escribió Ross a la nota de su sándwich de pavo en el trabajo? (The Moist Maker / El Hacedor de Humedad)."
-        },
-        {
-          "text": "En Friends, ¿cuál es el apodo secreto o identidad de superhéroe que Phoebe inventó que tenía de niña tras ver cómics?",
-          "answer": "Supergirl no, Phoebe no tenía superhéroe. Dato exacto: ¿A qué cantante famoso cree Phoebe que es su padre debido a una mentira de su abuela? (El hombre de los comerciales de perfume/Goma de mascar o Einstein). Es Albert Einstein en la foto."
         },
         {
           "text": "En Friends, ¿cómo se llama el antiguo novio de Monica, mucho mayor que ella e íntimo amigo de su padre, que era oftalmólogo?",
@@ -5922,8 +5894,8 @@ window.DECK = {
           "answer": "Abrir y ser dueña de su propio restaurante"
         },
         {
-          "text": "En Alicia en el País de las Maravillas, ¿qué frase ansiosa sobre el tiempo repite constantemente el atareado animal con reloj de bolsillo que la niña sigue por la madriguera al principio de la historia?",
-          "answer": "\"¡Llego tarde, llego tarde!\" (o \"¡Me voy, me voy, voy tarde, ya me voy!\")"
+          "text": "En Alicia en el País de las Maravillas, ¿qué frase repite constantemente el Conejo Blanco?",
+          "answer": "\"¡Llego tarde, llego tarde!\""
         },
         {
           "text": "En Enredados, ¿qué nombre falso adopta inicialmente el apuesto ladrón del reino que roba la corona de la princesa desaparecida?",
@@ -7122,7 +7094,7 @@ window.DECK = {
           "answer": "Guillermo Farré"
         },
         {
-          "text": "¿Contra qué equipo mexicano perdió Boca Juniors su racha invicta de 40 partidos al mando de Carlos Bianchi en la Libertadores 1999?\", \"answer\": \"No jugó contra mexicanos en 1999. El equipo que le quitó el invicto en torneos locales fue Independiente.\" },\r\n{ text: \"¿Qué equipo fundado en 1904 y apodado 'El Bicho' es conocido como el Semillero del Mundo en Argentina?",
+          "text": "¿Qué equipo argentino, fundado en 1904 y apodado \"El Bicho\", es conocido como el Semillero del Mundo?",
           "answer": "Argentinos Juniors"
         },
         {
@@ -7458,7 +7430,7 @@ window.DECK = {
           "answer": "Marcelo Bielsa"
         },
         {
-          "text": "¿Quién es el único futbolista en la historia en ganar el Balón de Oro jugando para el FC Barcelona que no fue ni Messi ni Ronaldinho ni Rivaldo ni Stoichkov?\", \"answer\": \"Luis Suárez Miramontes\" },\r\n{ text: \"¿Qué famoso delantero brasileño brilló con el número 9 en el Real Madrid y fue ovacionado por Old Trafford tras un hat-trick en 2003?",
+          "text": "¿Qué delantero brasileño con el número 9 en el Real Madrid fue ovacionado en Old Trafford tras un hat-trick en 2003?",
           "answer": "Ronaldo Nazário"
         },
         {
