@@ -3052,7 +3052,7 @@ window.DECK = {
           "answer": "Wesleyan University"
         },
         {
-          "text": "En How I Met Your Mother, ¿qué prenda ridícula debe usar Barney durante un año tras perder una apuesta?",
+          "text": "En How I Met Your Mother, ¿qué prenda ridícula debía usar Barney durante un año como castigo por perder una apuesta?",
           "answer": "La corbata de patitos (Ducky Tie)"
         },
         {
