@@ -69,10 +69,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Axiom"
   },
   {
-   "text": "Empieza con A. Amigo de Luca.",
-   "answer": "Alberto"
-  },
-  {
    "text": "Empieza con A. Robot piloto de WALL-E.",
    "answer": "Auto"
   },
@@ -407,10 +403,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Din Don"
   },
   {
-   "text": "Empieza con D. Compañero de Oozma Kappa que es vendedor ya mayor.",
-   "answer": "Don Carlton"
-  },
-  {
    "text": "Empieza con D. Sobrina del dentista que sacude las bolsas de peces.",
    "answer": "Darla"
   }
@@ -463,10 +455,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con E. Ídolo musical de Lilo.",
    "answer": "Elvis"
-  },
-  {
-   "text": "Empieza con E. Joven monarca convertido en llama.",
-   "answer": "Emperador Kuzco"
   },
   {
    "text": "Empieza con E. Heroína de cuerpo elástico, madre de los Increíbles.",
@@ -661,16 +649,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Gaviotas"
   },
   {
-   "text": "Empieza con G. Consejero de Aladdin.",
-   "answer": "Gran Visir"
-  },
-  {
    "text": "Empieza con G. Ave que aconseja a Ariel.",
    "answer": "Gaviota"
-  },
-  {
-   "text": "Empieza con G. Troll anciano que cura a Anna.",
-   "answer": "Gran Pabbie"
   },
   {
    "text": "Empieza con G. Ladrón que muere al intentar entrar a la cueva antes que Aladdin.",
@@ -753,10 +733,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con H. Decana de Monsters University.",
    "answer": "Hardscrabble"
-  },
-  {
-   "text": "Empieza con H. Pulpo de siete tentáculos.",
-   "answer": "Hank"
   },
   {
    "text": "Empieza con H. Apellido de la coneja policía.",
@@ -851,10 +827,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Jumba"
   },
   {
-   "text": "Empieza con J. Búfalo jefe de policía.",
-   "answer": "Jefe Bogo"
-  },
-  {
    "text": "Empieza con J. Vaquera de Toy Story 2.",
    "answer": "Jessie"
   },
@@ -893,10 +865,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con J. Camarón limpiador del acuario.",
    "answer": "Jacques"
-  },
-  {
-   "text": "Empieza con J. Padre de Moana.",
-   "answer": "Jefe Tui"
   },
   {
    "text": "Empieza con J. Princesa de Agrabah que rechaza casarse por obligación.",
@@ -1081,10 +1049,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Duke Caboom"
   },
   {
-   "text": "Contiene la K. Joven monarca convertido en llama.",
-   "answer": "Emperador Kuzco"
-  },
-  {
    "text": "Contiene la K. Comerciante con sauna en Frozen.",
    "answer": "Oaken"
   },
@@ -1123,10 +1087,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la K. Frase de El Rey León que significa \"sin preocupaciones\".",
    "answer": "Hakuna Matata"
-  },
-  {
-   "text": "Contiene la K. Pulpo de siete tentáculos.",
-   "answer": "Hank"
   },
   {
    "text": "Contiene la K. Perro de resorte de Toy Story.",
@@ -1289,10 +1249,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Meeko"
   },
   {
-   "text": "Empieza con M. Villana que secuestra a Rapunzel.",
-   "answer": "Madre Gothel"
-  },
-  {
    "text": "Empieza con M. Monstruo verde de un solo ojo.",
    "answer": "Mike Wazowski"
   },
@@ -1325,10 +1281,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Mictlán"
   },
   {
-   "text": "Empieza con M. Tatarabuela de Miguel.",
-   "answer": "Mamá Imelda"
-  },
-  {
    "text": "Empieza con M. Gigante de nieve de Frozen.",
    "answer": "Malvavisco"
   },
@@ -1351,10 +1303,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con M. Novia de Mickey.",
    "answer": "Minnie"
-  },
-  {
-   "text": "Empieza con M. Bisabuela de Miguel que ha olvidado a su padre.",
-   "answer": "Mamá Coco"
   },
   {
    "text": "Empieza con M. Ciudad de los monstruos.",
@@ -1525,10 +1473,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con P. Troll anciano que cura a Anna.",
    "answer": "Pabbie"
-  },
-  {
-   "text": "Empieza con P. Villano de Cars 2.",
-   "answer": "Profesor Z"
   },
   {
    "text": "Empieza con P. Restaurante al que va Andy.",
@@ -1739,10 +1683,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Russell"
   },
   {
-   "text": "Empieza con R. Padre de Ariel.",
-   "answer": "Rey Tritón"
-  },
-  {
    "text": "Empieza con R. Tigre mascota de Jazmín.",
    "answer": "Rajah"
   },
@@ -1881,22 +1821,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Sugar Rush"
   },
   {
-   "text": "Empieza con S. Erizo de peluche de Bonnie.",
-   "answer": "Sr. Espinas"
-  },
-  {
-   "text": "Empieza con S. Juguete con partes intercambiables.",
-   "answer": "Señor Cara de Papa"
-  },
-  {
-   "text": "Empieza con S. Tetera que cuida a Chip.",
-   "answer": "Sra. Potts"
-  },
-  {
-   "text": "Empieza con S. Nutria cuyo marido desaparece en Zootopia.",
-   "answer": "Sra. Nutriales"
-  },
-  {
    "text": "Empieza con S. Arma preferida de Rapunzel contra sus enemigos.",
    "answer": "Sartén"
   },
@@ -1969,10 +1893,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con T. Abuela de Moana.",
    "answer": "Tala"
-  },
-  {
-   "text": "Empieza con T. Tutora de Hiro y Tadashi.",
-   "answer": "Tía Cass"
   },
   {
    "text": "Empieza con T. Villano de ¡Ralph el demoledor!.",
@@ -2361,10 +2281,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Libre soy"
   },
   {
-   "text": "Contiene la Y. Padre de Ariel.",
-   "answer": "Rey Tritón"
-  },
-  {
    "text": "Contiene la Y. Ratón símbolo de Disney.",
    "answer": "Mickey Mouse"
   },
@@ -2507,10 +2423,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Kuzco"
   },
   {
-   "text": "Contiene la Z. Joven monarca convertido en llama.",
-   "answer": "Emperador Kuzco"
-  },
-  {
    "text": "Contiene la Z. Hiena líder del trío de Scar.",
    "answer": "Shenzi"
   },
@@ -2529,10 +2441,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Z. Padre de Mulan.",
    "answer": "Fa Zhou"
-  },
-  {
-   "text": "Contiene la Z. Villano de Cars 2.",
-   "answer": "Profesor Z"
   },
   {
    "text": "Contiene la Z. Restaurante al que va Andy.",
