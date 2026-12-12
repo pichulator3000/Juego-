@@ -25,18 +25,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Anna"
   },
   {
-   "text": "Empieza con A. Matriarca de los Madrigal que protege la Casita.",
-   "answer": "Abuela Alma"
-  },
-  {
-   "text": "Empieza con A. Padre de Mirabel en la familia de Encanto.",
-   "answer": "Agustín"
-  },
-  {
-   "text": "Empieza con A. Niño de Encanto que recibe el don de hablar con animales.",
-   "answer": "Antonio"
-  },
-  {
    "text": "Empieza con A. Niño dueño de Woody y Buzz en Toy Story.",
    "answer": "Andy"
   },
@@ -47,14 +35,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con A. Temido crítico gastronómico de Ratatouille.",
    "answer": "Anton Ego"
-  },
-  {
-   "text": "Empieza con A. Amigo monstruo marino de Luca en Portorosso.",
-   "answer": "Alberto"
-  },
-  {
-   "text": "Empieza con A. Caballo fiel de Mérida en Valiente.",
-   "answer": "Angus"
   },
   {
    "text": "Empieza con A. Emoción amarilla y optimista de Intensa-Mente.",
@@ -81,20 +61,44 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Atlántica"
   },
   {
-   "text": "Empieza con A. Abuela y matriarca de los Madrigal en Encanto.",
-   "answer": "Alma"
+   "text": "Empieza con A. Niño que habla con animales.",
+   "answer": "Antonio"
   },
   {
    "text": "Empieza con A. Nave de los humanos en WALL-E.",
    "answer": "Axiom"
   },
   {
+   "text": "Empieza con A. Amigo de Luca.",
+   "answer": "Alberto"
+  },
+  {
    "text": "Empieza con A. Robot piloto de WALL-E.",
    "answer": "Auto"
   },
   {
-   "text": "Empieza con A. Compañera de Buzz en Lightyear.",
-   "answer": "Alisha Hawthorne"
+   "text": "Empieza con A. Nombre falso con el que Aladdin se presenta ante el sultán.",
+   "answer": "Alí"
+  },
+  {
+   "text": "Empieza con A. Villano bandido de El regreso de Jafar.",
+   "answer": "Abis Mal"
+  },
+  {
+   "text": "Empieza con A. Zona prohibida del castillo donde está la rosa.",
+   "answer": "Ala Oeste"
+  },
+  {
+   "text": "Empieza con A. Compañero de Oozma Kappa muy místico y raro.",
+   "answer": "Art"
+  },
+  {
+   "text": "Empieza con A. Hogar de Nemo y Marlin en el arrecife.",
+   "answer": "Anémona"
+  },
+  {
+   "text": "Empieza con A. Lugar de la oficina del dentista donde cae Nemo.",
+   "answer": "Acuario"
   }
  ],
  "B": [
@@ -105,10 +109,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con B. Pastora de porcelana, amiga de Woody.",
    "answer": "Bo Peep"
-  },
-  {
-   "text": "Empieza con B. Tío de Mirabel del que \"no se habla\".",
-   "answer": "Bruno"
   },
   {
    "text": "Empieza con B. Niña pequeña que se hace amiga de Sulley.",
@@ -147,10 +147,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Bella"
   },
   {
-   "text": "Empieza con B. Hermano mayor de Ian en Onward.",
-   "answer": "Barley"
-  },
-  {
    "text": "Empieza con B. Película de hormigas acosadas por saltamontes.",
    "answer": "Bichos"
   },
@@ -183,20 +179,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Big Baby"
   },
   {
-   "text": "Empieza con B. Hermano de Ian.",
-   "answer": "Barley Lightfoot"
-  },
-  {
    "text": "Empieza con B. Pez amarillo del acuario.",
    "answer": "Bubbles"
-  },
-  {
-   "text": "Empieza con B. Pantano de La princesa y el sapo.",
-   "answer": "Bayou"
-  },
-  {
-   "text": "Empieza con B. Madre de Wade en Elemental.",
-   "answer": "Brook Ripple"
   },
   {
    "text": "Empieza con B. Caballo de juguete de Woody y Jessie.",
@@ -213,6 +197,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con B. Muñeca novia de Ken en Toy Story 3.",
    "answer": "Barbie"
+  },
+  {
+   "text": "Empieza con B. Gran regalo que la Bestia entrega a Bella.",
+   "answer": "Biblioteca"
+  },
+  {
+   "text": "Empieza con B. Animal en cuya boca terminan Marlin y Dory.",
+   "answer": "Ballena"
   }
  ],
  "C": [
@@ -243,10 +235,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con C. Recepcionista de Monsters S.A. y novia de Mike.",
    "answer": "Celia"
-  },
-  {
-   "text": "Empieza con C. Primo de Mirabel que cambia de apariencia.",
-   "answer": "Camilo"
   },
   {
    "text": "Empieza con C. Flor naranja que forma el puente entre vivos y muertos.",
@@ -305,16 +293,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Cri-Kee"
   },
   {
-   "text": "Empieza con C. Amiga rica y consentida de Tiana.",
-   "answer": "Charlotte"
-  },
-  {
    "text": "Empieza con C. Esposa de Pacha en Las locuras del emperador.",
    "answer": "Chicha"
-  },
-  {
-   "text": "Empieza con C. Hogar mágico de los Madrigal.",
-   "answer": "Casita"
   },
   {
    "text": "Empieza con C. Canción ganadora del Óscar de Pocahontas.",
@@ -339,6 +319,42 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con C. Piedra verde de Moana.",
    "answer": "Corazón de Te Fiti"
+  },
+  {
+   "text": "Empieza con C. Lugar con forma de tigre donde está la lámpara.",
+   "answer": "Cueva de las Maravillas"
+  },
+  {
+   "text": "Empieza con C. Joya de Úrsula donde guarda lo que Ariel entrega a cambio de piernas.",
+   "answer": "Collar de caracol"
+  },
+  {
+   "text": "Empieza con C. Agencia que protege al mundo de los monstruos de contaminación infantil.",
+   "answer": "CDA"
+  },
+  {
+   "text": "Empieza con C. Prenda que causa pánico al quedarse pegada a Sulley.",
+   "answer": "Calcetín"
+  },
+  {
+   "text": "Empieza con C. Anciano amigo de Héctor que desaparece del Mundo de los Muertos.",
+   "answer": "Chicharrón"
+  },
+  {
+   "text": "Empieza con C. Arma clásica de Abuelita Elena.",
+   "answer": "Chancla"
+  },
+  {
+   "text": "Empieza con C. Evento de la plaza donde Miguel quiere tocar.",
+   "answer": "Concurso de talentos"
+  },
+  {
+   "text": "Empieza con C. Autopista marina que lleva a Marlin y Dory hacia Sídney.",
+   "answer": "Corriente Australiana del Este"
+  },
+  {
+   "text": "Empieza con C. Tía que cuida a Hiro y Tadashi.",
+   "answer": "Cass"
   }
  ],
  "D": [
@@ -371,20 +387,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Duke Caboom"
   },
   {
-   "text": "Empieza con D. Hechicero vudú villano de La princesa y el sapo.",
-   "answer": "Doctor Facilier"
-  },
-  {
    "text": "Empieza con D. Oveja que planea la conspiración en Zootopia.",
    "answer": "Dawn Bellwether"
-  },
-  {
-   "text": "Empieza con D. Prima Madrigal con oído sobrehumano.",
-   "answer": "Dolores"
-  },
-  {
-   "text": "Empieza con D. Canción de Encanto nominada al Óscar.",
-   "answer": "Dos Oruguitas"
   },
   {
    "text": "Empieza con D. Pato malhumorado amigo de Mickey.",
@@ -397,6 +401,18 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con D. Hormiga joven de Bichos.",
    "answer": "Dot"
+  },
+  {
+   "text": "Empieza con D. Reloj parlante y mayordomo del castillo de la Bestia.",
+   "answer": "Din Don"
+  },
+  {
+   "text": "Empieza con D. Compañero de Oozma Kappa que es vendedor ya mayor.",
+   "answer": "Don Carlton"
+  },
+  {
+   "text": "Empieza con D. Sobrina del dentista que sacude las bolsas de peces.",
+   "answer": "Darla"
   }
  ],
  "E": [
@@ -417,16 +433,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Envidia"
   },
   {
-   "text": "Empieza con E. Película de la familia Madrigal y su casa mágica.",
-   "answer": "Encanto"
-  },
-  {
    "text": "Empieza con E. Película de la princesa de cabello mágico.",
    "answer": "Enredados"
-  },
-  {
-   "text": "Empieza con E. Película de fuego y agua que se enamoran.",
-   "answer": "Elemental"
   },
   {
    "text": "Empieza con E. Hiena que ríe sin parar.",
@@ -453,18 +461,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Experimento 626"
   },
   {
-   "text": "Empieza con E. Reina de DunBroch, madre de Mérida.",
-   "answer": "Elinor"
-  },
-  {
-   "text": "Empieza con E. Joven de fuego en Elemental.",
-   "answer": "Ember"
-  },
-  {
-   "text": "Empieza con E. Estadio donde Wade anima al público en Elemental.",
-   "answer": "Estadio Cyclone"
-  },
-  {
    "text": "Empieza con E. Ídolo musical de Lilo.",
    "answer": "Elvis"
   },
@@ -483,6 +479,26 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con E. Hermano de Remy que come sin parar.",
    "answer": "Emile"
+  },
+  {
+   "text": "Empieza con E. Verdadero nombre de Flynn Rider.",
+   "answer": "Eugene Fitzherbert"
+  },
+  {
+   "text": "Empieza con E. Pieza que abre la entrada de la cueva en Aladdin y el rey de los ladrones.",
+   "answer": "Escarabajo dorado"
+  },
+  {
+   "text": "Empieza con E. Desastre en un barranco donde muere Mufasa.",
+   "answer": "Estampida"
+  },
+  {
+   "text": "Empieza con E. Objeto con el que la Bestia ve el mundo exterior.",
+   "answer": "Espejo mágico"
+  },
+  {
+   "text": "Empieza con E. Abuelita de Miguel que prohíbe la música.",
+   "answer": "Elena"
   }
  ],
  "F": [
@@ -531,10 +547,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Flik"
   },
   {
-   "text": "Empieza con F. Rey de DunBroch, padre de Mérida.",
-   "answer": "Fergus"
-  },
-  {
    "text": "Empieza con F. Compañero de Hiro con disfraz de monstruo.",
    "answer": "Fred"
   },
@@ -577,6 +589,18 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con F. Madre de Mulan.",
    "answer": "Fa Li"
+  },
+  {
+   "text": "Empieza con F. Planta mágica que mantiene joven a Gothel.",
+   "answer": "Flor dorada"
+  },
+  {
+   "text": "Empieza con F. Ayudante de Randall en Monsters S.A.",
+   "answer": "Fungus"
+  },
+  {
+   "text": "Empieza con F. Gemelo de los Rivera.",
+   "answer": "Felipe"
   }
  ],
  "G": [
@@ -625,10 +649,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Gill"
   },
   {
-   "text": "Empieza con G. Amiga de Luca.",
-   "answer": "Giulia"
-  },
-  {
    "text": "Empieza con G. Poeta de Notre Dame.",
    "answer": "Gringoire"
   },
@@ -651,6 +671,18 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con G. Troll anciano que cura a Anna.",
    "answer": "Gran Pabbie"
+  },
+  {
+   "text": "Empieza con G. Ladrón que muere al intentar entrar a la cueva antes que Aladdin.",
+   "answer": "Gazeem"
+  },
+  {
+   "text": "Empieza con G. Fiel consejero del príncipe Eric.",
+   "answer": "Grimsby"
+  },
+  {
+   "text": "Empieza con G. Escondite donde Ariel guarda sus tesoros humanos.",
+   "answer": "Gruta"
   }
  ],
  "H": [
@@ -757,6 +789,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con H. Madre elástica de la familia.",
    "answer": "Helen Parr"
+  },
+  {
+   "text": "Empieza con H. Mujer que convierte al príncipe en bestia por su egoísmo.",
+   "answer": "Hechicera"
   }
  ],
  "I": [
@@ -765,20 +801,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Iago"
   },
   {
-   "text": "Empieza con I. Hermana de Mirabel que hace florecer plantas.",
-   "answer": "Isabela"
-  },
-  {
    "text": "Empieza con I. Película sobre las emociones de Riley.",
    "answer": "Intensa-Mente"
   },
   {
    "text": "Empieza con I. Matriarca que prohibió la música en Coco.",
    "answer": "Imelda"
-  },
-  {
-   "text": "Empieza con I. Elfo protagonista de Onward.",
-   "answer": "Ian Lightfoot"
   },
   {
    "text": "Empieza con I. Lugar remoto donde Síndrome construye un robot.",
@@ -817,10 +845,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con J. Bebé de los Increíbles con múltiples poderes.",
    "answer": "Jack-Jack"
-  },
-  {
-   "text": "Empieza con J. Madre de Mirabel que cura con su comida.",
-   "answer": "Julieta"
   },
   {
    "text": "Empieza con J. Científico alienígena que crea a Stitch.",
@@ -875,6 +899,26 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Jefe Tui"
   },
   {
+   "text": "Empieza con J. Princesa de Agrabah que rechaza casarse por obligación.",
+   "answer": "Jazmín"
+  },
+  {
+   "text": "Empieza con J. Morena gemela de Flotsam al servicio de Úrsula.",
+   "answer": "Jetsam"
+  },
+  {
+   "text": "Empieza con J. Líder de Roar Omega Roar.",
+   "answer": "Johnny Worthington"
+  },
+  {
+   "text": "Empieza con J. Competencia universitaria de Monsters University.",
+   "answer": "Juegos del Susto"
+  },
+  {
+   "text": "Empieza con J. Padre de Mamá Coco y bisabuelo de Miguel.",
+   "answer": "Julio"
+  },
+  {
    "text": "Contiene la J. Canción del cangrejo Sebastián.",
    "answer": "Bajo el mar"
   },
@@ -889,6 +933,18 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la J. Canción de Mulan frente al espejo.",
    "answer": "Reflejo"
+  },
+  {
+   "text": "Contiene la J. Tigre mascota de Jazmín.",
+   "answer": "Rajah"
+  },
+  {
+   "text": "Contiene la J. Pieza que abre la entrada de la cueva en Aladdin y el rey de los ladrones.",
+   "answer": "Escarabajo dorado"
+  },
+  {
+   "text": "Contiene la J. Objeto con el que la Bestia ve el mundo exterior.",
+   "answer": "Espejo mágico"
   }
  ],
  "K": [
@@ -947,6 +1003,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con K. Isla hawaiana de Lilo.",
    "answer": "Kauai"
+  },
+  {
+   "text": "Empieza con K. Hija de Simba y Nala.",
+   "answer": "Kiara"
+  },
+  {
+   "text": "Empieza con K. León criado por Zira que se enamora de Kiara.",
+   "answer": "Kovu"
   },
   {
    "text": "Contiene la K. Ratón símbolo de Disney, creado en 1928.",
@@ -1051,21 +1115,53 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la K. Hormiga inventora de Bichos.",
    "answer": "Flik"
+  },
+  {
+   "text": "Contiene la K. Zorro pequeño amigo de Nick Wilde.",
+   "answer": "Finnick"
+  },
+  {
+   "text": "Contiene la K. Frase de El Rey León que significa \"sin preocupaciones\".",
+   "answer": "Hakuna Matata"
+  },
+  {
+   "text": "Contiene la K. Pulpo de siete tentáculos.",
+   "answer": "Hank"
+  },
+  {
+   "text": "Contiene la K. Perro de resorte de Toy Story.",
+   "answer": "Slinky"
+  },
+  {
+   "text": "Contiene la K. Pirata de la saga Piratas del Caribe.",
+   "answer": "Jack Sparrow"
+  },
+  {
+   "text": "Contiene la K. Ratón símbolo de Disney.",
+   "answer": "Mickey Mouse"
+  },
+  {
+   "text": "Contiene la K. Amiga de Pocahontas.",
+   "answer": "Nakoma"
+  },
+  {
+   "text": "Contiene la K. Peces de la pecera del dentista.",
+   "answer": "Tank Gang"
+  },
+  {
+   "text": "Contiene la K. Instrumento hawaiano de Lilo.",
+   "answer": "Ukulele"
+  },
+  {
+   "text": "Contiene la K. Hijo mayor de Zira que muere en El Rey León II.",
+   "answer": "Nuka"
+  },
+  {
+   "text": "Contiene la K. Hermandad de perdedores donde terminan Mike y Sulley.",
+   "answer": "Oozma Kappa"
   }
  ],
  "L": [
-  {
-   "text": "Empieza con L. Hermana de Mirabel con superfuerza.",
-   "answer": "Luisa"
-  },
-  {
-   "text": "Empieza con L. Película del monstruo marino en la Riviera italiana.",
-   "answer": "Luca"
-  },
-  {
-   "text": "Empieza con L. Película sobre el héroe que inspiró al juguete Buzz.",
-   "answer": "Lightyear"
-  },
   {
    "text": "Empieza con L. Secuaz de Gastón.",
    "answer": "LeFou"
@@ -1091,14 +1187,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Lotso"
   },
   {
-   "text": "Empieza con L. Caimán trompetista de La princesa y el sapo.",
-   "answer": "Louis"
-  },
-  {
-   "text": "Empieza con L. Amiga rica de Tiana.",
-   "answer": "Lottie"
-  },
-  {
    "text": "Empieza con L. Cocinero novato de Ratatouille.",
    "answer": "Linguini"
   },
@@ -1119,20 +1207,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Lalotai"
   },
   {
-   "text": "Empieza con L. Madre de Ian y Barley en Onward.",
-   "answer": "Laurel"
-  },
-  {
    "text": "Empieza con L. Auto antiguo de Radiador Springs.",
    "answer": "Lizzie"
   },
   {
    "text": "Empieza con L. Película del castillo encantado y la rosa.",
    "answer": "La Bella y la Bestia"
-  },
-  {
-   "text": "Empieza con L. Película de Tiana en Nueva Orleans.",
-   "answer": "La princesa y el sapo"
   },
   {
    "text": "Empieza con L. Secuela de 2018 en la que Helen sale a combatir el crimen.",
@@ -1149,6 +1229,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con L. Nombre civil de Frozono.",
    "answer": "Lucius Best"
+  },
+  {
+   "text": "Empieza con L. Luces que el reino suelta cada año al cielo en honor a la princesa perdida.",
+   "answer": "Linternas flotantes"
+  },
+  {
+   "text": "Empieza con L. Lo que Rapunzel derrama sobre Flynn al final para salvarlo.",
+   "answer": "Lágrima"
   }
  ],
  "M": [
@@ -1169,10 +1257,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Megara"
   },
   {
-   "text": "Empieza con M. Princesa escocesa de Valiente.",
-   "answer": "Mérida"
-  },
-  {
    "text": "Empieza con M. Joven navegante que desafía al océano.",
    "answer": "Moana"
   },
@@ -1191,10 +1275,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con M. Pez payaso padre de Nemo.",
    "answer": "Marlin"
-  },
-  {
-   "text": "Empieza con M. Única Madrigal sin don mágico.",
-   "answer": "Mirabel"
   },
   {
    "text": "Empieza con M. Jefe mafioso de Zootopia, una musaraña.",
@@ -1237,10 +1317,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Mauricio"
   },
   {
-   "text": "Empieza con M. Anciana vudú de La princesa y el sapo.",
-   "answer": "Mamá Odie"
-  },
-  {
    "text": "Empieza con M. Empresa que genera energía con gritos de niños.",
    "answer": "Monsters S.A."
   },
@@ -1251,10 +1327,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con M. Tatarabuela de Miguel.",
    "answer": "Mamá Imelda"
-  },
-  {
-   "text": "Empieza con M. Vecino con quien Isabela iba a casarse.",
-   "answer": "Mariano Guzmán"
   },
   {
    "text": "Empieza con M. Gigante de nieve de Frozen.",
@@ -1301,10 +1373,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Motunui"
   },
   {
-   "text": "Empieza con M. Oso gigante de Valiente.",
-   "answer": "Mor'du"
-  },
-  {
    "text": "Empieza con M. Padre de Bella.",
    "answer": "Maurice"
   },
@@ -1315,16 +1383,16 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con M. País de Coco.",
    "answer": "México"
+  },
+  {
+   "text": "Empieza con M. Criaturas que Marlin y Dory cruzan saltando.",
+   "answer": "Medusas"
   }
  ],
  "N": [
   {
    "text": "Empieza con N. Leona amiga de la infancia de Simba.",
    "answer": "Nala"
-  },
-  {
-   "text": "Empieza con N. Príncipe que se convierte en sapo.",
-   "answer": "Naveen"
   },
   {
    "text": "Empieza con N. Hermana mayor de Lilo.",
@@ -1355,10 +1423,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Nakoma"
   },
   {
-   "text": "Empieza con N. Ciudad de La princesa y el sapo.",
-   "answer": "Nueva Orleans"
-  },
-  {
    "text": "Empieza con N. Pueblo del bosque encantado de Frozen 2.",
    "answer": "Northuldra"
   },
@@ -1373,16 +1437,24 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con N. Crucero espacial donde viven los humanos en WALL-E.",
    "answer": "Nave Axiom"
+  },
+  {
+   "text": "Empieza con N. Hijo mayor de Zira que muere en El Rey León II.",
+   "answer": "Nuka"
+  },
+  {
+   "text": "Empieza con N. Agente de la CDA que investiga la fábrica.",
+   "answer": "Needleman"
+  },
+  {
+   "text": "Empieza con N. Apellido de la nutria cuyo esposo desaparece en Zootopia.",
+   "answer": "Nutriales"
   }
  ],
  "O": [
   {
    "text": "Empieza con O. Muñeco de nieve que sueña con el verano.",
    "answer": "Olaf"
-  },
-  {
-   "text": "Empieza con O. Película de dos hermanos elfos.",
-   "answer": "Onward"
   },
   {
    "text": "Empieza con O. Comerciante con sauna en Frozen.",
@@ -1411,6 +1483,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con O. Robot gigante de Síndrome.",
    "answer": "Omnidroide"
+  },
+  {
+   "text": "Empieza con O. Hermandad de perdedores donde terminan Mike y Sulley.",
+   "answer": "Oozma Kappa"
+  },
+  {
+   "text": "Empieza con O. Gemelo de los Rivera que acompaña a Felipe.",
+   "answer": "Óscar"
   }
  ],
  "P": [
@@ -1435,20 +1515,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Pleakley"
   },
   {
-   "text": "Empieza con P. Tía de Mirabel cuyo clima depende de su ánimo.",
-   "answer": "Pepa"
-  },
-  {
    "text": "Empieza con P. Película sobre una nativa y un colono inglés.",
    "answer": "Pocahontas"
   },
   {
    "text": "Empieza con P. Jabalí amigo de Timón.",
    "answer": "Pumba"
-  },
-  {
-   "text": "Empieza con P. Esposo de Alma en Encanto.",
-   "answer": "Pedro"
   },
   {
    "text": "Empieza con P. Troll anciano que cura a Anna.",
@@ -1515,12 +1587,28 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Priya"
   },
   {
-   "text": "Empieza con P. Pueblo italiano de Luca.",
-   "answer": "Portorosso"
-  },
-  {
    "text": "Empieza con P. Plumero que se enamora de Lumière.",
    "answer": "Plumette"
+  },
+  {
+   "text": "Empieza con P. Apellido de la tetera amable que cuida a Chip.",
+   "answer": "Potts"
+  },
+  {
+   "text": "Empieza con P. Caballo de Maurice y Bella.",
+   "answer": "Philippe"
+  },
+  {
+   "text": "Empieza con P. Portal que conecta el mundo de los monstruos con el cuarto de un niño.",
+   "answer": "Puerta"
+  },
+  {
+   "text": "Empieza con P. Camino de flores que une el Mundo de los Vivos con el de los Muertos.",
+   "answer": "Puente de pétalos"
+  },
+  {
+   "text": "Empieza con P. Criatura de las profundidades que persigue a Marlin y Dory.",
+   "answer": "Pez linterna"
   }
  ],
  "Q": [
@@ -1539,6 +1627,14 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Q. Camarón limpiador del acuario.",
    "answer": "Jacques"
+  },
+  {
+   "text": "Contiene la Q. Monstruo gigante tímido de Oozma Kappa.",
+   "answer": "Squishy"
+  },
+  {
+   "text": "Contiene la Q. Pecera donde conviven Nemo y los demás peces.",
+   "answer": "Tanque"
   }
  ],
  "R": [
@@ -1635,14 +1731,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Reflejo"
   },
   {
-   "text": "Empieza con R. Padre de Mérida.",
-   "answer": "Rey Fergus"
-  },
-  {
-   "text": "Empieza con R. Madre de Mérida que se transforma en oso.",
-   "answer": "Reina Elinor"
-  },
-  {
    "text": "Empieza con R. Reino de Rapunzel.",
    "answer": "Reino de Corona"
   },
@@ -1653,6 +1741,22 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con R. Padre de Ariel.",
    "answer": "Rey Tritón"
+  },
+  {
+   "text": "Empieza con R. Tigre mascota de Jazmín.",
+   "answer": "Rajah"
+  },
+  {
+   "text": "Empieza con R. Gran saliente rocosa desde donde el rey observa el reino.",
+   "answer": "Roca del Orgullo"
+  },
+  {
+   "text": "Empieza con R. Flor cuyos pétalos marcan el plazo de la maldición.",
+   "answer": "Rosa encantada"
+  },
+  {
+   "text": "Empieza con R. Tía de Miguel que cuida el altar de la familia.",
+   "answer": "Rosita"
   }
  ],
  "S": [
@@ -1713,10 +1817,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Sheriff"
   },
   {
-   "text": "Empieza con S. Jefe de soldados de plástico.",
-   "answer": "Sargento"
-  },
-  {
    "text": "Empieza con S. Empresario de Cars 3.",
    "answer": "Sterling"
   },
@@ -1745,16 +1845,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Soul"
   },
   {
-   "text": "Empieza con S. Gato robot de Lightyear.",
-   "answer": "Sox"
-  },
-  {
    "text": "Empieza con S. Tortuguita hijo de Crush.",
    "answer": "Squirt"
-  },
-  {
-   "text": "Empieza con S. Gobernante de Agrabah y padre de Jasmín.",
-   "answer": "Sultán"
   },
   {
    "text": "Empieza con S. Dentista que captura a Nemo.",
@@ -1803,13 +1895,29 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con S. Nutria cuyo marido desaparece en Zootopia.",
    "answer": "Sra. Nutriales"
+  },
+  {
+   "text": "Empieza con S. Arma preferida de Rapunzel contra sus enemigos.",
+   "answer": "Sartén"
+  },
+  {
+   "text": "Empieza con S. Madre de Nala.",
+   "answer": "Sarafina"
+  },
+  {
+   "text": "Empieza con S. Agente de la CDA compañero de Needleman.",
+   "answer": "Smitty"
+  },
+  {
+   "text": "Empieza con S. Monstruo gigante tímido de Oozma Kappa.",
+   "answer": "Squishy"
+  },
+  {
+   "text": "Empieza con S. Pueblo mexicano donde vive Miguel.",
+   "answer": "Santa Cecilia"
   }
  ],
  "T": [
-  {
-   "text": "Empieza con T. Joven cocinera de Nueva Orleans que sueña con su restaurante.",
-   "answer": "Tiana"
-  },
   {
    "text": "Empieza con T. Hombre criado por gorilas.",
    "answer": "Tarzán"
@@ -1885,6 +1993,22 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con T. Emoción morada de Intensa-Mente.",
    "answer": "Temor"
+  },
+  {
+   "text": "Empieza con T. Lugar escondido en el bosque donde Gothel encierra a Rapunzel.",
+   "answer": "Torre"
+  },
+  {
+   "text": "Empieza con T. Reino gobernado por Mufasa.",
+   "answer": "Tierras del Orgullo"
+  },
+  {
+   "text": "Empieza con T. Lugar donde van los muertos que nadie recuerda.",
+   "answer": "Tierra de los Olvidados"
+  },
+  {
+   "text": "Empieza con T. Pecera donde conviven Nemo y los demás peces.",
+   "answer": "Tanque"
   }
  ],
  "U": [
@@ -1931,10 +2055,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Vergüenza"
   },
   {
-   "text": "Empieza con V. Película de la princesa escocesa arquera.",
-   "answer": "Valiente"
-  },
-  {
    "text": "Empieza con V. Gárgola de Notre Dame.",
    "answer": "Víctor"
   },
@@ -1947,18 +2067,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Vitani"
   },
   {
-   "text": "Empieza con V. Scooter de Luca y Alberto.",
-   "answer": "Vespa"
-  },
-  {
-   "text": "Empieza con V. Celebración colombiana de Encanto.",
-   "answer": "Velitas"
-  },
-  {
-   "text": "Empieza con V. Magia del Doctor Facilier.",
-   "answer": "Vudú"
-  },
-  {
    "text": "Empieza con V. Cargo de Jafar.",
    "answer": "Visir"
   },
@@ -1968,10 +2076,6 @@ window.PASAPALABRA_DISNEY = {
   }
  ],
  "W": [
-  {
-   "text": "Empieza con W. Joven de agua de Elemental.",
-   "answer": "Wade Ripple"
-  },
   {
    "text": "Empieza con W. Vaquero de juguete.",
    "answer": "Woody"
@@ -2005,16 +2109,8 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Winnie"
   },
   {
-   "text": "Contiene la W. Compañera de Buzz en Lightyear.",
-   "answer": "Alisha Hawthorne"
-  },
-  {
    "text": "Contiene la W. Guepardo recepcionista fan de Gazelle.",
    "answer": "Clawhauser"
-  },
-  {
-   "text": "Contiene la W. Película de dos hermanos elfos.",
-   "answer": "Onward"
   },
   {
    "text": "Contiene la W. Ovejita villana, asistente del alcalde en Zootopia.",
@@ -2055,6 +2151,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la W. Gigante de nieve.",
    "answer": "Marshmallow"
+  },
+  {
+   "text": "Contiene la W. Líder de Roar Omega Roar.",
+   "answer": "Johnny Worthington"
   }
  ],
  "X": [
@@ -2103,10 +2203,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Axiom"
   },
   {
-   "text": "Contiene la X. Gato robot de Lightyear.",
-   "answer": "Sox"
-  },
-  {
    "text": "Contiene la X. Dinosaurio de juguete de Bonnie.",
    "answer": "Trixie"
   },
@@ -2145,10 +2241,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Yeti"
   },
   {
-   "text": "Contiene la Y. Pantano de La princesa y el sapo.",
-   "answer": "Bayou"
-  },
-  {
    "text": "Contiene la Y. Niño dueño de Woody y Buzz en Toy Story.",
    "answer": "Andy"
   },
@@ -2177,20 +2269,12 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Toy Story"
   },
   {
-   "text": "Contiene la Y. Película sobre el héroe que inspiró al juguete Buzz.",
-   "answer": "Lightyear"
-  },
-  {
    "text": "Contiene la Y. Guardián espacial de juguete que rivaliza con Woody.",
    "answer": "Buzz Lightyear"
   },
   {
    "text": "Contiene la Y. Robot inflable que cuida la salud de Hiro.",
    "answer": "Baymax"
-  },
-  {
-   "text": "Contiene la Y. Hermano mayor de Ian en Onward.",
-   "answer": "Barley"
   },
   {
    "text": "Contiene la Y. Pez azul de memoria muy corta.",
@@ -2207,10 +2291,6 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Y. Película de 1994 sobre Simba.",
    "answer": "El Rey León"
-  },
-  {
-   "text": "Contiene la Y. Estadio donde Wade anima al público en Elemental.",
-   "answer": "Estadio Cyclone"
   },
   {
    "text": "Contiene la Y. Monstruo azul peludo de Monsters S.A.",
@@ -2279,6 +2359,74 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Y. Canción de Elsa en Frozen.",
    "answer": "Libre soy"
+  },
+  {
+   "text": "Contiene la Y. Padre de Ariel.",
+   "answer": "Rey Tritón"
+  },
+  {
+   "text": "Contiene la Y. Ratón símbolo de Disney.",
+   "answer": "Mickey Mouse"
+  },
+  {
+   "text": "Contiene la Y. Vaquero de juguete.",
+   "answer": "Woody"
+  },
+  {
+   "text": "Contiene la Y. Perro del gobernador Ratcliffe.",
+   "answer": "Percy"
+  },
+  {
+   "text": "Contiene la Y. Amiga de Mei en Red.",
+   "answer": "Priya"
+  },
+  {
+   "text": "Contiene la Y. Porsche abogada de Radiador Springs.",
+   "answer": "Sally"
+  },
+  {
+   "text": "Contiene la Y. Ciudad australiana del dentista de Nemo.",
+   "answer": "Sídney"
+  },
+  {
+   "text": "Contiene la Y. Guardería gobernada por Lotso.",
+   "answer": "Sunnyside"
+  },
+  {
+   "text": "Contiene la Y. Pingüino de juguete de Toy Story 2.",
+   "answer": "Wheezy"
+  },
+  {
+   "text": "Contiene la Y. Niña que vuela a Nunca Jamás.",
+   "answer": "Wendy"
+  },
+  {
+   "text": "Contiene la Y. Caballo de juguete de Woody y Jessie.",
+   "answer": "Bullseye"
+  },
+  {
+   "text": "Contiene la Y. Conejo de peluche de Toy Story 4.",
+   "answer": "Bunny"
+  },
+  {
+   "text": "Contiene la Y. Película del castillo encantado y la rosa.",
+   "answer": "La Bella y la Bestia"
+  },
+  {
+   "text": "Contiene la Y. Fiel consejero del príncipe Eric.",
+   "answer": "Grimsby"
+  },
+  {
+   "text": "Contiene la Y. Agente de la CDA compañero de Needleman.",
+   "answer": "Smitty"
+  },
+  {
+   "text": "Contiene la Y. Monstruo gigante tímido de Oozma Kappa.",
+   "answer": "Squishy"
+  },
+  {
+   "text": "Contiene la Y. Líder de Roar Omega Roar.",
+   "answer": "Johnny Worthington"
   }
  ],
  "Z": [
@@ -2309,6 +2457,10 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Empieza con Z. Animal que es Nick Wilde.",
    "answer": "Zorro"
+  },
+  {
+   "text": "Empieza con Z. Negocio familiar de los Rivera.",
+   "answer": "Zapatería"
   },
   {
    "text": "Contiene la Z. Piedra verde de Moana.",
@@ -2399,10 +2551,6 @@ window.PASAPALABRA_DISNEY = {
    "answer": "Rust-eze"
   },
   {
-   "text": "Contiene la Z. Vecino con quien Isabela iba a casarse.",
-   "answer": "Mariano Guzmán"
-  },
-  {
    "text": "Contiene la Z. Explorador villano de Up.",
    "answer": "Muntz"
   },
@@ -2421,6 +2569,26 @@ window.PASAPALABRA_DISNEY = {
   {
    "text": "Contiene la Z. Villana de Las locuras del emperador.",
    "answer": "Yzma"
+  },
+  {
+   "text": "Contiene la Z. Verdadero nombre de Flynn Rider.",
+   "answer": "Eugene Fitzherbert"
+  },
+  {
+   "text": "Contiene la Z. Princesa de Agrabah que rechaza casarse por obligación.",
+   "answer": "Jazmín"
+  },
+  {
+   "text": "Contiene la Z. Ladrón que muere al intentar entrar a la cueva antes que Aladdin.",
+   "answer": "Gazeem"
+  },
+  {
+   "text": "Contiene la Z. Hermandad de perdedores donde terminan Mike y Sulley.",
+   "answer": "Oozma Kappa"
+  },
+  {
+   "text": "Contiene la Z. Criatura de las profundidades que persigue a Marlin y Dory.",
+   "answer": "Pez linterna"
   }
  ]
 };
