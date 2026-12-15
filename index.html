@@ -305,7 +305,7 @@
     padding:5px 10px; border-radius:999px; font-size:.8125rem; font-weight:600;
     background:color-mix(in oklab, var(--topic-color, var(--accent)) 18%, var(--surface-2)); color:var(--text);
   }
-  .q-photo{ width:100%; max-height:46vh; object-fit:contain; border-radius:12px; margin-bottom:.5rem; }
+  .q-photo{ width:min(100%, 44vh, 300px); aspect-ratio:1; object-fit:cover; border-radius:16px; margin:0 auto .5rem; display:block; }
   .q-credit{ display:block; font-size:.65rem; opacity:.6; margin-bottom:.4rem; }
   .question{ font-family:var(--font-display); font-size:clamp(1.25rem, 1rem + 1.4vw, 1.5rem); font-weight:650; line-height:1.3; letter-spacing:-.01em; text-wrap:pretty; margin-block:auto; }
   .answer{ border-top:1px solid var(--line); padding-top:14px; }
@@ -416,7 +416,7 @@
     var qs = [];
     [['cn','Chino'],['jp','Japonés']].forEach(function(c){
       (P[c[0]]||[]).forEach(function(p){
-        qs.push({ text:'¿Chino o japonés?', img:'img/personas/'+p.file, answer: c[1]+' · '+p.name+' ('+p.pais+')', credit:p.autor+' · '+p.licencia });
+        qs.push({ text:'¿Chino o japonés?', img:'img/personas/'+p.file, answer: c[1], credit:p.autor+' · '+p.licencia });
       });
     });
     if (qs.length) TRIVIA.chino_japones = { icon:'🧑', color:'#EF4444', name:'¿Chino o japonés?', questions: qs };
@@ -440,12 +440,13 @@
   };
   var MODES = {
     cultura: { title: 'Cultura No General', desc: 'Trivia por temas: vidas o carrera por chapas.', icon: 'bulb', tone: 'var(--violet)' },
+    chinojapones: { title: '¿Chino o japonés?', desc: 'Una cara y a adivinar: ¿chino o japonés?', icon: 'bulb', tone: '#EF4444' },
     pasapalabra: { title: 'Pasapalabra', desc: 'El rosco contrarreloj, una palabra por letra.', icon: 'rosco', tone: 'var(--cyan)' }
   };
 
   var state = {
     screen: 'home',            // home | setup | ajustes | play
-    selectedMode: null,        // cultura | pasapalabra
+    selectedMode: null, quizPhoto: false,        // cultura | pasapalabra
     players: [],
     settings: { culturaDamage: 20, pasapalabraTime: 180 },
     pasaType: 'normal',        // normal | futbol | disney
@@ -742,7 +743,7 @@
       '</fieldset>';
     }
     var seriesDone = false;
-    var tiles = Object.keys(TRIVIA).filter(function(k){ return k !== 'papu'; }).map(function(key){
+    var tiles = Object.keys(TRIVIA).filter(function(k){ return k !== 'papu' && k !== 'chino_japones'; }).map(function(key){
       var t = TRIVIA[key];
       if (t.group !== 'series') return topicTile(key);
       if (seriesDone) return '';
@@ -782,7 +783,7 @@
   }
 
   function renderSetup(){
-    var mode = MODES[state.selectedMode];
+    var mode = state.quizPhoto ? MODES.chinojapones : MODES[state.selectedMode];
     var chips = state.players.map(function(p, i){
       return '<li class="chip"><span class="avatar" style="--c:' + p.color + '" aria-hidden="true">' + esc(initials(p.name)) + '</span>' +
         '<span>' + esc(p.name) + '</span>' +
@@ -802,7 +803,8 @@
           '</form>' +
           (chips ? '<ul class="chips" style="list-style:none; padding:0; margin-block-end:0;">' + chips + '</ul>' : '<p class="help">Escribe un nombre y toca + para sumar jugadores.</p>') +
         '</div>' +
-        (state.selectedMode === 'cultura' ? renderTopicPicker() : '') +
+        (state.selectedMode === 'cultura' && !state.quizPhoto ? renderTopicPicker() : '') +
+        (state.quizPhoto ? '<p class="mode-note">Se muestra solo la cara de una persona. Dicen si es china o japonesa y luego tocas <strong>Mostrar respuesta</strong>.</p>' : '') +
         (state.selectedMode === 'pasapalabra' ? renderPasaTypePicker() : '') +
         (state.selectedMode === 'pasapalabra'
           ? '<p class="mode-note">Cada jugador tiene su propio rosco de 26 letras y <strong>' + formatTime(state.settings.pasapalabraTime) + '</strong> de tiempo. Quien sostiene el teléfono lee la definición y marca la respuesta.</p>'
@@ -1101,7 +1103,10 @@
     var action = t.getAttribute('data-action');
 
     if (action === 'select-mode'){
-      state.selectedMode = t.getAttribute('data-mode');
+      var mk = t.getAttribute('data-mode');
+      state.quizPhoto = (mk === 'chinojapones');
+      if (state.quizPhoto){ state.selectedMode = 'cultura'; state.selectedTopics = ['chino_japones']; }
+      else { state.selectedMode = mk; state.selectedTopics = state.selectedTopics.filter(function(k){ return k !== 'chino_japones'; }); }
       go('setup');
     }
     else if (action === 'open-series'){ state.seriesOpen = true; render(); }

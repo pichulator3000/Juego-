@@ -1,24 +1,72 @@
 window.PASAPALABRA_FUTBOL = {
  "A": [
   {
-   "text": "Empieza con A. Volante chileno que jugó en Juventus, Bayern Múnich y Barcelona y fue campeón de América en 2015.",
-   "answer": "Arturo Vidal"
+   "text": "Empieza con A. Delantero chileno nacido en Tocopilla que pasó del Udinese al Barcelona en 2011 y luego al Arsenal en 2014.",
+   "answer": "Alexis Sánchez"
   },
   {
-   "text": "Empieza con A. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
-   "answer": "Alexis Sánchez"
+   "text": "Empieza con A. Delantero inglés que fichó por el Newcastle en 1996 por un récord mundial y es el máximo goleador de la Premier con 260 goles.",
+   "answer": "Alan Shearer"
+  },
+  {
+   "text": "Empieza con A. Lateral ecuatoriano que llegó al Manchester United en 2009 desde el Wigan y llegó a ser su capitán.",
+   "answer": "Antonio Valencia"
+  },
+  {
+   "text": "Empieza con A. Técnico italiano que ganó la Champions con el Milan en 2003 y 2007 y con el Real Madrid en 2014, 2022 y 2024.",
+   "answer": "Ancelotti"
+  },
+  {
+   "text": "Empieza con A. Mediocampista belga que jugó en el Zenit y el Borussia Dortmund antes de fichar por el Atlético de Madrid en 2022.",
+   "answer": "Axel Witsel"
+  },
+  {
+   "text": "Empieza con A. Técnico escocés que dirigió al Manchester United desde 1986 hasta su retiro en 2013 y antes dirigió al Aberdeen.",
+   "answer": "Alex Ferguson"
+  },
+  {
+   "text": "Empieza con A. Lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
+   "answer": "Alexander-Arnold"
+  },
+  {
+   "text": "Empieza con A. Delantero sueco que pasó de la Real Sociedad al Newcastle en 2022 y al Liverpool en 2025.",
+   "answer": "Alexander Isak"
+  },
+  {
+   "text": "Empieza con A. Delantera estadounidense campeona del mundo en 2015 y 2019 que jugó en el Orlando Pride y el San Diego Wave.",
+   "answer": "Alex Morgan"
+  },
+  {
+   "text": "Empieza con A. Lateral brasileño que pasó del Porto a la Juventus en 2015 y jugó ocho temporadas en Turín.",
+   "answer": "Alex Sandro"
+  },
+  {
+   "text": "Empieza con A. Delantero ghanés que jugó en el Marsella, el Swansea y el West Ham, hijo de Abedi Pelé.",
+   "answer": "André Ayew"
+  },
+  {
+   "text": "Empieza con A. Defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
+   "answer": "Azpilicueta"
+  },
+  {
+   "text": "Empieza con A. Mediocampista italiano que jugó en Brescia, Inter, Milan, Juventus y New York City, campeón del mundo en 2006.",
+   "answer": "Andrea Pirlo"
+  },
+  {
+   "text": "Empieza con A. Volante chileno que jugó en Juventus, Bayern Múnich y Barcelona y fue campeón de América en 2015.",
+   "answer": "Arturo Vidal"
   },
   {
    "text": "Empieza con A. Delantero argentino que ganó cinco Copas de Europa seguidas con el Real Madrid en los años 50.",
    "answer": "Alfredo Di Stéfano"
   },
   {
-   "text": "Empieza con A. Mediocampista español que marcó el gol de la final del Mundial 2010 ante Países Bajos.",
-   "answer": "Andrés Iniesta"
+   "text": "Empieza con A. Delantero argentino que marcó en el minuto 93:20 el gol que dio la Premier League 2011-12 al Manchester City.",
+   "answer": "Agüero"
   },
   {
-   "text": "Empieza con A. Delantero inglés, máximo goleador histórico de la Premier League.",
-   "answer": "Alan Shearer"
+   "text": "Empieza con A. Mediocampista español que marcó el gol de la final del Mundial 2010 ante Países Bajos.",
+   "answer": "Andrés Iniesta"
   },
   {
    "text": "Empieza con A. Técnico francés que dirigió 22 años al Arsenal y lo llevó a la temporada invicta 2003-04.",
@@ -27,10 +75,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con A. Técnico italiano del Milan campeón de Europa en 1989 y 1990.",
    "answer": "Arrigo Sacchi"
-  },
-  {
-   "text": "Empieza con A. Mediocampista italiano de barba y pases largos, campeón del mundo en 2006.",
-   "answer": "Andrea Pirlo"
   },
   {
    "text": "Empieza con A. Defensor italiano de Lazio y Milan, campeón del mundo en 2006.",
@@ -43,14 +87,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con A. Delantero brasileño que reemplazó a Pelé lesionado en el Mundial de Chile 1962.",
    "answer": "Amarildo"
-  },
-  {
-   "text": "Empieza con A. Lateral ecuatoriano que jugó casi diez años en el Manchester United.",
-   "answer": "Antonio Valencia"
-  },
-  {
-   "text": "Empieza con A. Técnico italiano campeón de la Champions con el Milan y con el Real Madrid.",
-   "answer": "Ancelotti"
   },
   {
    "text": "Empieza con A. Defensor brasileño campeón del mundo en 1994 e ídolo de la Roma.",
@@ -149,43 +185,27 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alexis Mac Allister"
   },
   {
-   "text": "Empieza con A. Mediocampista belga.",
-   "answer": "Axel Witsel"
-  },
-  {
-   "text": "Empieza con A. Técnico escocés del Manchester United.",
-   "answer": "Alex Ferguson"
-  },
-  {
    "text": "Empieza con A. Balón de Oro femenino en 2021 y 2022.",
    "answer": "Alexia Putellas"
-  },
-  {
-   "text": "Empieza con A. Lateral inglés del Liverpool.",
-   "answer": "Alexander-Arnold"
-  },
-  {
-   "text": "Empieza con A. Delantero sueco.",
-   "answer": "Alexander Isak"
-  },
-  {
-   "text": "Empieza con A. Delantera estadounidense.",
-   "answer": "Alex Morgan"
-  },
-  {
-   "text": "Empieza con A. Lateral brasileño de la Juventus.",
-   "answer": "Alex Sandro"
-  },
-  {
-   "text": "Empieza con A. Delantero ghanés.",
-   "answer": "André Ayew"
-  },
-  {
-   "text": "Empieza con A. Defensa español del Chelsea.",
-   "answer": "Azpilicueta"
   }
  ],
  "B": [
+  {
+   "text": "Empieza con B. Mediocampista inglés campeón del mundo en 1966 que sobrevivió a la tragedia aérea de Múnich de 1958.",
+   "answer": "Bobby Charlton"
+  },
+  {
+   "text": "Empieza con B. Delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
+   "answer": "Bergkamp"
+  },
+  {
+   "text": "Empieza con B. Mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
+   "answer": "Beckham"
+  },
+  {
+   "text": "Empieza con B. Delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
+   "answer": "Boniek"
+  },
   {
    "text": "Empieza con B. Técnico argentino que clasificó a Chile al Mundial de Sudáfrica 2010.",
    "answer": "Bielsa"
@@ -227,16 +247,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bobby Moore"
   },
   {
-   "text": "Empieza con B. Mediocampista inglés del Manchester United, sobreviviente de la tragedia de Múnich.",
-   "answer": "Bobby Charlton"
-  },
-  {
    "text": "Empieza con B. Delantero brasileño que celebró un gol meciendo a un bebé en el Mundial 1994.",
    "answer": "Bebeto"
-  },
-  {
-   "text": "Empieza con B. Delantero holandés del Arsenal que no viajaba en avión.",
-   "answer": "Bergkamp"
   },
   {
    "text": "Empieza con B. Portero italiano de la Juventus campeón del mundo en 2006.",
@@ -249,10 +261,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con B. Delantero francés del Real Madrid, Balón de Oro 2022.",
    "answer": "Benzema"
-  },
-  {
-   "text": "Empieza con B. Mediocampista inglés famoso por sus tiros libres, de Manchester United y Real Madrid.",
-   "answer": "Beckham"
   },
   {
    "text": "Empieza con B. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
@@ -281,10 +289,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con B. Arquero brasileño culpado por el gol de Ghiggia en el Maracanazo de 1950.",
    "answer": "Barbosa"
-  },
-  {
-   "text": "Empieza con B. Delantero polaco de la Juventus de los años 80.",
-   "answer": "Boniek"
   },
   {
    "text": "Empieza con B. Futbolista belga cuya demanda cambió las reglas de traspasos en 1995.",
@@ -345,6 +349,38 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "C": [
   {
+   "text": "Empieza con C. Mediocampista brasileño que pasó del Liverpool al Barcelona en 2018 por unos 135 millones de euros.",
+   "answer": "Coutinho"
+  },
+  {
+   "text": "Empieza con C. Arquero paraguayo que marcó más de 50 goles y salió campeón de la Intercontinental 1994 con Vélez Sarsfield.",
+   "answer": "Chilavert"
+  },
+  {
+   "text": "Empieza con C. Arquero brasileño que jugó 25 años en el São Paulo y marcó más de 130 goles.",
+   "answer": "Ceni"
+  },
+  {
+   "text": "Empieza con C. Defensor español de melena que capitaneó al Barcelona campeón de la Champions 2009 y 2011 y ganó el Mundial 2010.",
+   "answer": "Carles Puyol"
+  },
+  {
+   "text": "Empieza con C. Mediocampista catalán formado en La Masia que dejó el Arsenal en 2011 para volver al Barcelona.",
+   "answer": "Cesc Fàbregas"
+  },
+  {
+   "text": "Empieza con C. Mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
+   "answer": "Cazorla"
+  },
+  {
+   "text": "Empieza con C. Delantero francés que llegó al Manchester United desde el Leeds en 1992 y ganó cuatro Premier League.",
+   "answer": "Cantona"
+  },
+  {
+   "text": "Empieza con C. Holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
+   "answer": "Cruyff"
+  },
+  {
    "text": "Empieza con C. Club chileno del Estadio Monumental, campeón de la Copa Libertadores 1991.",
    "answer": "Colo-Colo"
   },
@@ -361,14 +397,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Caszely"
   },
   {
-   "text": "Empieza con C. Francés del Manchester United que levantaba el cuello de su camiseta.",
-   "answer": "Cantona"
-  },
-  {
-   "text": "Empieza con C. Holandés tres veces Balón de Oro, estrella del Ajax y del Barcelona, creador del \"fútbol total\".",
-   "answer": "Cruyff"
-  },
-  {
    "text": "Empieza con C. Lateral brasileño que levantó la Copa del Mundo como capitán en 2002.",
    "answer": "Cafu"
   },
@@ -381,24 +409,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Cannavaro"
   },
   {
-   "text": "Empieza con C. Mediocampista brasileño que pasó del Liverpool al Barcelona.",
-   "answer": "Coutinho"
-  },
-  {
    "text": "Empieza con C. Técnico argentino campeón del mundo en 1986.",
    "answer": "Carlos Bilardo"
   },
   {
    "text": "Empieza con C. Capitán de Brasil en 1970 que marcó el cuarto gol de la final.",
    "answer": "Carlos Alberto"
-  },
-  {
-   "text": "Empieza con C. Arquero paraguayo goleador de tiros libres, ídolo de Vélez Sarsfield.",
-   "answer": "Chilavert"
-  },
-  {
-   "text": "Empieza con C. Arquero brasileño del São Paulo con más de cien goles en su carrera.",
-   "answer": "Ceni"
   },
   {
    "text": "Empieza con C. Club londinense de Stamford Bridge, campeón de la Champions en 2012 y 2021.",
@@ -485,14 +501,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Claudio Ranieri"
   },
   {
-   "text": "Empieza con C. Defensor español de melena, capitán del Barcelona.",
-   "answer": "Carles Puyol"
-  },
-  {
-   "text": "Empieza con C. Mediocampista catalán que pasó del Arsenal al Barcelona.",
-   "answer": "Cesc Fàbregas"
-  },
-  {
    "text": "Empieza con C. Delantero argentino de melena rubia que marcó a Brasil en el Mundial de 1990.",
    "answer": "Caniggia"
   },
@@ -515,13 +523,25 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con C. Club chileno de la ciudad portuaria del norte.",
    "answer": "Coquimbo Unido"
-  },
-  {
-   "text": "Empieza con C. Mediocampista español del Arsenal.",
-   "answer": "Cazorla"
   }
  ],
  "D": [
+  {
+   "text": "Empieza con D. Delantero escocés que ganó tres Copas de Europa con el Liverpool y fue jugador-entrenador del club en 1985.",
+   "answer": "Dalglish"
+  },
+  {
+   "text": "Empieza con D. Lateral brasileño con más títulos de la historia que jugó en Sevilla, Barcelona, Juventus y PSG.",
+   "answer": "Dani Alves"
+  },
+  {
+   "text": "Empieza con D. Mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
+   "answer": "De Bruyne"
+  },
+  {
+   "text": "Empieza con D. Delantero de Trinidad y Tobago que formó dupla con Andy Cole en el Manchester United del triplete de 1999.",
+   "answer": "Dwight Yorke"
+  },
   {
    "text": "Empieza con D. Volante brasileño, capitán campeón del Mundial 1994.",
    "answer": "Dunga"
@@ -567,24 +587,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dida"
   },
   {
-   "text": "Empieza con D. Delantero escocés, ídolo del Liverpool en los años 70 y 80.",
-   "answer": "Dalglish"
-  },
-  {
    "text": "Empieza con D. Mediocampista luso-brasileño campeón de la Champions 2006 con el Barcelona.",
    "answer": "Deco"
   },
   {
    "text": "Empieza con D. Selección campeona de la Eurocopa 1992 tras reemplazar a Yugoslavia.",
    "answer": "Dinamarca"
-  },
-  {
-   "text": "Empieza con D. Lateral brasileño muy ganador con el Barcelona.",
-   "answer": "Dani Alves"
-  },
-  {
-   "text": "Empieza con D. Mediocampista belga del Manchester City famoso por sus pases.",
-   "answer": "De Bruyne"
   },
   {
    "text": "Empieza con D. Francés campeón del mundo como capitán (1998) y como técnico (2018).",
@@ -617,13 +625,33 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con D. Club chileno de Tarapacá.",
    "answer": "Deportes Iquique"
-  },
-  {
-   "text": "Empieza con D. Delantero de Trinidad y Tobago del triplete del United.",
-   "answer": "Dwight Yorke"
   }
  ],
  "E": [
+  {
+   "text": "Empieza con E. Delantero francés que llegó al Manchester United en 1992 desde el Leeds y se retiró en 1997.",
+   "answer": "Eric Cantona"
+  },
+  {
+   "text": "Empieza con E. Entrenador austriaco que ganó la Copa de Europa con el Feyenoord en 1970 y con el Hamburgo en 1983.",
+   "answer": "Ernst Happel"
+  },
+  {
+   "text": "Empieza con E. Extremo belga que pasó del Chelsea al Real Madrid en 2019 por más de 100 millones de euros.",
+   "answer": "Eden Hazard"
+  },
+  {
+   "text": "Empieza con E. Delantero noruego que pasó del Borussia Dortmund al Manchester City en 2022 y marcó 36 goles en su primera Premier.",
+   "answer": "Erling Haaland"
+  },
+  {
+   "text": "Empieza con E. Delantero camerunés que ganó el triplete con el Barcelona en 2009 y con el Inter en 2010.",
+   "answer": "Eto'o"
+  },
+  {
+   "text": "Empieza con E. Defensor chileno tres veces mejor jugador de América que fue campeón brasileño con el Internacional en 1975 y 1976.",
+   "answer": "Elías Figueroa"
+  },
   {
    "text": "Empieza con E. Ciudad turca donde el Liverpool remontó al Milan en la final de la Champions 2005.",
    "answer": "Estambul"
@@ -709,26 +737,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Enzo Fernández"
   },
   {
-   "text": "Empieza con E. Delantero francés ídolo de Old Trafford.",
-   "answer": "Eric Cantona"
-  },
-  {
-   "text": "Empieza con E. Entrenador austriaco campeón de Europa con Feyenoord y con Hamburgo.",
-   "answer": "Ernst Happel"
-  },
-  {
-   "text": "Empieza con E. Extremo belga que jugó en el Chelsea y el Real Madrid.",
-   "answer": "Eden Hazard"
-  },
-  {
-   "text": "Empieza con E. Delantero noruego goleador del Manchester City.",
-   "answer": "Erling Haaland"
-  },
-  {
-   "text": "Empieza con E. Defensor chileno, tres veces mejor jugador de Sudamérica, ídolo de Wanderers.",
-   "answer": "Elías Figueroa"
-  },
-  {
    "text": "Empieza con E. Club serbio de Belgrado campeón de Europa en 1991.",
    "answer": "Estrella Roja"
   },
@@ -761,42 +769,46 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Emirates"
   },
   {
-   "text": "Empieza con E. Delantero camerunés ganador de Champions con Barcelona e Inter.",
-   "answer": "Eto'o"
-  },
-  {
    "text": "Empieza con E. Mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
    "answer": "Eriksen"
   }
  ],
  "F": [
   {
+   "text": "Empieza con F. Mediocampista inglés que marcó 211 goles con el Chelsea y ganó la Champions 2012.",
+   "answer": "Frank Lampard"
+  },
+  {
+   "text": "Empieza con F. Delantero italiano que jugó toda su carrera en la Roma y se retiró en 2017.",
+   "answer": "Francesco Totti"
+  },
+  {
+   "text": "Empieza con F. Extremo español que ganó seis Copas de Europa con el Real Madrid, récord que nadie iguala.",
+   "answer": "Francisco Gento"
+  },
+  {
+   "text": "Empieza con F. Defensor español que ganó tres Champions con el Real Madrid y dirigió a España en el Mundial 2018.",
+   "answer": "Fernando Hierro"
+  },
+  {
+   "text": "Empieza con F. Extremo francés que ganó la Champions 2013 con el Bayern de Múnich, donde jugó doce años.",
+   "answer": "Franck Ribéry"
+  },
+  {
+   "text": "Empieza con F. Mediocampista argentino famoso por su taconazo contra el Manchester United en Old Trafford en 2000.",
+   "answer": "Fernando Redondo"
+  },
+  {
+   "text": "Empieza con F. Delantero colombiano que marcó tres goles al Barcelona en 1997 jugando para el Newcastle.",
+   "answer": "Faustino Asprilla"
+  },
+  {
    "text": "Empieza con F. Organismo que rige el fútbol mundial, con sede en Zúrich.",
    "answer": "FIFA"
   },
   {
-   "text": "Empieza con F. Mediocampista inglés, goleador histórico del Chelsea.",
-   "answer": "Frank Lampard"
-  },
-  {
-   "text": "Empieza con F. Delantero italiano, capitán de la Roma por más de veinte años.",
-   "answer": "Francesco Totti"
-  },
-  {
-   "text": "Empieza con F. Extremo español de seis Copas de Europa con el Real Madrid.",
-   "answer": "Francisco Gento"
-  },
-  {
    "text": "Empieza con F. Delantero español, autor del gol de la final de la Eurocopa 2008.",
    "answer": "Fernando Torres"
-  },
-  {
-   "text": "Empieza con F. Defensor español, capitán del Real Madrid.",
-   "answer": "Fernando Hierro"
-  },
-  {
-   "text": "Empieza con F. Extremo francés del Bayern Múnich.",
-   "answer": "Franck Ribéry"
   },
   {
    "text": "Empieza con F. Club de Róterdam campeón de Europa en 1970.",
@@ -827,20 +839,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "FC Barcelona"
   },
   {
-   "text": "Empieza con F. Mediocampista argentino elegante, ídolo del Real Madrid.",
-   "answer": "Fernando Redondo"
-  },
-  {
    "text": "Empieza con F. Lateral italiano que marcó ante Alemania en la semifinal del Mundial 2006.",
    "answer": "Fabio Grosso"
   },
   {
    "text": "Empieza con F. Arquero francés calvo campeón del mundo en 1998.",
    "answer": "Fabien Barthez"
-  },
-  {
-   "text": "Empieza con F. Delantero colombiano que jugó en Parma y Newcastle.",
-   "answer": "Faustino Asprilla"
   },
   {
    "text": "Empieza con F. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
@@ -885,6 +889,34 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "G": [
   {
+   "text": "Empieza con G. Delantero italiano campeón del mundo en 1934 y 1938 que jugó en el Inter y el Milan.",
+   "answer": "Giuseppe Meazza"
+  },
+  {
+   "text": "Empieza con G. Delantero italiano nacido en Cerdeña que jugó en Parma y ganó la FA Cup 2000 con el Chelsea.",
+   "answer": "Gianfranco Zola"
+  },
+  {
+   "text": "Empieza con G. Arquero mexicano que le atajó de todo a Brasil en el Mundial 2014 y jugó en Málaga y Standard Lieja.",
+   "answer": "Guillermo Ochoa"
+  },
+  {
+   "text": "Empieza con G. Delantero brasileño del Flamengo que marcó los dos goles de la final de la Libertadores 2019 ante River.",
+   "answer": "Gabigol"
+  },
+  {
+   "text": "Empieza con G. Defensor argentino que jugó en el Manchester United, el Real Madrid y la Roma.",
+   "answer": "Gabriel Heinze"
+  },
+  {
+   "text": "Empieza con G. Delantero argentino que marcó 36 goles en la Serie A 2015-16 con el Napoli, récord en una temporada.",
+   "answer": "Gonzalo Higuaín"
+  },
+  {
+   "text": "Empieza con G. Lateral inglés formado en las inferiores del Manchester United, hermano de Phil.",
+   "answer": "Gary Neville"
+  },
+  {
    "text": "Empieza con G. Extremo galés del Real Madrid autor de una chilena en la final de la Champions 2018.",
    "answer": "Gareth Bale"
   },
@@ -897,20 +929,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Gordon Banks"
   },
   {
-   "text": "Empieza con G. Delantero italiano que da nombre al estadio de San Siro.",
-   "answer": "Giuseppe Meazza"
-  },
-  {
    "text": "Empieza con G. Técnico italiano de la Juventus campeón de la Copa de Campeones 1985.",
    "answer": "Giovanni Trapattoni"
   },
   {
    "text": "Empieza con G. Técnico inglés que llegó a semifinales del Mundial 2018.",
    "answer": "Gareth Southgate"
-  },
-  {
-   "text": "Empieza con G. Delantero italiano, ídolo del Chelsea.",
-   "answer": "Gianfranco Zola"
   },
   {
    "text": "Empieza con G. Selección semifinalista de la Eurocopa 2016 con Bale.",
@@ -939,10 +963,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con G. Club de Porto Alegre campeón de la Libertadores en 1983 y 1995.",
    "answer": "Grêmio"
-  },
-  {
-   "text": "Empieza con G. Arquero mexicano famoso por sus actuaciones en los Mundiales.",
-   "answer": "Guillermo Ochoa"
   },
   {
    "text": "Empieza con G. Arquero argentino héroe de los penales en el Mundial de 1990.",
@@ -977,10 +997,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Gallardo"
   },
   {
-   "text": "Empieza con G. Delantero brasileño del Flamengo.",
-   "answer": "Gabigol"
-  },
-  {
    "text": "Empieza con G. Ciudad ecuatoriana de Emelec y Barcelona.",
    "answer": "Guayaquil"
   },
@@ -1001,14 +1017,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Goodison Park"
   },
   {
-   "text": "Empieza con G. Defensor argentino del Manchester United.",
-   "answer": "Gabriel Heinze"
-  },
-  {
-   "text": "Empieza con G. Delantero argentino del Real Madrid, Napoli y Juventus.",
-   "answer": "Gonzalo Higuaín"
-  },
-  {
    "text": "Empieza con G. Ciudad mexicana de Chivas y Atlas.",
    "answer": "Guadalajara"
   },
@@ -1019,13 +1027,57 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con G. Volante chileno campeón de la Copa América 2015.",
    "answer": "Gary Medel"
-  },
-  {
-   "text": "Empieza con G. Lateral inglés del United.",
-   "answer": "Gary Neville"
   }
  ],
  "H": [
+  {
+   "text": "Empieza con H. Delantero argentino que marcó dos goles en la final de la Champions 2005 con el Milan ante el Liverpool.",
+   "answer": "Hernán Crespo"
+  },
+  {
+   "text": "Empieza con H. Mediocampista japonés que jugó en el Perugia, la Roma y el Parma y fue campeón de la Serie A 2001.",
+   "answer": "Hidetoshi Nakata"
+  },
+  {
+   "text": "Empieza con H. Delantero turco que marcó a los 11 segundos en el partido por el tercer lugar del Mundial 2002 ante Corea del Sur.",
+   "answer": "Hakan Şükür"
+  },
+  {
+   "text": "Empieza con H. Delantero inglés que pasó del Tottenham al Bayern Múnich en 2023 y ganó la Bota de Oro del Mundial 2018.",
+   "answer": "Harry Kane"
+  },
+  {
+   "text": "Empieza con H. Delantero sueco que marcó más de 200 goles con el Celtic y ganó la Champions 2006 con el Barcelona.",
+   "answer": "Henrik Larsson"
+  },
+  {
+   "text": "Empieza con H. Delantero mexicano que fue Pichichi con el Atlético de Madrid y con el Real Madrid.",
+   "answer": "Hugo Sánchez"
+  },
+  {
+   "text": "Empieza con H. Extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
+   "answer": "Hazard"
+  },
+  {
+   "text": "Empieza con H. Delantero noruego hijo de un ex defensor del Manchester City, que pasó del Salzburgo al Dortmund en 2020.",
+   "answer": "Haaland"
+  },
+  {
+   "text": "Empieza con H. Arquero colombiano que despejó un tiro de un delantero inglés con el escorpión en Wembley en 1995.",
+   "answer": "Higuita"
+  },
+  {
+   "text": "Empieza con H. Delantero argentino que pasó del Napoli a la Juventus en 2016 por 90 millones de euros.",
+   "answer": "Higuaín"
+  },
+  {
+   "text": "Empieza con H. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
+   "answer": "Hulk"
+  },
+  {
+   "text": "Empieza con H. Defensor español que dirigió a su selección en el Mundial 2018 tras la salida de Lopetegui.",
+   "answer": "Hierro"
+  },
   {
    "text": "Empieza con H. Selección subcampeona del mundo en 1974, 1978 y 2010.",
    "answer": "Holanda"
@@ -1033,10 +1085,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con H. Selección de los \"Magiares Mágicos\", subcampeona del Mundial 1954.",
    "answer": "Hungría"
-  },
-  {
-   "text": "Empieza con H. Delantero argentino que jugó en Parma y Chelsea.",
-   "answer": "Hernán Crespo"
   },
   {
    "text": "Empieza con H. Delantero búlgaro, Balón de Oro 1994, que jugó en el Barcelona.",
@@ -1059,26 +1107,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hampden Park"
   },
   {
-   "text": "Empieza con H. Mediocampista japonés que jugó en Perugia y Roma.",
-   "answer": "Hidetoshi Nakata"
-  },
-  {
-   "text": "Empieza con H. Delantero turco autor del gol más rápido de la historia de los Mundiales.",
-   "answer": "Hakan Şükür"
-  },
-  {
-   "text": "Empieza con H. Delantero inglés goleador del Tottenham.",
-   "answer": "Harry Kane"
-  },
-  {
-   "text": "Empieza con H. Delantero sueco, ídolo del Celtic.",
-   "answer": "Henrik Larsson"
-  },
-  {
-   "text": "Empieza con H. Delantero mexicano campeón de goleo con el Real Madrid.",
-   "answer": "Hugo Sánchez"
-  },
-  {
    "text": "Empieza con H. Club chileno de Talcahuano ligado a la siderúrgica.",
    "answer": "Huachipato"
   },
@@ -1093,26 +1121,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con H. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
-  },
-  {
-   "text": "Empieza con H. Extremo belga que brilló en el Chelsea.",
-   "answer": "Hazard"
-  },
-  {
-   "text": "Empieza con H. Delantero noruego goleador del Manchester City.",
-   "answer": "Haaland"
-  },
-  {
-   "text": "Empieza con H. Arquero colombiano famoso por el \"escorpión\".",
-   "answer": "Higuita"
-  },
-  {
-   "text": "Empieza con H. Delantero argentino que jugó en el Real Madrid y la Juventus.",
-   "answer": "Higuaín"
-  },
-  {
-   "text": "Empieza con H. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit.",
-   "answer": "Hulk"
   },
   {
    "text": "Empieza con H. Antiguo estadio del Arsenal.",
@@ -1153,13 +1161,21 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con H. Club de Edimburgo de camiseta verde.",
    "answer": "Hibernian"
-  },
-  {
-   "text": "Empieza con H. Defensor español, capitán del Real Madrid.",
-   "answer": "Hierro"
   }
  ],
  "I": [
+  {
+   "text": "Empieza con I. Delantero sueco que jugó en Malmö, Ajax, Juventus, Inter, Barcelona, Milan, PSG, United y LA Galaxy.",
+   "answer": "Ibrahimović"
+  },
+  {
+   "text": "Empieza con I. Mediocampista español que ganó cuatro Champions con el Real Madrid y fichó por el Betis en 2022.",
+   "answer": "Isco"
+  },
+  {
+   "text": "Empieza con I. Técnico italiano que perdió las finales de Champions 2023 y 2025 con el Inter y ganó la Serie A 2024.",
+   "answer": "Inzaghi Simone"
+  },
   {
    "text": "Empieza con I. Autor del gol de la final del Mundial 2010.",
    "answer": "Iniesta"
@@ -1175,10 +1191,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con I. Selección campeona del mundo en 1966.",
    "answer": "Inglaterra"
-  },
-  {
-   "text": "Empieza con I. Delantero sueco que jugó en Ajax, Juventus, Inter, Barcelona, Milan y PSG.",
-   "answer": "Ibrahimović"
   },
   {
    "text": "Empieza con I. Portero español campeón del mundo en Sudáfrica 2010.",
@@ -1209,23 +1221,63 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Irán"
   },
   {
-   "text": "Empieza con I. Mediocampista español del Real Madrid.",
-   "answer": "Isco"
-  },
-  {
    "text": "Empieza con I. Mundial que ganó Inglaterra con gol fantasma de Hurst.",
    "answer": "Inglaterra 66"
   },
   {
    "text": "Empieza con I. Mundial de la mascota Ciao y \"Notti Magiche\".",
    "answer": "Italia 90"
-  },
-  {
-   "text": "Empieza con I. Técnico italiano del Inter.",
-   "answer": "Inzaghi Simone"
   }
  ],
  "J": [
+  {
+   "text": "Empieza con J. Mediocampista argentino que ganó tres Libertadores con Boca Juniors y falló el penal de la semifinal 2006 con el Villarreal.",
+   "answer": "Juan Román Riquelme"
+  },
+  {
+   "text": "Empieza con J. Arquero mexicano que diseñaba sus propias camisetas coloridas y jugaba también de delantero en los Pumas.",
+   "answer": "Jorge Campos"
+  },
+  {
+   "text": "Empieza con J. Lateral español que pasó del Valencia al Barcelona en 2012 y se fue al Inter Miami en 2023.",
+   "answer": "Jordi Alba"
+  },
+  {
+   "text": "Empieza con J. Delantero inglés que marcó cinco goles en un partido con el Tottenham en 2009.",
+   "answer": "Jermaine Defoe"
+  },
+  {
+   "text": "Empieza con J. Defensor inglés que fue capitán del Chelsea durante trece años y levantó la Champions 2012.",
+   "answer": "John Terry"
+  },
+  {
+   "text": "Empieza con J. Extremo nacido en Jamaica que jugó en el Watford, el Liverpool y Inglaterra.",
+   "answer": "John Barnes"
+  },
+  {
+   "text": "Empieza con J. Arquero esloveno que llegó al Atlético de Madrid en 2014 desde el Benfica por 16 millones de euros.",
+   "answer": "Jan Oblak"
+  },
+  {
+   "text": "Empieza con J. Mediocampista nigeriano de regates imposibles que jugó en el PSG y fue ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
+  },
+  {
+   "text": "Empieza con J. Lateral argentino que jugó en Juventus, Lazio, Cruzeiro, PSG, Villarreal y Hamburgo.",
+   "answer": "Juan Pablo Sorín"
+  },
+  {
+   "text": "Empieza con J. Delantero portugués que pasó del Benfica al Atlético de Madrid en 2019 por 126 millones de euros.",
+   "answer": "João Félix"
+  },
+  {
+   "text": "Empieza con J. Delantero holandés que ganó tres Copas de Europa seguidas con el Ajax entre 1971 y 1973.",
+   "answer": "Johan Cruyff"
+  },
+  {
+   "text": "Empieza con J. Brasileño que ganó siete ligas francesas seguidas con el Lyon entre 2002 y 2008 y cobraba tiros libres como nadie.",
+   "answer": "Juninho"
+  },
   {
    "text": "Empieza con J. Extremo brasileño que marcó en todos los partidos del Mundial 1970.",
    "answer": "Jairzinho"
@@ -1243,36 +1295,16 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jorge Sampaoli"
   },
   {
-   "text": "Empieza con J. Brasileño especialista en tiros libres del Lyon.",
-   "answer": "Juninho"
-  },
-  {
    "text": "Empieza con J. Balón del Mundial de Sudáfrica 2010.",
    "answer": "Jabulani"
-  },
-  {
-   "text": "Empieza con J. Mediocampista argentino, ídolo de Boca Juniors.",
-   "answer": "Juan Román Riquelme"
   },
   {
    "text": "Empieza con J. Portero brasileño del Inter del triplete 2010.",
    "answer": "Julio César"
   },
   {
-   "text": "Empieza con J. Arquero mexicano que también jugó de delantero.",
-   "answer": "Jorge Campos"
-  },
-  {
    "text": "Empieza con J. Argentino campeón del mundo en 1986 y técnico del Real Madrid.",
    "answer": "Jorge Valdano"
-  },
-  {
-   "text": "Empieza con J. Lateral español del Barcelona.",
-   "answer": "Jordi Alba"
-  },
-  {
-   "text": "Empieza con J. Holandés, tres Balones de Oro y creador del fútbol total.",
-   "answer": "Johan Cruyff"
   },
   {
    "text": "Empieza con J. Delantero argentino campeón del mundo en 2022.",
@@ -1303,44 +1335,28 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Johannesburgo"
   },
   {
-   "text": "Empieza con J. Delantero inglés del Tottenham.",
-   "answer": "Jermaine Defoe"
-  },
-  {
    "text": "Empieza con J. Argentino del gol de la final de 1986.",
    "answer": "Jorge Burruchaga"
-  },
-  {
-   "text": "Empieza con J. Capitán y defensor del Chelsea.",
-   "answer": "John Terry"
-  },
-  {
-   "text": "Empieza con J. Extremo del Liverpool y de Inglaterra, nacido en Jamaica.",
-   "answer": "John Barnes"
-  },
-  {
-   "text": "Empieza con J. Arquero esloveno del Atlético de Madrid.",
-   "answer": "Jan Oblak"
-  },
-  {
-   "text": "Empieza con J. Mediocampista nigeriano ídolo del Bolton.",
-   "answer": "Jay-Jay Okocha"
   },
   {
    "text": "Empieza con J. Delantero francés, Balón de Oro 1991.",
    "answer": "Jean-Pierre Papin"
   },
   {
-   "text": "Empieza con J. Lateral argentino que jugó en la Lazio.",
-   "answer": "Juan Pablo Sorín"
-  },
-  {
    "text": "Empieza con J. Delantero alemán campeón del mundo en 1990.",
    "answer": "Jürgen Klinsmann"
   },
   {
-   "text": "Empieza con J. Delantero portugués del Atlético.",
-   "answer": "João Félix"
+   "text": "Contiene la J. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "answer": "Rijkaard"
+  },
+  {
+   "text": "Contiene la J. Mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
+   "answer": "Wijnaldum"
+  },
+  {
+   "text": "Contiene la J. Mediocampista holandés que ganó el triplete con el Inter en 2010 y fue subcampeón del mundo.",
+   "answer": "Wesley Sneijder"
   },
   {
    "text": "Contiene la J. Club de Ámsterdam campeón de Europa en 1971, 1972, 1973 y 1995.",
@@ -1387,20 +1403,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roberto Rojas"
   },
   {
-   "text": "Contiene la J. Mediocampista holandés del Milan de Sacchi.",
-   "answer": "Rijkaard"
-  },
-  {
    "text": "Contiene la J. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
    "answer": "Sneijder"
-  },
-  {
-   "text": "Contiene la J. Mediocampista holandés del Liverpool.",
-   "answer": "Wijnaldum"
-  },
-  {
-   "text": "Contiene la J. Mediocampista holandés del triplete del Inter.",
-   "answer": "Wesley Sneijder"
   },
   {
    "text": "Contiene la J. Mediocampista francés campeón del mundo en 1998.",
@@ -1413,28 +1417,68 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "K": [
   {
-   "text": "Empieza con K. Brasileño Balón de Oro 2007 con el Milan.",
-   "answer": "Kaká"
+   "text": "Empieza con K. Delantero inglés que ganó la Bota de Oro del Mundial 2018 con seis goles.",
+   "answer": "Kane"
   },
   {
-   "text": "Empieza con K. Delantero inglés goleador del Tottenham.",
-   "answer": "Kane"
+   "text": "Empieza con K. Capitán irlandés del Manchester United que abandonó el Mundial 2002 tras discutir con su técnico.",
+   "answer": "Keane"
+  },
+  {
+   "text": "Empieza con K. Defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
+   "answer": "Kompany"
+  },
+  {
+   "text": "Empieza con K. Portero costarricense que ganó tres Champions seguidas con el Real Madrid entre 2016 y 2018.",
+   "answer": "Keylor Navas"
+  },
+  {
+   "text": "Empieza con K. Mediocampista belga que llegó al Manchester City en 2015 desde el Wolfsburgo por 76 millones de euros.",
+   "answer": "Kevin De Bruyne"
+  },
+  {
+   "text": "Empieza con K. Delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
+   "answer": "Kuyt"
+  },
+  {
+   "text": "Empieza con K. Extremo georgiano que ganó el Scudetto 2023 con el Napoli y se fue al PSG en 2025.",
+   "answer": "Kvaratskhelia"
+  },
+  {
+   "text": "Empieza con K. Defensor marfileño del Arsenal invicto de 2004 que luego jugó en el City y el Liverpool.",
+   "answer": "Kolo Touré"
+  },
+  {
+   "text": "Empieza con K. Mediocampista formado en el Atlético de Madrid que supera los 600 partidos con el club.",
+   "answer": "Koke"
+  },
+  {
+   "text": "Empieza con K. Mediocampista alemán formado en el Stuttgart que ganó el triplete 2020 con el Bayern.",
+   "answer": "Kimmich"
+  },
+  {
+   "text": "Empieza con K. Mediocampista croata que jugó en Dinamo Zagreb, Inter, Real Madrid, Chelsea y Manchester City.",
+   "answer": "Kovacic"
+  },
+  {
+   "text": "Empieza con K. Delantero holandés que marcó el gol del título en la final de la Champions 1995 con el Ajax a los 18 años.",
+   "answer": "Kluivert"
+  },
+  {
+   "text": "Empieza con K. Delantero alemán que superó a Ronaldo como máximo goleador de los Mundiales al marcar su gol 16 en 2014.",
+   "answer": "Klose"
+  },
+  {
+   "text": "Empieza con K. Brasileño Balón de Oro 2007 con el Milan.",
+   "answer": "Kaká"
   },
   {
    "text": "Empieza con K. Mediocampista alemán campeón del mundo en 2014 y del Real Madrid.",
    "answer": "Kroos"
   },
   {
-   "text": "Empieza con K. Capitán irlandés del Manchester United, Roy.",
-   "answer": "Keane"
-  },
-  {
    "text": "Empieza con K. Argentino goleador del Mundial 1978.",
    "answer": "Kempes"
-  },
-  {
-   "text": "Empieza con K. Holandés que jugó en el Ajax y el Barcelona.",
-   "answer": "Kluivert"
   },
   {
    "text": "Empieza con K. Defensor holandés del tiro libre que dio al Barça su primera Copa de Europa en 1992.",
@@ -1445,14 +1489,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kopa"
   },
   {
-   "text": "Empieza con K. Alemán máximo goleador histórico de los Mundiales.",
-   "answer": "Klose"
-  },
-  {
-   "text": "Empieza con K. Defensor belga, capitán del Manchester City.",
-   "answer": "Kompany"
-  },
-  {
    "text": "Empieza con K. Ciudad de la final de la Champions 2018 donde Bale hizo una chilena.",
    "answer": "Kiev"
   },
@@ -1461,24 +1497,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Karembeu"
   },
   {
-   "text": "Empieza con K. Portero costarricense ídolo del Real Madrid.",
-   "answer": "Keylor Navas"
-  },
-  {
-   "text": "Empieza con K. Mediocampista belga del Manchester City.",
-   "answer": "Kevin De Bruyne"
-  },
-  {
    "text": "Empieza con K. Delantero alemán campeón del mundo en 1990.",
    "answer": "Klinsmann"
-  },
-  {
-   "text": "Empieza con K. Delantero holandés que jugó en el Liverpool.",
-   "answer": "Kuyt"
-  },
-  {
-   "text": "Empieza con K. Extremo georgiano del Napoli campeón de Italia.",
-   "answer": "Kvaratskhelia"
   },
   {
    "text": "Empieza con K. Selección asiática del Mundial de España 1982.",
@@ -1487,10 +1507,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con K. Club alemán de los \"Diablos Rojos\".",
    "answer": "Kaiserslautern"
-  },
-  {
-   "text": "Empieza con K. Defensor marfileño de los \"Invencibles\" del Arsenal.",
-   "answer": "Kolo Touré"
   },
   {
    "text": "Empieza con K. Club sudafricano de Johannesburgo.",
@@ -1509,20 +1525,112 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kevin Keegan"
   },
   {
-   "text": "Empieza con K. Mediocampista del Atlético de Madrid.",
-   "answer": "Koke"
-  },
-  {
-   "text": "Empieza con K. Mediocampista alemán del Bayern.",
-   "answer": "Kimmich"
-  },
-  {
-   "text": "Empieza con K. Mediocampista croata.",
-   "answer": "Kovacic"
-  },
-  {
    "text": "Empieza con K. Mediocampista francés campeón del mundo en 2018.",
    "answer": "Kanté"
+  },
+  {
+   "text": "Contiene la K. Delantero sueco que pasó de la Real Sociedad al Newcastle en 2022 y al Liverpool en 2025.",
+   "answer": "Alexander Isak"
+  },
+  {
+   "text": "Contiene la K. Delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
+   "answer": "Bergkamp"
+  },
+  {
+   "text": "Contiene la K. Mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
+   "answer": "Beckham"
+  },
+  {
+   "text": "Contiene la K. Delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
+   "answer": "Boniek"
+  },
+  {
+   "text": "Contiene la K. Delantero de Trinidad y Tobago que formó dupla con Andy Cole en el Manchester United del triplete de 1999.",
+   "answer": "Dwight Yorke"
+  },
+  {
+   "text": "Contiene la K. Mediocampista inglés que marcó 211 goles con el Chelsea y ganó la Champions 2012.",
+   "answer": "Frank Lampard"
+  },
+  {
+   "text": "Contiene la K. Extremo francés que ganó la Champions 2013 con el Bayern de Múnich, donde jugó doce años.",
+   "answer": "Franck Ribéry"
+  },
+  {
+   "text": "Contiene la K. Mediocampista japonés que jugó en el Perugia, la Roma y el Parma y fue campeón de la Serie A 2001.",
+   "answer": "Hidetoshi Nakata"
+  },
+  {
+   "text": "Contiene la K. Delantero turco que marcó a los 11 segundos en el partido por el tercer lugar del Mundial 2002 ante Corea del Sur.",
+   "answer": "Hakan Şükür"
+  },
+  {
+   "text": "Contiene la K. Delantero inglés que pasó del Tottenham al Bayern Múnich en 2023 y ganó la Bota de Oro del Mundial 2018.",
+   "answer": "Harry Kane"
+  },
+  {
+   "text": "Contiene la K. Delantero sueco que marcó más de 200 goles con el Celtic y ganó la Champions 2006 con el Barcelona.",
+   "answer": "Henrik Larsson"
+  },
+  {
+   "text": "Contiene la K. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
+   "answer": "Hulk"
+  },
+  {
+   "text": "Contiene la K. Arquero esloveno que llegó al Atlético de Madrid en 2014 desde el Benfica por 16 millones de euros.",
+   "answer": "Jan Oblak"
+  },
+  {
+   "text": "Contiene la K. Mediocampista nigeriano de regates imposibles que jugó en el PSG y fue ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
+  },
+  {
+   "text": "Contiene la K. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "answer": "Rijkaard"
+  },
+  {
+   "text": "Contiene la K. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "answer": "Lewandowski"
+  },
+  {
+   "text": "Contiene la K. Delantero galés que jugó en Manchester United, Barcelona y Bayern y luego entrenó al Stoke.",
+   "answer": "Mark Hughes"
+  },
+  {
+   "text": "Contiene la K. Mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
+   "answer": "Nakata"
+  },
+  {
+   "text": "Contiene la K. Arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
+   "answer": "Oblak"
+  },
+  {
+   "text": "Contiene la K. Delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
+   "answer": "Puskás"
+  },
+  {
+   "text": "Contiene la K. Mediocampista irlandés del Manchester United que ganó cinco Premier League y se perdió la final de la Champions 1999 por sanción.",
+   "answer": "Roy Keane"
+  },
+  {
+   "text": "Contiene la K. Delantero belga que jugó en Anderlecht, Chelsea, Everton, Manchester United, Inter y Roma.",
+   "answer": "Romelu Lukaku"
+  },
+  {
+   "text": "Contiene la K. Mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
+   "answer": "Rakitić"
+  },
+  {
+   "text": "Contiene la K. Técnico sueco que dirigió a Inglaterra entre 2001 y 2006 y ganó la Serie A con la Lazio.",
+   "answer": "Sven-Göran Eriksson"
+  },
+  {
+   "text": "Contiene la K. Mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
+   "answer": "Xhaka"
+  },
+  {
+   "text": "Contiene la K. Extremo belga que marcó en la final de la Champions 2016 con el Atlético de Madrid ante el Real Madrid.",
+   "answer": "Yannick Carrasco"
   },
   {
    "text": "Contiene la K. Estadio de Estambul donde el Liverpool remontó al Milan en la final de Champions 2005.",
@@ -1533,20 +1641,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bayer Leverkusen"
   },
   {
-   "text": "Contiene la K. Delantero holandés del Arsenal que no viajaba en avión.",
-   "answer": "Bergkamp"
-  },
-  {
-   "text": "Contiene la K. Mediocampista inglés famoso por sus tiros libres, de Manchester United y Real Madrid.",
-   "answer": "Beckham"
-  },
-  {
    "text": "Contiene la K. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
    "answer": "Beckenbauer"
-  },
-  {
-   "text": "Contiene la K. Delantero polaco de la Juventus de los años 80.",
-   "answer": "Boniek"
   },
   {
    "text": "Contiene la K. Inglés de los tiros libres que fichó por LA Galaxy en 2007.",
@@ -1559,101 +1655,37 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la K. Club alemán de Fráncfort, campeón de la Copa UEFA 1980.",
    "answer": "Eintracht Frankfurt"
-  },
-  {
-   "text": "Contiene la K. Mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
-   "answer": "Eriksen"
-  },
-  {
-   "text": "Contiene la K. Mediocampista inglés, goleador histórico del Chelsea.",
-   "answer": "Frank Lampard"
-  },
-  {
-   "text": "Contiene la K. Extremo francés del Bayern Múnich.",
-   "answer": "Franck Ribéry"
-  },
-  {
-   "text": "Contiene la K. Arquero inglés que atajó el cabezazo de Pelé en el Mundial de 1970.",
-   "answer": "Gordon Banks"
-  },
-  {
-   "text": "Contiene la K. Estadio del Everton.",
-   "answer": "Goodison Park"
-  },
-  {
-   "text": "Contiene la K. Delantero búlgaro, Balón de Oro 1994, que jugó en el Barcelona.",
-   "answer": "Hristo Stoichkov"
-  },
-  {
-   "text": "Contiene la K. Estadio de Glasgow de la selección escocesa.",
-   "answer": "Hampden Park"
-  },
-  {
-   "text": "Contiene la K. Mediocampista japonés que jugó en Perugia y Roma.",
-   "answer": "Hidetoshi Nakata"
-  },
-  {
-   "text": "Contiene la K. Delantero turco autor del gol más rápido de la historia de los Mundiales.",
-   "answer": "Hakan Şükür"
-  },
-  {
-   "text": "Contiene la K. Delantero inglés goleador del Tottenham.",
-   "answer": "Harry Kane"
-  },
-  {
-   "text": "Contiene la K. Delantero sueco, ídolo del Celtic.",
-   "answer": "Henrik Larsson"
-  },
-  {
-   "text": "Contiene la K. Club croata de la costa dálmata.",
-   "answer": "Hajduk Split"
-  },
-  {
-   "text": "Contiene la K. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit.",
-   "answer": "Hulk"
-  },
-  {
-   "text": "Contiene la K. Capital de Finlandia.",
-   "answer": "Helsinki"
-  },
-  {
-   "text": "Contiene la K. Portero español campeón del mundo en Sudáfrica 2010.",
-   "answer": "Iker Casillas"
-  },
-  {
-   "text": "Contiene la K. Técnico alemán campeón de Champions con el Liverpool en 2019.",
-   "answer": "Jürgen Klopp"
-  },
-  {
-   "text": "Contiene la K. Técnico argentino de la selección colombiana en 2014.",
-   "answer": "José Pékerman"
-  },
-  {
-   "text": "Contiene la K. Arquero esloveno del Atlético de Madrid.",
-   "answer": "Jan Oblak"
-  },
-  {
-   "text": "Contiene la K. Mediocampista nigeriano ídolo del Bolton.",
-   "answer": "Jay-Jay Okocha"
-  },
-  {
-   "text": "Contiene la K. Delantero alemán campeón del mundo en 1990.",
-   "answer": "Jürgen Klinsmann"
-  },
-  {
-   "text": "Contiene la K. Mediocampista croata, Balón de Oro 2018.",
-   "answer": "Luka Modrić"
-  },
-  {
-   "text": "Contiene la K. Inglés goleador del Mundial 1986.",
-   "answer": "Lineker"
-  },
-  {
-   "text": "Contiene la K. Estadio de Moscú de la final del Mundial 2018.",
-   "answer": "Luzhniki"
   }
  ],
  "L": [
+  {
+   "text": "Empieza con L. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "answer": "Lewandowski"
+  },
+  {
+   "text": "Empieza con L. Mediocampista inglés de 211 goles con el Chelsea que luego dirigió al club en 2019.",
+   "answer": "Lampard"
+  },
+  {
+   "text": "Empieza con L. Delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
+   "answer": "Lavezzi"
+  },
+  {
+   "text": "Empieza con L. Mediocampista inglés nacido en Guernsey que jugó casi toda su carrera en el Southampton.",
+   "answer": "Le Tissier"
+  },
+  {
+   "text": "Empieza con L. Extremo colombiano que pasó del Porto al Liverpool en 2022 y al Bayern en 2025.",
+   "answer": "Luis Díaz"
+  },
+  {
+   "text": "Empieza con L. Delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
+   "answer": "Lacazette"
+  },
+  {
+   "text": "Empieza con L. Lateral inglés de la línea defensiva de cuatro del Arsenal de los años 90.",
+   "answer": "Lee Dixon"
+  },
   {
    "text": "Empieza con L. Argentino campeón del mundo en Catar 2022 con ocho Balones de Oro.",
    "answer": "Lionel Messi"
@@ -1739,20 +1771,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luzhniki"
   },
   {
-   "text": "Empieza con L. Delantero polaco goleador del Bayern y del Barcelona.",
-   "answer": "Lewandowski"
-  },
-  {
-   "text": "Empieza con L. Mediocampista inglés goleador histórico del Chelsea.",
-   "answer": "Lampard"
-  },
-  {
    "text": "Empieza con L. Club francés que ganó siete ligas seguidas.",
    "answer": "Lyon"
-  },
-  {
-   "text": "Empieza con L. Delantero argentino del Napoli.",
-   "answer": "Lavezzi"
   },
   {
    "text": "Empieza con L. Capital portuguesa de Benfica y Sporting.",
@@ -1765,10 +1785,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con L. Torneo sudamericano de clubes.",
    "answer": "Libertadores"
-  },
-  {
-   "text": "Empieza con L. Mediocampista inglés que pasó casi toda su carrera en el Southampton.",
-   "answer": "Le Tissier"
   },
   {
    "text": "Empieza con L. Estadio de Boca Juniors.",
@@ -1803,10 +1819,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lanús"
   },
   {
-   "text": "Empieza con L. Extremo colombiano del Liverpool.",
-   "answer": "Luis Díaz"
-  },
-  {
    "text": "Empieza con L. Delantero argentino campeón del mundo en 2022 e ídolo del Inter.",
    "answer": "Lautaro Martínez"
   },
@@ -1815,16 +1827,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Löw"
   },
   {
-   "text": "Empieza con L. Delantero francés del Lyon y Arsenal.",
-   "answer": "Lacazette"
-  },
-  {
    "text": "Empieza con L. País pequeño de Europa.",
    "answer": "Luxemburgo"
-  },
-  {
-   "text": "Empieza con L. Lateral inglés del Arsenal.",
-   "answer": "Lee Dixon"
   },
   {
    "text": "Empieza con L. Defensa chileno del Mundial de 1962.",
@@ -1836,6 +1840,50 @@ window.PASAPALABRA_FUTBOL = {
   }
  ],
  "M": [
+  {
+   "text": "Empieza con M. Delantero salvadoreño que jugó en el Cádiz en los años 80 y disputó el Mundial 1982.",
+   "answer": "Mágico González"
+  },
+  {
+   "text": "Empieza con M. Técnico chileno que ganó la Premier 2014 con el Manchester City y dirigió a Villarreal, Real Madrid y Betis.",
+   "answer": "Manuel Pellegrini"
+  },
+  {
+   "text": "Empieza con M. Defensor italiano que jugó 25 temporadas en el Milan y ganó cinco Champions.",
+   "answer": "Maldini"
+  },
+  {
+   "text": "Empieza con M. Lateral brasileño que ganó cinco Champions con el Real Madrid y llegó a ser su capitán.",
+   "answer": "Marcelo"
+  },
+  {
+   "text": "Empieza con M. Delantero galés que jugó en Manchester United, Barcelona y Bayern y luego entrenó al Stoke.",
+   "answer": "Mark Hughes"
+  },
+  {
+   "text": "Empieza con M. Delantero alemán que pasó del Borussia Mönchengladbach al Dortmund en 2012 y se perdió el Mundial 2014 por lesión.",
+   "answer": "Marco Reus"
+  },
+  {
+   "text": "Empieza con M. Técnico argentino que dirigió a Espanyol, Southampton, Tottenham, PSG, Chelsea y Estados Unidos.",
+   "answer": "Mauricio Pochettino"
+  },
+  {
+   "text": "Empieza con M. Lateral chileno que jugó en Udinese, Juventus, Cagliari, Fenerbahçe y Flamengo.",
+   "answer": "Mauricio Isla"
+  },
+  {
+   "text": "Empieza con M. Defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
+   "answer": "Marquinhos"
+  },
+  {
+   "text": "Empieza con M. Mediocampista argentino que marcó un golazo a México en el Mundial 2006 y jugó en el Liverpool.",
+   "answer": "Maxi Rodríguez"
+  },
+  {
+   "text": "Empieza con M. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "answer": "Maxwell"
+  },
   {
    "text": "Empieza con M. Mediocampista croata, Balón de Oro 2018 y subcampeón del mundo.",
    "answer": "Modrić"
@@ -1905,10 +1953,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mario Balotelli"
   },
   {
-   "text": "Empieza con M. Delantero salvadoreño, ídolo del Cádiz.",
-   "answer": "Mágico González"
-  },
-  {
    "text": "Empieza con M. Mediocampista italiano famoso por su grito de gol en la final de 1982.",
    "answer": "Marco Tardelli"
   },
@@ -1925,20 +1969,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Matthias Sammer"
   },
   {
-   "text": "Empieza con M. Técnico chileno que ganó la Premier con el Manchester City.",
-   "answer": "Manuel Pellegrini"
-  },
-  {
    "text": "Empieza con M. País sede de los Mundiales de 1970 y 1986.",
    "answer": "México"
   },
   {
    "text": "Empieza con M. Torneo sudamericano de clubes disputado entre 1998 y 2001.",
    "answer": "Mercosur"
-  },
-  {
-   "text": "Empieza con M. Defensor del Milan, símbolo del club.",
-   "answer": "Maldini"
   },
   {
    "text": "Empieza con M. Apellido de Gerd en 1974 y de Thomas en 2014, campeones del mundo.",
@@ -1951,10 +1987,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con M. Club francés campeón de Europa en 1993.",
    "answer": "Marsella"
-  },
-  {
-   "text": "Empieza con M. Lateral brasileño muy ganador con el Real Madrid.",
-   "answer": "Marcelo"
   },
   {
    "text": "Empieza con M. Estadio del Valencia.",
@@ -1985,24 +2017,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Monterrey"
   },
   {
-   "text": "Empieza con M. Delantero galés del Manchester United y del Barcelona.",
-   "answer": "Mark Hughes"
-  },
-  {
    "text": "Empieza con M. Mediocampista ítalo-argentino campeón del mundo en 2006.",
    "answer": "Mauro Camoranesi"
-  },
-  {
-   "text": "Empieza con M. Delantero alemán ídolo del Dortmund.",
-   "answer": "Marco Reus"
-  },
-  {
-   "text": "Empieza con M. Técnico argentino del Tottenham y el PSG.",
-   "answer": "Mauricio Pochettino"
-  },
-  {
-   "text": "Empieza con M. Lateral chileno de la Juventus.",
-   "answer": "Mauricio Isla"
   },
   {
    "text": "Empieza con M. Jugador con más partidos en la historia de la UC.",
@@ -2013,20 +2029,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mundial de Clubes"
   },
   {
-   "text": "Empieza con M. Defensor brasileño del Paris Saint-Germain.",
-   "answer": "Marquinhos"
-  },
-  {
    "text": "Empieza con M. Inglés, Balón de Oro 2001.",
    "answer": "Michael Owen"
-  },
-  {
-   "text": "Empieza con M. Mediocampista argentino del Liverpool.",
-   "answer": "Maxi Rodríguez"
-  },
-  {
-   "text": "Empieza con M. Lateral brasileño del PSG.",
-   "answer": "Maxwell"
   },
   {
    "text": "Empieza con M. Estadio de Belo Horizonte donde Alemania ganó 7-1 a Brasil en la semifinal del Mundial 2014.",
@@ -2038,6 +2042,14 @@ window.PASAPALABRA_FUTBOL = {
   }
  ],
  "N": [
+  {
+   "text": "Empieza con N. Mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
+   "answer": "Nakata"
+  },
+  {
+   "text": "Empieza con N. Defensor inglés zurdo de la línea de cuatro del Arsenal de los años 90.",
+   "answer": "Nigel Winterburn"
+  },
   {
    "text": "Empieza con N. Delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
    "answer": "Neymar"
@@ -2073,10 +2085,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con N. Selección oceánica que empató sus tres partidos en el Mundial 2010.",
    "answer": "Nueva Zelanda"
-  },
-  {
-   "text": "Empieza con N. Mediocampista japonés de la Roma.",
-   "answer": "Nakata"
   },
   {
    "text": "Empieza con N. Selección de Haaland.",
@@ -2115,10 +2123,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nelson Acosta"
   },
   {
-   "text": "Empieza con N. Defensor inglés del Arsenal.",
-   "answer": "Nigel Winterburn"
-  },
-  {
    "text": "Empieza con N. Ciudad de un club bicampeón de Europa.",
    "answer": "Nottingham"
   },
@@ -2136,6 +2140,30 @@ window.PASAPALABRA_FUTBOL = {
   }
  ],
  "O": [
+  {
+   "text": "Empieza con O. Técnico alemán que ganó la Champions con el Borussia Dortmund en 1997 y con el Bayern en 2001.",
+   "answer": "Ottmar Hitzfeld"
+  },
+  {
+   "text": "Empieza con O. Delantero argentino que ganó el Balón de Oro de 1961 jugando en la Juventus.",
+   "answer": "Omar Sívori"
+  },
+  {
+   "text": "Empieza con O. Arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
+   "answer": "Oblak"
+  },
+  {
+   "text": "Empieza con O. Extremo holandés velocísimo que ganó la Champions 1995 con el Ajax y luego jugó en Arsenal y Barcelona.",
+   "answer": "Overmars"
+  },
+  {
+   "text": "Empieza con O. Capitán noruego del Arsenal que antes jugó en Real Sociedad, Real Madrid y Vitesse.",
+   "answer": "Odegaard"
+  },
+  {
+   "text": "Empieza con O. Capitán uruguayo que levantó el Mundial 1950 tras vencer a Brasil en el Maracaná.",
+   "answer": "Obdulio Varela"
+  },
   {
    "text": "Empieza con O. Club portugués campeón de Champions en 2004 con Mourinho.",
    "answer": "Oporto"
@@ -2161,14 +2189,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ole Gunnar Solskjær"
   },
   {
-   "text": "Empieza con O. Capitán uruguayo del Maracanazo.",
-   "answer": "Obdulio Varela"
-  },
-  {
-   "text": "Empieza con O. Técnico alemán campeón de Champions con Dortmund y Bayern.",
-   "answer": "Ottmar Hitzfeld"
-  },
-  {
    "text": "Empieza con O. Defensor argentino campeón del mundo en 1986.",
    "answer": "Oscar Ruggeri"
   },
@@ -2185,24 +2205,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Olympiastadion"
   },
   {
-   "text": "Empieza con O. Delantero argentino de la Juventus.",
-   "answer": "Omar Sívori"
-  },
-  {
    "text": "Empieza con O. Estadio del Manchester United, \"El Teatro de los Sueños\".",
    "answer": "Old Trafford"
   },
   {
-   "text": "Empieza con O. Arquero esloveno del Atlético de Madrid.",
-   "answer": "Oblak"
-  },
-  {
    "text": "Empieza con O. Club de Pamplona de camiseta roja.",
    "answer": "Osasuna"
-  },
-  {
-   "text": "Empieza con O. Extremo holandés del Arsenal.",
-   "answer": "Overmars"
   },
   {
    "text": "Empieza con O. Defensor argentino campeón del mundo en 2022.",
@@ -2211,10 +2219,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con O. Club asturiano del Carlos Tartiere.",
    "answer": "Oviedo"
-  },
-  {
-   "text": "Empieza con O. Capitán noruego del Arsenal.",
-   "answer": "Odegaard"
   },
   {
    "text": "Empieza con O. Ciudad portuguesa del Oporto.",
@@ -2231,12 +2235,52 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "P": [
   {
-   "text": "Empieza con P. Técnico catalán campeón de Europa con el Barcelona en 2009.",
-   "answer": "Pep Guardiola"
+   "text": "Empieza con P. Mediocampista canario del Barcelona que ganó el Golden Boy y el Trofeo Kopa en 2021.",
+   "answer": "Pedri"
   },
   {
-   "text": "Empieza con P. Mediocampista canario del Barcelona.",
-   "answer": "Pedri"
+   "text": "Empieza con P. Defensor italiano que se retiró en 2009 tras 25 años en el Milan, hijo de Cesare.",
+   "answer": "Paolo Maldini"
+  },
+  {
+   "text": "Empieza con P. Mediocampista argentino que jugó en River, Valencia, Zaragoza, Benfica y Newell's.",
+   "answer": "Pablo Aimar"
+  },
+  {
+   "text": "Empieza con P. Arquero checo que usó casco tras una lesión en 2006 y ganó la Champions 2012 con el Chelsea.",
+   "answer": "Petr Čech"
+  },
+  {
+   "text": "Empieza con P. Delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
+   "answer": "Puskás"
+  },
+  {
+   "text": "Empieza con P. Delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
+   "answer": "Pizarro"
+  },
+  {
+   "text": "Empieza con P. Mediocampista italiano que jugó en Brescia, Inter, Milan y Juventus y cobró un penal por el medio en la Euro 2012.",
+   "answer": "Pirlo"
+  },
+  {
+   "text": "Empieza con P. Lateral argentino que jugó en Espanyol, Manchester City y West Ham y ganó la Premier 2012.",
+   "answer": "Pablo Zabaleta"
+  },
+  {
+   "text": "Empieza con P. Mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
+   "answer": "Paquetá"
+  },
+  {
+   "text": "Empieza con P. Delantero argentino que pasó del Palermo a la Juventus en 2015 y a la Roma en 2022.",
+   "answer": "Paulo Dybala"
+  },
+  {
+   "text": "Empieza con P. Mediocampista francés que ganó tres Balones de Oro seguidos entre 1983 y 1985 con la Juventus.",
+   "answer": "Platini"
+  },
+  {
+   "text": "Empieza con P. Técnico catalán campeón de Europa con el Barcelona en 2009.",
+   "answer": "Pep Guardiola"
   },
   {
    "text": "Empieza con P. Delantero italiano goleador del Mundial de 1982.",
@@ -2245,10 +2289,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con P. Mediocampista francés campeón del mundo en 2018.",
    "answer": "Paul Pogba"
-  },
-  {
-   "text": "Empieza con P. Defensor italiano, capitán histórico del Milan.",
-   "answer": "Paolo Maldini"
   },
   {
    "text": "Empieza con P. Club uruguayo aurinegro, campeón de la primera Libertadores en 1960.",
@@ -2283,32 +2323,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Polonia"
   },
   {
-   "text": "Empieza con P. Mediocampista argentino elegante, ídolo del Valencia.",
-   "answer": "Pablo Aimar"
-  },
-  {
    "text": "Empieza con P. Mediocampista francés campeón del mundo en 1998.",
    "answer": "Patrick Vieira"
   },
   {
-   "text": "Empieza con P. Arquero checo del Chelsea y del Arsenal.",
-   "answer": "Petr Čech"
-  },
-  {
-   "text": "Empieza con P. Francés con tres Balones de Oro seguidos en los años 80.",
-   "answer": "Platini"
-  },
-  {
-   "text": "Empieza con P. Delantero húngaro \"Cañoncito Pum\", tres Copas de Europa con el Real Madrid.",
-   "answer": "Puskás"
-  },
-  {
    "text": "Empieza con P. Delantero chileno \"Tanque\", máximo goleador de Primera División.",
    "answer": "Paredes"
-  },
-  {
-   "text": "Empieza con P. Delantero peruano goleador del Bayern.",
-   "answer": "Pizarro"
   },
   {
    "text": "Empieza con P. Defensor del Barcelona campeón del mundo en 2010.",
@@ -2321,10 +2341,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con P. Club chileno de la colonia árabe.",
    "answer": "Palestino"
-  },
-  {
-   "text": "Empieza con P. Mediocampista italiano de barba y pases largos.",
-   "answer": "Pirlo"
   },
   {
    "text": "Empieza con P. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
@@ -2359,23 +2375,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Porto Alegre"
   },
   {
-   "text": "Empieza con P. Lateral argentino del Manchester City.",
-   "answer": "Pablo Zabaleta"
-  },
-  {
-   "text": "Empieza con P. Mediocampista brasileño.",
-   "answer": "Paquetá"
-  },
-  {
-   "text": "Empieza con P. Delantero argentino de Juventus y Roma.",
-   "answer": "Paulo Dybala"
-  },
-  {
    "text": "Empieza con P. Ciudad estadounidense de la final del Mundial 1994 entre Brasil e Italia.",
    "answer": "Pasadena"
   }
  ],
  "Q": [
+  {
+   "text": "Empieza con Q. Extremo portugués especialista en el pase con el borde externo del pie que ganó la Euro 2016.",
+   "answer": "Quaresma"
+  },
   {
    "text": "Empieza con Q. Club mexicano de los \"Gallos Blancos\".",
    "answer": "Querétaro"
@@ -2387,10 +2395,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con Q. País sede del Mundial 2022.",
    "answer": "Qatar"
-  },
-  {
-   "text": "Empieza con Q. Extremo portugués famoso por su \"trivela\".",
-   "answer": "Quaresma"
   },
   {
    "text": "Empieza con Q. Club londinense de camiseta azul y blanca.",
@@ -2409,28 +2413,44 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Quindío"
   },
   {
-   "text": "Contiene la Q. Defensor brasileño del Paris Saint-Germain.",
-   "answer": "Marquinhos"
-  },
-  {
-   "text": "Contiene la Q. Defensor mexicano del Barcelona.",
-   "answer": "Rafael Márquez"
-  },
-  {
-   "text": "Contiene la Q. Delantero paraguayo del Bayern.",
-   "answer": "Roque Santa Cruz"
-  },
-  {
    "text": "Contiene la Q. Club chileno de la ciudad portuaria del norte.",
    "answer": "Coquimbo Unido"
   },
   {
-   "text": "Contiene la Q. Mediocampista brasileño.",
+   "text": "Contiene la Q. Club chileno de Tarapacá.",
+   "answer": "Deportes Iquique"
+  },
+  {
+   "text": "Contiene la Q. Mediocampista argentino que ganó tres Libertadores con Boca Juniors y falló el penal de la semifinal 2006 con el Villarreal.",
+   "answer": "Juan Román Riquelme"
+  },
+  {
+   "text": "Contiene la Q. Defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
+   "answer": "Marquinhos"
+  },
+  {
+   "text": "Contiene la Q. Mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
    "answer": "Paquetá"
   },
   {
-   "text": "Contiene la Q. Club chileno de Tarapacá.",
-   "answer": "Deportes Iquique"
+   "text": "Contiene la Q. Defensor mexicano que jugó en Mónaco, Barcelona y New York Red Bulls y disputó cinco Mundiales.",
+   "answer": "Rafael Márquez"
+  },
+  {
+   "text": "Contiene la Q. Delantero paraguayo que jugó en Bayern, Blackburn, Manchester City, Málaga y Olimpia.",
+   "answer": "Roque Santa Cruz"
+  },
+  {
+   "text": "Contiene la Q. Mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
+   "answer": "Riquelme"
+  },
+  {
+   "text": "Contiene la Q. Extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
+   "answer": "Shaqiri"
+  },
+  {
+   "text": "Contiene la Q. Extremo suizo que ganó la Champions 2019 con el Liverpool.",
+   "answer": "Xherdan Shaqiri"
   },
   {
    "text": "Contiene la Q. Mediocampista del Barcelona campeón del mundo con España en 2010.",
@@ -2439,10 +2459,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la Q. Ciudad ecuatoriana de Emelec y Barcelona.",
    "answer": "Guayaquil"
-  },
-  {
-   "text": "Contiene la Q. Mediocampista argentino, ídolo de Boca Juniors.",
-   "answer": "Juan Román Riquelme"
   },
   {
    "text": "Contiene la Q. Técnico español del triplete del Barcelona en 2015.",
@@ -2465,34 +2481,82 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Piqué"
   },
   {
-   "text": "Contiene la Q. Mediocampista argentino de Boca.",
-   "answer": "Riquelme"
-  },
-  {
-   "text": "Contiene la Q. Extremo suizo del Bayern.",
-   "answer": "Shaqiri"
-  },
-  {
    "text": "Contiene la Q. Selección tercera del Mundial 2002.",
    "answer": "Turquía"
   },
   {
    "text": "Contiene la Q. Técnico español campeón del mundo en 2010.",
    "answer": "Vicente del Bosque"
-  },
-  {
-   "text": "Contiene la Q. Extremo suizo que jugó en el Bayern.",
-   "answer": "Xherdan Shaqiri"
   }
  ],
  "R": [
   {
-   "text": "Empieza con R. Defensor mexicano del Barcelona.",
+   "text": "Empieza con R. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "answer": "Rijkaard"
+  },
+  {
+   "text": "Empieza con R. Defensor mexicano que jugó en Mónaco, Barcelona y New York Red Bulls y disputó cinco Mundiales.",
    "answer": "Rafael Márquez"
   },
   {
-   "text": "Empieza con R. Delantero paraguayo del Bayern.",
+   "text": "Empieza con R. Delantero paraguayo que jugó en Bayern, Blackburn, Manchester City, Málaga y Olimpia.",
    "answer": "Roque Santa Cruz"
+  },
+  {
+   "text": "Empieza con R. Mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
+   "answer": "Riquelme"
+  },
+  {
+   "text": "Empieza con R. Mediocampista argentino de Independiente campeón de la Intercontinental 1973 y 1984.",
+   "answer": "Ricardo Bochini"
+  },
+  {
+   "text": "Empieza con R. Delantero español que debutó en el Real Madrid a los 17 años y fue su goleador histórico.",
+   "answer": "Raúl"
+  },
+  {
+   "text": "Empieza con R. Delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
+   "answer": "Rooney"
+  },
+  {
+   "text": "Empieza con R. Mediocampista irlandés del Manchester United que ganó cinco Premier League y se perdió la final de la Champions 1999 por sanción.",
+   "answer": "Roy Keane"
+  },
+  {
+   "text": "Empieza con R. Extremo galés que jugó 24 temporadas en el Manchester United y ganó 13 Premier League.",
+   "answer": "Ryan Giggs"
+  },
+  {
+   "text": "Empieza con R. Delantero colombiano que fue goleador de la Europa League 2010-11 con el Oporto y luego pasó del Atlético al Mónaco.",
+   "answer": "Radamel Falcao"
+  },
+  {
+   "text": "Empieza con R. Delantero brasileño que jugó en Santos, Real Madrid, Manchester City y Milan.",
+   "answer": "Robinho"
+  },
+  {
+   "text": "Empieza con R. Mediocampista argentino que ganó dos Champions con el Real Madrid y luego jugó en el Milan.",
+   "answer": "Redondo"
+  },
+  {
+   "text": "Empieza con R. Delantero belga que jugó en Anderlecht, Chelsea, Everton, Manchester United, Inter y Roma.",
+   "answer": "Romelu Lukaku"
+  },
+  {
+   "text": "Empieza con R. Delantero inglés formado en el Liverpool que marcó 183 goles y jugó también en Leeds y Manchester City.",
+   "answer": "Robbie Fowler"
+  },
+  {
+   "text": "Empieza con R. Extremo inglés nacido en Kingston que jugó en Liverpool, Manchester City, Chelsea y Arsenal.",
+   "answer": "Raheem Sterling"
+  },
+  {
+   "text": "Empieza con R. Extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
+   "answer": "Ribéry"
+  },
+  {
+   "text": "Empieza con R. Mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
+   "answer": "Rakitić"
   },
   {
    "text": "Empieza con R. Club español de la capital, el más ganador de la Champions.",
@@ -2567,10 +2631,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roy Hodgson"
   },
   {
-   "text": "Empieza con R. Mediocampista argentino, ídolo de Independiente.",
-   "answer": "Ricardo Bochini"
-  },
-  {
    "text": "Empieza con R. Arquero chileno del incidente de la bengala en el Maracaná en 1989.",
    "answer": "Roberto Rojas"
   },
@@ -2603,10 +2663,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rummenigge"
   },
   {
-   "text": "Empieza con R. Delantero español, símbolo del Real Madrid con el número 7.",
-   "answer": "Raúl"
-  },
-  {
    "text": "Empieza con R. Extremo neerlandés de la selección de 2010.",
    "answer": "Robben"
   },
@@ -2627,64 +2683,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Rattín"
   },
   {
-   "text": "Empieza con R. Goleador histórico del Manchester United.",
-   "answer": "Rooney"
-  },
-  {
-   "text": "Empieza con R. Mediocampista irlandés, capitán del Manchester United.",
-   "answer": "Roy Keane"
-  },
-  {
-   "text": "Empieza con R. Extremo galés de toda la carrera en el United.",
-   "answer": "Ryan Giggs"
-  },
-  {
    "text": "Empieza con R. Defensor francés campeón del mundo en 2018.",
    "answer": "Raphaël Varane"
   },
   {
-   "text": "Empieza con R. Delantero colombiano \"El Tigre\".",
-   "answer": "Radamel Falcao"
-  },
-  {
-   "text": "Empieza con R. Delantero brasileño del Real Madrid.",
-   "answer": "Robinho"
-  },
-  {
-   "text": "Empieza con R. Mediocampista argentino de Boca.",
-   "answer": "Riquelme"
-  },
-  {
-   "text": "Empieza con R. Mediocampista argentino elegante, del Real Madrid.",
-   "answer": "Redondo"
-  },
-  {
-   "text": "Empieza con R. Delantero belga que jugó en Chelsea e Inter.",
-   "answer": "Romelu Lukaku"
-  },
-  {
-   "text": "Empieza con R. Delantero inglés del Liverpool.",
-   "answer": "Robbie Fowler"
-  },
-  {
    "text": "Empieza con R. Delantero neerlandés del gol volador ante España en 2014.",
    "answer": "Robin van Persie"
-  },
-  {
-   "text": "Empieza con R. Extremo inglés del Manchester City.",
-   "answer": "Raheem Sterling"
-  },
-  {
-   "text": "Empieza con R. Mediocampista holandés del Milan de Sacchi.",
-   "answer": "Rijkaard"
-  },
-  {
-   "text": "Empieza con R. Extremo francés del Bayern.",
-   "answer": "Ribéry"
-  },
-  {
-   "text": "Empieza con R. Mediocampista croata del Barcelona.",
-   "answer": "Rakitić"
   },
   {
    "text": "Empieza con R. Club de Cantabria.",
@@ -2724,6 +2728,34 @@ window.PASAPALABRA_FUTBOL = {
   }
  ],
  "S": [
+  {
+   "text": "Empieza con S. Extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
+   "answer": "Shaqiri"
+  },
+  {
+   "text": "Empieza con S. Mediocampista holandés que ganó la Champions con Ajax, Real Madrid y Milan.",
+   "answer": "Seedorf"
+  },
+  {
+   "text": "Empieza con S. Técnico italiano que ganó dos Copas de Europa seguidas con el Milan en 1989 y 1990 sin haber sido futbolista profesional.",
+   "answer": "Sacchi"
+  },
+  {
+   "text": "Empieza con S. Técnico escocés con 13 Premier League y dos Champions con el Manchester United entre 1986 y 2013.",
+   "answer": "Sir Alex Ferguson"
+  },
+  {
+   "text": "Empieza con S. Técnico sueco que dirigió a Inglaterra entre 2001 y 2006 y ganó la Serie A con la Lazio.",
+   "answer": "Sven-Göran Eriksson"
+  },
+  {
+   "text": "Empieza con S. Delantero egipcio que jugó en Basilea, Chelsea, Fiorentina y Roma antes de llegar al Liverpool en 2017.",
+   "answer": "Salah"
+  },
+  {
+   "text": "Empieza con S. Delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
+   "answer": "Suárez"
+  },
   {
    "text": "Empieza con S. Club andaluz de camiseta blanca y roja, campeón de siete Europa League.",
    "answer": "Sevilla"
@@ -2885,10 +2917,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Shevchenko"
   },
   {
-   "text": "Empieza con S. Mediocampista holandés campeón de Champions con tres clubes distintos.",
-   "answer": "Seedorf"
-  },
-  {
    "text": "Empieza con S. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
    "answer": "Sneijder"
   },
@@ -2921,10 +2949,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sepp Maier"
   },
   {
-   "text": "Empieza con S. Técnico italiano del gran Milan de los años 80.",
-   "answer": "Sacchi"
-  },
-  {
    "text": "Empieza con S. Técnico brasileño campeón del Mundial 2002.",
    "answer": "Scolari"
   },
@@ -2937,32 +2961,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sampaoli"
   },
   {
-   "text": "Empieza con S. Técnico escocés con trece Premier League con el Manchester United.",
-   "answer": "Sir Alex Ferguson"
-  },
-  {
-   "text": "Empieza con S. Técnico sueco de la selección de Inglaterra.",
-   "answer": "Sven-Göran Eriksson"
-  },
-  {
-   "text": "Empieza con S. Delantero egipcio del Liverpool, ex de la Roma.",
-   "answer": "Salah"
-  },
-  {
    "text": "Empieza con S. Delantero chileno campeón de Chile con la U en 1994 y 1995.",
    "answer": "Salas"
   },
   {
    "text": "Empieza con S. Presidente de la fundación cruzada de la UC.",
    "answer": "Swett"
-  },
-  {
-   "text": "Empieza con S. Delantero uruguayo del Barcelona y del Liverpool.",
-   "answer": "Suárez"
-  },
-  {
-   "text": "Empieza con S. Extremo suizo del Bayern.",
-   "answer": "Shaqiri"
   },
   {
    "text": "Empieza con S. Estadio del Sevilla.",
@@ -2975,16 +2979,44 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "T": [
   {
+   "text": "Empieza con T. Técnico turco que ganó la Copa UEFA 2000 con el Galatasaray y llegó a semifinales de la Euro 2008.",
+   "answer": "Terim"
+  },
+  {
+   "text": "Empieza con T. Delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
+   "answer": "Tévez"
+  },
+  {
+   "text": "Empieza con T. Técnico italiano que ganó la Copa de Europa 1985 con la Juventus y la Bundesliga con el Bayern.",
+   "answer": "Trapattoni"
+  },
+  {
+   "text": "Empieza con T. Técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
+   "answer": "Tabárez"
+  },
+  {
+   "text": "Empieza con T. Defensor brasileño que jugó en Milan, PSG, Chelsea y Fluminense.",
+   "answer": "Thiago Silva"
+  },
+  {
+   "text": "Empieza con T. Mediocampista australiano que marcó el primer gol de su país en un Mundial, en 2006, y jugó en el Everton.",
+   "answer": "Tim Cahill"
+  },
+  {
+   "text": "Empieza con T. Delantero inglés que marcó en la final de la Champions 1999 tras entrar de suplente con el Manchester United.",
+   "answer": "Teddy Sheringham"
+  },
+  {
+   "text": "Empieza con T. Delantero italiano que jugó en la Roma de 1992 a 2017 y ganó el Mundial 2006.",
+   "answer": "Totti"
+  },
+  {
    "text": "Empieza con T. Delantero francés del gol de oro de la Eurocopa 2000.",
    "answer": "Trezeguet"
   },
   {
    "text": "Empieza con T. Técnico alemán campeón de Champions con el Chelsea en 2021.",
    "answer": "Thomas Tuchel"
-  },
-  {
-   "text": "Empieza con T. Técnico turco de Galatasaray.",
-   "answer": "Terim"
   },
   {
    "text": "Empieza con T. Técnico brasileño de la selección en Rusia 2018.",
@@ -3007,10 +3039,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Tostão"
   },
   {
-   "text": "Empieza con T. Italiano que pasó toda su carrera en la Roma.",
-   "answer": "Totti"
-  },
-  {
    "text": "Empieza con T. Mediocampista italiano del gol en la final de 1982.",
    "answer": "Tardelli"
   },
@@ -3027,20 +3055,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Thuram"
   },
   {
-   "text": "Empieza con T. Delantero argentino de Boca y Manchester United.",
-   "answer": "Tévez"
-  },
-  {
    "text": "Empieza con T. Mediocampista alemán campeón del mundo en 2014.",
    "answer": "Toni Kroos"
-  },
-  {
-   "text": "Empieza con T. Técnico italiano de la Juventus y el Bayern.",
-   "answer": "Trapattoni"
-  },
-  {
-   "text": "Empieza con T. Técnico uruguayo de la selección durante quince años.",
-   "answer": "Tabárez"
   },
   {
    "text": "Empieza con T. Arquero brasileño campeón del mundo en 1994.",
@@ -3049,10 +3065,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con T. Delantero francés campeón del mundo en 1998.",
    "answer": "Thierry Henry"
-  },
-  {
-   "text": "Empieza con T. Defensor brasileño del Milan y del Chelsea.",
-   "answer": "Thiago Silva"
   },
   {
    "text": "Empieza con T. Delantero alemán campeón del mundo en 2014.",
@@ -3099,14 +3111,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Tapia"
   },
   {
-   "text": "Empieza con T. Delantero inglés del United y del Tottenham.",
-   "answer": "Teddy Sheringham"
-  },
-  {
-   "text": "Empieza con T. Mediocampista australiano goleador en tres Mundiales.",
-   "answer": "Tim Cahill"
-  },
-  {
    "text": "Empieza con T. Selección oceánica de la Copa Confederaciones 2013.",
    "answer": "Tahití"
   },
@@ -3132,6 +3136,14 @@ window.PASAPALABRA_FUTBOL = {
   }
  ],
  "U": [
+  {
+   "text": "Empieza con U. Técnico español que ganó la Europa League tres veces seguidas con el Sevilla y una con el Villarreal.",
+   "answer": "Unai Emery"
+  },
+  {
+   "text": "Empieza con U. Mediocampista uruguayo que pasó del Sporting de Lisboa al PSG en 2023 y al Manchester United en 2024.",
+   "answer": "Ugarte"
+  },
   {
    "text": "Empieza con U. Selección campeona del primer Mundial de la historia.",
    "answer": "Uruguay"
@@ -3165,10 +3177,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Umtiti"
   },
   {
-   "text": "Empieza con U. Técnico español de varias Europa League.",
-   "answer": "Unai Emery"
-  },
-  {
    "text": "Empieza con U. Selección campeona de la primera Eurocopa, en 1960.",
    "answer": "Unión Soviética"
   },
@@ -3185,10 +3193,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Unión San Felipe"
   },
   {
-   "text": "Empieza con U. Mediocampista uruguayo del PSG.",
-   "answer": "Ugarte"
-  },
-  {
    "text": "Empieza con U. Sede y campeón del primer Mundial.",
    "answer": "Uruguay 1930"
   },
@@ -3199,8 +3203,56 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "V": [
   {
-   "text": "Empieza con V. Volante argentino de la Lazio y el Manchester United.",
+   "text": "Empieza con V. Volante argentino que jugó en Estudiantes, Boca, Sampdoria, Parma, Lazio, Manchester United y Chelsea.",
    "answer": "Verón"
+  },
+  {
+   "text": "Empieza con V. Delantero holandés tres veces Balón de Oro con el Milan que se retiró por una lesión de tobillo.",
+   "answer": "Van Basten"
+  },
+  {
+   "text": "Empieza con V. Delantero brasileño que marcó en las finales de los Mundiales de 1958 y 1962.",
+   "answer": "Vavá"
+  },
+  {
+   "text": "Empieza con V. Portero español formado en La Masia que ganó tres Champions con el Barcelona.",
+   "answer": "Valdés"
+  },
+  {
+   "text": "Empieza con V. Mediocampista chileno que jugó en Colo-Colo, Palmeiras y Al-Ain y fue figura de La Roja en 2010.",
+   "answer": "Valdivia"
+  },
+  {
+   "text": "Empieza con V. Volante chileno que jugó en Bayer Leverkusen, Juventus, Bayern y Barcelona y ganó las Copas América 2015 y 2016.",
+   "answer": "Vidal"
+  },
+  {
+   "text": "Empieza con V. Extremo brasileño que fichó por el Real Madrid en 2018 desde el Flamengo.",
+   "answer": "Vinicius"
+  },
+  {
+   "text": "Empieza con V. Mediocampista colombiano de rizos rubios que jugó en Montpellier y Tampa Bay Mutiny.",
+   "answer": "Valderrama"
+  },
+  {
+   "text": "Empieza con V. Delantero italiano que jugó en la Sampdoria y ganó la Champions 1996 con la Juventus.",
+   "answer": "Vialli"
+  },
+  {
+   "text": "Empieza con V. Defensor serbio que ganó la Champions 2008 con el Manchester United y luego pasó al Inter.",
+   "answer": "Vidić"
+  },
+  {
+   "text": "Empieza con V. Mediocampista italiano que jugó diez años en el PSG tras llegar del Pescara en 2012.",
+   "answer": "Verratti"
+  },
+  {
+   "text": "Empieza con V. Portero holandés que ganó la Champions 1995 con el Ajax y la de 2008 con el Manchester United.",
+   "answer": "Van der Sar"
+  },
+  {
+   "text": "Empieza con V. Capitán uruguayo que levantó el Mundial 1950 tras vencer a Brasil en el Maracaná.",
+   "answer": "Varela"
   },
   {
    "text": "Empieza con V. Delantero argentino campeón del mundo en México 1986.",
@@ -3209,10 +3261,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con V. Mediocampista francés campeón del mundo en 1998.",
    "answer": "Vieira"
-  },
-  {
-   "text": "Empieza con V. Delantero neerlandés de tres Balones de Oro.",
-   "answer": "Van Basten"
   },
   {
    "text": "Empieza con V. Delantero neerlandés del gol volador ante España en 2014.",
@@ -3243,14 +3291,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vancouver Whitecaps"
   },
   {
-   "text": "Empieza con V. Delantero brasileño que marcó en dos finales mundialistas.",
-   "answer": "Vavá"
-  },
-  {
-   "text": "Empieza con V. Capitán uruguayo del Maracanazo.",
-   "answer": "Varela"
-  },
-  {
    "text": "Empieza con V. Defensor francés campeón del mundo en 2018.",
    "answer": "Varane"
   },
@@ -3275,10 +3315,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vogts"
   },
   {
-   "text": "Empieza con V. Portero español formado en el Barcelona.",
-   "answer": "Valdés"
-  },
-  {
    "text": "Empieza con V. Puerto donde juega Santiago Wanderers.",
    "answer": "Valparaíso"
   },
@@ -3293,14 +3329,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con V. Delantero chileno goleador de la Copa América 2015.",
    "answer": "Vargas"
-  },
-  {
-   "text": "Empieza con V. Mediocampista chileno de Colo-Colo y Palmeiras.",
-   "answer": "Valdivia"
-  },
-  {
-   "text": "Empieza con V. Volante chileno de la Juventus, Bayern y Barcelona.",
-   "answer": "Vidal"
   },
   {
    "text": "Empieza con V. Presidente de la UC en los años 70.",
@@ -3323,35 +3351,35 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Villa Park"
   },
   {
-   "text": "Empieza con V. Extremo brasileño del Real Madrid.",
-   "answer": "Vinicius"
-  },
-  {
-   "text": "Empieza con V. Mediocampista colombiano de melena rubia.",
-   "answer": "Valderrama"
-  },
-  {
-   "text": "Empieza con V. Delantero italiano de la Sampdoria y la Juventus.",
-   "answer": "Vialli"
-  },
-  {
-   "text": "Empieza con V. Defensor serbio del Manchester United.",
-   "answer": "Vidić"
-  },
-  {
-   "text": "Empieza con V. Mediocampista italiano del PSG.",
-   "answer": "Verratti"
-  },
-  {
-   "text": "Empieza con V. Portero holandés del Ajax y del United.",
-   "answer": "Van der Sar"
-  },
-  {
    "text": "Empieza con V. Estadio del Olympique de Marsella.",
    "answer": "Vélodrome"
   }
  ],
  "W": [
+  {
+   "text": "Empieza con W. Mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
+   "answer": "Wijnaldum"
+  },
+  {
+   "text": "Empieza con W. Mediocampista holandés que ganó el triplete con el Inter en 2010 y fue subcampeón del mundo.",
+   "answer": "Wesley Sneijder"
+  },
+  {
+   "text": "Empieza con W. Defensor argentino que jugó en Roma, Real Madrid e Inter y ganó el triplete de 2010.",
+   "answer": "Walter Samuel"
+  },
+  {
+   "text": "Empieza con W. Mediocampista inglés que debutó en el Arsenal a los 16 años y luego jugó en Bournemouth y West Ham.",
+   "answer": "Wilshere"
+  },
+  {
+   "text": "Empieza con W. Extremo inglés velocísimo que fichó por el Arsenal en 2006 desde el Southampton.",
+   "answer": "Walcott"
+  },
+  {
+   "text": "Empieza con W. Delantero inglés que marcó 253 goles con el Manchester United, récord del club hasta 2017.",
+   "answer": "Wayne Rooney"
+  },
   {
    "text": "Empieza con W. Estadio de Londres de la final del Mundial 1966.",
    "answer": "Wembley"
@@ -3377,10 +3405,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Weah"
   },
   {
-   "text": "Empieza con W. Defensor argentino del Inter del triplete.",
-   "answer": "Walter Samuel"
-  },
-  {
    "text": "Empieza con W. Club alemán de la costa norte.",
    "answer": "Werder Bremen"
   },
@@ -3393,18 +3417,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wunderteam"
   },
   {
-   "text": "Empieza con W. Mediocampista inglés formado en el Arsenal.",
-   "answer": "Wilshere"
-  },
-  {
-   "text": "Empieza con W. Extremo inglés del Arsenal.",
-   "answer": "Walcott"
-  },
-  {
-   "text": "Empieza con W. Inglés goleador histórico del United y de la selección.",
-   "answer": "Wayne Rooney"
-  },
-  {
    "text": "Empieza con W. Club inglés de la \"Crazy Gang\", campeón de la FA Cup 1988.",
    "answer": "Wimbledon"
   },
@@ -3415,14 +3427,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Empieza con W. Extremo inglés que falló un penal en 1990.",
    "answer": "Waddle"
-  },
-  {
-   "text": "Empieza con W. Mediocampista holandés del Liverpool.",
-   "answer": "Wijnaldum"
-  },
-  {
-   "text": "Empieza con W. Mediocampista holandés del triplete del Inter.",
-   "answer": "Wesley Sneijder"
   },
   {
    "text": "Empieza con W. Árbitro inglés de la final del Mundial 2010.",
@@ -3445,12 +3449,36 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Löw"
   },
   {
-   "text": "Contiene la W. Delantero de Trinidad y Tobago del triplete del United.",
+   "text": "Contiene la W. Club inglés de Okocha.",
+   "answer": "Bolton Wanderers"
+  },
+  {
+   "text": "Contiene la W. Mediocampista belga que jugó en el Zenit y el Borussia Dortmund antes de fichar por el Atlético de Madrid en 2022.",
+   "answer": "Axel Witsel"
+  },
+  {
+   "text": "Contiene la W. Delantero ghanés que jugó en el Marsella, el Swansea y el West Ham, hijo de Abedi Pelé.",
+   "answer": "André Ayew"
+  },
+  {
+   "text": "Contiene la W. Delantero de Trinidad y Tobago que formó dupla con Andy Cole en el Manchester United del triplete de 1999.",
    "answer": "Dwight Yorke"
   },
   {
-   "text": "Contiene la W. Club inglés de Okocha.",
-   "answer": "Bolton Wanderers"
+   "text": "Contiene la W. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "answer": "Lewandowski"
+  },
+  {
+   "text": "Contiene la W. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "answer": "Maxwell"
+  },
+  {
+   "text": "Contiene la W. Defensor inglés zurdo de la línea de cuatro del Arsenal de los años 90.",
+   "answer": "Nigel Winterburn"
+  },
+  {
+   "text": "Contiene la W. Delantero inglés formado en el Liverpool que marcó 183 goles y jugó también en Leeds y Manchester City.",
+   "answer": "Robbie Fowler"
   },
   {
    "text": "Contiene la W. Técnico francés que dirigió 22 años al Arsenal y lo llevó a la temporada invicta 2003-04.",
@@ -3465,24 +3493,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kuwait"
   },
   {
-   "text": "Contiene la W. Delantero polaco goleador del Bayern y del Barcelona.",
-   "answer": "Lewandowski"
-  },
-  {
    "text": "Contiene la W. Club de Rosario de camiseta rojinegra donde empezó Messi.",
    "answer": "Newell's"
   },
   {
-   "text": "Contiene la W. Defensor inglés del Arsenal.",
-   "answer": "Nigel Winterburn"
-  },
-  {
    "text": "Contiene la W. Estadio de Pasadena, sede de la final de 1994.",
    "answer": "Rose Bowl"
-  },
-  {
-   "text": "Contiene la W. Delantero inglés del Liverpool.",
-   "answer": "Robbie Fowler"
   },
   {
    "text": "Contiene la W. Club de Valparaíso, el más antiguo de Chile en la Primera División.",
@@ -3511,96 +3527,88 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la W. Club canadiense de la MLS.",
    "answer": "Vancouver Whitecaps"
-  },
-  {
-   "text": "Contiene la W. Mediocampista belga.",
-   "answer": "Axel Witsel"
-  },
-  {
-   "text": "Contiene la W. Lateral brasileño del PSG.",
-   "answer": "Maxwell"
-  },
-  {
-   "text": "Contiene la W. Delantero ghanés.",
-   "answer": "André Ayew"
   }
  ],
  "X": [
   {
-   "text": "Empieza con X. Mediocampista campeón del mundo en 2010 con España.",
-   "answer": "Xavi"
+   "text": "Empieza con X. Extremo suizo que ganó la Champions 2019 con el Liverpool.",
+   "answer": "Xherdan Shaqiri"
   },
   {
-   "text": "Empieza con X. Mediocampista español del Liverpool y Real Madrid.",
+   "text": "Empieza con X. Mediocampista español que ganó la Champions 2005 con el Liverpool y dirigió al Bayer Leverkusen campeón invicto en 2024.",
    "answer": "Xabi Alonso"
   },
   {
-   "text": "Empieza con X. Mediocampista suizo de origen albanés.",
+   "text": "Empieza con X. Mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
    "answer": "Xhaka"
   },
   {
-   "text": "Empieza con X. Extremo suizo que jugó en el Bayern.",
-   "answer": "Xherdan Shaqiri"
+   "text": "Empieza con X. Mediocampista campeón del mundo en 2010 con España.",
+   "answer": "Xavi"
   },
   {
    "text": "Contiene la X. Mediocampista argentino campeón en 2022.",
    "answer": "Alexis Mac Allister"
   },
   {
-   "text": "Contiene la X. Mediocampista argentino del Liverpool.",
-   "answer": "Maxi Rodríguez"
-  },
-  {
-   "text": "Contiene la X. Delantero portugués del Atlético.",
-   "answer": "João Félix"
-  },
-  {
-   "text": "Contiene la X. Mediocampista belga.",
-   "answer": "Axel Witsel"
-  },
-  {
    "text": "Contiene la X. País pequeño de Europa.",
    "answer": "Luxemburgo"
-  },
-  {
-   "text": "Contiene la X. Técnico escocés del Manchester United.",
-   "answer": "Alex Ferguson"
   },
   {
    "text": "Contiene la X. Balón de Oro femenino en 2021 y 2022.",
    "answer": "Alexia Putellas"
   },
   {
-   "text": "Contiene la X. Lateral inglés del Liverpool.",
-   "answer": "Alexander-Arnold"
-  },
-  {
-   "text": "Contiene la X. Delantero sueco.",
-   "answer": "Alexander Isak"
-  },
-  {
-   "text": "Contiene la X. Lateral inglés del Arsenal.",
-   "answer": "Lee Dixon"
-  },
-  {
-   "text": "Contiene la X. Delantera estadounidense.",
-   "answer": "Alex Morgan"
-  },
-  {
-   "text": "Contiene la X. Lateral brasileño de la Juventus.",
-   "answer": "Alex Sandro"
-  },
-  {
-   "text": "Contiene la X. Lateral brasileño del PSG.",
-   "answer": "Maxwell"
-  },
-  {
    "text": "Contiene la X. Estado de Estados Unidos con equipos de la MLS.",
    "answer": "Texas"
   },
   {
-   "text": "Contiene la X. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
+   "text": "Contiene la X. Delantero chileno nacido en Tocopilla que pasó del Udinese al Barcelona en 2011 y luego al Arsenal en 2014.",
    "answer": "Alexis Sánchez"
+  },
+  {
+   "text": "Contiene la X. Mediocampista belga que jugó en el Zenit y el Borussia Dortmund antes de fichar por el Atlético de Madrid en 2022.",
+   "answer": "Axel Witsel"
+  },
+  {
+   "text": "Contiene la X. Técnico escocés que dirigió al Manchester United desde 1986 hasta su retiro en 2013 y antes dirigió al Aberdeen.",
+   "answer": "Alex Ferguson"
+  },
+  {
+   "text": "Contiene la X. Lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
+   "answer": "Alexander-Arnold"
+  },
+  {
+   "text": "Contiene la X. Delantero sueco que pasó de la Real Sociedad al Newcastle en 2022 y al Liverpool en 2025.",
+   "answer": "Alexander Isak"
+  },
+  {
+   "text": "Contiene la X. Delantera estadounidense campeona del mundo en 2015 y 2019 que jugó en el Orlando Pride y el San Diego Wave.",
+   "answer": "Alex Morgan"
+  },
+  {
+   "text": "Contiene la X. Lateral brasileño que pasó del Porto a la Juventus en 2015 y jugó ocho temporadas en Turín.",
+   "answer": "Alex Sandro"
+  },
+  {
+   "text": "Contiene la X. Delantero portugués que pasó del Benfica al Atlético de Madrid en 2019 por 126 millones de euros.",
+   "answer": "João Félix"
+  },
+  {
+   "text": "Contiene la X. Lateral inglés de la línea defensiva de cuatro del Arsenal de los años 90.",
+   "answer": "Lee Dixon"
+  },
+  {
+   "text": "Contiene la X. Mediocampista argentino que marcó un golazo a México en el Mundial 2006 y jugó en el Liverpool.",
+   "answer": "Maxi Rodríguez"
+  },
+  {
+   "text": "Contiene la X. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "answer": "Maxwell"
+  },
+  {
+   "text": "Contiene la X. Técnico escocés con 13 Premier League y dos Champions con el Manchester United entre 1986 y 2013.",
+   "answer": "Sir Alex Ferguson"
   },
   {
    "text": "Contiene la X. Club de Ámsterdam campeón de Europa en 1971, 1972, 1973 y 1995.",
@@ -3627,15 +3635,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "México"
   },
   {
-   "text": "Contiene la X. Técnico escocés con trece Premier League con el Manchester United.",
-   "answer": "Sir Alex Ferguson"
-  },
-  {
    "text": "Contiene la X. Club galés de dueños famosos de Hollywood.",
    "answer": "Wrexham"
   }
  ],
  "Y": [
+  {
+   "text": "Empieza con Y. Mediocampista marfileño que ganó la Champions 2009 con el Barcelona y dos Premier con el Manchester City.",
+   "answer": "Yaya Touré"
+  },
+  {
+   "text": "Empieza con Y. Extremo belga que marcó en la final de la Champions 2016 con el Atlético de Madrid ante el Real Madrid.",
+   "answer": "Yannick Carrasco"
+  },
   {
    "text": "Empieza con Y. Portero soviético, único arquero con Balón de Oro (1963).",
    "answer": "Yashin"
@@ -3645,16 +3657,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Yugoslavia"
   },
   {
-   "text": "Empieza con Y. Mediocampista marfileño del Barcelona y City.",
-   "answer": "Yaya Touré"
-  },
-  {
    "text": "Empieza con Y. Mediocampista francés campeón del mundo en 1998.",
    "answer": "Youri Djorkaeff"
-  },
-  {
-   "text": "Empieza con Y. Extremo belga del Atlético de Madrid.",
-   "answer": "Yannick Carrasco"
   },
   {
    "text": "Empieza con Y. Joven extremo del Barcelona, campeón de la Eurocopa 2024.",
@@ -3681,20 +3685,112 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luis Eyzaguirre"
   },
   {
-   "text": "Contiene la Y. Lateral inglés del United.",
-   "answer": "Gary Neville"
-  },
-  {
    "text": "Contiene la Y. Club alemán campeón de Europa en 2020.",
    "answer": "Bayern de Múnich"
   },
   {
-   "text": "Contiene la Y. Delantero argentino de Juventus y Roma.",
+   "text": "Contiene la Y. Delantero ghanés que jugó en el Marsella, el Swansea y el West Ham, hijo de Abedi Pelé.",
+   "answer": "André Ayew"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista inglés campeón del mundo en 1966 que sobrevivió a la tragedia aérea de Múnich de 1958.",
+   "answer": "Bobby Charlton"
+  },
+  {
+   "text": "Contiene la Y. Defensor español de melena que capitaneó al Barcelona campeón de la Champions 2009 y 2011 y ganó el Mundial 2010.",
+   "answer": "Carles Puyol"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
+   "answer": "De Bruyne"
+  },
+  {
+   "text": "Contiene la Y. Delantero de Trinidad y Tobago que formó dupla con Andy Cole en el Manchester United del triplete de 1999.",
+   "answer": "Dwight Yorke"
+  },
+  {
+   "text": "Contiene la Y. Extremo francés que ganó la Champions 2013 con el Bayern de Múnich, donde jugó doce años.",
+   "answer": "Franck Ribéry"
+  },
+  {
+   "text": "Contiene la Y. Lateral inglés formado en las inferiores del Manchester United, hermano de Phil.",
+   "answer": "Gary Neville"
+  },
+  {
+   "text": "Contiene la Y. Delantero inglés que pasó del Tottenham al Bayern Múnich en 2023 y ganó la Bota de Oro del Mundial 2018.",
+   "answer": "Harry Kane"
+  },
+  {
+   "text": "Contiene la Y. Defensor inglés que fue capitán del Chelsea durante trece años y levantó la Champions 2012.",
+   "answer": "John Terry"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista nigeriano de regates imposibles que jugó en el PSG y fue ídolo del Bolton.",
+   "answer": "Jay-Jay Okocha"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista holandés que ganó el triplete con el Inter en 2010 y fue subcampeón del mundo.",
+   "answer": "Wesley Sneijder"
+  },
+  {
+   "text": "Contiene la Y. Defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
+   "answer": "Kompany"
+  },
+  {
+   "text": "Contiene la Y. Portero costarricense que ganó tres Champions seguidas con el Real Madrid entre 2016 y 2018.",
+   "answer": "Keylor Navas"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista belga que llegó al Manchester City en 2015 desde el Wolfsburgo por 76 millones de euros.",
+   "answer": "Kevin De Bruyne"
+  },
+  {
+   "text": "Contiene la Y. Delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
+   "answer": "Kuyt"
+  },
+  {
+   "text": "Contiene la Y. Delantero argentino que pasó del Palermo a la Juventus en 2015 y a la Roma en 2022.",
    "answer": "Paulo Dybala"
   },
   {
-   "text": "Contiene la Y. Delantero ghanés.",
-   "answer": "André Ayew"
+   "text": "Contiene la Y. Delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
+   "answer": "Rooney"
+  },
+  {
+   "text": "Contiene la Y. Mediocampista irlandés del Manchester United que ganó cinco Premier League y se perdió la final de la Champions 1999 por sanción.",
+   "answer": "Roy Keane"
+  },
+  {
+   "text": "Contiene la Y. Extremo galés que jugó 24 temporadas en el Manchester United y ganó 13 Premier League.",
+   "answer": "Ryan Giggs"
+  },
+  {
+   "text": "Contiene la Y. Extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
+   "answer": "Ribéry"
+  },
+  {
+   "text": "Contiene la Y. Delantero inglés que marcó en la final de la Champions 1999 tras entrar de suplente con el Manchester United.",
+   "answer": "Teddy Sheringham"
+  },
+  {
+   "text": "Contiene la Y. Técnico español que ganó la Europa League tres veces seguidas con el Sevilla y una con el Villarreal.",
+   "answer": "Unai Emery"
+  },
+  {
+   "text": "Contiene la Y. Extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
+   "answer": "Ziyech"
+  },
+  {
+   "text": "Contiene la Y. Holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
+   "answer": "Cruyff"
+  },
+  {
+   "text": "Contiene la Y. Delantero holandés que ganó tres Copas de Europa seguidas con el Ajax entre 1971 y 1973.",
+   "answer": "Johan Cruyff"
+  },
+  {
+   "text": "Contiene la Y. Delantero inglés que marcó 253 goles con el Manchester United, récord del club hasta 2017.",
+   "answer": "Wayne Rooney"
   },
   {
    "text": "Contiene la Y. Club alemán campeón de Europa en 1974, 1975 y 1976 con Beckenbauer.",
@@ -3709,32 +3805,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bobby Moore"
   },
   {
-   "text": "Contiene la Y. Mediocampista inglés del Manchester United, sobreviviente de la tragedia de Múnich.",
-   "answer": "Bobby Charlton"
-  },
-  {
    "text": "Contiene la Y. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
-   "text": "Contiene la Y. Holandés tres veces Balón de Oro, estrella del Ajax y del Barcelona, creador del \"fútbol total\".",
-   "answer": "Cruyff"
-  },
-  {
-   "text": "Contiene la Y. Defensor español de melena, capitán del Barcelona.",
-   "answer": "Carles Puyol"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista belga del Manchester City famoso por sus pases.",
-   "answer": "De Bruyne"
-  },
-  {
    "text": "Contiene la Y. Club catalán rival del Barcelona.",
    "answer": "Espanyol"
-  },
-  {
-   "text": "Contiene la Y. Extremo francés del Bayern Múnich.",
-   "answer": "Franck Ribéry"
   },
   {
    "text": "Contiene la Y. Club de Róterdam campeón de Europa en 1970.",
@@ -3757,44 +3833,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Heysel"
   },
   {
-   "text": "Contiene la Y. Delantero inglés goleador del Tottenham.",
-   "answer": "Harry Kane"
-  },
-  {
    "text": "Contiene la Y. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
   },
   {
    "text": "Contiene la Y. Antiguo estadio del Arsenal.",
    "answer": "Highbury"
-  },
-  {
-   "text": "Contiene la Y. Holandés, tres Balones de Oro y creador del fútbol total.",
-   "answer": "Johan Cruyff"
-  },
-  {
-   "text": "Contiene la Y. Capitán y defensor del Chelsea.",
-   "answer": "John Terry"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista nigeriano ídolo del Bolton.",
-   "answer": "Jay-Jay Okocha"
-  },
-  {
-   "text": "Contiene la Y. Defensor belga, capitán del Manchester City.",
-   "answer": "Kompany"
-  },
-  {
-   "text": "Contiene la Y. Portero costarricense ídolo del Real Madrid.",
-   "answer": "Keylor Navas"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista belga del Manchester City.",
-   "answer": "Kevin De Bruyne"
-  },
-  {
-   "text": "Contiene la Y. Delantero holandés que jugó en el Liverpool.",
-   "answer": "Kuyt"
   },
   {
    "text": "Contiene la Y. Extremo español campeón de la Eurocopa 2024 siendo adolescente.",
@@ -3835,68 +3879,52 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la Y. Club francés de Platini.",
    "answer": "Nancy"
-  },
-  {
-   "text": "Contiene la Y. Club francés campeón de la primera Champions en 1993.",
-   "answer": "Olympique de Marsella"
-  },
-  {
-   "text": "Contiene la Y. Club francés de siete ligas seguidas.",
-   "answer": "Olympique de Lyon"
-  },
-  {
-   "text": "Contiene la Y. Estadio de Berlín, sede de la final del Mundial 2006.",
-   "answer": "Olympiastadion"
-  },
-  {
-   "text": "Contiene la Y. Selección de Chilavert y de Roque Santa Cruz.",
-   "answer": "Paraguay"
-  },
-  {
-   "text": "Contiene la Y. Club madrileño del barrio de Vallecas.",
-   "answer": "Rayo Vallecano"
-  },
-  {
-   "text": "Contiene la Y. Técnico inglés de la Eurocopa 2012.",
-   "answer": "Roy Hodgson"
-  },
-  {
-   "text": "Contiene la Y. Goleador histórico del Manchester United.",
-   "answer": "Rooney"
-  },
-  {
-   "text": "Contiene la Y. Mediocampista irlandés, capitán del Manchester United.",
-   "answer": "Roy Keane"
-  },
-  {
-   "text": "Contiene la Y. Extremo galés de toda la carrera en el United.",
-   "answer": "Ryan Giggs"
-  },
-  {
-   "text": "Contiene la Y. Extremo francés del Bayern.",
-   "answer": "Ribéry"
   }
  ],
  "Z": [
+  {
+   "text": "Empieza con Z. Mediocampista brasileño que ganó la Libertadores y la Intercontinental 1981 con el Flamengo.",
+   "answer": "Zico"
+  },
+  {
+   "text": "Empieza con Z. Portero español que ganó la Copa de Europa 1992 con el Barcelona y fue director deportivo del club.",
+   "answer": "Zubizarreta"
+  },
+  {
+   "text": "Empieza con Z. Delantero chileno que jugó en Sevilla, Real Madrid, Inter y América de México.",
+   "answer": "Zamorano"
+  },
+  {
+   "text": "Empieza con Z. Técnico checo de fútbol ofensivo que dirigió a Foggia, Lazio, Roma y Pescara.",
+   "answer": "Zeman"
+  },
+  {
+   "text": "Empieza con Z. Lateral argentino que jugó en el Espanyol y ganó la Premier 2012 con el Manchester City.",
+   "answer": "Zabaleta"
+  },
+  {
+   "text": "Empieza con Z. Extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
+   "answer": "Ziyech"
+  },
+  {
+   "text": "Empieza con Z. Delantero sueco de más de 500 goles que jugó en Ajax, Juventus, Inter, Barcelona, Milan y PSG.",
+   "answer": "Zlatan"
+  },
+  {
+   "text": "Empieza con Z. Argentino capitán del Inter del triplete de 2010 con más de 800 partidos en el club.",
+   "answer": "Zanetti"
+  },
+  {
+   "text": "Empieza con Z. Delantero colombiano que jugó en Udinese, Napoli, Sampdoria, Atalanta y Torino.",
+   "answer": "Zapata"
+  },
   {
    "text": "Empieza con Z. Francés, Balón de Oro 1998, expulsado en la final de 2006.",
    "answer": "Zidane"
   },
   {
-   "text": "Empieza con Z. Mediocampista brasileño, ídolo del Flamengo.",
-   "answer": "Zico"
-  },
-  {
    "text": "Empieza con Z. Portero italiano, capitán campeón en 1982.",
    "answer": "Zoff"
-  },
-  {
-   "text": "Empieza con Z. Portero español del Barcelona de los 90.",
-   "answer": "Zubizarreta"
-  },
-  {
-   "text": "Empieza con Z. Delantero chileno del Real Madrid y el Inter.",
-   "answer": "Zamorano"
   },
   {
    "text": "Empieza con Z. Técnico brasileño campeón del mundo en 1970.",
@@ -3923,28 +3951,12 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zorros del Desierto"
   },
   {
-   "text": "Empieza con Z. Delantero sueco Ibrahimović.",
-   "answer": "Zlatan"
-  },
-  {
    "text": "Empieza con Z. Técnico croata finalista del Mundial 2018.",
    "answer": "Zlatko Dalić"
   },
   {
-   "text": "Empieza con Z. Técnico checo de fútbol ofensivo.",
-   "answer": "Zeman"
-  },
-  {
    "text": "Empieza con Z. Delantero de la UC goleador en el estadio reinaugurado.",
    "answer": "Zampedri"
-  },
-  {
-   "text": "Empieza con Z. Argentino, capitán del Inter.",
-   "answer": "Zanetti"
-  },
-  {
-   "text": "Empieza con Z. Lateral argentino del City.",
-   "answer": "Zabaleta"
   },
   {
    "text": "Empieza con Z. Ciudad suiza sede de la FIFA.",
@@ -3959,20 +3971,8 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zambrotta"
   },
   {
-   "text": "Empieza con Z. Extremo marroquí.",
-   "answer": "Ziyech"
-  },
-  {
-   "text": "Empieza con Z. Delantero colombiano del Atalanta.",
-   "answer": "Zapata"
-  },
-  {
    "text": "Contiene la Z. Lateral francés campeón del mundo en 1998.",
    "answer": "Lizarazu"
-  },
-  {
-   "text": "Contiene la Z. Mediocampista español del Arsenal.",
-   "answer": "Cazorla"
   },
   {
    "text": "Contiene la Z. Técnico italiano campeón en 1982.",
@@ -3983,10 +3983,6 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sánchez Pizjuán"
   },
   {
-   "text": "Contiene la Z. Defensa español del Chelsea.",
-   "answer": "Azpilicueta"
-  },
-  {
    "text": "Contiene la Z. Balón del Mundial 2014.",
    "answer": "Brazuca"
   },
@@ -3995,8 +3991,100 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Özil"
   },
   {
-   "text": "Contiene la Z. Delantero chileno que jugó en Udinese, Barcelona, Arsenal e Inter, máximo goleador de La Roja.",
+   "text": "Contiene la Z. Delantero chileno nacido en Tocopilla que pasó del Udinese al Barcelona en 2011 y luego al Arsenal en 2014.",
    "answer": "Alexis Sánchez"
+  },
+  {
+   "text": "Contiene la Z. Defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
+   "answer": "Azpilicueta"
+  },
+  {
+   "text": "Contiene la Z. Mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
+   "answer": "Cazorla"
+  },
+  {
+   "text": "Contiene la Z. Extremo belga que pasó del Chelsea al Real Madrid en 2019 por más de 100 millones de euros.",
+   "answer": "Eden Hazard"
+  },
+  {
+   "text": "Contiene la Z. Delantero italiano campeón del mundo en 1934 y 1938 que jugó en el Inter y el Milan.",
+   "answer": "Giuseppe Meazza"
+  },
+  {
+   "text": "Contiene la Z. Delantero italiano nacido en Cerdeña que jugó en Parma y ganó la FA Cup 2000 con el Chelsea.",
+   "answer": "Gianfranco Zola"
+  },
+  {
+   "text": "Contiene la Z. Defensor argentino que jugó en el Manchester United, el Real Madrid y la Roma.",
+   "answer": "Gabriel Heinze"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino que marcó 36 goles en la Serie A 2015-16 con el Napoli, récord en una temporada.",
+   "answer": "Gonzalo Higuaín"
+  },
+  {
+   "text": "Contiene la Z. Delantero mexicano que fue Pichichi con el Atlético de Madrid y con el Real Madrid.",
+   "answer": "Hugo Sánchez"
+  },
+  {
+   "text": "Contiene la Z. Extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
+   "answer": "Hazard"
+  },
+  {
+   "text": "Contiene la Z. Técnico italiano que perdió las finales de Champions 2023 y 2025 con el Inter y ganó la Serie A 2024.",
+   "answer": "Inzaghi Simone"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
+   "answer": "Lavezzi"
+  },
+  {
+   "text": "Contiene la Z. Extremo colombiano que pasó del Porto al Liverpool en 2022 y al Bayern en 2025.",
+   "answer": "Luis Díaz"
+  },
+  {
+   "text": "Contiene la Z. Delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
+   "answer": "Lacazette"
+  },
+  {
+   "text": "Contiene la Z. Delantero salvadoreño que jugó en el Cádiz en los años 80 y disputó el Mundial 1982.",
+   "answer": "Mágico González"
+  },
+  {
+   "text": "Contiene la Z. Mediocampista argentino que marcó un golazo a México en el Mundial 2006 y jugó en el Liverpool.",
+   "answer": "Maxi Rodríguez"
+  },
+  {
+   "text": "Contiene la Z. Técnico alemán que ganó la Champions con el Borussia Dortmund en 1997 y con el Bayern en 2001.",
+   "answer": "Ottmar Hitzfeld"
+  },
+  {
+   "text": "Contiene la Z. Delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
+   "answer": "Pizarro"
+  },
+  {
+   "text": "Contiene la Z. Lateral argentino que jugó en Espanyol, Manchester City y West Ham y ganó la Premier 2012.",
+   "answer": "Pablo Zabaleta"
+  },
+  {
+   "text": "Contiene la Z. Defensor mexicano que jugó en Mónaco, Barcelona y New York Red Bulls y disputó cinco Mundiales.",
+   "answer": "Rafael Márquez"
+  },
+  {
+   "text": "Contiene la Z. Delantero paraguayo que jugó en Bayern, Blackburn, Manchester City, Málaga y Olimpia.",
+   "answer": "Roque Santa Cruz"
+  },
+  {
+   "text": "Contiene la Z. Delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
+   "answer": "Suárez"
+  },
+  {
+   "text": "Contiene la Z. Delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
+   "answer": "Tévez"
+  },
+  {
+   "text": "Contiene la Z. Técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
+   "answer": "Tabárez"
   },
   {
    "text": "Contiene la Z. Club limeño de camiseta azul y blanca, rival de Universitario.",
@@ -4033,90 +4121,6 @@ window.PASAPALABRA_FUTBOL = {
   {
    "text": "Contiene la Z. Arquero italiano que fue campeón del mundo en 1982 con 40 años.",
    "answer": "Dino Zoff"
-  },
-  {
-   "text": "Contiene la Z. Recinto de Ciudad de México, sede de las finales mundialistas de 1970 y 1986.",
-   "answer": "Estadio Azteca"
-  },
-  {
-   "text": "Contiene la Z. Mediocampista argentino campeón del mundo en Catar 2022.",
-   "answer": "Enzo Fernández"
-  },
-  {
-   "text": "Contiene la Z. Extremo belga que jugó en el Chelsea y el Real Madrid.",
-   "answer": "Eden Hazard"
-  },
-  {
-   "text": "Contiene la Z. Arquero francés calvo campeón del mundo en 1998.",
-   "answer": "Fabien Barthez"
-  },
-  {
-   "text": "Contiene la Z. Delantero italiano que da nombre al estadio de San Siro.",
-   "answer": "Giuseppe Meazza"
-  },
-  {
-   "text": "Contiene la Z. Delantero italiano, ídolo del Chelsea.",
-   "answer": "Gianfranco Zola"
-  },
-  {
-   "text": "Contiene la Z. Delantero francés campeón del mundo en 2018.",
-   "answer": "Griezmann"
-  },
-  {
-   "text": "Contiene la Z. Defensor argentino del Manchester United.",
-   "answer": "Gabriel Heinze"
-  },
-  {
-   "text": "Contiene la Z. Delantero argentino del Real Madrid, Napoli y Juventus.",
-   "answer": "Gonzalo Higuaín"
-  },
-  {
-   "text": "Contiene la Z. Delantero mexicano campeón de goleo con el Real Madrid.",
-   "answer": "Hugo Sánchez"
-  },
-  {
-   "text": "Contiene la Z. Extremo belga que brilló en el Chelsea.",
-   "answer": "Hazard"
-  },
-  {
-   "text": "Contiene la Z. Técnico italiano del Inter.",
-   "answer": "Inzaghi Simone"
-  },
-  {
-   "text": "Contiene la Z. Extremo brasileño que marcó en todos los partidos del Mundial 1970.",
-   "answer": "Jairzinho"
-  },
-  {
-   "text": "Contiene la Z. Delantero argentino campeón del mundo en 2022.",
-   "answer": "Julián Álvarez"
-  },
-  {
-   "text": "Contiene la Z. Colombiano, Botín de Oro del Mundial 2014.",
-   "answer": "James Rodríguez"
-  },
-  {
-   "text": "Contiene la Z. Club sudafricano de Johannesburgo.",
-   "answer": "Kaizer Chiefs"
-  },
-  {
-   "text": "Contiene la Z. Club romano de camiseta celeste.",
-   "answer": "Lazio"
-  },
-  {
-   "text": "Contiene la Z. Chileno goleador del Mundial de 1962.",
-   "answer": "Leonel Sánchez"
-  },
-  {
-   "text": "Contiene la Z. Estadio de Moscú de la final del Mundial 2018.",
-   "answer": "Luzhniki"
-  },
-  {
-   "text": "Contiene la Z. Delantero argentino del Napoli.",
-   "answer": "Lavezzi"
-  },
-  {
-   "text": "Contiene la Z. Extremo colombiano del Liverpool.",
-   "answer": "Luis Díaz"
   }
  ]
 };
