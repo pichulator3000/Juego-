@@ -4983,7 +4983,7 @@ window.PASAPALABRA_WORDS = {
       "answer": "Fascinación"
     },
     {
-      "text": "Empieza con E -> Empieza con F. Emisión de luz y calor producida por la combustión de materia.",
+      "text": "Empieza con F. Emisión de luz y calor producida por la combustión de materia.",
       "answer": "Fuego"
     },
     {
