@@ -490,6 +490,7 @@
   function toEntry(item){ return (typeof item === 'string') ? { text: item, answer: null } : item; }
   function identityOf(item){
     if (typeof item === 'string') return item;
+    if (item.img) return item.img;
     if (item.text !== undefined) return item.text;
     return JSON.stringify(item);
   }
@@ -543,6 +544,10 @@
   // nunca jugadas en este dispositivo; al agotarse una letra, reinicia solo esa letra.
   function pickPasapalabraWords(letters, nPlayers){
     var used = loadPasaUsed();
+    var usedPrev = JSON.parse(JSON.stringify(used));
+    var usedBefore = {};
+    var resetFlag = {};
+    var pools = {};
     var result = {};
     letters.forEach(function(l){
       var seen = {};
@@ -555,16 +560,42 @@
       if (!pool.length) pool = [{ text: 'Empieza con ' + l, answer: '...' }];
       var usedSet = {};
       (used[l] || []).forEach(function(k){ usedSet[k] = true; });
+      usedBefore[l] = usedSet;
       var fresh = shuffle(pool.filter(function(q){ return !usedSet[pasaWordKey(q.answer)]; }));
       var old = shuffle(pool.filter(function(q){ return usedSet[pasaWordKey(q.answer)]; }));
       var picks = fresh.slice(0, nPlayers);
       var resetLetter = picks.length < nPlayers;
+      resetFlag[l] = resetLetter;
       if (resetLetter) picks = picks.concat(old.slice(0, nPlayers - picks.length));
       while (picks.length < nPlayers) picks.push(pool[Math.floor(Math.random() * pool.length)]);
       var pickedKeys = picks.map(function(q){ return pasaWordKey(q.answer); });
       used[l] = resetLetter ? pickedKeys : (used[l] || []).concat(pickedKeys);
       result[l] = picks;
+      pools[l] = pool;
     });
+    // Disney y Pixar: que un mismo rosco no repita película (si hay alternativa en esa letra)
+    if (state.pasaType === 'disney'){
+      for (var p = 0; p < nPlayers; p++){
+        var seenPeli = {};
+        shuffle(letters).forEach(function(l){
+          var q = result[l][p];
+          if (q && q.peli && seenPeli[q.peli]){
+            var taken = result[l].map(function(x){ return pasaWordKey(x.answer); });
+            var alts = shuffle(pools[l].filter(function(c){
+              return (!c.peli || !seenPeli[c.peli]) && taken.indexOf(pasaWordKey(c.answer)) === -1;
+            }));
+            var fr = alts.filter(function(c){ return !(usedBefore[l] || {})[pasaWordKey(c.answer)]; });
+            var alt = fr[0] || alts[0];
+            if (alt){ result[l][p] = alt; q = alt; }
+          }
+          if (q && q.peli) seenPeli[q.peli] = true;
+        });
+      }
+      letters.forEach(function(l){
+        var pk = result[l].map(function(q){ return pasaWordKey(q.answer); });
+        used[l] = resetFlag[l] ? pk : (usedPrev[l] || []).concat(pk);
+      });
+    }
     savePasaUsed(used);
     return result;
   }
