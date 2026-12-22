@@ -13672,6 +13672,2177 @@ window.DECK = {
           "answer": "El expediente médico confidencial de su madre"
         }
       ]
+    },
+    "cultura_general": {
+      "icon": "🌍",
+      "color": "var(--lime)",
+      "name": "Cultura general",
+      "questions": [
+        {
+          "text": "¿Qué batalla de 1942-1943 es considerada el punto de inflexión del frente oriental de la Segunda Guerra Mundial?",
+          "answer": "Stalingrado"
+        },
+        {
+          "text": "¿Qué emperador etíope derrotó a Italia en la batalla de Adúa en 1896?",
+          "answer": "Menelik II"
+        },
+        {
+          "text": "¿Cuál es la montaña más alta de América del Norte?",
+          "answer": "Denali"
+        },
+        {
+          "text": "¿Qué rey franco fue coronado emperador por el papa León III en el año 800?",
+          "answer": "Carlomagno"
+        },
+        {
+          "text": "¿Qué científico propuso la tabla periódica de los elementos en 1869?",
+          "answer": "Dmitri Mendeléyev"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Tarapacá?",
+          "answer": "Iquique"
+        },
+        {
+          "text": "¿Cuál es la estrella más cercana a la Tierra después del Sol?",
+          "answer": "Próxima Centauri"
+        },
+        {
+          "text": "¿Cuál es la unidad de carga eléctrica en el Sistema Internacional?",
+          "answer": "Culombio"
+        },
+        {
+          "text": "¿Cuál es la capital de Etiopía?",
+          "answer": "Adís Abeba"
+        },
+        {
+          "text": "¿Cuál es la capital de Costa de Marfil, política y administrativa?",
+          "answer": "Yamusukro"
+        },
+        {
+          "text": "¿Qué general cartaginés cruzó los Alpes con elefantes para atacar Roma?",
+          "answer": "Aníbal"
+        },
+        {
+          "text": "¿Cuál es el punto más alto de Europa, en el Cáucaso?",
+          "answer": "Elbrús"
+        },
+        {
+          "text": "¿En qué batalla de 490 a. C. derrotaron los atenienses a los persas?",
+          "answer": "Maratón"
+        },
+        {
+          "text": "¿Cuál es el mar más salado del mundo, entre Israel y Jordania?",
+          "answer": "Mar Muerto"
+        },
+        {
+          "text": "¿Qué planeta gira sobre su eje de lado, con una inclinación de unos 98 grados?",
+          "answer": "Urano"
+        },
+        {
+          "text": "¿Cómo se llama el orgánulo celular donde se produce la respiración celular?",
+          "answer": "Mitocondria"
+        },
+        {
+          "text": "¿Cuál es la capital de Nueva Zelanda?",
+          "answer": "Wellington"
+        },
+        {
+          "text": "¿Qué cultura preincaica construyó la ciudad de Tiahuanaco?",
+          "answer": "Tiwanaku"
+        },
+        {
+          "text": "¿Qué tratado de 1494 repartió el Nuevo Mundo entre España y Portugal?",
+          "answer": "Tratado de Tordesillas"
+        },
+        {
+          "text": "¿Qué jacobino dirigió el Comité de Salvación Pública durante el Terror?",
+          "answer": "Maximilien Robespierre"
+        },
+        {
+          "text": "¿Cuántas letras tiene el alfabeto cirílico ruso moderno?",
+          "answer": "33"
+        },
+        {
+          "text": "¿Qué moneda usa Polonia?",
+          "answer": "Esloti"
+        },
+        {
+          "text": "¿Cuál es la unidad de capacidad eléctrica?",
+          "answer": "Faradio"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Ñuble?",
+          "answer": "Chillán"
+        },
+        {
+          "text": "¿Quién fue el filósofo que escribió Crítica de la razón pura?",
+          "answer": "Immanuel Kant"
+        },
+        {
+          "text": "¿Cuántas patas tiene Sleipnir, el caballo de Odín?",
+          "answer": "Ocho"
+        },
+        {
+          "text": "¿Cómo se llama el verso de once sílabas?",
+          "answer": "Endecasílabo"
+        },
+        {
+          "text": "¿Quién fue el segundo hombre en pisar la Luna?",
+          "answer": "Buzz Aldrin"
+        },
+        {
+          "text": "¿Qué ciclista belga ganó cinco Tours de Francia entre 1969 y 1974?",
+          "answer": "Eddy Merckx"
+        },
+        {
+          "text": "¿Quién escribió Pedro Páramo?",
+          "answer": "Juan Rulfo"
+        },
+        {
+          "text": "¿Cómo se llama el límite de un agujero negro desde el cual ni la luz puede escapar?",
+          "answer": "Horizonte de sucesos"
+        },
+        {
+          "text": "¿Qué presidente chileno fue derrocado tras la guerra civil de 1891?",
+          "answer": "José Manuel Balmaceda"
+        },
+        {
+          "text": "¿Qué arquitecto catalán diseñó la Sagrada Familia?",
+          "answer": "Antoni Gaudí"
+        },
+        {
+          "text": "¿Cuál es el océano más pequeño del mundo?",
+          "answer": "Océano Ártico"
+        },
+        {
+          "text": "¿Quién pintó Nighthawks, con una cafetería nocturna, en 1942?",
+          "answer": "Edward Hopper"
+        },
+        {
+          "text": "¿Cuál es el planeta con más lunas conocidas?",
+          "answer": "Saturno"
+        },
+        {
+          "text": "¿Cómo se llama el festival hindú de las luces?",
+          "answer": "Diwali"
+        },
+        {
+          "text": "¿Cuál es la temperatura del cero absoluto en grados Celsius?",
+          "answer": "−273,15 °C"
+        },
+        {
+          "text": "¿Qué nombre recibe la teoría de que el espacio-tiempo se curva por la presencia de masa?",
+          "answer": "Relatividad general"
+        },
+        {
+          "text": "¿Cómo se llama el planeta enano descubierto por Clyde Tombaugh en 1930?",
+          "answer": "Plutón"
+        },
+        {
+          "text": "¿Cuál es la capital de Malta?",
+          "answer": "La Valeta"
+        },
+        {
+          "text": "¿Qué océano baña las costas de África oriental y la India?",
+          "answer": "Océano Índico"
+        },
+        {
+          "text": "¿Qué presidente chileno promulgó la ley de Reforma Agraria de 1967?",
+          "answer": "Eduardo Frei Montalva"
+        },
+        {
+          "text": "¿En qué año se abolió la esclavitud en Brasil con la Ley Áurea?",
+          "answer": "1888"
+        },
+        {
+          "text": "¿Qué científica descubrió la estructura del ADN con la fotografía 51?",
+          "answer": "Rosalind Franklin"
+        },
+        {
+          "text": "¿Qué prisión parisina fue tomada el 14 de julio de 1789?",
+          "answer": "La Bastilla"
+        },
+        {
+          "text": "¿Qué banda lanzó el álbum The Dark Side of the Moon en 1973?",
+          "answer": "Pink Floyd"
+        },
+        {
+          "text": "¿Cuál es la capital de Marruecos?",
+          "answer": "Rabat"
+        },
+        {
+          "text": "¿Qué río atraviesa Budapest?",
+          "answer": "Danubio"
+        },
+        {
+          "text": "¿Quién escribió Fahrenheit 451?",
+          "answer": "Ray Bradbury"
+        },
+        {
+          "text": "¿Cuál es la unidad básica de la herencia que ocupa un lugar en un cromosoma?",
+          "answer": "Gen"
+        },
+        {
+          "text": "¿Qué nadador estadounidense tiene más medallas de oro olímpicas, con 23?",
+          "answer": "Michael Phelps"
+        },
+        {
+          "text": "¿Cómo se llama el conflicto entre Inglaterra y Francia que duró de 1337 a 1453?",
+          "answer": "Guerra de los Cien Años"
+        },
+        {
+          "text": "¿Qué elemento tiene número atómico 6?",
+          "answer": "Carbono"
+        },
+        {
+          "text": "¿Qué batalla de 1817 permitió al Ejército de los Andes entrar a Chile?",
+          "answer": "Chacabuco"
+        },
+        {
+          "text": "¿Qué bases nitrogenadas componen el ADN?",
+          "answer": "Adenina, timina, citosina y guanina"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Magallanes?",
+          "answer": "Punta Arenas"
+        },
+        {
+          "text": "¿Qué escultor creó El pensador?",
+          "answer": "Auguste Rodin"
+        },
+        {
+          "text": "¿Qué compositor escribió las Cuatro estaciones?",
+          "answer": "Antonio Vivaldi"
+        },
+        {
+          "text": "¿Cuál es la capital de Letonia?",
+          "answer": "Riga"
+        },
+        {
+          "text": "¿Qué hormona regula los niveles de azúcar en sangre y produce el páncreas?",
+          "answer": "Insulina"
+        },
+        {
+          "text": "¿Qué moneda se usa en Tailandia?",
+          "answer": "Baht"
+        },
+        {
+          "text": "¿Qué acuerdo de 1938 permitió a Alemania anexionarse los Sudetes?",
+          "answer": "Acuerdo de Múnich"
+        },
+        {
+          "text": "¿Qué torneo de tenis se juega sobre arcilla en París?",
+          "answer": "Roland Garros"
+        },
+        {
+          "text": "¿Qué meridiano se toma como origen de las longitudes?",
+          "answer": "Meridiano de Greenwich"
+        },
+        {
+          "text": "¿Qué rey de Cerdeña-Piamonte fue el primer rey de la Italia unificada?",
+          "answer": "Víctor Manuel II"
+        },
+        {
+          "text": "¿Qué filósofo griego fundó la escuela del Liceo?",
+          "answer": "Aristóteles"
+        },
+        {
+          "text": "¿Qué rey asturiano obtuvo la victoria de Covadonga hacia el 722?",
+          "answer": "Pelayo"
+        },
+        {
+          "text": "¿Qué volcán de Marte es el más alto del sistema solar?",
+          "answer": "Monte Olimpo"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Los Lagos?",
+          "answer": "Puerto Montt"
+        },
+        {
+          "text": "¿Cómo se llama el exoplaneta más cercano al sistema solar, descubierto en 2016 alrededor de Próxima Centauri?",
+          "answer": "Próxima b"
+        },
+        {
+          "text": "¿Qué misión de 1970 regresó a la Tierra tras una explosión a bordo y no alunizó?",
+          "answer": "Apolo 13"
+        },
+        {
+          "text": "¿Qué molécula transporta el oxígeno en la sangre humana?",
+          "answer": "Hemoglobina"
+        },
+        {
+          "text": "¿Qué organismo de 1944 apoya la estabilidad financiera internacional con sede en Washington?",
+          "answer": "Fondo Monetario Internacional"
+        },
+        {
+          "text": "¿Cuál es la roca metamórfica que se origina a partir de la caliza?",
+          "answer": "Mármol"
+        },
+        {
+          "text": "¿Quién descubrió los rayos X en 1895?",
+          "answer": "Wilhelm Röntgen"
+        },
+        {
+          "text": "¿Cuál es la unidad de presión en el Sistema Internacional?",
+          "answer": "Pascal"
+        },
+        {
+          "text": "¿Qué escultor renacentista creó el David de mármol de Florencia?",
+          "answer": "Miguel Ángel"
+        },
+        {
+          "text": "¿Cuál es la unidad de inductancia?",
+          "answer": "Henrio"
+        },
+        {
+          "text": "¿Quién es la diosa romana equivalente a la griega Atenea?",
+          "answer": "Minerva"
+        },
+        {
+          "text": "¿Cuál es el lago más profundo del mundo?",
+          "answer": "Baikal"
+        },
+        {
+          "text": "¿Qué archiduque fue asesinado en Sarajevo el 28 de junio de 1914?",
+          "answer": "Francisco Fernando de Austria"
+        },
+        {
+          "text": "¿De qué lengua proviene la palabra «chocolate»?",
+          "answer": "Náhuatl"
+        },
+        {
+          "text": "¿Quién escribió Crimen y castigo?",
+          "answer": "Fiódor Dostoyevski"
+        },
+        {
+          "text": "¿Quién pintó El nacimiento de Venus?",
+          "answer": "Sandro Botticelli"
+        },
+        {
+          "text": "¿Qué sultán otomano conquistó Constantinopla en 1453?",
+          "answer": "Mehmed II"
+        },
+        {
+          "text": "¿Cuál es el único país del mundo cuya bandera no es rectangular ni cuadrada?",
+          "answer": "Nepal"
+        },
+        {
+          "text": "¿Qué perrita fue el primer ser vivo en orbitar la Tierra, en 1957?",
+          "answer": "Laika"
+        },
+        {
+          "text": "¿Qué ciudad fue sede de los Juegos Olímpicos de 1968?",
+          "answer": "Ciudad de México"
+        },
+        {
+          "text": "¿Quién enunció el principio de incertidumbre en 1927?",
+          "answer": "Werner Heisenberg"
+        },
+        {
+          "text": "¿Quién escribió Edipo rey?",
+          "answer": "Sófocles"
+        },
+        {
+          "text": "¿Qué comodoro estadounidense forzó la apertura de Japón en 1853?",
+          "answer": "Matthew Perry"
+        },
+        {
+          "text": "¿Qué emperador mongol fundó el Imperio mogol de la India en 1526?",
+          "answer": "Babur"
+        },
+        {
+          "text": "¿Qué elemento tiene número atómico 79?",
+          "answer": "Oro"
+        },
+        {
+          "text": "¿Qué compositor escribió Cuadros de una exposición?",
+          "answer": "Modest Músorgski"
+        },
+        {
+          "text": "¿Qué país fue el primero en el mundo en legalizar el matrimonio entre personas del mismo sexo, en 2001?",
+          "answer": "Países Bajos"
+        },
+        {
+          "text": "¿Qué ciudad fue la capital del Imperio inca?",
+          "answer": "Cusco"
+        },
+        {
+          "text": "¿De qué lengua proviene la palabra «papa» para designar el tubérculo?",
+          "answer": "Quechua"
+        },
+        {
+          "text": "¿Qué astrónomo danés realizó observaciones precisas de Marte que usó Kepler?",
+          "answer": "Tycho Brahe"
+        },
+        {
+          "text": "¿Qué volcán en erupción en 1980 liberó una gran columna en el estado de Washington?",
+          "answer": "Monte Santa Elena"
+        },
+        {
+          "text": "¿Qué región chilena alberga las ruinas de las salitreras de Humberstone y Santa Laura?",
+          "answer": "Tarapacá"
+        },
+        {
+          "text": "¿En qué batalla de 1066 venció Guillermo el Conquistador a Haroldo II?",
+          "answer": "Hastings"
+        },
+        {
+          "text": "¿Qué vehículo explorador de la NASA aterrizó en el cráter Jezero de Marte en 2021?",
+          "answer": "Perseverance"
+        },
+        {
+          "text": "¿Qué cordillera atraviesa Marruecos, Argelia y Túnez?",
+          "answer": "Atlas"
+        },
+        {
+          "text": "¿Qué naturalista francés propuso una teoría de la evolución por herencia de caracteres adquiridos antes de Darwin?",
+          "answer": "Jean-Baptiste Lamarck"
+        },
+        {
+          "text": "¿Quién pintó La joven de la perla?",
+          "answer": "Johannes Vermeer"
+        },
+        {
+          "text": "¿Qué canal une el mar Mediterráneo con el mar Rojo?",
+          "answer": "Canal de Suez"
+        },
+        {
+          "text": "¿Qué operación aliada desembarcó en Normandía el 6 de junio de 1944?",
+          "answer": "Operación Overlord"
+        },
+        {
+          "text": "¿Qué moneda usa Turquía?",
+          "answer": "Lira turca"
+        },
+        {
+          "text": "¿Qué rey asirio creó una gran biblioteca en Nínive?",
+          "answer": "Asurbanipal"
+        },
+        {
+          "text": "¿Cuál es la capital de Kazajistán?",
+          "answer": "Astaná"
+        },
+        {
+          "text": "¿Qué escritor creó a Sherlock Holmes?",
+          "answer": "Arthur Conan Doyle"
+        },
+        {
+          "text": "¿Qué región chilena tiene como capital a Coyhaique?",
+          "answer": "Aysén"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de La Araucanía?",
+          "answer": "Temuco"
+        },
+        {
+          "text": "¿Qué tratado de 1918 puso fin a la participación de Rusia en la Primera Guerra Mundial?",
+          "answer": "Tratado de Brest-Litovsk"
+        },
+        {
+          "text": "¿Qué tratado de 1987 eliminó los misiles nucleares de alcance intermedio entre EE. UU. y la URSS?",
+          "answer": "Tratado INF"
+        },
+        {
+          "text": "¿Cuál es la capital de Mongolia?",
+          "answer": "Ulán Bator"
+        },
+        {
+          "text": "¿Qué conflicto europeo de 1618 a 1648 terminó con la Paz de Westfalia?",
+          "answer": "Guerra de los Treinta Años"
+        },
+        {
+          "text": "¿Qué rey visigodo fue el primero en convertirse al catolicismo en el III Concilio de Toledo del año 589?",
+          "answer": "Recaredo"
+        },
+        {
+          "text": "¿Quién escribió El nombre de la rosa?",
+          "answer": "Umberto Eco"
+        },
+        {
+          "text": "¿Qué glándula produce la hormona del crecimiento?",
+          "answer": "Hipófisis"
+        },
+        {
+          "text": "¿Qué escritor chileno ganó el Premio Nobel de Literatura en 1971?",
+          "answer": "Pablo Neruda"
+        },
+        {
+          "text": "¿Qué dramaturgo noruego escribió Casa de muñecas?",
+          "answer": "Henrik Ibsen"
+        },
+        {
+          "text": "¿Cuál es la luna más grande de Júpiter?",
+          "answer": "Ganímedes"
+        },
+        {
+          "text": "¿Cuál es el país más pequeño del mundo por superficie?",
+          "answer": "Ciudad del Vaticano"
+        },
+        {
+          "text": "¿Qué lago comparten Perú y Bolivia en la cordillera de los Andes?",
+          "answer": "Titicaca"
+        },
+        {
+          "text": "¿Qué país tiene más volcanes activos de América del Sur?",
+          "answer": "Chile"
+        },
+        {
+          "text": "¿Qué emperador romano construyó un muro en el norte de Britania en el año 122?",
+          "answer": "Adriano"
+        },
+        {
+          "text": "¿Cuál es la galaxia más cercana a la Vía Láctea de gran tamaño?",
+          "answer": "Andrómeda"
+        },
+        {
+          "text": "¿Qué científico descubrió la penicilina en 1928?",
+          "answer": "Alexander Fleming"
+        },
+        {
+          "text": "¿Quién descubrió las lunas de Júpiter con un telescopio en 1610?",
+          "answer": "Galileo Galilei"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región del Maule?",
+          "answer": "Talca"
+        },
+        {
+          "text": "¿Qué reina egipcia gobernó como faraón a mediados del siglo XV a. C. y construyó el templo de Deir el-Bahari?",
+          "answer": "Hatshepsut"
+        },
+        {
+          "text": "¿Qué científico alemán propuso la teoría de la deriva continental en 1912?",
+          "answer": "Alfred Wegener"
+        },
+        {
+          "text": "¿Qué planeta tiene el día más largo del sistema solar en rotación, mayor que su año?",
+          "answer": "Venus"
+        },
+        {
+          "text": "¿Quién pintó La libertad guiando al pueblo?",
+          "answer": "Eugène Delacroix"
+        },
+        {
+          "text": "¿Qué dirigente soviético lanzó la política de la perestroika?",
+          "answer": "Mijaíl Gorbachov"
+        },
+        {
+          "text": "¿Qué batalla de 1916 fue la más larga de la Primera Guerra Mundial en el frente occidental, con más de 300 días?",
+          "answer": "Verdún"
+        },
+        {
+          "text": "¿Qué batalla de 1863 es considerada el punto de inflexión de la Guerra de Secesión estadounidense?",
+          "answer": "Gettysburg"
+        },
+        {
+          "text": "¿Qué arqueólogo descubrió la tumba de Tutankamón en 1922?",
+          "answer": "Howard Carter"
+        },
+        {
+          "text": "¿Qué cultura mesoamericana construyó Chichén Itzá?",
+          "answer": "Maya"
+        },
+        {
+          "text": "¿Qué piloto alemán igualó con siete títulos de Fórmula 1 a Lewis Hamilton?",
+          "answer": "Michael Schumacher"
+        },
+        {
+          "text": "¿Qué país inventó el papel moneda?",
+          "answer": "China"
+        },
+        {
+          "text": "¿Cuál es la velocidad de la luz en el vacío en kilómetros por segundo, aproximadamente?",
+          "answer": "300.000 km/s"
+        },
+        {
+          "text": "¿Qué guerra enfrentó a Atenas y Esparta entre el 431 y el 404 a. C.?",
+          "answer": "Guerra del Peloponeso"
+        },
+        {
+          "text": "¿Qué isla es dividida entre Haití y la República Dominicana?",
+          "answer": "La Española"
+        },
+        {
+          "text": "¿Cuál es la montaña más alta de África?",
+          "answer": "Kilimanjaro"
+        },
+        {
+          "text": "¿Qué guerra de 1898 hizo que España perdiera Cuba, Puerto Rico y Filipinas?",
+          "answer": "Guerra hispano-estadounidense"
+        },
+        {
+          "text": "¿Qué escritor mexicano ganó el Nobel de Literatura en 1990?",
+          "answer": "Octavio Paz"
+        },
+        {
+          "text": "¿Quién escribió Cumbres borrascosas?",
+          "answer": "Emily Brontë"
+        },
+        {
+          "text": "¿Cuál es el hueso más largo del cuerpo humano?",
+          "answer": "Fémur"
+        },
+        {
+          "text": "¿Qué ciudad fue construida sobre el lago Texcoco y es hoy capital de México?",
+          "answer": "Ciudad de México"
+        },
+        {
+          "text": "¿Qué partícula fue confirmada en el CERN en 2012?",
+          "answer": "Bosón de Higgs"
+        },
+        {
+          "text": "¿Qué astrónomo polaco propuso el modelo heliocéntrico?",
+          "answer": "Nicolás Copérnico"
+        },
+        {
+          "text": "¿Qué personaje de Shakespeare es el rey que divide su reino entre tres hijas?",
+          "answer": "El rey Lear"
+        },
+        {
+          "text": "¿Quién escribió El extranjero?",
+          "answer": "Albert Camus"
+        },
+        {
+          "text": "¿Qué país organizó el primer Mundial de fútbol, en 1930?",
+          "answer": "Uruguay"
+        },
+        {
+          "text": "¿Qué cordillera separa Europa de Asia al norte de Kazajistán?",
+          "answer": "Montes Urales"
+        },
+        {
+          "text": "¿Qué titán fue condenado a sostener el cielo sobre sus hombros?",
+          "answer": "Atlas"
+        },
+        {
+          "text": "¿Cuál es la unidad de fuerza en el Sistema Internacional?",
+          "answer": "Newton"
+        },
+        {
+          "text": "¿Qué escritora creó a Hércules Poirot?",
+          "answer": "Agatha Christie"
+        },
+        {
+          "text": "¿Qué científico demostró con su experimento de la lámina de oro que el átomo tiene un núcleo?",
+          "answer": "Ernest Rutherford"
+        },
+        {
+          "text": "¿Qué piedra descubierta en 1799 permitió descifrar los jeroglíficos egipcios?",
+          "answer": "Piedra de Rosetta"
+        },
+        {
+          "text": "¿Cuál es la luna más grande de Saturno?",
+          "answer": "Titán"
+        },
+        {
+          "text": "¿Cómo se llamó la guerra de 1932-1935 entre Bolivia y Paraguay?",
+          "answer": "Guerra del Chaco"
+        },
+        {
+          "text": "¿Qué revolución de 1688 expulsó a Jacobo II de Inglaterra?",
+          "answer": "Revolución Gloriosa"
+        },
+        {
+          "text": "¿Cuánto vale la suma de los ángulos interiores de un triángulo?",
+          "answer": "180 grados"
+        },
+        {
+          "text": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+          "answer": "Estribo"
+        },
+        {
+          "text": "¿Quién sucedió a Bernardo O'Higgins como Director Supremo de Chile en 1823?",
+          "answer": "Ramón Freire"
+        },
+        {
+          "text": "¿Qué compositor escribió El anillo del nibelungo?",
+          "answer": "Richard Wagner"
+        },
+        {
+          "text": "¿Quién escribió Rayuela?",
+          "answer": "Julio Cortázar"
+        },
+        {
+          "text": "¿Qué científico propuso la teoría endosimbiótica de la evolución de las células eucariotas en 1967?",
+          "answer": "Lynn Margulis"
+        },
+        {
+          "text": "¿Cómo se llama la estación espacial que la URSS puso en órbita entre 1986 y 2001?",
+          "answer": "Mir"
+        },
+        {
+          "text": "¿Qué poeta chileno es el autor de Poemas y antipoemas?",
+          "answer": "Nicanor Parra"
+        },
+        {
+          "text": "¿Qué zar ruso fundó San Petersburgo en 1703?",
+          "answer": "Pedro el Grande"
+        },
+        {
+          "text": "¿Cuál es la unidad de energía en el Sistema Internacional?",
+          "answer": "Joule"
+        },
+        {
+          "text": "¿Qué estrecho separa España de Marruecos?",
+          "answer": "Estrecho de Gibraltar"
+        },
+        {
+          "text": "¿Cuál es la unidad de frecuencia en el Sistema Internacional?",
+          "answer": "Hertz"
+        },
+        {
+          "text": "¿Qué poeta chilena ganó el Premio Nobel de Literatura en 1945?",
+          "answer": "Gabriela Mistral"
+        },
+        {
+          "text": "¿Qué telescopio espacial fue lanzado en 1990?",
+          "answer": "Hubble"
+        },
+        {
+          "text": "¿Cómo se llama la escala musical de siete notas empezando por do?",
+          "answer": "Escala diatónica mayor"
+        },
+        {
+          "text": "¿Quién descubrió el neutrón en 1932?",
+          "answer": "James Chadwick"
+        },
+        {
+          "text": "¿Cuál fue la crisis de 1962 en la que Estados Unidos y la URSS casi llegan a una guerra nuclear por misiles en Cuba?",
+          "answer": "Crisis de los misiles"
+        },
+        {
+          "text": "¿Qué presidente estadounidense renunció en 1974 tras el escándalo Watergate?",
+          "answer": "Richard Nixon"
+        },
+        {
+          "text": "¿Qué palabra designa la repetición de la misma consonante o vocal en una frase para crear sonoridad?",
+          "answer": "Aliteración"
+        },
+        {
+          "text": "¿Cuál es la capital de Eslovaquia?",
+          "answer": "Bratislava"
+        },
+        {
+          "text": "¿Qué compositor escribió La flauta mágica?",
+          "answer": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "text": "¿Qué escritor chileno escribió Martín Rivas en 1862?",
+          "answer": "Alberto Blest Gana"
+        },
+        {
+          "text": "¿Cuál es la capital de Suiza?",
+          "answer": "Berna"
+        },
+        {
+          "text": "¿Qué isla chilena se encuentra a unos 3.700 km del continente?",
+          "answer": "Isla de Pascua"
+        },
+        {
+          "text": "¿Qué estrecho separa Asia de América del Norte?",
+          "answer": "Estrecho de Bering"
+        },
+        {
+          "text": "¿Cuántas caras tiene un icosaedro regular?",
+          "answer": "20 caras"
+        },
+        {
+          "text": "¿Cuál es la roca sedimentaria compuesta principalmente por carbonato de calcio y de origen orgánico?",
+          "answer": "Caliza"
+        },
+        {
+          "text": "¿Qué cerro de Santiago alberga la estatua de la Virgen María de 14 metros inaugurada en 1908?",
+          "answer": "Cerro San Cristóbal"
+        },
+        {
+          "text": "¿Qué ciudad es conocida como la «Perla del Pacífico» y fue declarada Patrimonio de la Humanidad en 2003?",
+          "answer": "Valparaíso"
+        },
+        {
+          "text": "¿Qué filósofo escribió El ser y la nada?",
+          "answer": "Jean-Paul Sartre"
+        },
+        {
+          "text": "¿Cuál es la fórmula química del cloruro de sodio?",
+          "answer": "NaCl"
+        },
+        {
+          "text": "¿En qué año cayó Constantinopla ante los otomanos?",
+          "answer": "1453"
+        },
+        {
+          "text": "¿Quién escribió La sombra del viento?",
+          "answer": "Carlos Ruiz Zafón"
+        },
+        {
+          "text": "¿Quién escribió Fausto?",
+          "answer": "Johann Wolfgang von Goethe"
+        },
+        {
+          "text": "¿Qué pH tiene una solución neutra a 25 °C?",
+          "answer": "7"
+        },
+        {
+          "text": "¿Cómo se llama el árbol de la mitología nórdica que une los nueve mundos?",
+          "answer": "Yggdrasil"
+        },
+        {
+          "text": "¿Qué isla fue el último destierro de Napoleón?",
+          "answer": "Santa Elena"
+        },
+        {
+          "text": "¿Quién fue el primer emperador de la China unificada?",
+          "answer": "Qin Shi Huang"
+        },
+        {
+          "text": "¿Quién escribió Guerra y paz?",
+          "answer": "León Tolstói"
+        },
+        {
+          "text": "¿Cuál fue la capital del Imperio azteca?",
+          "answer": "Tenochtitlan"
+        },
+        {
+          "text": "¿Cuál es la capital de Nigeria?",
+          "answer": "Abuya"
+        },
+        {
+          "text": "¿Quién escribió Lolita?",
+          "answer": "Vladimir Nabokov"
+        },
+        {
+          "text": "¿Qué presidente chileno nacionalizó el cobre en 1971?",
+          "answer": "Salvador Allende"
+        },
+        {
+          "text": "¿Qué escritor inglés creó la Tierra Media?",
+          "answer": "J. R. R. Tolkien"
+        },
+        {
+          "text": "¿Qué filósofo griego escribió La república?",
+          "answer": "Platón"
+        },
+        {
+          "text": "¿Qué secuencia comienza 1, 1, 2, 3, 5, 8, 13?",
+          "answer": "Sucesión de Fibonacci"
+        },
+        {
+          "text": "¿Quién escribió El Aleph?",
+          "answer": "Jorge Luis Borges"
+        },
+        {
+          "text": "¿Cuál es el símbolo químico del tungsteno?",
+          "answer": "W"
+        },
+        {
+          "text": "¿Qué científico descubrió las leyes del movimiento planetario elíptico?",
+          "answer": "Johannes Kepler"
+        },
+        {
+          "text": "¿Cuál es la capital de Bolivia donde tiene su sede el gobierno?",
+          "answer": "La Paz"
+        },
+        {
+          "text": "¿Qué tenista suizo ganó 20 títulos de Grand Slam?",
+          "answer": "Roger Federer"
+        },
+        {
+          "text": "¿Qué orgánulo de las plantas contiene la clorofila?",
+          "answer": "Cloroplasto"
+        },
+        {
+          "text": "¿Qué organización fue fundada en 1945 tras la Segunda Guerra Mundial para mantener la paz?",
+          "answer": "Organización de las Naciones Unidas"
+        },
+        {
+          "text": "¿Qué país tiene una bandera con un dragón blanco?",
+          "answer": "Bután"
+        },
+        {
+          "text": "¿Qué elemento químico tiene el símbolo Sb?",
+          "answer": "Antimonio"
+        },
+        {
+          "text": "¿Qué tratado de 1992 creó la Unión Europea?",
+          "answer": "Tratado de Maastricht"
+        },
+        {
+          "text": "¿Qué compositor alemán escribió la Misa en si menor y los Conciertos de Brandeburgo?",
+          "answer": "Johann Sebastian Bach"
+        },
+        {
+          "text": "¿Qué corriente marina cálida recorre la costa este de Norteamérica hacia Europa?",
+          "answer": "Corriente del Golfo"
+        },
+        {
+          "text": "¿Cómo se llama el proceso por el que las plantas convierten luz en energía química?",
+          "answer": "Fotosíntesis"
+        },
+        {
+          "text": "¿Qué batalla naval de 1571 enfrentó a la Liga Santa con los otomanos?",
+          "answer": "Lepanto"
+        },
+        {
+          "text": "¿Quién pintó Las meninas en 1656?",
+          "answer": "Diego Velázquez"
+        },
+        {
+          "text": "¿Qué conferencia de 1884-1885 organizó el reparto colonial de África?",
+          "answer": "Conferencia de Berlín"
+        },
+        {
+          "text": "¿Qué científico formuló las tres leyes del movimiento y la ley de gravitación universal?",
+          "answer": "Isaac Newton"
+        },
+        {
+          "text": "¿Quién ganó el Premio Nobel de la Paz en 1993 junto con F. W. de Klerk?",
+          "answer": "Nelson Mandela"
+        },
+        {
+          "text": "¿Cuál es la ciudad más austral del mundo con más de 50.000 habitantes, en Tierra del Fuego?",
+          "answer": "Ushuaia"
+        },
+        {
+          "text": "¿Qué ley establece que a toda acción corresponde una reacción igual y opuesta?",
+          "answer": "Tercera ley de Newton"
+        },
+        {
+          "text": "¿Cuál es el único metal líquido a temperatura ambiente?",
+          "answer": "Mercurio"
+        },
+        {
+          "text": "¿Qué rey francés fue conocido como el Rey Sol?",
+          "answer": "Luis XIV"
+        },
+        {
+          "text": "¿Cómo se llaman las palabras que se escriben igual pero tienen significados distintos?",
+          "answer": "Homónimas"
+        },
+        {
+          "text": "¿Quién propuso el modelo atómico en el que los electrones orbitan el núcleo como planetas, en 1913?",
+          "answer": "Niels Bohr"
+        },
+        {
+          "text": "¿Qué científico enunció el principio que dice que un cuerpo sumergido recibe un empuje igual al peso del fluido desalojado?",
+          "answer": "Arquímedes"
+        },
+        {
+          "text": "¿Cuál es la unidad de potencia en el Sistema Internacional?",
+          "answer": "Watt"
+        },
+        {
+          "text": "¿Qué sonda fue la primera en abandonar el sistema solar y entrar al espacio interestelar?",
+          "answer": "Voyager 1"
+        },
+        {
+          "text": "¿Qué ciudad chilena fue fundada por Pedro de Valdivia el 12 de febrero de 1541?",
+          "answer": "Santiago"
+        },
+        {
+          "text": "¿Qué figura retórica consiste en exagerar de manera desmedida?",
+          "answer": "Hipérbole"
+        },
+        {
+          "text": "¿Qué filósofo ateniense fue condenado a beber cicuta en el 399 a. C.?",
+          "answer": "Sócrates"
+        },
+        {
+          "text": "¿Cuál es la roca formada por enfriamiento de lava?",
+          "answer": "Roca ígnea"
+        },
+        {
+          "text": "¿Cuál es la ciudad más poblada de Sudamérica?",
+          "answer": "São Paulo"
+        },
+        {
+          "text": "¿Qué ciudad alemana fue dividida en cuatro sectores tras la Segunda Guerra Mundial?",
+          "answer": "Berlín"
+        },
+        {
+          "text": "¿Cuál es la capital de Guyana?",
+          "answer": "Georgetown"
+        },
+        {
+          "text": "¿Cómo se llamó el faraón niño cuya tumba fue hallada casi intacta en 1922?",
+          "answer": "Tutankamón"
+        },
+        {
+          "text": "¿Cuántos kilómetros tiene un maratón?",
+          "answer": "42,195"
+        },
+        {
+          "text": "¿Qué mineral ocupa el 10 en la escala de Mohs?",
+          "answer": "Diamante"
+        },
+        {
+          "text": "¿Cuántos jugadores componen un equipo de rugby union en el campo?",
+          "answer": "15"
+        },
+        {
+          "text": "¿Qué congreso de 1814-1815 reorganizó Europa tras Napoleón?",
+          "answer": "Congreso de Viena"
+        },
+        {
+          "text": "¿Cómo se llama el signo ortográfico que se usa en español para indicar la pronunciación de la u en «pingüino»?",
+          "answer": "Diéresis"
+        },
+        {
+          "text": "¿Qué atleta jamaicano tiene el récord mundial de 100 metros con 9,58?",
+          "answer": "Usain Bolt"
+        },
+        {
+          "text": "¿Quién descubrió el electrón en 1897?",
+          "answer": "J. J. Thomson"
+        },
+        {
+          "text": "¿Qué toqui mapuche fue capturado y ejecutado empalado en 1558?",
+          "answer": "Caupolicán"
+        },
+        {
+          "text": "¿Quién pintó el techo de la Capilla Sixtina?",
+          "answer": "Miguel Ángel"
+        },
+        {
+          "text": "¿Qué sabio griego exclamó «Eureka» tras descubrir el principio de la flotación?",
+          "answer": "Arquímedes"
+        },
+        {
+          "text": "¿Qué papa convocó el Concilio Vaticano II en 1962?",
+          "answer": "Juan XXIII"
+        },
+        {
+          "text": "¿Quién fue el último virrey del Perú derrotado en Ayacucho?",
+          "answer": "José de la Serna"
+        },
+        {
+          "text": "¿Qué grupo chileno creó el álbum Alturas de Macchu Picchu en 1981?",
+          "answer": "Inti-Illimani"
+        },
+        {
+          "text": "¿Cuál es el elemento más abundante del universo?",
+          "answer": "Hidrógeno"
+        },
+        {
+          "text": "¿Cómo se llama la teoría que explica el origen del universo a partir de una gran expansión inicial?",
+          "answer": "Big Bang"
+        },
+        {
+          "text": "¿Cómo se llamó la operación alemana de invasión de la Unión Soviética en 1941?",
+          "answer": "Operación Barbarroja"
+        },
+        {
+          "text": "¿Cuál es el dios egipcio con cabeza de chacal asociado a la momificación?",
+          "answer": "Anubis"
+        },
+        {
+          "text": "¿Qué deportista chileno ganó el oro en tenis en Atenas 2004?",
+          "answer": "Nicolás Massú"
+        },
+        {
+          "text": "¿Qué filósofo francés dijo Pienso, luego existo?",
+          "answer": "René Descartes"
+        },
+        {
+          "text": "¿Qué nombre recibió el programa económico de EE. UU. de 1948 para reconstruir Europa?",
+          "answer": "Plan Marshall"
+        },
+        {
+          "text": "¿Cómo se llama el proceso de paso directo de sólido a gas?",
+          "answer": "Sublimación"
+        },
+        {
+          "text": "¿Qué conquistador español fundó la ciudad de Santiago de Chile en 1541?",
+          "answer": "Pedro de Valdivia"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Atacama?",
+          "answer": "Copiapó"
+        },
+        {
+          "text": "¿Qué matemático británico descifró el código Enigma y propuso la máquina universal de computación?",
+          "answer": "Alan Turing"
+        },
+        {
+          "text": "¿Qué activista paquistaní ganó el Nobel de la Paz en 2014 siendo la persona más joven en recibirlo?",
+          "answer": "Malala Yousafzai"
+        },
+        {
+          "text": "¿Cuántos huesos tiene un adulto humano?",
+          "answer": "206"
+        },
+        {
+          "text": "¿Cómo se llama la gran masa continental que agrupaba todas las tierras hace unos 300 millones de años?",
+          "answer": "Pangea"
+        },
+        {
+          "text": "¿Qué economista escribió La riqueza de las naciones en 1776?",
+          "answer": "Adam Smith"
+        },
+        {
+          "text": "¿Qué lenguaje de programación creó Guido van Rossum en 1991?",
+          "answer": "Python"
+        },
+        {
+          "text": "¿Quién pintó Los fusilamientos del 3 de mayo?",
+          "answer": "Francisco de Goya"
+        },
+        {
+          "text": "¿Qué líder mapuche capturó y dio muerte a Pedro de Valdivia en 1553?",
+          "answer": "Lautaro"
+        },
+        {
+          "text": "¿En qué ciudad se juzgó a los líderes nazis tras la Segunda Guerra Mundial?",
+          "answer": "Núremberg"
+        },
+        {
+          "text": "¿Cómo se llama el año nuevo judío?",
+          "answer": "Rosh Hashaná"
+        },
+        {
+          "text": "¿Qué científico inglés descubrió la inducción electromagnética en 1831?",
+          "answer": "Michael Faraday"
+        },
+        {
+          "text": "¿Qué grupo de animales incluye a las arañas, los escorpiones y las garrapatas?",
+          "answer": "Arácnidos"
+        },
+        {
+          "text": "¿Qué batalla de 1818 selló la independencia de Chile?",
+          "answer": "Maipú"
+        },
+        {
+          "text": "¿Qué economista escribió El capital?",
+          "answer": "Karl Marx"
+        },
+        {
+          "text": "¿Qué rey persa fue derrotado por Alejandro Magno en Gaugamela?",
+          "answer": "Darío III"
+        },
+        {
+          "text": "¿Qué ser mitológico chilote es una embarcación fantasma que navega de noche?",
+          "answer": "El Caleuche"
+        },
+        {
+          "text": "¿Cuál es la capital de Islandia?",
+          "answer": "Reikiavik"
+        },
+        {
+          "text": "¿Qué compositor escribió Tosca y La bohème?",
+          "answer": "Giacomo Puccini"
+        },
+        {
+          "text": "¿Cómo se llama la capa más externa de la atmósfera terrestre?",
+          "answer": "Exosfera"
+        },
+        {
+          "text": "¿Quién escribió Moby Dick?",
+          "answer": "Herman Melville"
+        },
+        {
+          "text": "¿En qué año comenzó la Restauración Meiji en Japón?",
+          "answer": "1868"
+        },
+        {
+          "text": "¿Qué compositor polaco es conocido por sus nocturnos y polonesas para piano?",
+          "answer": "Frédéric Chopin"
+        },
+        {
+          "text": "¿Cuál es la capital legislativa de Sri Lanka?",
+          "answer": "Sri Jayawardenapura Kotte"
+        },
+        {
+          "text": "¿Cómo se llama la escritura de los antiguos sumerios, hecha con cuñas sobre arcilla?",
+          "answer": "Escritura cuneiforme"
+        },
+        {
+          "text": "¿Cuántos sets se juegan como máximo en un partido de Grand Slam masculino?",
+          "answer": "Cinco"
+        },
+        {
+          "text": "¿Quién inventó el pararrayos?",
+          "answer": "Benjamin Franklin"
+        },
+        {
+          "text": "¿Qué isla de Ecuador inspiró a Darwin con sus pinzones y tortugas gigantes?",
+          "answer": "Galápagos"
+        },
+        {
+          "text": "¿Qué monje alemán publicó las 95 tesis en 1517?",
+          "answer": "Martín Lutero"
+        },
+        {
+          "text": "¿Qué filósofo inglés escribió Leviatán en 1651?",
+          "answer": "Thomas Hobbes"
+        },
+        {
+          "text": "¿Cuál es la fosa oceánica más profunda del mundo?",
+          "answer": "Fosa de las Marianas"
+        },
+        {
+          "text": "¿Cuál es la comuna más austral de Chile?",
+          "answer": "Cabo de Hornos"
+        },
+        {
+          "text": "¿Qué istmo es cruzado por un canal que une el Atlántico y el Pacífico?",
+          "answer": "Istmo de Panamá"
+        },
+        {
+          "text": "¿Quién fue el primer europeo en avistar el océano Pacífico desde América en 1513?",
+          "answer": "Vasco Núñez de Balboa"
+        },
+        {
+          "text": "¿Qué placa tectónica subduce bajo la placa Sudamericana frente a las costas de Chile?",
+          "answer": "Placa de Nazca"
+        },
+        {
+          "text": "¿Quién escribió La divina comedia?",
+          "answer": "Dante Alighieri"
+        },
+        {
+          "text": "¿Cuál es la capital de Uzbekistán?",
+          "answer": "Taskent"
+        },
+        {
+          "text": "¿Qué vitamina se produce en la piel por exposición a la luz solar?",
+          "answer": "Vitamina D"
+        },
+        {
+          "text": "¿Quién escribió La casa de los espíritus?",
+          "answer": "Isabel Allende"
+        },
+        {
+          "text": "¿Quién escribió Madame Bovary?",
+          "answer": "Gustave Flaubert"
+        },
+        {
+          "text": "¿Cuál es el ave más rápida en picada?",
+          "answer": "Halcón peregrino"
+        },
+        {
+          "text": "¿Quién escribió Cien años de soledad?",
+          "answer": "Gabriel García Márquez"
+        },
+        {
+          "text": "¿Cómo se llama el cometa visible cada 76 años aproximadamente?",
+          "answer": "Cometa Halley"
+        },
+        {
+          "text": "¿Qué rey de Inglaterra rompió con Roma para casarse con Ana Bolena?",
+          "answer": "Enrique VIII"
+        },
+        {
+          "text": "¿Quién creó la World Wide Web en 1989?",
+          "answer": "Tim Berners-Lee"
+        },
+        {
+          "text": "¿Qué pacto de 1939 repartió Polonia entre Alemania y la Unión Soviética?",
+          "answer": "Pacto Ribbentrop-Mólotov"
+        },
+        {
+          "text": "¿Quién formuló la ley de la gravitación y publicó los Principia en 1687?",
+          "answer": "Isaac Newton"
+        },
+        {
+          "text": "¿Cuál es la capital de Burkina Faso?",
+          "answer": "Uagadugú"
+        },
+        {
+          "text": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+          "answer": "Nitrógeno"
+        },
+        {
+          "text": "¿Qué tipo de sangre se considera donante universal?",
+          "answer": "O negativo"
+        },
+        {
+          "text": "¿Cuál es la capital de Turquía?",
+          "answer": "Ankara"
+        },
+        {
+          "text": "¿Quién lideró a los Camisas Rojas en la unificación italiana?",
+          "answer": "Giuseppe Garibaldi"
+        },
+        {
+          "text": "¿Cuál es la capital de la Región de Los Ríos?",
+          "answer": "Valdivia"
+        },
+        {
+          "text": "¿Qué científico descubrió el oxígeno en 1774, junto con Scheele?",
+          "answer": "Joseph Priestley"
+        },
+        {
+          "text": "¿Quién escribió Ficciones?",
+          "answer": "Jorge Luis Borges"
+        },
+        {
+          "text": "¿Quién escribió Ulises, publicada en 1922?",
+          "answer": "James Joyce"
+        },
+        {
+          "text": "¿Qué elemento químico es el más electronegativo?",
+          "answer": "Flúor"
+        },
+        {
+          "text": "¿Qué filósofo griego fue maestro de Platón?",
+          "answer": "Sócrates"
+        },
+        {
+          "text": "¿Quién escribió Veinte poemas de amor y una canción desesperada?",
+          "answer": "Pablo Neruda"
+        },
+        {
+          "text": "¿Qué corriente fría recorre la costa de Chile y Perú?",
+          "answer": "Corriente de Humboldt"
+        },
+        {
+          "text": "¿Qué emperador romano dividió el gobierno del imperio en la tetrarquía?",
+          "answer": "Diocleciano"
+        },
+        {
+          "text": "¿Cuál es la capital de Tanzania?",
+          "answer": "Dodoma"
+        },
+        {
+          "text": "¿Qué banda británica lanzó el álbum Abbey Road en 1969?",
+          "answer": "The Beatles"
+        },
+        {
+          "text": "¿Quién descifró los jeroglíficos egipcios en 1822?",
+          "answer": "Jean-François Champollion"
+        },
+        {
+          "text": "¿Cómo se llamaba el periodo de aislamiento de Japón impuesto por los Tokugawa?",
+          "answer": "Sakoku"
+        },
+        {
+          "text": "¿Qué crisis económica comenzó con el crac de la Bolsa de Nueva York en 1929?",
+          "answer": "Gran Depresión"
+        },
+        {
+          "text": "¿Qué poeta chileno escribió Altazor en 1931?",
+          "answer": "Vicente Huidobro"
+        },
+        {
+          "text": "¿Qué virus causa el sida?",
+          "answer": "VIH"
+        },
+        {
+          "text": "¿Qué edicto de 313 concedió libertad de culto a los cristianos en el Imperio romano?",
+          "answer": "Edicto de Milán"
+        },
+        {
+          "text": "¿Qué archipiélago chileno fue refugio de Alexander Selkirk, inspirador de Robinson Crusoe?",
+          "answer": "Archipiélago Juan Fernández"
+        },
+        {
+          "text": "¿Cuál es el desierto no polar más grande del mundo?",
+          "answer": "Sahara"
+        },
+        {
+          "text": "¿Qué científico descubrió la ley de la caída de los cuerpos y la inercia, base de la dinámica moderna?",
+          "answer": "Galileo Galilei"
+        },
+        {
+          "text": "¿Qué era geológica comenzó hace unos 66 millones de años?",
+          "answer": "Cenozoico"
+        },
+        {
+          "text": "¿Qué estadista ateniense impulsó la construcción del Partenón?",
+          "answer": "Pericles"
+        },
+        {
+          "text": "¿Cuál es la isla más grande del mundo, sin contar continentes?",
+          "answer": "Groenlandia"
+        },
+        {
+          "text": "¿Qué rey de Suecia murió en la batalla de Lützen en 1632?",
+          "answer": "Gustavo II Adolfo"
+        },
+        {
+          "text": "¿Qué personaje del folclore chilote es una serpiente marina que provoca terremotos?",
+          "answer": "Cai Cai Vilu"
+        },
+        {
+          "text": "¿Qué selección ganó la Eurocopa 2004 sorprendiendo a todos?",
+          "answer": "Grecia"
+        },
+        {
+          "text": "¿Qué período geológico fue el de los grandes dinosaurios gigantes, entre 201 y 145 millones de años?",
+          "answer": "Jurásico"
+        },
+        {
+          "text": "¿Qué emperatriz rusa gobernó entre 1762 y 1796?",
+          "answer": "Catalina la Grande"
+        },
+        {
+          "text": "¿Qué arquitecto diseñó el Museo Guggenheim de Bilbao?",
+          "answer": "Frank Gehry"
+        },
+        {
+          "text": "¿Qué científico inventó la primera vacuna, contra la viruela, en 1796?",
+          "answer": "Edward Jenner"
+        },
+        {
+          "text": "¿Cuál es la montaña más alta de Sudamérica?",
+          "answer": "Aconcagua"
+        },
+        {
+          "text": "¿Qué dramaturgo escribió La casa de Bernarda Alba?",
+          "answer": "Federico García Lorca"
+        },
+        {
+          "text": "¿Qué elemento químico tiene el símbolo Sn?",
+          "answer": "Estaño"
+        },
+        {
+          "text": "¿Qué cordillera separa Francia de España?",
+          "answer": "Pirineos"
+        },
+        {
+          "text": "¿Qué presidente chileno gobernó entre 1938 y 1941 con el lema «Gobernar es educar»?",
+          "answer": "Pedro Aguirre Cerda"
+        },
+        {
+          "text": "¿Qué economista británico es considerado el padre de la macroeconomía moderna?",
+          "answer": "John Maynard Keynes"
+        },
+        {
+          "text": "¿De qué lengua proviene la palabra «ojalá»?",
+          "answer": "Árabe"
+        },
+        {
+          "text": "¿Qué extinción hace unos 66 millones de años acabó con los dinosaurios no aviares?",
+          "answer": "Extinción del Cretácico-Paleógeno"
+        },
+        {
+          "text": "¿Qué parásito transmite el mosquito Anopheles?",
+          "answer": "Plasmodium"
+        },
+        {
+          "text": "¿Qué guerra de 1839-1842 enfrentó a Gran Bretaña con China por el comercio del opio?",
+          "answer": "Primera Guerra del Opio"
+        },
+        {
+          "text": "¿Qué país tiene la mayor cantidad de lagos del mundo?",
+          "answer": "Canadá"
+        },
+        {
+          "text": "¿Qué astronauta estadounidense fue el primero en orbitar la Tierra en 1962?",
+          "answer": "John Glenn"
+        },
+        {
+          "text": "¿Quién escribió Orgullo y prejuicio?",
+          "answer": "Jane Austen"
+        },
+        {
+          "text": "¿De qué lengua proviene la palabra «huracán»?",
+          "answer": "Taíno"
+        },
+        {
+          "text": "¿Cuál es la fórmula química del ácido sulfúrico?",
+          "answer": "H2SO4"
+        },
+        {
+          "text": "¿Qué cantante chileno fue asesinado en 1973 tras el golpe de Estado?",
+          "answer": "Víctor Jara"
+        },
+        {
+          "text": "¿Qué faraón fue esposo de Nefertiti y promovió el culto a Atón?",
+          "answer": "Akenatón"
+        },
+        {
+          "text": "¿Cuál es el volcán activo más alto del mundo, situado en la frontera entre Chile y Argentina?",
+          "answer": "Ojos del Salado"
+        },
+        {
+          "text": "¿Cuál fue el terremoto de mayor magnitud registrado, ocurrido en Chile en 1960?",
+          "answer": "Terremoto de Valdivia"
+        },
+        {
+          "text": "¿Qué químico francés es considerado el padre de la química moderna y formuló la ley de conservación de la masa?",
+          "answer": "Antoine Lavoisier"
+        },
+        {
+          "text": "¿Qué dos países de Sudamérica no tienen salida al mar?",
+          "answer": "Bolivia y Paraguay"
+        },
+        {
+          "text": "¿Qué sistema numérico usan las computadoras para representar datos?",
+          "answer": "Sistema binario"
+        },
+        {
+          "text": "¿Quién pintó La ronda de noche?",
+          "answer": "Rembrandt"
+        },
+        {
+          "text": "¿Cuál es el único número primo par?",
+          "answer": "2"
+        },
+        {
+          "text": "¿Cómo se llama la batalla de 1805 en la que Napoleón derrotó a Austria y Rusia, llamada «de los tres emperadores»?",
+          "answer": "Austerlitz"
+        },
+        {
+          "text": "¿Qué dios nórdico es el dios del trueno y empuña el martillo Mjölnir?",
+          "answer": "Thor"
+        },
+        {
+          "text": "¿Qué figura retórica consiste en atribuir cualidades humanas a cosas inanimadas?",
+          "answer": "Personificación"
+        },
+        {
+          "text": "¿Qué elemento tiene número atómico 26?",
+          "answer": "Hierro"
+        },
+        {
+          "text": "¿Qué líder indio promovió la desobediencia civil con la Marcha de la Sal de 1930?",
+          "answer": "Mahatma Gandhi"
+        },
+        {
+          "text": "¿Qué escritor chileno escribió Los detectives salvajes?",
+          "answer": "Roberto Bolaño"
+        },
+        {
+          "text": "¿Quién completó la primera vuelta al mundo tras la muerte de Magallanes?",
+          "answer": "Juan Sebastián Elcano"
+        },
+        {
+          "text": "¿Qué escritora chilena escribió La amortajada?",
+          "answer": "María Luisa Bombal"
+        },
+        {
+          "text": "¿Cuál es la capital de Surinam?",
+          "answer": "Paramaribo"
+        },
+        {
+          "text": "¿Qué matemático griego escribió Los elementos, base de la geometría?",
+          "answer": "Euclides"
+        },
+        {
+          "text": "¿Qué tratado de 1904 fijó los límites entre Chile y Bolivia?",
+          "answer": "Tratado de Paz y Amistad de 1904"
+        },
+        {
+          "text": "¿Cuál es el río más largo de Sudamérica?",
+          "answer": "Amazonas"
+        },
+        {
+          "text": "¿Qué cerro de Valparaíso conserva el ascensor más antiguo, inaugurado en 1883?",
+          "answer": "Ascensor Concepción"
+        },
+        {
+          "text": "¿Qué compositor escribió Carmina Burana?",
+          "answer": "Carl Orff"
+        },
+        {
+          "text": "¿En qué año se realizó el plebiscito que puso fin a la dictadura militar en Chile?",
+          "answer": "1988"
+        },
+        {
+          "text": "¿Qué animal australiano pone huevos y es un mamífero, además del equidna?",
+          "answer": "Ornitorrinco"
+        },
+        {
+          "text": "¿Cómo se llama el gas noble de número atómico 10?",
+          "answer": "Neón"
+        },
+        {
+          "text": "¿Qué animal tiene el corazón más grande del planeta?",
+          "answer": "Ballena azul"
+        },
+        {
+          "text": "¿Cómo se llama la escala que mide la intensidad de los terremotos por sus daños?",
+          "answer": "Escala de Mercalli"
+        },
+        {
+          "text": "¿Qué edicto de 1598 puso fin a las guerras de religión en Francia al dar tolerancia a los hugonotes?",
+          "answer": "Edicto de Nantes"
+        },
+        {
+          "text": "¿Qué canciller austríaco fue la figura principal del Congreso de Viena?",
+          "answer": "Klemens von Metternich"
+        },
+        {
+          "text": "¿Qué dinastía china gobernó desde 1368 hasta 1644?",
+          "answer": "Dinastía Ming"
+        },
+        {
+          "text": "¿Qué filósofo fue tutor de Alejandro Magno?",
+          "answer": "Aristóteles"
+        },
+        {
+          "text": "¿Qué filósofo alemán escribió Así habló Zaratustra?",
+          "answer": "Friedrich Nietzsche"
+        },
+        {
+          "text": "¿Qué río desemboca formando un gran delta en el Mediterráneo y atraviesa El Cairo?",
+          "answer": "Nilo"
+        },
+        {
+          "text": "¿Qué obra de Shakespeare transcurre en Verona?",
+          "answer": "Romeo y Julieta"
+        },
+        {
+          "text": "¿Cuál es la capital constitucional de Bolivia?",
+          "answer": "Sucre"
+        },
+        {
+          "text": "¿Qué naturalista inglés viajó en el Beagle y visitó Chile en 1834-1835, presenciando el terremoto de Valdivia?",
+          "answer": "Charles Darwin"
+        },
+        {
+          "text": "¿Qué matemático francés formuló el último teorema que tardó más de 350 años en demostrarse?",
+          "answer": "Pierre de Fermat"
+        },
+        {
+          "text": "¿Quién escribió El contrato social en 1762?",
+          "answer": "Jean-Jacques Rousseau"
+        },
+        {
+          "text": "¿Qué aleación se forma con cobre y zinc?",
+          "answer": "Latón"
+        },
+        {
+          "text": "¿Cómo se llama el instrumento de cuerda más pequeño y agudo de la orquesta?",
+          "answer": "Violín"
+        },
+        {
+          "text": "¿Qué moneda se usa en Sudáfrica?",
+          "answer": "Rand"
+        },
+        {
+          "text": "¿Qué lengua indígena es la más hablada de Chile?",
+          "answer": "Mapudungun"
+        },
+        {
+          "text": "¿Qué ácido contiene el jugo gástrico del estómago?",
+          "answer": "Ácido clorhídrico"
+        },
+        {
+          "text": "¿Cuántos cromosomas tiene la especie humana?",
+          "answer": "46"
+        },
+        {
+          "text": "¿Qué cantautor chileno escribió Gracias a la vida?",
+          "answer": "Violeta Parra"
+        },
+        {
+          "text": "¿Cuál es el país más poblado de África?",
+          "answer": "Nigeria"
+        },
+        {
+          "text": "¿Cuál es el idioma más hablado del mundo como lengua materna?",
+          "answer": "Chino mandarín"
+        },
+        {
+          "text": "¿Qué aleación se forma con cobre y estaño?",
+          "answer": "Bronce"
+        },
+        {
+          "text": "¿Qué ciudad europea está construida sobre más de 100 islas y 400 puentes?",
+          "answer": "Venecia"
+        },
+        {
+          "text": "¿Qué compositor escribió La consagración de la primavera?",
+          "answer": "Ígor Stravinski"
+        },
+        {
+          "text": "¿En qué escala se mide la dureza de los minerales, de 1 a 10?",
+          "answer": "Escala de Mohs"
+        },
+        {
+          "text": "¿Qué organización internacional tiene sede en Ginebra y se encarga de la salud global?",
+          "answer": "Organización Mundial de la Salud"
+        },
+        {
+          "text": "¿Cómo se llama el dios del sol en la mitología inca?",
+          "answer": "Inti"
+        },
+        {
+          "text": "¿Qué soldado español escribió La Araucana?",
+          "answer": "Alonso de Ercilla"
+        },
+        {
+          "text": "¿Qué físico serbio-estadounidense inventó el motor de corriente alterna?",
+          "answer": "Nikola Tesla"
+        },
+        {
+          "text": "¿Quién pintó Las dos Fridas?",
+          "answer": "Frida Kahlo"
+        },
+        {
+          "text": "¿Cuál es la capital de Myanmar desde 2006?",
+          "answer": "Naipyidó"
+        },
+        {
+          "text": "¿En qué año se produjo el Gran Cisma entre las iglesias de Oriente y Occidente?",
+          "answer": "1054"
+        },
+        {
+          "text": "¿Qué país del mundo tiene tres capitales: Pretoria, Ciudad del Cabo y Bloemfontein?",
+          "answer": "Sudáfrica"
+        },
+        {
+          "text": "¿Qué país es un archipiélago de más de 7.000 islas en el sudeste asiático?",
+          "answer": "Filipinas"
+        },
+        {
+          "text": "¿Cuál es la segunda montaña más alta del mundo?",
+          "answer": "K2"
+        },
+        {
+          "text": "¿Qué gas es el principal responsable del efecto invernadero causado por actividades humanas?",
+          "answer": "Dióxido de carbono"
+        },
+        {
+          "text": "¿Cómo se llama el libro sagrado del sijismo?",
+          "answer": "Guru Granth Sahib"
+        },
+        {
+          "text": "¿Cuántos versos tiene una décima espinela?",
+          "answer": "10"
+        },
+        {
+          "text": "¿En qué año se firmó el Tratado de Versalles?",
+          "answer": "1919"
+        },
+        {
+          "text": "¿Quién escribió Los miserables?",
+          "answer": "Víctor Hugo"
+        },
+        {
+          "text": "¿Qué guerra de 1853-1856 enfrentó a Rusia con el Imperio otomano y sus aliados?",
+          "answer": "Guerra de Crimea"
+        },
+        {
+          "text": "¿Qué imperio fue gobernado por Suleimán el Magnífico?",
+          "answer": "Imperio otomano"
+        },
+        {
+          "text": "¿Quién escribió La metamorfosis?",
+          "answer": "Franz Kafka"
+        },
+        {
+          "text": "¿Cuál es el país más pequeño de Europa por superficie, después del Vaticano?",
+          "answer": "Mónaco"
+        },
+        {
+          "text": "¿Qué movimiento artístico fundó André Breton con su manifiesto de 1924?",
+          "answer": "Surrealismo"
+        },
+        {
+          "text": "¿Quién es considerada la primera programadora de la historia por sus notas sobre la máquina analítica de Babbage?",
+          "answer": "Ada Lovelace"
+        },
+        {
+          "text": "¿Qué moneda se usa en Suiza?",
+          "answer": "Franco suizo"
+        },
+        {
+          "text": "¿En qué ciudad nació Buda según la tradición?",
+          "answer": "Lumbini"
+        },
+        {
+          "text": "¿Cuál es la capa más profunda de la Tierra, formada principalmente por hierro y níquel?",
+          "answer": "Núcleo"
+        },
+        {
+          "text": "¿Cuál es el elemento más abundante en la corteza terrestre?",
+          "answer": "Oxígeno"
+        },
+        {
+          "text": "¿Cómo se llama el can de tres cabezas que guarda el inframundo griego?",
+          "answer": "Cerbero"
+        },
+        {
+          "text": "¿Qué satélite artificial lanzó la Unión Soviética en 1957?",
+          "answer": "Sputnik 1"
+        },
+        {
+          "text": "¿Qué matemático suizo introdujo la notación f(x) y el número e?",
+          "answer": "Leonhard Euler"
+        },
+        {
+          "text": "¿Qué compositor escribió El lago de los cisnes?",
+          "answer": "Piotr Chaikovski"
+        },
+        {
+          "text": "¿Qué científica descubrió el polonio y el radio?",
+          "answer": "Marie Curie"
+        },
+        {
+          "text": "¿Quién lideró la Revolución inglesa y fue Lord Protector?",
+          "answer": "Oliver Cromwell"
+        },
+        {
+          "text": "¿Cuál es el símbolo químico del potasio?",
+          "answer": "K"
+        },
+        {
+          "text": "¿Qué canciller alemán unificó Alemania en 1871?",
+          "answer": "Otto von Bismarck"
+        },
+        {
+          "text": "¿Cómo se llama el género literario de narraciones breves de ficción con moraleja protagonizada por animales?",
+          "answer": "Fábula"
+        },
+        {
+          "text": "¿Qué volcán italiano destruyó Pompeya?",
+          "answer": "Vesubio"
+        },
+        {
+          "text": "¿Quién propuso la teoría de la relatividad general en 1915?",
+          "answer": "Albert Einstein"
+        },
+        {
+          "text": "¿Quiénes propusieron en 1953 la estructura de doble hélice del ADN?",
+          "answer": "Watson y Crick"
+        },
+        {
+          "text": "¿Cuántas letras tiene el alfabeto griego?",
+          "answer": "24"
+        },
+        {
+          "text": "¿Quién pintó La creación de Adán?",
+          "answer": "Miguel Ángel"
+        },
+        {
+          "text": "¿Quién pintó El beso, de 1907-1908, con fondo dorado?",
+          "answer": "Gustav Klimt"
+        },
+        {
+          "text": "¿Qué cadena montañosa tiene el pico más alto del mundo?",
+          "answer": "Himalaya"
+        },
+        {
+          "text": "¿Cuál es la capital de Honduras?",
+          "answer": "Tegucigalpa"
+        },
+        {
+          "text": "¿Qué sismólogo creó la escala de magnitud de 1935?",
+          "answer": "Charles Richter"
+        },
+        {
+          "text": "¿Qué elemento químico fue descubierto por los Curie en 1898 y brilla en la oscuridad?",
+          "answer": "Radio"
+        },
+        {
+          "text": "¿Qué magnitud tuvo el terremoto de Valdivia de 1960?",
+          "answer": "9,5"
+        },
+        {
+          "text": "¿Cuál es el nombre de la espada de Rey Arturo?",
+          "answer": "Excalibur"
+        },
+        {
+          "text": "¿Qué astrónomo estadounidense demostró en 1929 que el universo está en expansión?",
+          "answer": "Edwin Hubble"
+        },
+        {
+          "text": "¿Quién pintó El grito?",
+          "answer": "Edvard Munch"
+        },
+        {
+          "text": "¿Quién descubrió la radiactividad natural en 1896?",
+          "answer": "Henri Becquerel"
+        },
+        {
+          "text": "¿Qué héroe griego mató a la Medusa?",
+          "answer": "Perseo"
+        },
+        {
+          "text": "¿Qué físico formuló las ecuaciones que unifican electricidad y magnetismo?",
+          "answer": "James Clerk Maxwell"
+        },
+        {
+          "text": "¿Qué vitamina previene el escorbuto?",
+          "answer": "Vitamina C"
+        },
+        {
+          "text": "¿Cuál es el desierto más árido del mundo, situado en el norte de Chile?",
+          "answer": "Atacama"
+        },
+        {
+          "text": "¿Quién pintó Impresión, sol naciente, que dio nombre al impresionismo?",
+          "answer": "Claude Monet"
+        },
+        {
+          "text": "¿Quién propuso la ecuación de onda de la mecánica cuántica en 1926?",
+          "answer": "Erwin Schrödinger"
+        },
+        {
+          "text": "¿Quién demostró el último teorema de Fermat en 1994-1995?",
+          "answer": "Andrew Wiles"
+        },
+        {
+          "text": "¿Qué libro publicó Nicolás Copérnico en 1543?",
+          "answer": "De revolutionibus orbium coelestium"
+        },
+        {
+          "text": "¿Cuál es el símbolo químico del mercurio?",
+          "answer": "Hg"
+        },
+        {
+          "text": "¿Quién pintó El jardín de las delicias?",
+          "answer": "El Bosco"
+        },
+        {
+          "text": "¿Cuál es el río más largo de Europa?",
+          "answer": "Volga"
+        },
+        {
+          "text": "¿Qué compositor sordo escribió la Novena Sinfonía con el Himno a la alegría?",
+          "answer": "Ludwig van Beethoven"
+        },
+        {
+          "text": "¿Qué número irracional, aproximadamente 1,618, se conoce como razón áurea?",
+          "answer": "Número áureo"
+        },
+        {
+          "text": "¿Qué movimiento artístico fundaron Picasso y Braque?",
+          "answer": "Cubismo"
+        },
+        {
+          "text": "¿Qué personaje de Cervantes es el escudero de Don Quijote?",
+          "answer": "Sancho Panza"
+        },
+        {
+          "text": "¿Cuál es la isla más grande de Chile?",
+          "answer": "Isla Grande de Tierra del Fuego"
+        },
+        {
+          "text": "¿Cuál es la capital de Bután?",
+          "answer": "Timbu"
+        },
+        {
+          "text": "¿Quién pintó La persistencia de la memoria, con relojes derretidos?",
+          "answer": "Salvador Dalí"
+        },
+        {
+          "text": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos de 1896?",
+          "answer": "Atenas"
+        },
+        {
+          "text": "¿Cómo se llama el caballo de Don Quijote?",
+          "answer": "Rocinante"
+        },
+        {
+          "text": "¿Cómo se llama la capa visible y externa del Sol?",
+          "answer": "Fotosfera"
+        },
+        {
+          "text": "¿Qué insecto transmite la enfermedad del dengue?",
+          "answer": "Aedes aegypti"
+        },
+        {
+          "text": "¿Qué capa de la atmósfera contiene la capa de ozono?",
+          "answer": "Estratosfera"
+        },
+        {
+          "text": "¿Qué mineral es el principal componente de la arena de playa?",
+          "answer": "Cuarzo"
+        },
+        {
+          "text": "¿Qué arquitecto suizo-francés diseñó la Villa Saboya?",
+          "answer": "Le Corbusier"
+        },
+        {
+          "text": "¿Qué idioma tiene el mayor número de hablantes nativos después del chino mandarín?",
+          "answer": "Español"
+        },
+        {
+          "text": "¿Qué mariscal francés fue nombrado jefe del régimen de Vichy?",
+          "answer": "Philippe Pétain"
+        },
+        {
+          "text": "¿Qué código de leyes babilónico se grabó en una estela de basalto?",
+          "answer": "Código de Hammurabi"
+        },
+        {
+          "text": "¿Cuál es el símbolo químico del sodio?",
+          "answer": "Na"
+        },
+        {
+          "text": "¿Qué escritor chileno escribió Hijo de ladrón?",
+          "answer": "Manuel Rojas"
+        },
+        {
+          "text": "¿Cuál es el símbolo químico del plomo?",
+          "answer": "Pb"
+        },
+        {
+          "text": "¿Qué científico austriaco estableció las leyes de la herencia con guisantes?",
+          "answer": "Gregor Mendel"
+        },
+        {
+          "text": "¿Cuál es la fórmula química del agua oxigenada?",
+          "answer": "H2O2"
+        },
+        {
+          "text": "¿Qué mariscal prusiano llegó con sus tropas en apoyo de Wellington en Waterloo?",
+          "answer": "Blücher"
+        },
+        {
+          "text": "¿Qué compositor escribió el Bolero de 1928?",
+          "answer": "Maurice Ravel"
+        },
+        {
+          "text": "¿Qué río atraviesa la ciudad de Bagdad?",
+          "answer": "Tigris"
+        },
+        {
+          "text": "¿Qué escritor peruano ganó el Nobel en 2010?",
+          "answer": "Mario Vargas Llosa"
+        },
+        {
+          "text": "¿Cuál es la capital de Nicaragua?",
+          "answer": "Managua"
+        },
+        {
+          "text": "¿Cómo se llama el supercontinente austral que incluía a Sudamérica, África, Antártida, India y Australia?",
+          "answer": "Gondwana"
+        },
+        {
+          "text": "¿Qué compositor escribió Claro de luna, pieza para piano de 1890?",
+          "answer": "Claude Debussy"
+        },
+        {
+          "text": "¿Qué escritor colombiano ganó el Nobel de Literatura en 1982?",
+          "answer": "Gabriel García Márquez"
+        },
+        {
+          "text": "¿Qué nombre recibe el polígono de doce lados?",
+          "answer": "Dodecágono"
+        },
+        {
+          "text": "¿Quién escribió La Odisea, según la tradición?",
+          "answer": "Homero"
+        },
+        {
+          "text": "¿Qué químico sueco creó la dinamita y fundó los premios Nobel?",
+          "answer": "Alfred Nobel"
+        },
+        {
+          "text": "¿Qué mar interior es el más grande del mundo?",
+          "answer": "Mar Caspio"
+        },
+        {
+          "text": "¿Quién demostró que los gérmenes causan enfermedades y desarrolló la vacuna contra la rabia?",
+          "answer": "Louis Pasteur"
+        },
+        {
+          "text": "¿Quién fue la primera mujer en viajar al espacio, en 1963?",
+          "answer": "Valentina Tereshkova"
+        },
+        {
+          "text": "¿Qué científico italiano construyó la primera pila eléctrica en 1800?",
+          "answer": "Alessandro Volta"
+        },
+        {
+          "text": "¿Qué naturalista publicó El origen de las especies en 1859?",
+          "answer": "Charles Darwin"
+        },
+        {
+          "text": "¿Qué ley relaciona voltaje, corriente y resistencia?",
+          "answer": "Ley de Ohm"
+        },
+        {
+          "text": "¿Qué rey inglés firmó la Carta Magna en 1215?",
+          "answer": "Juan sin Tierra"
+        },
+        {
+          "text": "¿Quién fue el último emperador del Imperio romano de Occidente?",
+          "answer": "Rómulo Augústulo"
+        },
+        {
+          "text": "¿En qué año fue la batalla de Rancagua, conocida como el Desastre de Rancagua?",
+          "answer": "1814"
+        },
+        {
+          "text": "¿Qué capitán chileno murió abordando el monitor Huáscar el 21 de mayo de 1879?",
+          "answer": "Arturo Prat"
+        },
+        {
+          "text": "¿Qué científico alemán propuso la teoría cuántica al introducir los cuantos de energía en 1900?",
+          "answer": "Max Planck"
+        },
+        {
+          "text": "¿Qué navegante portugués llegó a la India en 1498?",
+          "answer": "Vasco da Gama"
+        },
+        {
+          "text": "¿Cuál es la lengua oficial de Etiopía junto con otras regionales?",
+          "answer": "Amhárico"
+        },
+        {
+          "text": "¿Qué país fue el primero en otorgar el voto femenino a nivel nacional, en 1893?",
+          "answer": "Nueva Zelanda"
+        },
+        {
+          "text": "¿Qué teorema establece que en un triángulo rectángulo la hipotenusa al cuadrado es la suma de los cuadrados de los catetos?",
+          "answer": "Teorema de Pitágoras"
+        },
+        {
+          "text": "¿Cómo se llama el número cuyo cuadrado es −1?",
+          "answer": "Unidad imaginaria"
+        },
+        {
+          "text": "¿Qué reina inglesa gobernaba cuando fue derrotada la Armada Invencible en 1588?",
+          "answer": "Isabel I"
+        },
+        {
+          "text": "¿Cómo se llama el efecto por el cual la luz de objetos que se alejan se desplaza hacia el rojo?",
+          "answer": "Efecto Doppler"
+        },
+        {
+          "text": "¿Qué presidente chileno gobernaba cuando comenzó la Guerra del Pacífico en 1879?",
+          "answer": "Aníbal Pinto"
+        },
+        {
+          "text": "¿Quién escribió En busca del tiempo perdido?",
+          "answer": "Marcel Proust"
+        },
+        {
+          "text": "¿Qué general chileno comandó al ejército vencedor en la batalla de Yungay en 1839?",
+          "answer": "Manuel Bulnes"
+        },
+        {
+          "text": "¿Qué ciudad fue el escenario de la batalla de Ayacucho de 1824?",
+          "answer": "Ayacucho (Perú)"
+        },
+        {
+          "text": "¿En qué año se firmó la Paz de Westfalia?",
+          "answer": "1648"
+        },
+        {
+          "text": "¿Qué científico propuso el modelo atómico del «pudín de pasas»?",
+          "answer": "J. J. Thomson"
+        },
+        {
+          "text": "¿Qué batalla de 1757 consolidó el dominio británico en Bengala?",
+          "answer": "Plassey"
+        },
+        {
+          "text": "¿Quién lideró la revolución haitiana que abolió la esclavitud en la colonia francesa de Saint-Domingue?",
+          "answer": "Toussaint Louverture"
+        },
+        {
+          "text": "¿Cuántos versos tiene un soneto?",
+          "answer": "14"
+        },
+        {
+          "text": "¿Qué nieto de Gengis Kan fundó la dinastía Yuan en China?",
+          "answer": "Kublai Kan"
+        },
+        {
+          "text": "¿Qué elemento químico tiene el símbolo Ag?",
+          "answer": "Plata"
+        },
+        {
+          "text": "¿Cuál es el país con más husos horarios, contando sus territorios de ultramar?",
+          "answer": "Francia"
+        }
+      ]
     }
   }
 };

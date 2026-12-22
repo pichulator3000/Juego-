@@ -13,7 +13,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Antonio Valencia"
   },
   {
-   "text": "Empieza con A. Técnico italiano que ganó la Champions con el Milan en 2003 y 2007 y con el Real Madrid en 2014, 2022 y 2024.",
+   "text": "Empieza con A. Apellido de un técnico italiano que ganó la Champions con el Milan en 2003 y 2007 y con el Real Madrid en 2014, 2022 y 2024.",
    "answer": "Ancelotti"
   },
   {
@@ -25,7 +25,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alex Ferguson"
   },
   {
-   "text": "Empieza con A. Lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
+   "text": "Empieza con A. Apellido de un lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
    "answer": "Alexander-Arnold"
   },
   {
@@ -45,7 +45,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "André Ayew"
   },
   {
-   "text": "Empieza con A. Defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
+   "text": "Empieza con A. Apellido de un defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
    "answer": "Azpilicueta"
   },
   {
@@ -61,7 +61,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alfredo Di Stéfano"
   },
   {
-   "text": "Empieza con A. Delantero argentino que marcó en el minuto 93:20 el gol que dio la Premier League 2011-12 al Manchester City.",
+   "text": "Empieza con A. Apellido de un delantero argentino que marcó en el minuto 93:20 el gol que dio la Premier League 2011-12 al Manchester City.",
    "answer": "Agüero"
   },
   {
@@ -85,11 +85,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alcides Ghiggia"
   },
   {
-   "text": "Empieza con A. Delantero brasileño que reemplazó a Pelé lesionado en el Mundial de Chile 1962.",
+   "text": "Empieza con A. Nombre de un delantero brasileño que reemplazó a Pelé lesionado en el Mundial de Chile 1962.",
    "answer": "Amarildo"
   },
   {
-   "text": "Empieza con A. Defensor brasileño campeón del mundo en 1994 e ídolo de la Roma.",
+   "text": "Empieza con A. Nombre de un defensor brasileño campeón del mundo en 1994 e ídolo de la Roma.",
    "answer": "Aldair"
   },
   {
@@ -173,11 +173,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ámsterdam"
   },
   {
-   "text": "Empieza con A. Mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
+   "text": "Empieza con A. Apellido de un mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
    "answer": "Aránguiz"
   },
   {
-   "text": "Empieza con A. Delantero brasileño goleador del Mundial de 1950.",
+   "text": "Empieza con A. Nombre de un delantero brasileño goleador del Mundial de 1950.",
    "answer": "Ademir"
   },
   {
@@ -195,23 +195,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bobby Charlton"
   },
   {
-   "text": "Empieza con B. Delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
+   "text": "Empieza con B. Apellido de un delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
    "answer": "Bergkamp"
   },
   {
-   "text": "Empieza con B. Mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
+   "text": "Empieza con B. Apellido de un mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
    "answer": "Beckham"
   },
   {
-   "text": "Empieza con B. Delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
+   "text": "Empieza con B. Apellido de un delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
    "answer": "Boniek"
   },
   {
-   "text": "Empieza con B. Técnico argentino que clasificó a Chile al Mundial de Sudáfrica 2010.",
+   "text": "Empieza con B. Apellido de un técnico argentino que clasificó a Chile al Mundial de Sudáfrica 2010.",
    "answer": "Bielsa"
   },
   {
-   "text": "Empieza con B. Arquero chileno, capitán de la Roja campeona de la Copa América 2015 y 2016.",
+   "text": "Empieza con B. Apellido de un arquero chileno, capitán de la Roja campeona de la Copa América 2015 y 2016.",
    "answer": "Bravo"
   },
   {
@@ -247,31 +247,31 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bobby Moore"
   },
   {
-   "text": "Empieza con B. Delantero brasileño que celebró un gol meciendo a un bebé en el Mundial 1994.",
+   "text": "Empieza con B. Apodo de un delantero brasileño que celebró un gol meciendo a un bebé en el Mundial 1994.",
    "answer": "Bebeto"
   },
   {
-   "text": "Empieza con B. Portero italiano de la Juventus campeón del mundo en 2006.",
+   "text": "Empieza con B. Apellido de un portero italiano de la Juventus campeón del mundo en 2006.",
    "answer": "Buffon"
   },
   {
-   "text": "Empieza con B. Delantero italiano de coleta que falló el penal decisivo de la final del Mundial 1994.",
+   "text": "Empieza con B. Apellido de un delantero italiano de coleta que falló el penal decisivo de la final del Mundial 1994.",
    "answer": "Baggio"
   },
   {
-   "text": "Empieza con B. Delantero francés del Real Madrid, Balón de Oro 2022.",
+   "text": "Empieza con B. Apellido de un delantero francés del Real Madrid, Balón de Oro 2022.",
    "answer": "Benzema"
   },
   {
-   "text": "Empieza con B. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
+   "text": "Empieza con B. Apellido de un defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
    "answer": "Beckenbauer"
   },
   {
-   "text": "Empieza con B. Extremo galés del Real Madrid autor de una chilena en la final de Champions 2018.",
+   "text": "Empieza con B. Apellido de un extremo galés del Real Madrid autor de una chilena en la final de Champions 2018.",
    "answer": "Bale"
   },
   {
-   "text": "Empieza con B. Mediocampista del Barcelona campeón del mundo con España en 2010.",
+   "text": "Empieza con B. Apellido de un mediocampista del Barcelona campeón del mundo con España en 2010.",
    "answer": "Busquets"
   },
   {
@@ -287,11 +287,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Balón de Oro"
   },
   {
-   "text": "Empieza con B. Arquero brasileño culpado por el gol de Ghiggia en el Maracanazo de 1950.",
+   "text": "Empieza con B. Apellido de un arquero brasileño culpado por el gol de Ghiggia en el Maracanazo de 1950.",
    "answer": "Barbosa"
   },
   {
-   "text": "Empieza con B. Futbolista belga cuya demanda cambió las reglas de traspasos en 1995.",
+   "text": "Empieza con B. Apellido de un futbolista belga cuya demanda cambió las reglas de traspasos en 1995.",
    "answer": "Bosman"
   },
   {
@@ -307,7 +307,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Birmingham"
   },
   {
-   "text": "Empieza con B. Lateral chileno campeón de la Copa América 2015 y 2016.",
+   "text": "Empieza con B. Apellido de un lateral chileno campeón de la Copa América 2015 y 2016.",
    "answer": "Beausejour"
   },
   {
@@ -315,11 +315,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bolonia"
   },
   {
-   "text": "Empieza con B. Mediocampista argentino que marcó el gol del título del Mundial 1986.",
+   "text": "Empieza con B. Apellido de un mediocampista argentino que marcó el gol del título del Mundial 1986.",
    "answer": "Burruchaga"
   },
   {
-   "text": "Empieza con B. Delantero alemán del primer gol de oro de una final, en la Eurocopa 1996.",
+   "text": "Empieza con B. Apellido de un delantero alemán del primer gol de oro de una final, en la Eurocopa 1996.",
    "answer": "Bierhoff"
   },
   {
@@ -331,7 +331,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bayern de Múnich"
   },
   {
-   "text": "Empieza con B. Técnico italiano campeón en 1982.",
+   "text": "Empieza con B. Apellido de un técnico italiano campeón en 1982.",
    "answer": "Bearzot"
   },
   {
@@ -349,15 +349,15 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "C": [
   {
-   "text": "Empieza con C. Mediocampista brasileño que pasó del Liverpool al Barcelona en 2018 por unos 135 millones de euros.",
+   "text": "Empieza con C. Apellido de un mediocampista brasileño que pasó del Liverpool al Barcelona en 2018 por unos 135 millones de euros.",
    "answer": "Coutinho"
   },
   {
-   "text": "Empieza con C. Arquero paraguayo que marcó más de 50 goles y salió campeón de la Intercontinental 1994 con Vélez Sarsfield.",
+   "text": "Empieza con C. Apellido de un arquero paraguayo que marcó más de 50 goles y salió campeón de la Intercontinental 1994 con Vélez Sarsfield.",
    "answer": "Chilavert"
   },
   {
-   "text": "Empieza con C. Arquero brasileño que jugó 25 años en el São Paulo y marcó más de 130 goles.",
+   "text": "Empieza con C. Apellido de un arquero brasileño que jugó 25 años en el São Paulo y marcó más de 130 goles.",
    "answer": "Ceni"
   },
   {
@@ -369,15 +369,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Cesc Fàbregas"
   },
   {
-   "text": "Empieza con C. Mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
+   "text": "Empieza con C. Apellido de un mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
    "answer": "Cazorla"
   },
   {
-   "text": "Empieza con C. Delantero francés que llegó al Manchester United desde el Leeds en 1992 y ganó cuatro Premier League.",
+   "text": "Empieza con C. Apellido de un delantero francés que llegó al Manchester United desde el Leeds en 1992 y ganó cuatro Premier League.",
    "answer": "Cantona"
   },
   {
-   "text": "Empieza con C. Holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
+   "text": "Empieza con C. Apellido de un holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
    "answer": "Cruyff"
   },
   {
@@ -393,19 +393,19 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Cobresal"
   },
   {
-   "text": "Empieza con C. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
+   "text": "Empieza con C. Apellido de un delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
-   "text": "Empieza con C. Lateral brasileño que levantó la Copa del Mundo como capitán en 2002.",
+   "text": "Empieza con C. Apodo de un lateral brasileño que levantó la Copa del Mundo como capitán en 2002.",
    "answer": "Cafu"
   },
   {
-   "text": "Empieza con C. Portero español, capitán del Real Madrid y campeón del mundo en 2010.",
+   "text": "Empieza con C. Apellido de un portero español, capitán del Real Madrid y campeón del mundo en 2010.",
    "answer": "Casillas"
   },
   {
-   "text": "Empieza con C. Defensor italiano capitán campeón del mundo en 2006 y Balón de Oro ese año.",
+   "text": "Empieza con C. Apellido de un defensor italiano capitán campeón del mundo en 2006 y Balón de Oro ese año.",
    "answer": "Cannavaro"
   },
   {
@@ -501,7 +501,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Claudio Ranieri"
   },
   {
-   "text": "Empieza con C. Delantero argentino de melena rubia que marcó a Brasil en el Mundial de 1990.",
+   "text": "Empieza con C. Apellido de un delantero argentino de melena rubia que marcó a Brasil en el Mundial de 1990.",
    "answer": "Caniggia"
   },
   {
@@ -527,7 +527,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "D": [
   {
-   "text": "Empieza con D. Delantero escocés que ganó tres Copas de Europa con el Liverpool y fue jugador-entrenador del club en 1985.",
+   "text": "Empieza con D. Apellido de un delantero escocés que ganó tres Copas de Europa con el Liverpool y fue jugador-entrenador del club en 1985.",
    "answer": "Dalglish"
   },
   {
@@ -535,7 +535,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dani Alves"
   },
   {
-   "text": "Empieza con D. Mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
+   "text": "Empieza con D. Apellido de un mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
    "answer": "De Bruyne"
   },
   {
@@ -543,7 +543,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dwight Yorke"
   },
   {
-   "text": "Empieza con D. Volante brasileño, capitán campeón del Mundial 1994.",
+   "text": "Empieza con D. Apodo de un volante brasileño, capitán campeón del Mundial 1994.",
    "answer": "Dunga"
   },
   {
@@ -555,7 +555,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "David Beckham"
   },
   {
-   "text": "Empieza con D. Delantero marfileño que convirtió el penal decisivo de la Champions 2012 del Chelsea.",
+   "text": "Empieza con D. Apellido de un delantero marfileño que convirtió el penal decisivo de la Champions 2012 del Chelsea.",
    "answer": "Drogba"
   },
   {
@@ -583,11 +583,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Diego Milito"
   },
   {
-   "text": "Empieza con D. Portero brasileño del Milan campeón de la Champions 2007.",
+   "text": "Empieza con D. Apodo de un portero brasileño del Milan campeón de la Champions 2007.",
    "answer": "Dida"
   },
   {
-   "text": "Empieza con D. Mediocampista luso-brasileño campeón de la Champions 2006 con el Barcelona.",
+   "text": "Empieza con D. Apodo de un mediocampista luso-brasileño campeón de la Champions 2006 con el Barcelona.",
    "answer": "Deco"
   },
   {
@@ -595,15 +595,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dinamarca"
   },
   {
-   "text": "Empieza con D. Francés campeón del mundo como capitán (1998) y como técnico (2018).",
+   "text": "Empieza con D. Apellido de un francés campeón del mundo como capitán (1998) y como técnico (2018).",
    "answer": "Deschamps"
   },
   {
-   "text": "Empieza con D. Extremo argentino que marcó en la final del Mundial 2022.",
+   "text": "Empieza con D. Apellido de un extremo argentino que marcó en la final del Mundial 2022.",
    "answer": "Di María"
   },
   {
-   "text": "Empieza con D. Delantero italiano, ídolo de la Juventus y campeón del mundo en 2006.",
+   "text": "Empieza con D. Apellido de un delantero italiano, ídolo de la Juventus y campeón del mundo en 2006.",
    "answer": "Del Piero"
   },
   {
@@ -645,7 +645,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Erling Haaland"
   },
   {
-   "text": "Empieza con E. Delantero camerunés que ganó el triplete con el Barcelona en 2009 y con el Inter en 2010.",
+   "text": "Empieza con E. Apellido de un delantero camerunés que ganó el triplete con el Barcelona en 2009 y con el Inter en 2010.",
    "answer": "Eto'o"
   },
   {
@@ -769,7 +769,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Emirates"
   },
   {
-   "text": "Empieza con E. Mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
+   "text": "Empieza con E. Apellido de un mediocampista danés que sufrió un paro cardíaco en la Eurocopa 2020.",
    "answer": "Eriksen"
   }
  ],
@@ -847,11 +847,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Fabien Barthez"
   },
   {
-   "text": "Empieza con F. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
+   "text": "Empieza con F. Apellido de un ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Fouillioux"
   },
   {
-   "text": "Empieza con F. Delantero uruguayo, Balón de Oro del Mundial 2010.",
+   "text": "Empieza con F. Apellido de un delantero uruguayo, Balón de Oro del Mundial 2010.",
    "answer": "Forlán"
   },
   {
@@ -875,15 +875,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Fráncfort"
   },
   {
-   "text": "Empieza con F. Extremo portugués que pasó del Barcelona al Real Madrid en 2000.",
+   "text": "Empieza con F. Apellido de un extremo portugués que pasó del Barcelona al Real Madrid en 2000.",
    "answer": "Figo"
   },
   {
-   "text": "Empieza con F. Técnico escocés que dirigió 26 años al Manchester United.",
+   "text": "Empieza con F. Apellido de un técnico escocés que dirigió 26 años al Manchester United.",
    "answer": "Ferguson"
   },
   {
-   "text": "Empieza con F. Delantero francés con 13 goles en un solo Mundial, el de 1958.",
+   "text": "Empieza con F. Apellido de un delantero francés con 13 goles en un solo Mundial, el de 1958.",
    "answer": "Fontaine"
   }
  ],
@@ -901,7 +901,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Guillermo Ochoa"
   },
   {
-   "text": "Empieza con G. Delantero brasileño del Flamengo que marcó los dos goles de la final de la Libertadores 2019 ante River.",
+   "text": "Empieza con G. Apodo de un delantero brasileño del Flamengo que marcó los dos goles de la final de la Libertadores 2019 ante River.",
    "answer": "Gabigol"
   },
   {
@@ -965,35 +965,35 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Grêmio"
   },
   {
-   "text": "Empieza con G. Arquero argentino héroe de los penales en el Mundial de 1990.",
+   "text": "Empieza con G. Apellido de un arquero argentino héroe de los penales en el Mundial de 1990.",
    "answer": "Goycochea"
   },
   {
-   "text": "Empieza con G. Holandés de rastas, Balón de Oro 1987 con el Milan.",
+   "text": "Empieza con G. Apellido de un holandés de rastas, Balón de Oro 1987 con el Milan.",
    "answer": "Gullit"
   },
   {
-   "text": "Empieza con G. Capitán del Liverpool campeón de la Champions 2005.",
+   "text": "Empieza con G. Apellido de un capitán del Liverpool campeón de la Champions 2005.",
    "answer": "Gerrard"
   },
   {
-   "text": "Empieza con G. Galés con trece Premier League con el Manchester United.",
+   "text": "Empieza con G. Apellido de un galés con trece Premier League con el Manchester United.",
    "answer": "Giggs"
   },
   {
-   "text": "Empieza con G. Delantero francés campeón del mundo en 2018.",
+   "text": "Empieza con G. Apellido de un delantero francés campeón del mundo en 2018.",
    "answer": "Griezmann"
   },
   {
-   "text": "Empieza con G. Técnico argentino que clasificó a Perú al Mundial 2018.",
+   "text": "Empieza con G. Apellido de un técnico argentino que clasificó a Perú al Mundial 2018.",
    "answer": "Gareca"
   },
   {
-   "text": "Empieza con G. Técnico catalán campeón de Europa con el Barcelona en 2009.",
+   "text": "Empieza con G. Apellido de un técnico catalán campeón de Europa con el Barcelona en 2009.",
    "answer": "Guardiola"
   },
   {
-   "text": "Empieza con G. Técnico argentino campeón de la Libertadores con River en 2015 y 2018.",
+   "text": "Empieza con G. Apellido de un técnico argentino campeón de la Libertadores con River en 2015 y 2018.",
    "answer": "Gallardo"
   },
   {
@@ -1055,27 +1055,27 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hugo Sánchez"
   },
   {
-   "text": "Empieza con H. Extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
+   "text": "Empieza con H. Apellido de un extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
    "answer": "Hazard"
   },
   {
-   "text": "Empieza con H. Delantero noruego hijo de un ex defensor del Manchester City, que pasó del Salzburgo al Dortmund en 2020.",
+   "text": "Empieza con H. Apellido de un delantero noruego hijo de un ex defensor del Manchester City, que pasó del Salzburgo al Dortmund en 2020.",
    "answer": "Haaland"
   },
   {
-   "text": "Empieza con H. Arquero colombiano que despejó un tiro de un delantero inglés con el escorpión en Wembley en 1995.",
+   "text": "Empieza con H. Apellido de un arquero colombiano que despejó un tiro de un delantero inglés con el escorpión en Wembley en 1995.",
    "answer": "Higuita"
   },
   {
-   "text": "Empieza con H. Delantero argentino que pasó del Napoli a la Juventus en 2016 por 90 millones de euros.",
+   "text": "Empieza con H. Apellido de un delantero argentino que pasó del Napoli a la Juventus en 2016 por 90 millones de euros.",
    "answer": "Higuaín"
   },
   {
-   "text": "Empieza con H. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
+   "text": "Empieza con H. Apodo de un delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
    "answer": "Hulk"
   },
   {
-   "text": "Empieza con H. Defensor español que dirigió a su selección en el Mundial 2018 tras la salida de Lopetegui.",
+   "text": "Empieza con H. Apellido de un defensor español que dirigió a su selección en el Mundial 2018 tras la salida de Lopetegui.",
    "answer": "Hierro"
   },
   {
@@ -1119,7 +1119,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Honduras"
   },
   {
-   "text": "Empieza con H. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
+   "text": "Empieza con H. Apellido de un delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
   },
   {
@@ -1165,11 +1165,11 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "I": [
   {
-   "text": "Empieza con I. Delantero sueco que jugó en Malmö, Ajax, Juventus, Inter, Barcelona, Milan, PSG, United y LA Galaxy.",
+   "text": "Empieza con I. Apellido de un delantero sueco que jugó en Malmö, Ajax, Juventus, Inter, Barcelona, Milan, PSG, United y LA Galaxy.",
    "answer": "Ibrahimović"
   },
   {
-   "text": "Empieza con I. Mediocampista español que ganó cuatro Champions con el Real Madrid y fichó por el Betis en 2022.",
+   "text": "Empieza con I. Apodo de un mediocampista español que ganó cuatro Champions con el Real Madrid y fichó por el Betis en 2022.",
    "answer": "Isco"
   },
   {
@@ -1197,7 +1197,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Iker Casillas"
   },
   {
-   "text": "Empieza con I. Presidente de la FIFA desde 2016.",
+   "text": "Empieza con I. Apellido de un presidente de la FIFA desde 2016.",
    "answer": "Infantino"
   },
   {
@@ -1275,11 +1275,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Johan Cruyff"
   },
   {
-   "text": "Empieza con J. Brasileño que ganó siete ligas francesas seguidas con el Lyon entre 2002 y 2008 y cobraba tiros libres como nadie.",
+   "text": "Empieza con J. Apodo de un brasileño que ganó siete ligas francesas seguidas con el Lyon entre 2002 y 2008 y cobraba tiros libres como nadie.",
    "answer": "Juninho"
   },
   {
-   "text": "Empieza con J. Extremo brasileño que marcó en todos los partidos del Mundial 1970.",
+   "text": "Empieza con J. Apodo de un extremo brasileño que marcó en todos los partidos del Mundial 1970.",
    "answer": "Jairzinho"
   },
   {
@@ -1347,11 +1347,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jürgen Klinsmann"
   },
   {
-   "text": "Contiene la J. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "text": "Contiene la J. Apellido de un mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
    "answer": "Rijkaard"
   },
   {
-   "text": "Contiene la J. Mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
+   "text": "Contiene la J. Apellido de un mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
    "answer": "Wijnaldum"
   },
   {
@@ -1371,7 +1371,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Boca Juniors"
   },
   {
-   "text": "Contiene la J. Lateral chileno campeón de la Copa América 2015 y 2016.",
+   "text": "Contiene la J. Apellido de un lateral chileno campeón de la Copa América 2015 y 2016.",
    "answer": "Beausejour"
   },
   {
@@ -1403,7 +1403,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roberto Rojas"
   },
   {
-   "text": "Contiene la J. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
+   "text": "Contiene la J. Apellido de un mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
    "answer": "Sneijder"
   },
   {
@@ -1417,15 +1417,15 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "K": [
   {
-   "text": "Empieza con K. Delantero inglés que ganó la Bota de Oro del Mundial 2018 con seis goles.",
+   "text": "Empieza con K. Apellido de un delantero inglés que ganó la Bota de Oro del Mundial 2018 con seis goles.",
    "answer": "Kane"
   },
   {
-   "text": "Empieza con K. Capitán irlandés del Manchester United que abandonó el Mundial 2002 tras discutir con su técnico.",
+   "text": "Empieza con K. Apellido de un capitán irlandés del Manchester United que abandonó el Mundial 2002 tras discutir con su técnico.",
    "answer": "Keane"
   },
   {
-   "text": "Empieza con K. Defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
+   "text": "Empieza con K. Apellido de un defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
    "answer": "Kompany"
   },
   {
@@ -1437,11 +1437,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kevin De Bruyne"
   },
   {
-   "text": "Empieza con K. Delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
+   "text": "Empieza con K. Apellido de un delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
    "answer": "Kuyt"
   },
   {
-   "text": "Empieza con K. Extremo georgiano que ganó el Scudetto 2023 con el Napoli y se fue al PSG en 2025.",
+   "text": "Empieza con K. Apellido de un extremo georgiano que ganó el Scudetto 2023 con el Napoli y se fue al PSG en 2025.",
    "answer": "Kvaratskhelia"
   },
   {
@@ -1449,43 +1449,43 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kolo Touré"
   },
   {
-   "text": "Empieza con K. Mediocampista formado en el Atlético de Madrid que supera los 600 partidos con el club.",
+   "text": "Empieza con K. Apodo de un mediocampista formado en el Atlético de Madrid que supera los 600 partidos con el club.",
    "answer": "Koke"
   },
   {
-   "text": "Empieza con K. Mediocampista alemán formado en el Stuttgart que ganó el triplete 2020 con el Bayern.",
+   "text": "Empieza con K. Apellido de un mediocampista alemán formado en el Stuttgart que ganó el triplete 2020 con el Bayern.",
    "answer": "Kimmich"
   },
   {
-   "text": "Empieza con K. Mediocampista croata que jugó en Dinamo Zagreb, Inter, Real Madrid, Chelsea y Manchester City.",
+   "text": "Empieza con K. Apellido de un mediocampista croata que jugó en Dinamo Zagreb, Inter, Real Madrid, Chelsea y Manchester City.",
    "answer": "Kovacic"
   },
   {
-   "text": "Empieza con K. Delantero holandés que marcó el gol del título en la final de la Champions 1995 con el Ajax a los 18 años.",
+   "text": "Empieza con K. Apellido de un delantero holandés que marcó el gol del título en la final de la Champions 1995 con el Ajax a los 18 años.",
    "answer": "Kluivert"
   },
   {
-   "text": "Empieza con K. Delantero alemán que superó a Ronaldo como máximo goleador de los Mundiales al marcar su gol 16 en 2014.",
+   "text": "Empieza con K. Apellido de un delantero alemán que superó a Ronaldo como máximo goleador de los Mundiales al marcar su gol 16 en 2014.",
    "answer": "Klose"
   },
   {
-   "text": "Empieza con K. Brasileño Balón de Oro 2007 con el Milan.",
+   "text": "Empieza con K. Apodo de un brasileño Balón de Oro 2007 con el Milan.",
    "answer": "Kaká"
   },
   {
-   "text": "Empieza con K. Mediocampista alemán campeón del mundo en 2014 y del Real Madrid.",
+   "text": "Empieza con K. Apellido de un mediocampista alemán campeón del mundo en 2014 y del Real Madrid.",
    "answer": "Kroos"
   },
   {
-   "text": "Empieza con K. Argentino goleador del Mundial 1978.",
+   "text": "Empieza con K. Apellido de un argentino goleador del Mundial 1978.",
    "answer": "Kempes"
   },
   {
-   "text": "Empieza con K. Defensor holandés del tiro libre que dio al Barça su primera Copa de Europa en 1992.",
+   "text": "Empieza con K. Apellido de un defensor holandés del tiro libre que dio al Barça su primera Copa de Europa en 1992.",
    "answer": "Koeman"
   },
   {
-   "text": "Empieza con K. Francés Balón de Oro 1958 del Real Madrid.",
+   "text": "Empieza con K. Apellido de un francés Balón de Oro 1958 del Real Madrid.",
    "answer": "Kopa"
   },
   {
@@ -1493,11 +1493,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kiev"
   },
   {
-   "text": "Empieza con K. Mediocampista francés campeón del mundo en 1998 nacido en Nueva Caledonia.",
+   "text": "Empieza con K. Apellido de un mediocampista francés campeón del mundo en 1998 nacido en Nueva Caledonia.",
    "answer": "Karembeu"
   },
   {
-   "text": "Empieza con K. Delantero alemán campeón del mundo en 1990.",
+   "text": "Empieza con K. Apellido de un delantero alemán campeón del mundo en 1990.",
    "answer": "Klinsmann"
   },
   {
@@ -1517,7 +1517,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Keisuke Honda"
   },
   {
-   "text": "Empieza con K. Defensor ghanés del Bayern campeón en 2001.",
+   "text": "Empieza con K. Apellido de un defensor ghanés del Bayern campeón en 2001.",
    "answer": "Kuffour"
   },
   {
@@ -1525,7 +1525,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kevin Keegan"
   },
   {
-   "text": "Empieza con K. Mediocampista francés campeón del mundo en 2018.",
+   "text": "Empieza con K. Apellido de un mediocampista francés campeón del mundo en 2018.",
    "answer": "Kanté"
   },
   {
@@ -1533,15 +1533,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alexander Isak"
   },
   {
-   "text": "Contiene la K. Delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
+   "text": "Contiene la K. Apellido de un delantero holandés que pasó del Inter al Arsenal en 1995 y tenía fobia a volar.",
    "answer": "Bergkamp"
   },
   {
-   "text": "Contiene la K. Mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
+   "text": "Contiene la K. Apellido de un mediocampista inglés que pasó del Manchester United al Real Madrid en 2003 y luego al LA Galaxy.",
    "answer": "Beckham"
   },
   {
-   "text": "Contiene la K. Delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
+   "text": "Contiene la K. Apellido de un delantero polaco que ganó la Copa de Europa 1985 con la Juventus y luego jugó en la Roma.",
    "answer": "Boniek"
   },
   {
@@ -1573,7 +1573,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Henrik Larsson"
   },
   {
-   "text": "Contiene la K. Delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
+   "text": "Contiene la K. Apodo de un delantero brasileño de gran físico que jugó en el Oporto y el Zenit y salió campeón con el Atlético Mineiro en 2021.",
    "answer": "Hulk"
   },
   {
@@ -1585,11 +1585,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Jay-Jay Okocha"
   },
   {
-   "text": "Contiene la K. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "text": "Contiene la K. Apellido de un mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
    "answer": "Rijkaard"
   },
   {
-   "text": "Contiene la K. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "text": "Contiene la K. Apellido de un delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
    "answer": "Lewandowski"
   },
   {
@@ -1597,15 +1597,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mark Hughes"
   },
   {
-   "text": "Contiene la K. Mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
+   "text": "Contiene la K. Apellido de un mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
    "answer": "Nakata"
   },
   {
-   "text": "Contiene la K. Arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
+   "text": "Contiene la K. Apellido de un arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
    "answer": "Oblak"
   },
   {
-   "text": "Contiene la K. Delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
+   "text": "Contiene la K. Apellido de un delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
    "answer": "Puskás"
   },
   {
@@ -1617,7 +1617,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Romelu Lukaku"
   },
   {
-   "text": "Contiene la K. Mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
+   "text": "Contiene la K. Apellido de un mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
    "answer": "Rakitić"
   },
   {
@@ -1625,7 +1625,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sven-Göran Eriksson"
   },
   {
-   "text": "Contiene la K. Mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
+   "text": "Contiene la K. Apellido de un mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
    "answer": "Xhaka"
   },
   {
@@ -1641,7 +1641,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bayer Leverkusen"
   },
   {
-   "text": "Contiene la K. Defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
+   "text": "Contiene la K. Apellido de un defensor alemán, campeón del mundo como jugador (1974) y técnico (1990).",
    "answer": "Beckenbauer"
   },
   {
@@ -1659,19 +1659,19 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "L": [
   {
-   "text": "Empieza con L. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "text": "Empieza con L. Apellido de un delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
    "answer": "Lewandowski"
   },
   {
-   "text": "Empieza con L. Mediocampista inglés de 211 goles con el Chelsea que luego dirigió al club en 2019.",
+   "text": "Empieza con L. Apellido de un mediocampista inglés de 211 goles con el Chelsea que luego dirigió al club en 2019.",
    "answer": "Lampard"
   },
   {
-   "text": "Empieza con L. Delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
+   "text": "Empieza con L. Apellido de un delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
    "answer": "Lavezzi"
   },
   {
-   "text": "Empieza con L. Mediocampista inglés nacido en Guernsey que jugó casi toda su carrera en el Southampton.",
+   "text": "Empieza con L. Apellido de un mediocampista inglés nacido en Guernsey que jugó casi toda su carrera en el Southampton.",
    "answer": "Le Tissier"
   },
   {
@@ -1679,7 +1679,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luis Díaz"
   },
   {
-   "text": "Empieza con L. Delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
+   "text": "Empieza con L. Apellido de un delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
    "answer": "Lacazette"
   },
   {
@@ -1747,7 +1747,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Liga MX"
   },
   {
-   "text": "Empieza con L. Inglés goleador del Mundial 1986.",
+   "text": "Empieza con L. Apellido de un inglés goleador del Mundial 1986.",
    "answer": "Lineker"
   },
   {
@@ -1755,15 +1755,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Leonel Sánchez"
   },
   {
-   "text": "Empieza con L. Jugador con más partidos en la historia de la Universidad Católica.",
+   "text": "Empieza con L. Apellido de un jugador con más partidos en la historia de la Universidad Católica.",
    "answer": "Lepe"
   },
   {
-   "text": "Empieza con L. Danés que jugó en Barcelona y Real Madrid.",
+   "text": "Empieza con L. Apellido de un danés que jugó en Barcelona y Real Madrid.",
    "answer": "Laudrup"
   },
   {
-   "text": "Empieza con L. Capitán alemán campeón del mundo en 2014.",
+   "text": "Empieza con L. Apellido de un capitán alemán campeón del mundo en 2014.",
    "answer": "Lahm"
   },
   {
@@ -1823,7 +1823,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Lautaro Martínez"
   },
   {
-   "text": "Empieza con L. Entrenador alemán campeón del mundo en 2014.",
+   "text": "Empieza con L. Apellido de un entrenador alemán campeón del mundo en 2014.",
    "answer": "Löw"
   },
   {
@@ -1835,7 +1835,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luis Eyzaguirre"
   },
   {
-   "text": "Empieza con L. Lateral francés campeón del mundo en 1998.",
+   "text": "Empieza con L. Apellido de un lateral francés campeón del mundo en 1998.",
    "answer": "Lizarazu"
   }
  ],
@@ -1849,11 +1849,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Manuel Pellegrini"
   },
   {
-   "text": "Empieza con M. Defensor italiano que jugó 25 temporadas en el Milan y ganó cinco Champions.",
+   "text": "Empieza con M. Apellido de un defensor italiano que jugó 25 temporadas en el Milan y ganó cinco Champions.",
    "answer": "Maldini"
   },
   {
-   "text": "Empieza con M. Lateral brasileño que ganó cinco Champions con el Real Madrid y llegó a ser su capitán.",
+   "text": "Empieza con M. Nombre de un lateral brasileño que ganó cinco Champions con el Real Madrid y llegó a ser su capitán.",
    "answer": "Marcelo"
   },
   {
@@ -1873,7 +1873,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mauricio Isla"
   },
   {
-   "text": "Empieza con M. Defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
+   "text": "Empieza con M. Nombre de un defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
    "answer": "Marquinhos"
   },
   {
@@ -1881,11 +1881,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Maxi Rodríguez"
   },
   {
-   "text": "Empieza con M. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "text": "Empieza con M. Nombre de un lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
    "answer": "Maxwell"
   },
   {
-   "text": "Empieza con M. Mediocampista croata, Balón de Oro 2018 y subcampeón del mundo.",
+   "text": "Empieza con M. Apellido de un mediocampista croata, Balón de Oro 2018 y subcampeón del mundo.",
    "answer": "Modrić"
   },
   {
@@ -1897,7 +1897,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mario Kempes"
   },
   {
-   "text": "Empieza con M. Futbolista brasileña, seis veces mejor jugadora del mundo.",
+   "text": "Empieza con M. Nombre de un futbolista brasileña, seis veces mejor jugadora del mundo.",
    "answer": "Marta"
   },
   {
@@ -1905,7 +1905,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Mesut Özil"
   },
   {
-   "text": "Empieza con M. Defensor italiano con quien Zidane se enfrentó en la final de 2006.",
+   "text": "Empieza con M. Apellido de un defensor italiano con quien Zidane se enfrentó en la final de 2006.",
    "answer": "Materazzi"
   },
   {
@@ -1981,7 +1981,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Müller"
   },
   {
-   "text": "Empieza con M. Técnico italiano campeón de la Eurocopa 2020.",
+   "text": "Empieza con M. Apellido de un técnico italiano campeón de la Eurocopa 2020.",
    "answer": "Mancini"
   },
   {
@@ -2043,7 +2043,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "N": [
   {
-   "text": "Empieza con N. Mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
+   "text": "Empieza con N. Apellido de un mediocampista japonés que debutó en el Bellmare Hiratsuka y jugó en el Perugia y la Roma.",
    "answer": "Nakata"
   },
   {
@@ -2051,7 +2051,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nigel Winterburn"
   },
   {
-   "text": "Empieza con N. Delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
+   "text": "Empieza con N. Nombre de un delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
    "answer": "Neymar"
   },
   {
@@ -2059,11 +2059,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Napoli"
   },
   {
-   "text": "Empieza con N. Mediocampista checo, Balón de Oro 2003, de la Juventus.",
+   "text": "Empieza con N. Apellido de un mediocampista checo, Balón de Oro 2003, de la Juventus.",
    "answer": "Nedvěd"
   },
   {
-   "text": "Empieza con N. Defensor italiano campeón del mundo en 2006.",
+   "text": "Empieza con N. Apellido de un defensor italiano campeón del mundo en 2006.",
    "answer": "Nesta"
   },
   {
@@ -2079,7 +2079,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Nottingham Forest"
   },
   {
-   "text": "Empieza con N. Capitán de Uruguay campeón del primer Mundial en 1930.",
+   "text": "Empieza con N. Apellido de un capitán de Uruguay campeón del primer Mundial en 1930.",
    "answer": "Nasazzi"
   },
   {
@@ -2091,11 +2091,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Noruega"
   },
   {
-   "text": "Empieza con N. Mediocampista holandés de la final de 1974.",
+   "text": "Empieza con N. Apellido de un mediocampista holandés de la final de 1974.",
    "answer": "Neeskens"
   },
   {
-   "text": "Empieza con N. Arquero alemán campeón del mundo en 2014.",
+   "text": "Empieza con N. Apellido de un arquero alemán campeón del mundo en 2014.",
    "answer": "Neuer"
   },
   {
@@ -2149,15 +2149,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Omar Sívori"
   },
   {
-   "text": "Empieza con O. Arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
+   "text": "Empieza con O. Apellido de un arquero esloveno que ganó La Liga 2021 con el Atlético de Madrid y varios trofeos Zamora.",
    "answer": "Oblak"
   },
   {
-   "text": "Empieza con O. Extremo holandés velocísimo que ganó la Champions 1995 con el Ajax y luego jugó en Arsenal y Barcelona.",
+   "text": "Empieza con O. Apellido de un extremo holandés velocísimo que ganó la Champions 1995 con el Ajax y luego jugó en Arsenal y Barcelona.",
    "answer": "Overmars"
   },
   {
-   "text": "Empieza con O. Capitán noruego del Arsenal que antes jugó en Real Sociedad, Real Madrid y Vitesse.",
+   "text": "Empieza con O. Apellido de un capitán noruego del Arsenal que antes jugó en Real Sociedad, Real Madrid y Vitesse.",
    "answer": "Odegaard"
   },
   {
@@ -2213,7 +2213,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Osasuna"
   },
   {
-   "text": "Empieza con O. Defensor argentino campeón del mundo en 2022.",
+   "text": "Empieza con O. Apellido de un defensor argentino campeón del mundo en 2022.",
    "answer": "Otamendi"
   },
   {
@@ -2229,13 +2229,13 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Oslo"
   },
   {
-   "text": "Empieza con O. Mediocampista alemán campeón en 2014.",
+   "text": "Empieza con O. Apellido de un mediocampista alemán campeón en 2014.",
    "answer": "Özil"
   }
  ],
  "P": [
   {
-   "text": "Empieza con P. Mediocampista canario del Barcelona que ganó el Golden Boy y el Trofeo Kopa en 2021.",
+   "text": "Empieza con P. Apodo de un mediocampista canario del Barcelona que ganó el Golden Boy y el Trofeo Kopa en 2021.",
    "answer": "Pedri"
   },
   {
@@ -2251,15 +2251,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Petr Čech"
   },
   {
-   "text": "Empieza con P. Delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
+   "text": "Empieza con P. Apellido de un delantero húngaro del Honvéd que ganó tres Copas de Europa con el Real Madrid.",
    "answer": "Puskás"
   },
   {
-   "text": "Empieza con P. Delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
+   "text": "Empieza con P. Apellido de un delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
    "answer": "Pizarro"
   },
   {
-   "text": "Empieza con P. Mediocampista italiano que jugó en Brescia, Inter, Milan y Juventus y cobró un penal por el medio en la Euro 2012.",
+   "text": "Empieza con P. Apellido de un mediocampista italiano que jugó en Brescia, Inter, Milan y Juventus y cobró un penal por el medio en la Euro 2012.",
    "answer": "Pirlo"
   },
   {
@@ -2267,7 +2267,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Pablo Zabaleta"
   },
   {
-   "text": "Empieza con P. Mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
+   "text": "Empieza con P. Apellido de un mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
    "answer": "Paquetá"
   },
   {
@@ -2275,7 +2275,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Paulo Dybala"
   },
   {
-   "text": "Empieza con P. Mediocampista francés que ganó tres Balones de Oro seguidos entre 1983 y 1985 con la Juventus.",
+   "text": "Empieza con P. Apellido de un mediocampista francés que ganó tres Balones de Oro seguidos entre 1983 y 1985 con la Juventus.",
    "answer": "Platini"
   },
   {
@@ -2327,15 +2327,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Patrick Vieira"
   },
   {
-   "text": "Empieza con P. Delantero chileno \"Tanque\", máximo goleador de Primera División.",
+   "text": "Empieza con P. Apellido de un delantero chileno \"Tanque\", máximo goleador de Primera División.",
    "answer": "Paredes"
   },
   {
-   "text": "Empieza con P. Defensor del Barcelona campeón del mundo en 2010.",
+   "text": "Empieza con P. Apellido de un defensor del Barcelona campeón del mundo en 2010.",
    "answer": "Piqué"
   },
   {
-   "text": "Empieza con P. Delantero chileno que remató al travesaño ante Brasil en el Mundial 2014.",
+   "text": "Empieza con P. Apellido de un delantero chileno que remató al travesaño ante Brasil en el Mundial 2014.",
    "answer": "Pinilla"
   },
   {
@@ -2343,11 +2343,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Palestino"
   },
   {
-   "text": "Empieza con P. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
+   "text": "Empieza con P. Apellido de un ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Prieto"
   },
   {
-   "text": "Empieza con P. Técnico que dejó la UC en 2011 para ir a Rosario Central.",
+   "text": "Empieza con P. Apellido de un técnico que dejó la UC en 2011 para ir a Rosario Central.",
    "answer": "Pizzi"
   },
   {
@@ -2381,7 +2381,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "Q": [
   {
-   "text": "Empieza con Q. Extremo portugués especialista en el pase con el borde externo del pie que ganó la Euro 2016.",
+   "text": "Empieza con Q. Apellido de un extremo portugués especialista en el pase con el borde externo del pie que ganó la Euro 2016.",
    "answer": "Quaresma"
   },
   {
@@ -2425,11 +2425,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Juan Román Riquelme"
   },
   {
-   "text": "Contiene la Q. Defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
+   "text": "Contiene la Q. Nombre de un defensor brasileño que ganó la Champions 2025 como capitán del PSG.",
    "answer": "Marquinhos"
   },
   {
-   "text": "Contiene la Q. Mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
+   "text": "Contiene la Q. Apellido de un mediocampista brasileño que jugó en Flamengo, Milan, Lyon y West Ham.",
    "answer": "Paquetá"
   },
   {
@@ -2441,11 +2441,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roque Santa Cruz"
   },
   {
-   "text": "Contiene la Q. Mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
+   "text": "Contiene la Q. Apellido de un mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
    "answer": "Riquelme"
   },
   {
-   "text": "Contiene la Q. Extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
+   "text": "Contiene la Q. Apellido de un extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
    "answer": "Shaqiri"
   },
   {
@@ -2453,7 +2453,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Xherdan Shaqiri"
   },
   {
-   "text": "Contiene la Q. Mediocampista del Barcelona campeón del mundo con España en 2010.",
+   "text": "Contiene la Q. Apellido de un mediocampista del Barcelona campeón del mundo con España en 2010.",
    "answer": "Busquets"
   },
   {
@@ -2477,7 +2477,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Olympique de Lyon"
   },
   {
-   "text": "Contiene la Q. Defensor del Barcelona campeón del mundo en 2010.",
+   "text": "Contiene la Q. Apellido de un defensor del Barcelona campeón del mundo en 2010.",
    "answer": "Piqué"
   },
   {
@@ -2491,7 +2491,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "R": [
   {
-   "text": "Empieza con R. Mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
+   "text": "Empieza con R. Apellido de un mediocampista holandés que ganó dos Copas de Europa con el Milan y entrenó al Barcelona campeón de Champions 2006.",
    "answer": "Rijkaard"
   },
   {
@@ -2503,7 +2503,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roque Santa Cruz"
   },
   {
-   "text": "Empieza con R. Mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
+   "text": "Empieza con R. Apellido de un mediocampista argentino que jugó en Barcelona y Villarreal y fue campeón olímpico en 2008.",
    "answer": "Riquelme"
   },
   {
@@ -2511,11 +2511,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ricardo Bochini"
   },
   {
-   "text": "Empieza con R. Delantero español que debutó en el Real Madrid a los 17 años y fue su goleador histórico.",
+   "text": "Empieza con R. Nombre de un delantero español que debutó en el Real Madrid a los 17 años y fue su goleador histórico.",
    "answer": "Raúl"
   },
   {
-   "text": "Empieza con R. Delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
+   "text": "Empieza con R. Apellido de un delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
    "answer": "Rooney"
   },
   {
@@ -2531,11 +2531,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Radamel Falcao"
   },
   {
-   "text": "Empieza con R. Delantero brasileño que jugó en Santos, Real Madrid, Manchester City y Milan.",
+   "text": "Empieza con R. Apodo de un delantero brasileño que jugó en Santos, Real Madrid, Manchester City y Milan.",
    "answer": "Robinho"
   },
   {
-   "text": "Empieza con R. Mediocampista argentino que ganó dos Champions con el Real Madrid y luego jugó en el Milan.",
+   "text": "Empieza con R. Apellido de un mediocampista argentino que ganó dos Champions con el Real Madrid y luego jugó en el Milan.",
    "answer": "Redondo"
   },
   {
@@ -2551,11 +2551,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Raheem Sterling"
   },
   {
-   "text": "Empieza con R. Extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
+   "text": "Empieza con R. Apellido de un extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
    "answer": "Ribéry"
   },
   {
-   "text": "Empieza con R. Mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
+   "text": "Empieza con R. Apellido de un mediocampista croata que jugó en Basilea, Schalke, Sevilla y Barcelona y fue subcampeón del mundo en 2018.",
    "answer": "Rakitić"
   },
   {
@@ -2643,35 +2643,35 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roberto Carlos"
   },
   {
-   "text": "Empieza con R. Brasileño, Balón de Oro 2005.",
+   "text": "Empieza con R. Apodo de un brasileño, Balón de Oro 2005.",
    "answer": "Ronaldinho"
   },
   {
-   "text": "Empieza con R. Brasileño, Balón de Oro 1999.",
+   "text": "Empieza con R. Nombre de un brasileño, Balón de Oro 1999.",
    "answer": "Rivaldo"
   },
   {
-   "text": "Empieza con R. Delantero brasileño, mejor jugador del Mundial 1994.",
+   "text": "Empieza con R. Nombre de un delantero brasileño, mejor jugador del Mundial 1994.",
    "answer": "Romário"
   },
   {
-   "text": "Empieza con R. Mediocampista brasileño campeón del mundo en 1970.",
+   "text": "Empieza con R. Apellido de un mediocampista brasileño campeón del mundo en 1970.",
    "answer": "Rivelino"
   },
   {
-   "text": "Empieza con R. Alemán, Balón de Oro en 1980 y 1981.",
+   "text": "Empieza con R. Apellido de un alemán, Balón de Oro en 1980 y 1981.",
    "answer": "Rummenigge"
   },
   {
-   "text": "Empieza con R. Extremo neerlandés de la selección de 2010.",
+   "text": "Empieza con R. Apellido de un extremo neerlandés de la selección de 2010.",
    "answer": "Robben"
   },
   {
-   "text": "Empieza con R. Mediocampista italiano, Balón de Oro 1969.",
+   "text": "Empieza con R. Apellido de un mediocampista italiano, Balón de Oro 1969.",
    "answer": "Rivera"
   },
   {
-   "text": "Empieza con R. Mediocampista español, Balón de Oro 2024.",
+   "text": "Empieza con R. Apodo de un mediocampista español, Balón de Oro 2024.",
    "answer": "Rodri"
   },
   {
@@ -2679,7 +2679,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roger Milla"
   },
   {
-   "text": "Empieza con R. Argentino expulsado en el Inglaterra-Argentina de 1966.",
+   "text": "Empieza con R. Apellido de un argentino expulsado en el Inglaterra-Argentina de 1966.",
    "answer": "Rattín"
   },
   {
@@ -2729,15 +2729,15 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "S": [
   {
-   "text": "Empieza con S. Extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
+   "text": "Empieza con S. Apellido de un extremo suizo de origen kosovar que jugó en Basilea, Bayern, Inter, Stoke, Liverpool y Lyon.",
    "answer": "Shaqiri"
   },
   {
-   "text": "Empieza con S. Mediocampista holandés que ganó la Champions con Ajax, Real Madrid y Milan.",
+   "text": "Empieza con S. Apellido de un mediocampista holandés que ganó la Champions con Ajax, Real Madrid y Milan.",
    "answer": "Seedorf"
   },
   {
-   "text": "Empieza con S. Técnico italiano que ganó dos Copas de Europa seguidas con el Milan en 1989 y 1990 sin haber sido futbolista profesional.",
+   "text": "Empieza con S. Apellido de un técnico italiano que ganó dos Copas de Europa seguidas con el Milan en 1989 y 1990 sin haber sido futbolista profesional.",
    "answer": "Sacchi"
   },
   {
@@ -2749,11 +2749,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sven-Göran Eriksson"
   },
   {
-   "text": "Empieza con S. Delantero egipcio que jugó en Basilea, Chelsea, Fiorentina y Roma antes de llegar al Liverpool en 2017.",
+   "text": "Empieza con S. Apellido de un delantero egipcio que jugó en Basilea, Chelsea, Fiorentina y Roma antes de llegar al Liverpool en 2017.",
    "answer": "Salah"
   },
   {
-   "text": "Empieza con S. Delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
+   "text": "Empieza con S. Apellido de un delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
    "answer": "Suárez"
   },
   {
@@ -2897,7 +2897,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Superclásico"
   },
   {
-   "text": "Empieza con S. Mediocampista brasileño del Corinthians y de la selección de 1982 que también era médico.",
+   "text": "Empieza con S. Nombre de un mediocampista brasileño del Corinthians y de la selección de 1982 que también era médico.",
    "answer": "Sócrates"
   },
   {
@@ -2905,23 +2905,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sergio Ramos"
   },
   {
-   "text": "Empieza con S. Defensor alemán, Balón de Oro 1996.",
+   "text": "Empieza con S. Apellido de un defensor alemán, Balón de Oro 1996.",
    "answer": "Sammer"
   },
   {
-   "text": "Empieza con S. Delantero búlgaro, Balón de Oro 1994.",
+   "text": "Empieza con S. Apellido de un delantero búlgaro, Balón de Oro 1994.",
    "answer": "Stoichkov"
   },
   {
-   "text": "Empieza con S. Delantero ucraniano, Balón de Oro 2004 con el Milan.",
+   "text": "Empieza con S. Apellido de un delantero ucraniano, Balón de Oro 2004 con el Milan.",
    "answer": "Shevchenko"
   },
   {
-   "text": "Empieza con S. Mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
+   "text": "Empieza con S. Apellido de un mediocampista holandés, subcampeón del mundo en 2010 y campeón del triplete con el Inter.",
    "answer": "Sneijder"
   },
   {
-   "text": "Empieza con S. Arquero danés campeón de la Eurocopa 1992.",
+   "text": "Empieza con S. Apellido de un arquero danés campeón de la Eurocopa 1992.",
    "answer": "Schmeichel"
   },
   {
@@ -2929,7 +2929,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sergio Livingstone"
   },
   {
-   "text": "Empieza con S. Mediocampista alemán campeón del mundo en 2014 y del Bayern.",
+   "text": "Empieza con S. Apellido de un mediocampista alemán campeón del mundo en 2014 y del Bayern.",
    "answer": "Schweinsteiger"
   },
   {
@@ -2941,7 +2941,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Stanley Matthews"
   },
   {
-   "text": "Empieza con S. Delantero italiano goleador del Mundial de 1990.",
+   "text": "Empieza con S. Apellido de un delantero italiano goleador del Mundial de 1990.",
    "answer": "Schillaci"
   },
   {
@@ -2949,23 +2949,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Sepp Maier"
   },
   {
-   "text": "Empieza con S. Técnico brasileño campeón del Mundial 2002.",
+   "text": "Empieza con S. Apellido de un técnico brasileño campeón del Mundial 2002.",
    "answer": "Scolari"
   },
   {
-   "text": "Empieza con S. Técnico argentino del Atlético de Madrid desde 2011.",
+   "text": "Empieza con S. Apellido de un técnico argentino del Atlético de Madrid desde 2011.",
    "answer": "Simeone"
   },
   {
-   "text": "Empieza con S. Técnico argentino que dirigió a Chile en la Copa América 2015.",
+   "text": "Empieza con S. Apellido de un técnico argentino que dirigió a Chile en la Copa América 2015.",
    "answer": "Sampaoli"
   },
   {
-   "text": "Empieza con S. Delantero chileno campeón de Chile con la U en 1994 y 1995.",
+   "text": "Empieza con S. Apellido de un delantero chileno campeón de Chile con la U en 1994 y 1995.",
    "answer": "Salas"
   },
   {
-   "text": "Empieza con S. Presidente de la fundación cruzada de la UC.",
+   "text": "Empieza con S. Apellido de un presidente de la fundación cruzada de la UC.",
    "answer": "Swett"
   },
   {
@@ -2979,19 +2979,19 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "T": [
   {
-   "text": "Empieza con T. Técnico turco que ganó la Copa UEFA 2000 con el Galatasaray y llegó a semifinales de la Euro 2008.",
+   "text": "Empieza con T. Apellido de un técnico turco que ganó la Copa UEFA 2000 con el Galatasaray y llegó a semifinales de la Euro 2008.",
    "answer": "Terim"
   },
   {
-   "text": "Empieza con T. Delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
+   "text": "Empieza con T. Apellido de un delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
    "answer": "Tévez"
   },
   {
-   "text": "Empieza con T. Técnico italiano que ganó la Copa de Europa 1985 con la Juventus y la Bundesliga con el Bayern.",
+   "text": "Empieza con T. Apellido de un técnico italiano que ganó la Copa de Europa 1985 con la Juventus y la Bundesliga con el Bayern.",
    "answer": "Trapattoni"
   },
   {
-   "text": "Empieza con T. Técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
+   "text": "Empieza con T. Apellido de un técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
    "answer": "Tabárez"
   },
   {
@@ -3007,11 +3007,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Teddy Sheringham"
   },
   {
-   "text": "Empieza con T. Delantero italiano que jugó en la Roma de 1992 a 2017 y ganó el Mundial 2006.",
+   "text": "Empieza con T. Apellido de un delantero italiano que jugó en la Roma de 1992 a 2017 y ganó el Mundial 2006.",
    "answer": "Totti"
   },
   {
-   "text": "Empieza con T. Delantero francés del gol de oro de la Eurocopa 2000.",
+   "text": "Empieza con T. Apellido de un delantero francés del gol de oro de la Eurocopa 2000.",
    "answer": "Trezeguet"
   },
   {
@@ -3019,7 +3019,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Thomas Tuchel"
   },
   {
-   "text": "Empieza con T. Técnico brasileño de la selección en Rusia 2018.",
+   "text": "Empieza con T. Apodo de un técnico brasileño de la selección en Rusia 2018.",
    "answer": "Tite"
   },
   {
@@ -3035,23 +3035,23 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Turín"
   },
   {
-   "text": "Empieza con T. Delantero brasileño campeón del mundo en 1970.",
+   "text": "Empieza con T. Apodo de un delantero brasileño campeón del mundo en 1970.",
    "answer": "Tostão"
   },
   {
-   "text": "Empieza con T. Mediocampista italiano del gol en la final de 1982.",
+   "text": "Empieza con T. Apellido de un mediocampista italiano del gol en la final de 1982.",
    "answer": "Tardelli"
   },
   {
-   "text": "Empieza con T. Delantero español del gol de la Eurocopa 2008.",
+   "text": "Empieza con T. Apellido de un delantero español del gol de la Eurocopa 2008.",
    "answer": "Torres"
   },
   {
-   "text": "Empieza con T. Sudafricano autor del primer gol del Mundial 2010.",
+   "text": "Empieza con T. Apellido de un sudafricano autor del primer gol del Mundial 2010.",
    "answer": "Tshabalala"
   },
   {
-   "text": "Empieza con T. Defensor francés campeón del mundo en 1998.",
+   "text": "Empieza con T. Apellido de un defensor francés campeón del mundo en 1998.",
    "answer": "Thuram"
   },
   {
@@ -3059,7 +3059,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Toni Kroos"
   },
   {
-   "text": "Empieza con T. Arquero brasileño campeón del mundo en 1994.",
+   "text": "Empieza con T. Apellido de un arquero brasileño campeón del mundo en 1994.",
    "answer": "Taffarel"
   },
   {
@@ -3099,7 +3099,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Tynecastle"
   },
   {
-   "text": "Empieza con T. Capitán de la UC antes de Mario Lepe.",
+   "text": "Empieza con T. Apellido de un capitán de la UC antes de Mario Lepe.",
    "answer": "Toledo"
   },
   {
@@ -3107,7 +3107,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Tigres"
   },
   {
-   "text": "Empieza con T. Arquero chileno Nelson.",
+   "text": "Empieza con T. Apellido de un arquero chileno Nelson.",
    "answer": "Tapia"
   },
   {
@@ -3141,7 +3141,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Unai Emery"
   },
   {
-   "text": "Empieza con U. Mediocampista uruguayo que pasó del Sporting de Lisboa al PSG en 2023 y al Manchester United en 2024.",
+   "text": "Empieza con U. Apellido de un mediocampista uruguayo que pasó del Sporting de Lisboa al PSG en 2023 y al Manchester United en 2024.",
    "answer": "Ugarte"
   },
   {
@@ -3173,7 +3173,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Universidad de Concepción"
   },
   {
-   "text": "Empieza con U. Defensor francés campeón del mundo en 2018.",
+   "text": "Empieza con U. Apellido de un defensor francés campeón del mundo en 2018.",
    "answer": "Umtiti"
   },
   {
@@ -3203,67 +3203,67 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "V": [
   {
-   "text": "Empieza con V. Volante argentino que jugó en Estudiantes, Boca, Sampdoria, Parma, Lazio, Manchester United y Chelsea.",
+   "text": "Empieza con V. Apellido de un volante argentino que jugó en Estudiantes, Boca, Sampdoria, Parma, Lazio, Manchester United y Chelsea.",
    "answer": "Verón"
   },
   {
-   "text": "Empieza con V. Delantero holandés tres veces Balón de Oro con el Milan que se retiró por una lesión de tobillo.",
+   "text": "Empieza con V. Apellido de un delantero holandés tres veces Balón de Oro con el Milan que se retiró por una lesión de tobillo.",
    "answer": "Van Basten"
   },
   {
-   "text": "Empieza con V. Delantero brasileño que marcó en las finales de los Mundiales de 1958 y 1962.",
+   "text": "Empieza con V. Apodo de un delantero brasileño que marcó en las finales de los Mundiales de 1958 y 1962.",
    "answer": "Vavá"
   },
   {
-   "text": "Empieza con V. Portero español formado en La Masia que ganó tres Champions con el Barcelona.",
+   "text": "Empieza con V. Apellido de un portero español formado en La Masia que ganó tres Champions con el Barcelona.",
    "answer": "Valdés"
   },
   {
-   "text": "Empieza con V. Mediocampista chileno que jugó en Colo-Colo, Palmeiras y Al-Ain y fue figura de La Roja en 2010.",
+   "text": "Empieza con V. Apellido de un mediocampista chileno que jugó en Colo-Colo, Palmeiras y Al-Ain y fue figura de La Roja en 2010.",
    "answer": "Valdivia"
   },
   {
-   "text": "Empieza con V. Volante chileno que jugó en Bayer Leverkusen, Juventus, Bayern y Barcelona y ganó las Copas América 2015 y 2016.",
+   "text": "Empieza con V. Apellido de un volante chileno que jugó en Bayer Leverkusen, Juventus, Bayern y Barcelona y ganó las Copas América 2015 y 2016.",
    "answer": "Vidal"
   },
   {
-   "text": "Empieza con V. Extremo brasileño que fichó por el Real Madrid en 2018 desde el Flamengo.",
+   "text": "Empieza con V. Nombre de un extremo brasileño que fichó por el Real Madrid en 2018 desde el Flamengo.",
    "answer": "Vinicius"
   },
   {
-   "text": "Empieza con V. Mediocampista colombiano de rizos rubios que jugó en Montpellier y Tampa Bay Mutiny.",
+   "text": "Empieza con V. Apellido de un mediocampista colombiano de rizos rubios que jugó en Montpellier y Tampa Bay Mutiny.",
    "answer": "Valderrama"
   },
   {
-   "text": "Empieza con V. Delantero italiano que jugó en la Sampdoria y ganó la Champions 1996 con la Juventus.",
+   "text": "Empieza con V. Apellido de un delantero italiano que jugó en la Sampdoria y ganó la Champions 1996 con la Juventus.",
    "answer": "Vialli"
   },
   {
-   "text": "Empieza con V. Defensor serbio que ganó la Champions 2008 con el Manchester United y luego pasó al Inter.",
+   "text": "Empieza con V. Apellido de un defensor serbio que ganó la Champions 2008 con el Manchester United y luego pasó al Inter.",
    "answer": "Vidić"
   },
   {
-   "text": "Empieza con V. Mediocampista italiano que jugó diez años en el PSG tras llegar del Pescara en 2012.",
+   "text": "Empieza con V. Apellido de un mediocampista italiano que jugó diez años en el PSG tras llegar del Pescara en 2012.",
    "answer": "Verratti"
   },
   {
-   "text": "Empieza con V. Portero holandés que ganó la Champions 1995 con el Ajax y la de 2008 con el Manchester United.",
+   "text": "Empieza con V. Apellido de un portero holandés que ganó la Champions 1995 con el Ajax y la de 2008 con el Manchester United.",
    "answer": "Van der Sar"
   },
   {
-   "text": "Empieza con V. Capitán uruguayo que levantó el Mundial 1950 tras vencer a Brasil en el Maracaná.",
+   "text": "Empieza con V. Apellido de un capitán uruguayo que levantó el Mundial 1950 tras vencer a Brasil en el Maracaná.",
    "answer": "Varela"
   },
   {
-   "text": "Empieza con V. Delantero argentino campeón del mundo en México 1986.",
+   "text": "Empieza con V. Apellido de un delantero argentino campeón del mundo en México 1986.",
    "answer": "Valdano"
   },
   {
-   "text": "Empieza con V. Mediocampista francés campeón del mundo en 1998.",
+   "text": "Empieza con V. Apellido de un mediocampista francés campeón del mundo en 1998.",
    "answer": "Vieira"
   },
   {
-   "text": "Empieza con V. Delantero neerlandés del gol volador ante España en 2014.",
+   "text": "Empieza con V. Apellido de un delantero neerlandés del gol volador ante España en 2014.",
    "answer": "Van Persie"
   },
   {
@@ -3291,11 +3291,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vancouver Whitecaps"
   },
   {
-   "text": "Empieza con V. Defensor francés campeón del mundo en 2018.",
+   "text": "Empieza con V. Apellido de un defensor francés campeón del mundo en 2018.",
    "answer": "Varane"
   },
   {
-   "text": "Empieza con V. Delantero español campeón del mundo en 2010.",
+   "text": "Empieza con V. Apellido de un delantero español campeón del mundo en 2010.",
    "answer": "Villa"
   },
   {
@@ -3311,7 +3311,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Vicente Calderón"
   },
   {
-   "text": "Empieza con V. Defensor alemán campeón del mundo en 1974.",
+   "text": "Empieza con V. Apellido de un defensor alemán campeón del mundo en 1974.",
    "answer": "Vogts"
   },
   {
@@ -3327,11 +3327,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Venezuela"
   },
   {
-   "text": "Empieza con V. Delantero chileno goleador de la Copa América 2015.",
+   "text": "Empieza con V. Apellido de un delantero chileno goleador de la Copa América 2015.",
    "answer": "Vargas"
   },
   {
-   "text": "Empieza con V. Presidente de la UC en los años 70.",
+   "text": "Empieza con V. Apellido de un presidente de la UC en los años 70.",
    "answer": "Vélez"
   },
   {
@@ -3357,7 +3357,7 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "W": [
   {
-   "text": "Empieza con W. Mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
+   "text": "Empieza con W. Apellido de un mediocampista holandés que marcó dos goles de remontada al Barcelona en la semifinal de Champions 2019.",
    "answer": "Wijnaldum"
   },
   {
@@ -3369,11 +3369,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Walter Samuel"
   },
   {
-   "text": "Empieza con W. Mediocampista inglés que debutó en el Arsenal a los 16 años y luego jugó en Bournemouth y West Ham.",
+   "text": "Empieza con W. Apellido de un mediocampista inglés que debutó en el Arsenal a los 16 años y luego jugó en Bournemouth y West Ham.",
    "answer": "Wilshere"
   },
   {
-   "text": "Empieza con W. Extremo inglés velocísimo que fichó por el Arsenal en 2006 desde el Southampton.",
+   "text": "Empieza con W. Apellido de un extremo inglés velocísimo que fichó por el Arsenal en 2006 desde el Southampton.",
    "answer": "Walcott"
   },
   {
@@ -3385,7 +3385,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wembley"
   },
   {
-   "text": "Empieza con W. Técnico francés del Arsenal entre 1996 y 2018.",
+   "text": "Empieza con W. Apellido de un técnico francés del Arsenal entre 1996 y 2018.",
    "answer": "Wenger"
   },
   {
@@ -3401,7 +3401,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wrexham"
   },
   {
-   "text": "Empieza con W. Liberiano, primer africano Balón de Oro (1995).",
+   "text": "Empieza con W. Apellido de un liberiano, primer africano Balón de Oro (1995).",
    "answer": "Weah"
   },
   {
@@ -3425,7 +3425,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wales"
   },
   {
-   "text": "Empieza con W. Extremo inglés que falló un penal en 1990.",
+   "text": "Empieza con W. Apellido de un extremo inglés que falló un penal en 1990.",
    "answer": "Waddle"
   },
   {
@@ -3445,7 +3445,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Michael Owen"
   },
   {
-   "text": "Contiene la W. Entrenador alemán campeón del mundo en 2014.",
+   "text": "Contiene la W. Apellido de un entrenador alemán campeón del mundo en 2014.",
    "answer": "Löw"
   },
   {
@@ -3465,11 +3465,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Dwight Yorke"
   },
   {
-   "text": "Contiene la W. Delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
+   "text": "Contiene la W. Apellido de un delantero polaco que marcó 41 goles en la Bundesliga 2020-21, récord, y fichó por el Barcelona en 2022.",
    "answer": "Lewandowski"
   },
   {
-   "text": "Contiene la W. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "text": "Contiene la W. Nombre de un lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
    "answer": "Maxwell"
   },
   {
@@ -3509,7 +3509,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Swansea City"
   },
   {
-   "text": "Contiene la W. Mediocampista alemán campeón del mundo en 2014 y del Bayern.",
+   "text": "Contiene la W. Apellido de un mediocampista alemán campeón del mundo en 2014 y del Bayern.",
    "answer": "Schweinsteiger"
   },
   {
@@ -3517,7 +3517,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Stanley Matthews"
   },
   {
-   "text": "Contiene la W. Presidente de la fundación cruzada de la UC.",
+   "text": "Contiene la W. Apellido de un presidente de la fundación cruzada de la UC.",
    "answer": "Swett"
   },
   {
@@ -3539,11 +3539,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Xabi Alonso"
   },
   {
-   "text": "Empieza con X. Mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
+   "text": "Empieza con X. Apellido de un mediocampista suizo que pasó del Borussia Mönchengladbach al Arsenal en 2016 y luego al Bayer Leverkusen.",
    "answer": "Xhaka"
   },
   {
-   "text": "Empieza con X. Mediocampista campeón del mundo en 2010 con España.",
+   "text": "Empieza con X. Apodo de un mediocampista campeón del mundo en 2010 con España.",
    "answer": "Xavi"
   },
   {
@@ -3575,7 +3575,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alex Ferguson"
   },
   {
-   "text": "Contiene la X. Lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
+   "text": "Contiene la X. Apellido de un lateral inglés formado en la cantera del Liverpool que ganó la Champions 2019 y la Premier 2020.",
    "answer": "Alexander-Arnold"
   },
   {
@@ -3603,7 +3603,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Maxi Rodríguez"
   },
   {
-   "text": "Contiene la X. Lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
+   "text": "Contiene la X. Nombre de un lateral brasileño que jugó en Ajax, Inter, Barcelona y PSG.",
    "answer": "Maxwell"
   },
   {
@@ -3619,7 +3619,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Audax Italiano"
   },
   {
-   "text": "Contiene la X. Ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
+   "text": "Contiene la X. Apellido de un ídolo cruzado cuyo nombre lleva una tribuna del estadio de la UC.",
    "answer": "Fouillioux"
   },
   {
@@ -3649,7 +3649,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Yannick Carrasco"
   },
   {
-   "text": "Empieza con Y. Portero soviético, único arquero con Balón de Oro (1963).",
+   "text": "Empieza con Y. Apellido de un portero soviético, único arquero con Balón de Oro (1963).",
    "answer": "Yashin"
   },
   {
@@ -3701,7 +3701,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Carles Puyol"
   },
   {
-   "text": "Contiene la Y. Mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
+   "text": "Contiene la Y. Apellido de un mediocampista belga que pasó del Wolfsburgo al Manchester City en 2015 y ganó el triplete en 2023.",
    "answer": "De Bruyne"
   },
   {
@@ -3733,7 +3733,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Wesley Sneijder"
   },
   {
-   "text": "Contiene la Y. Defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
+   "text": "Contiene la Y. Apellido de un defensor belga que marcó contra el Leicester el gol del título de la Premier 2019 con el Manchester City.",
    "answer": "Kompany"
   },
   {
@@ -3745,7 +3745,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Kevin De Bruyne"
   },
   {
-   "text": "Contiene la Y. Delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
+   "text": "Contiene la Y. Apellido de un delantero holandés que jugó en Feyenoord, Liverpool y Fenerbahçe.",
    "answer": "Kuyt"
   },
   {
@@ -3753,7 +3753,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Paulo Dybala"
   },
   {
-   "text": "Contiene la Y. Delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
+   "text": "Contiene la Y. Apellido de un delantero inglés que debutó a los 16 años en el Everton y es goleador histórico del Manchester United.",
    "answer": "Rooney"
   },
   {
@@ -3765,7 +3765,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ryan Giggs"
   },
   {
-   "text": "Contiene la Y. Extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
+   "text": "Contiene la Y. Apellido de un extremo francés que jugó en Metz y Marsella antes del Bayern y terminó su carrera en la Salernitana.",
    "answer": "Ribéry"
   },
   {
@@ -3777,11 +3777,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Unai Emery"
   },
   {
-   "text": "Contiene la Y. Extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
+   "text": "Contiene la Y. Apellido de un extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
    "answer": "Ziyech"
   },
   {
-   "text": "Contiene la Y. Holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
+   "text": "Contiene la Y. Apellido de un holandés tres veces Balón de Oro con Ajax y Barcelona que dirigió al Barcelona campeón de Europa en 1992.",
    "answer": "Cruyff"
   },
   {
@@ -3805,7 +3805,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Bobby Moore"
   },
   {
-   "text": "Contiene la Y. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
+   "text": "Contiene la Y. Apellido de un delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
@@ -3821,7 +3821,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Galatasaray"
   },
   {
-   "text": "Contiene la Y. Arquero argentino héroe de los penales en el Mundial de 1990.",
+   "text": "Contiene la Y. Apellido de un arquero argentino héroe de los penales en el Mundial de 1990.",
    "answer": "Goycochea"
   },
   {
@@ -3833,7 +3833,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Heysel"
   },
   {
-   "text": "Contiene la Y. Delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
+   "text": "Contiene la Y. Apellido de un delantero francés ídolo del Arsenal, campeón del mundo en 1998.",
    "answer": "Henry"
   },
   {
@@ -3869,7 +3869,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Monterrey"
   },
   {
-   "text": "Contiene la Y. Delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
+   "text": "Contiene la Y. Nombre de un delantero brasileño que pasó del Barcelona al PSG por 222 millones.",
    "answer": "Neymar"
   },
   {
@@ -3883,51 +3883,51 @@ window.PASAPALABRA_FUTBOL = {
  ],
  "Z": [
   {
-   "text": "Empieza con Z. Mediocampista brasileño que ganó la Libertadores y la Intercontinental 1981 con el Flamengo.",
+   "text": "Empieza con Z. Apodo de un mediocampista brasileño que ganó la Libertadores y la Intercontinental 1981 con el Flamengo.",
    "answer": "Zico"
   },
   {
-   "text": "Empieza con Z. Portero español que ganó la Copa de Europa 1992 con el Barcelona y fue director deportivo del club.",
+   "text": "Empieza con Z. Apellido de un portero español que ganó la Copa de Europa 1992 con el Barcelona y fue director deportivo del club.",
    "answer": "Zubizarreta"
   },
   {
-   "text": "Empieza con Z. Delantero chileno que jugó en Sevilla, Real Madrid, Inter y América de México.",
+   "text": "Empieza con Z. Apellido de un delantero chileno que jugó en Sevilla, Real Madrid, Inter y América de México.",
    "answer": "Zamorano"
   },
   {
-   "text": "Empieza con Z. Técnico checo de fútbol ofensivo que dirigió a Foggia, Lazio, Roma y Pescara.",
+   "text": "Empieza con Z. Apellido de un técnico checo de fútbol ofensivo que dirigió a Foggia, Lazio, Roma y Pescara.",
    "answer": "Zeman"
   },
   {
-   "text": "Empieza con Z. Lateral argentino que jugó en el Espanyol y ganó la Premier 2012 con el Manchester City.",
+   "text": "Empieza con Z. Apellido de un lateral argentino que jugó en el Espanyol y ganó la Premier 2012 con el Manchester City.",
    "answer": "Zabaleta"
   },
   {
-   "text": "Empieza con Z. Extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
+   "text": "Empieza con Z. Apellido de un extremo marroquí que jugó en Ajax, Chelsea y Galatasaray y fue semifinalista del Mundial 2022.",
    "answer": "Ziyech"
   },
   {
-   "text": "Empieza con Z. Delantero sueco de más de 500 goles que jugó en Ajax, Juventus, Inter, Barcelona, Milan y PSG.",
+   "text": "Empieza con Z. Nombre de un delantero sueco de más de 500 goles que jugó en Ajax, Juventus, Inter, Barcelona, Milan y PSG.",
    "answer": "Zlatan"
   },
   {
-   "text": "Empieza con Z. Argentino capitán del Inter del triplete de 2010 con más de 800 partidos en el club.",
+   "text": "Empieza con Z. Apellido de un argentino capitán del Inter del triplete de 2010 con más de 800 partidos en el club.",
    "answer": "Zanetti"
   },
   {
-   "text": "Empieza con Z. Delantero colombiano que jugó en Udinese, Napoli, Sampdoria, Atalanta y Torino.",
+   "text": "Empieza con Z. Apellido de un delantero colombiano que jugó en Udinese, Napoli, Sampdoria, Atalanta y Torino.",
    "answer": "Zapata"
   },
   {
-   "text": "Empieza con Z. Francés, Balón de Oro 1998, expulsado en la final de 2006.",
+   "text": "Empieza con Z. Apellido de un francés, Balón de Oro 1998, expulsado en la final de 2006.",
    "answer": "Zidane"
   },
   {
-   "text": "Empieza con Z. Portero italiano, capitán campeón en 1982.",
+   "text": "Empieza con Z. Apellido de un portero italiano, capitán campeón en 1982.",
    "answer": "Zoff"
   },
   {
-   "text": "Empieza con Z. Técnico brasileño campeón del mundo en 1970.",
+   "text": "Empieza con Z. Apellido de un técnico brasileño campeón del mundo en 1970.",
    "answer": "Zagallo"
   },
   {
@@ -3955,7 +3955,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zlatko Dalić"
   },
   {
-   "text": "Empieza con Z. Delantero de la UC goleador en el estadio reinaugurado.",
+   "text": "Empieza con Z. Apellido de un delantero de la UC goleador en el estadio reinaugurado.",
    "answer": "Zampedri"
   },
   {
@@ -3967,15 +3967,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Zaragoza"
   },
   {
-   "text": "Empieza con Z. Lateral italiano campeón del mundo en 2006.",
+   "text": "Empieza con Z. Apellido de un lateral italiano campeón del mundo en 2006.",
    "answer": "Zambrotta"
   },
   {
-   "text": "Contiene la Z. Lateral francés campeón del mundo en 1998.",
+   "text": "Contiene la Z. Apellido de un lateral francés campeón del mundo en 1998.",
    "answer": "Lizarazu"
   },
   {
-   "text": "Contiene la Z. Técnico italiano campeón en 1982.",
+   "text": "Contiene la Z. Apellido de un técnico italiano campeón en 1982.",
    "answer": "Bearzot"
   },
   {
@@ -3987,7 +3987,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Brazuca"
   },
   {
-   "text": "Contiene la Z. Mediocampista alemán campeón en 2014.",
+   "text": "Contiene la Z. Apellido de un mediocampista alemán campeón en 2014.",
    "answer": "Özil"
   },
   {
@@ -3995,11 +3995,11 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Alexis Sánchez"
   },
   {
-   "text": "Contiene la Z. Defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
+   "text": "Contiene la Z. Apellido de un defensa español nacido en Pamplona que fue capitán del Chelsea campeón de la Champions 2021.",
    "answer": "Azpilicueta"
   },
   {
-   "text": "Contiene la Z. Mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
+   "text": "Contiene la Z. Apellido de un mediocampista español que jugó en el Villarreal, el Málaga y el Arsenal y volvió al Oviedo.",
    "answer": "Cazorla"
   },
   {
@@ -4027,7 +4027,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Hugo Sánchez"
   },
   {
-   "text": "Contiene la Z. Extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
+   "text": "Contiene la Z. Apellido de un extremo belga que ganó la Europa League 2019 y dos Premier League con el Chelsea.",
    "answer": "Hazard"
   },
   {
@@ -4035,7 +4035,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Inzaghi Simone"
   },
   {
-   "text": "Contiene la Z. Delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
+   "text": "Contiene la Z. Apellido de un delantero argentino que jugó en Napoli, PSG y Hebei y fue subcampeón del mundo en 2014.",
    "answer": "Lavezzi"
   },
   {
@@ -4043,7 +4043,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Luis Díaz"
   },
   {
-   "text": "Contiene la Z. Delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
+   "text": "Contiene la Z. Apellido de un delantero francés que pasó del Lyon al Arsenal en 2017 y volvió al Lyon en 2022.",
    "answer": "Lacazette"
   },
   {
@@ -4059,7 +4059,7 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Ottmar Hitzfeld"
   },
   {
-   "text": "Contiene la Z. Delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
+   "text": "Contiene la Z. Apellido de un delantero peruano que jugó en Alianza Lima, Werder Bremen, Bayern, Chelsea y Colonia.",
    "answer": "Pizarro"
   },
   {
@@ -4075,15 +4075,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Roque Santa Cruz"
   },
   {
-   "text": "Contiene la Z. Delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
+   "text": "Contiene la Z. Apellido de un delantero uruguayo que pasó del Liverpool al Barcelona en 2014 y ganó la Bota de Oro en 2014 y 2016.",
    "answer": "Suárez"
   },
   {
-   "text": "Contiene la Z. Delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
+   "text": "Contiene la Z. Apellido de un delantero argentino que jugó en Corinthians, West Ham, Manchester United, Manchester City, Juventus y Boca.",
    "answer": "Tévez"
   },
   {
-   "text": "Contiene la Z. Técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
+   "text": "Contiene la Z. Apellido de un técnico uruguayo que dirigió a su selección de 2006 a 2021 y ganó la Copa América 2011.",
    "answer": "Tabárez"
   },
   {
@@ -4099,15 +4099,15 @@ window.PASAPALABRA_FUTBOL = {
    "answer": "Azteca"
   },
   {
-   "text": "Contiene la Z. Mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
+   "text": "Contiene la Z. Apellido de un mediocampista chileno de la Copa América 2015 y 2016 que jugó en el Bayer Leverkusen.",
    "answer": "Aránguiz"
   },
   {
-   "text": "Contiene la Z. Delantero francés del Real Madrid, Balón de Oro 2022.",
+   "text": "Contiene la Z. Apellido de un delantero francés del Real Madrid, Balón de Oro 2022.",
    "answer": "Benzema"
   },
   {
-   "text": "Contiene la Z. Delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
+   "text": "Contiene la Z. Apellido de un delantero chileno, símbolo de Colo-Colo y de La Roja de 1974 y 1982.",
    "answer": "Caszely"
   },
   {
