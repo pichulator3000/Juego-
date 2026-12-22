@@ -679,6 +679,366 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con A. Abstinencia total o parcial de comer durante un tiempo.",
       "answer": "Ayuno"
+    },
+    {
+      "text": "Empieza con A. Persona que lleva la bandera.",
+      "answer": "Abanderado"
+    },
+    {
+      "text": "Empieza con A. Conjunto de comestibles y artículos de uso doméstico que se venden en una tienda.",
+      "answer": "Abarrotes"
+    },
+    {
+      "text": "Empieza con A. Proveer de lo necesario.",
+      "answer": "Abastecer"
+    },
+    {
+      "text": "Empieza con A. Árbol de corteza blanca y plateada, propio de climas fríos.",
+      "answer": "Abedul"
+    },
+    {
+      "text": "Empieza con A. Derogar una ley o costumbre.",
+      "answer": "Abolir"
+    },
+    {
+      "text": "Empieza con A. Representación de una palabra con solo algunas de sus letras.",
+      "answer": "Abreviatura"
+    },
+    {
+      "text": "Empieza con A. Declarar libre de culpa.",
+      "answer": "Absolver"
+    },
+    {
+      "text": "Empieza con A. Que no representa seres concretos.",
+      "answer": "Abstracto"
+    },
+    {
+      "text": "Empieza con A. Estancia en un lugar al aire libre, en tiendas de campaña.",
+      "answer": "Acampada"
+    },
+    {
+      "text": "Empieza con A. Pedal que regula la velocidad de un vehículo.",
+      "answer": "Acelerador"
+    },
+    {
+      "text": "Empieza con A. Enigma que se propone para ser descifrado como pasatiempo.",
+      "answer": "Acertijo"
+    },
+    {
+      "text": "Empieza con A. Dar voces la multitud en honor de alguien.",
+      "answer": "Aclamar"
+    },
+    {
+      "text": "Empieza con A. Causar miedo.",
+      "answer": "Acobardar"
+    },
+    {
+      "text": "Empieza con A. Ejercicio de equilibrio y agilidad.",
+      "answer": "Acrobacia"
+    },
+    {
+      "text": "Empieza con A. Documento escrito que recoge lo tratado en una reunión.",
+      "answer": "Acta"
+    },
+    {
+      "text": "Empieza con A. Interpretación de un papel por un actor.",
+      "answer": "Actuación"
+    },
+    {
+      "text": "Empieza con A. Parte de la física que trata de la producción y propagación del sonido.",
+      "answer": "Acústica"
+    },
+    {
+      "text": "Empieza con A. Obra que se ha modificado para que se ajuste a otro medio, como del libro al cine.",
+      "answer": "Adaptación"
+    },
+    {
+      "text": "Empieza con A. Sujeto dominado por el uso de alguna sustancia o afición.",
+      "answer": "Adicto"
+    },
+    {
+      "text": "Empieza con A. Masa de barro y paja que se seca al sol y sirve para construir.",
+      "answer": "Adobe"
+    },
+    {
+      "text": "Empieza con A. Piedra labrada que se usa para pavimentar calles.",
+      "answer": "Adoquín"
+    },
+    {
+      "text": "Empieza con A. Terreno destinado a la salida y llegada de aviones.",
+      "answer": "Aeródromo"
+    },
+    {
+      "text": "Empieza con A. Empresa de transporte aéreo.",
+      "answer": "Aerolínea"
+    },
+    {
+      "text": "Empieza con A. Persona que practica algo por gusto.",
+      "answer": "Aficionado"
+    },
+    {
+      "text": "Empieza con A. Que tiene gracia o belleza.",
+      "answer": "Agraciado"
+    },
+    {
+      "text": "Empieza con A. Lluvia repentina, abundante y de poca duración.",
+      "answer": "Aguacero"
+    },
+    {
+      "text": "Empieza con A. Bebida alcohólica que se obtiene por destilación del vino u otras sustancias.",
+      "answer": "Aguardiente"
+    },
+    {
+      "text": "Empieza con A. Regalo o dinero que se da en Navidad.",
+      "answer": "Aguinaldo"
+    },
+    {
+      "text": "Empieza con A. Persona respecto de sus padrinos.",
+      "answer": "Ahijado"
+    },
+    {
+      "text": "Empieza con A. Juego en que se adivina una palabra letra a letra.",
+      "answer": "Ahorcado"
+    },
+    {
+      "text": "Empieza con A. Pimiento muy picante que se usa como condimento.",
+      "answer": "Ají"
+    },
+    {
+      "text": "Empieza con A. Aparato para destilar líquidos.",
+      "answer": "Alambique"
+    },
+    {
+      "text": "Empieza con A. Lugar donde se acoge a viajeros o necesitados.",
+      "answer": "Albergue"
+    },
+    {
+      "text": "Empieza con A. Alegría muy intensa y ruidosa.",
+      "answer": "Alborozo"
+    },
+    {
+      "text": "Empieza con A. Conducto subterráneo para recoger las aguas de lluvia o residuales.",
+      "answer": "Alcantarilla"
+    },
+    {
+      "text": "Empieza con A. Habitación para dormir.",
+      "answer": "Alcoba"
+    },
+    {
+      "text": "Empieza con A. Mezcla de dos o más metales.",
+      "answer": "Aleación"
+    },
+    {
+      "text": "Empieza con A. Parte del tejado que sobresale de la pared.",
+      "answer": "Alero"
+    },
+    {
+      "text": "Empieza con A. Dulce hecho de dos galletas unidas con manjar.",
+      "answer": "Alfajor"
+    },
+    {
+      "text": "Empieza con A. Pacto o unión entre personas o entidades.",
+      "answer": "Alianza"
+    },
+    {
+      "text": "Empieza con A. Aire que sale de los pulmones al respirar; también, ánimo o vigor.",
+      "answer": "Aliento"
+    },
+    {
+      "text": "Empieza con A. Tienda donde se venden comestibles.",
+      "answer": "Almacén"
+    },
+    {
+      "text": "Empieza con A. Registro de todos los días del año, con datos astronómicos y religiosos.",
+      "answer": "Almanaque"
+    },
+    {
+      "text": "Empieza con A. Molusco comestible de concha ovalada.",
+      "answer": "Almeja"
+    },
+    {
+      "text": "Empieza con A. Lugar donde se hospeda una persona.",
+      "answer": "Alojamiento"
+    },
+    {
+      "text": "Empieza con A. Discusión acalorada entre dos o más personas.",
+      "answer": "Altercado"
+    },
+    {
+      "text": "Empieza con A. Conjunto de alumnos de un centro de enseñanza.",
+      "answer": "Alumnado"
+    },
+    {
+      "text": "Empieza con A. Dar a entender que se quiere hacer mal.",
+      "answer": "Amenazar"
+    },
+    {
+      "text": "Empieza con A. Perdón general de ciertos delitos concedido por el poder público.",
+      "answer": "Amnistía"
+    },
+    {
+      "text": "Empieza con A. Bombilla eléctrica.",
+      "answer": "Ampolleta"
+    },
+    {
+      "text": "Empieza con A. Mujer que recibe invitados en su casa.",
+      "answer": "Anfitriona"
+    },
+    {
+      "text": "Empieza con A. Valor o energía.",
+      "answer": "Ánimo"
+    },
+    {
+      "text": "Empieza con A. Brocheta de carne asada.",
+      "answer": "Anticucho"
+    },
+    {
+      "text": "Empieza con A. Sustancia que contrarresta los efectos de un veneno.",
+      "answer": "Antídoto"
+    },
+    {
+      "text": "Empieza con A. Protagonista que carece de las cualidades tradicionales de un héroe.",
+      "answer": "Antihéroe"
+    },
+    {
+      "text": "Empieza con A. Deseo pasajero de algo.",
+      "answer": "Antojo"
+    },
+    {
+      "text": "Empieza con A. Tranquilo y agradable.",
+      "answer": "Apacible"
+    },
+    {
+      "text": "Empieza con A. Colocar un vehículo en un lugar.",
+      "answer": "Aparcar"
+    },
+    {
+      "text": "Empieza con A. Persona que representa a un estudiante ante el colegio.",
+      "answer": "Apoderado"
+    },
+    {
+      "text": "Empieza con A. Dar prisa.",
+      "answer": "Apresurar"
+    },
+    {
+      "text": "Empieza con A. Dar por bueno algo; pasar un examen.",
+      "answer": "Aprobar"
+    },
+    {
+      "text": "Empieza con A. Capacidad para desempeñar una actividad.",
+      "answer": "Aptitud"
+    },
+    {
+      "text": "Empieza con A. Nota que se toma por escrito.",
+      "answer": "Apunte"
+    },
+    {
+      "text": "Empieza con A. Acción de resolver un conflicto actuando como juez imparcial.",
+      "answer": "Arbitraje"
+    },
+    {
+      "text": "Empieza con A. Planta leñosa de poca altura y muchas ramas.",
+      "answer": "Arbusto"
+    },
+    {
+      "text": "Empieza con A. Asunto o materia de una obra literaria o cinematográfica.",
+      "answer": "Argumento"
+    },
+    {
+      "text": "Empieza con A. Combinación agradable de sonidos o cosas.",
+      "answer": "Armonía"
+    },
+    {
+      "text": "Empieza con A. Persona que toma algo en arriendo.",
+      "answer": "Arrendatario"
+    },
+    {
+      "text": "Empieza con A. Sentir pesar por haber hecho algo.",
+      "answer": "Arrepentirse"
+    },
+    {
+      "text": "Empieza con A. Contrato por el que se paga por usar una casa o un bien.",
+      "answer": "Arriendo"
+    },
+    {
+      "text": "Empieza con A. Poner en peligro.",
+      "answer": "Arriesgar"
+    },
+    {
+      "text": "Empieza con A. Lugar donde se guardan armas y municiones.",
+      "answer": "Arsenal"
+    },
+    {
+      "text": "Empieza con A. Arte de hacer obras manuales.",
+      "answer": "Artesanía"
+    },
+    {
+      "text": "Empieza con A. Subida.",
+      "answer": "Ascensión"
+    },
+    {
+      "text": "Empieza con A. Subida a un puesto superior.",
+      "answer": "Ascenso"
+    },
+    {
+      "text": "Empieza con A. Cerco puesto a un lugar fortificado para conquistarlo.",
+      "answer": "Asedio"
+    },
+    {
+      "text": "Empieza con A. Polvo de madera que cae al serrar.",
+      "answer": "Aserrín"
+    },
+    {
+      "text": "Empieza con A. Material negro con que se pavimentan las calles.",
+      "answer": "Asfalto"
+    },
+    {
+      "text": "Empieza con A. Cuerpo rocoso menor que orbita alrededor del Sol.",
+      "answer": "Asteroide"
+    },
+    {
+      "text": "Empieza con A. Habilidad para engañar o evitar el engaño.",
+      "answer": "Astucia"
+    },
+    {
+      "text": "Empieza con A. Obstrucción de un conducto o del tráfico.",
+      "answer": "Atasco"
+    },
+    {
+      "text": "Empieza con A. Conjunto de objetos que se usan en una escena de cine o teatro.",
+      "answer": "Atrezo"
+    },
+    {
+      "text": "Empieza con A. Prueba que se hace a un artista para valorar sus aptitudes.",
+      "answer": "Audición"
+    },
+    {
+      "text": "Empieza con A. Revisión de las cuentas de una empresa por un experto independiente.",
+      "answer": "Auditoría"
+    },
+    {
+      "text": "Empieza con A. Voz triste y prolongada del lobo y del perro.",
+      "answer": "Aullido"
+    },
+    {
+      "text": "Empieza con A. Carretera de varios carriles para circular a gran velocidad.",
+      "answer": "Autopista"
+    },
+    {
+      "text": "Empieza con A. Gran masa de nieve que se desprende de una montaña.",
+      "answer": "Avalancha"
+    },
+    {
+      "text": "Empieza con A. Representación virtual de una persona en un entorno digital.",
+      "answer": "Avatar"
+    },
+    {
+      "text": "Empieza con A. Noticia o anuncio dado a alguien.",
+      "answer": "Aviso"
+    },
+    {
+      "text": "Empieza con A. Herramienta para cavar la tierra, de pala cuadrangular.",
+      "answer": "Azada"
     }
   ],
   "B": [
@@ -1285,6 +1645,338 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con B. Galleta delgada y crujiente enrollada, típica para acompañar el helado.",
       "answer": "Barquillo"
+    },
+    {
+      "text": "Empieza con B. Molusco terrestre sin concha que deja un rastro viscoso.",
+      "answer": "Babosa"
+    },
+    {
+      "text": "Empieza con B. Estudios de enseñanza media anteriores a la universidad.",
+      "answer": "Bachillerato"
+    },
+    {
+      "text": "Empieza con B. Cosa de poco valor.",
+      "answer": "Bagatela"
+    },
+    {
+      "text": "Empieza con B. Acción de mover el cuerpo al ritmo de la música.",
+      "answer": "Baile"
+    },
+    {
+      "text": "Empieza con B. Hablar de manera entrecortada y vacilante.",
+      "answer": "Balbucear"
+    },
+    {
+      "text": "Empieza con B. Habla entrecortada.",
+      "answer": "Balbuceo"
+    },
+    {
+      "text": "Empieza con B. Dicho de la tierra, que no se cultiva.",
+      "answer": "Baldío"
+    },
+    {
+      "text": "Empieza con B. Pieza fina de cerámica o piedra usada para cubrir suelos.",
+      "answer": "Baldosa"
+    },
+    {
+      "text": "Empieza con B. Conjunto de bancos; asiento largo.",
+      "answer": "Banca"
+    },
+    {
+      "text": "Empieza con B. Salteador de caminos.",
+      "answer": "Bandolero"
+    },
+    {
+      "text": "Empieza con B. Instrumento musical de cuerda.",
+      "answer": "Bandurria"
+    },
+    {
+      "text": "Empieza con B. Antepecho de una escalera o balcón.",
+      "answer": "Baranda"
+    },
+    {
+      "text": "Empieza con B. Barandilla.",
+      "answer": "Barandal"
+    },
+    {
+      "text": "Empieza con B. Antepecho que protege balcones y escaleras.",
+      "answer": "Barandilla"
+    },
+    {
+      "text": "Empieza con B. Cosa de poco valor.",
+      "answer": "Baratija"
+    },
+    {
+      "text": "Empieza con B. Tienda de cosas usadas y baratas.",
+      "answer": "Baratillo"
+    },
+    {
+      "text": "Empieza con B. Parrilla para asar alimentos al aire libre.",
+      "answer": "Barbacoa"
+    },
+    {
+      "text": "Empieza con B. Dar barniz a una superficie.",
+      "answer": "Barnizar"
+    },
+    {
+      "text": "Empieza con B. Persona que gobierna una barca.",
+      "answer": "Barquero"
+    },
+    {
+      "text": "Empieza con B. Estilo artístico de los siglos XVII y XVIII, muy recargado.",
+      "answer": "Barroco"
+    },
+    {
+      "text": "Empieza con B. Ruido y confusión producidos por mucha gente.",
+      "answer": "Barullo"
+    },
+    {
+      "text": "Empieza con B. Obra de fortificación, de forma pentagonal, que sobresale de la muralla.",
+      "answer": "Bastión"
+    },
+    {
+      "text": "Empieza con B. Lugar donde se arroja basura.",
+      "answer": "Basural"
+    },
+    {
+      "text": "Empieza con B. Unidad militar compuesta por varias compañías.",
+      "answer": "Batallón"
+    },
+    {
+      "text": "Empieza con B. Aparato eléctrico para batir alimentos.",
+      "answer": "Batidora"
+    },
+    {
+      "text": "Empieza con B. Varita con que el director de orquesta marca el compás.",
+      "answer": "Batuta"
+    },
+    {
+      "text": "Empieza con B. Persona que disfruta de una beca.",
+      "answer": "Becario"
+    },
+    {
+      "text": "Empieza con B. Combustible líquido que usan los automóviles.",
+      "answer": "Bencina"
+    },
+    {
+      "text": "Empieza con B. Lugar donde se vende combustible.",
+      "answer": "Bencinera"
+    },
+    {
+      "text": "Empieza con B. Digno de galardón y recompensa.",
+      "answer": "Benemérito"
+    },
+    {
+      "text": "Empieza con B. Hijo menor.",
+      "answer": "Benjamín"
+    },
+    {
+      "text": "Empieza con B. Pastel frito relleno de crema o manjar.",
+      "answer": "Berlín"
+    },
+    {
+      "text": "Empieza con B. Enojo grande y de corta duración.",
+      "answer": "Berrinche"
+    },
+    {
+      "text": "Empieza con B. Remolacha, raíz de color rojo.",
+      "answer": "Betarraga"
+    },
+    {
+      "text": "Empieza con B. Crema para dar brillo al calzado.",
+      "answer": "Betún"
+    },
+    {
+      "text": "Empieza con B. Conjunto de los libros sagrados del cristianismo.",
+      "answer": "Biblia"
+    },
+    {
+      "text": "Empieza con B. Lugar donde se guardan bicicletas.",
+      "answer": "Bicicletero"
+    },
+    {
+      "text": "Empieza con B. Recipiente grande de metal o plástico para transportar líquidos.",
+      "answer": "Bidón"
+    },
+    {
+      "text": "Empieza con B. Estado de satisfacción.",
+      "answer": "Bienestar"
+    },
+    {
+      "text": "Empieza con B. Persona que hace bien a otra.",
+      "answer": "Bienhechor"
+    },
+    {
+      "text": "Empieza con B. Billete.",
+      "answer": "Bilete"
+    },
+    {
+      "text": "Empieza con B. Que habla dos lenguas.",
+      "answer": "Bilingüe"
+    },
+    {
+      "text": "Empieza con B. Película que narra la vida de una persona real.",
+      "answer": "Biopic"
+    },
+    {
+      "text": "Empieza con B. Pastel esponjoso.",
+      "answer": "Biscocho"
+    },
+    {
+      "text": "Empieza con B. Respecto de una persona, hijo de su nieto.",
+      "answer": "Bisnieto"
+    },
+    {
+      "text": "Empieza con B. Joyas de materiales no preciosos.",
+      "answer": "Bisutería"
+    },
+    {
+      "text": "Empieza con B. Decir blasfemias contra lo sagrado.",
+      "answer": "Blasfemar"
+    },
+    {
+      "text": "Empieza con B. Acción de cortar el paso o las comunicaciones.",
+      "answer": "Bloqueo"
+    },
+    {
+      "text": "Empieza con B. Que tiene poca inteligencia.",
+      "answer": "Bobo"
+    },
+    {
+      "text": "Empieza con B. Cantidad de líquido o de humo que se toma o se echa de una vez por la boca.",
+      "answer": "Bocanada"
+    },
+    {
+      "text": "Empieza con B. Tumulto, barullo o alboroto.",
+      "answer": "Bochinche"
+    },
+    {
+      "text": "Empieza con B. Pintura de comida y objetos inanimados.",
+      "answer": "Bodegón"
+    },
+    {
+      "text": "Empieza con B. Golpe dado en la cara con la mano abierta.",
+      "answer": "Bofetada"
+    },
+    {
+      "text": "Empieza con B. Dicho de una persona, que lleva una vida desordenada y artística.",
+      "answer": "Bohemio"
+    },
+    {
+      "text": "Empieza con B. Gorra redonda y plana, sin visera.",
+      "answer": "Boina"
+    },
+    {
+      "text": "Empieza con B. Local con pistas donde se practica el juego de los bolos.",
+      "answer": "Bolera"
+    },
+    {
+      "text": "Empieza con B. Papel que prueba un pago o una compra.",
+      "answer": "Boleta"
+    },
+    {
+      "text": "Empieza con B. Publicación periódica con noticias.",
+      "answer": "Boletín"
+    },
+    {
+      "text": "Empieza con B. Aparato para sacar agua; artefacto explosivo.",
+      "answer": "Bomba"
+    },
+    {
+      "text": "Empieza con B. Ataque con bombas.",
+      "answer": "Bombardeo"
+    },
+    {
+      "text": "Empieza con B. Pieza pequeña de chocolate, a menudo rellena.",
+      "answer": "Bombón"
+    },
+    {
+      "text": "Empieza con B. De carácter sencillo y crédulo.",
+      "answer": "Bonachón"
+    },
+    {
+      "text": "Empieza con B. Adorno hecho con aguja e hilo.",
+      "answer": "Bordado"
+    },
+    {
+      "text": "Empieza con B. Adornar una tela con hilo.",
+      "answer": "Bordar"
+    },
+    {
+      "text": "Empieza con B. Borde de una acera.",
+      "answer": "Bordillo"
+    },
+    {
+      "text": "Empieza con B. Idea general de algo.",
+      "answer": "Bosquejo"
+    },
+    {
+      "text": "Empieza con B. Relativo a las plantas.",
+      "answer": "Botánico"
+    },
+    {
+      "text": "Empieza con B. Vasija de barro para refrescar el agua.",
+      "answer": "Botijo"
+    },
+    {
+      "text": "Empieza con B. Tienda donde se venden bebidas alcohólicas.",
+      "answer": "Botillería"
+    },
+    {
+      "text": "Empieza con B. Voz del toro y de otros animales salvajes.",
+      "answer": "Bramido"
+    },
+    {
+      "text": "Empieza con B. Recipiente metálico para calentar con brasas.",
+      "answer": "Brasero"
+    },
+    {
+      "text": "Empieza con B. Movimiento que se hace con los brazos al nadar.",
+      "answer": "Brazada"
+    },
+    {
+      "text": "Empieza con B. Ofrecer.",
+      "answer": "Brindar"
+    },
+    {
+      "text": "Empieza con B. Crema que ayuda a broncear la piel.",
+      "answer": "Bronceador"
+    },
+    {
+      "text": "Empieza con B. Pirata que en el siglo XVII se dedicaba al saqueo en el Caribe.",
+      "answer": "Bucanero"
+    },
+    {
+      "text": "Empieza con B. Rizo de cabello en espiral.",
+      "answer": "Bucle"
+    },
+    {
+      "text": "Empieza con B. Desván con ventana en el tejado.",
+      "answer": "Buhardilla"
+    },
+    {
+      "text": "Empieza con B. Calle ancha con un paseo central arbolado.",
+      "answer": "Bulevar"
+    },
+    {
+      "text": "Empieza con B. Ruido y animación de mucha gente reunida.",
+      "answer": "Bullicio"
+    },
+    {
+      "text": "Empieza con B. Paquete que se transporta.",
+      "answer": "Bulto"
+    },
+    {
+      "text": "Empieza con B. Arma arrojadiza que vuelve al lugar de partida.",
+      "answer": "Bumerán"
+    },
+    {
+      "text": "Empieza con B. Casa pequeña de un solo piso, para vacaciones.",
+      "answer": "Bungaló"
+    },
+    {
+      "text": "Empieza con B. Que hace burla.",
+      "answer": "Burlón"
     }
   ],
   "C": [
@@ -1891,6 +2583,402 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con C. Recolección de los frutos del campo cuando están maduros.",
       "answer": "Cosecha"
+    },
+    {
+      "text": "Empieza con C. Desfile de jinetes o carrozas.",
+      "answer": "Cabalgata"
+    },
+    {
+      "text": "Empieza con C. Local de espectáculos nocturnos con música y baile.",
+      "answer": "Cabaret"
+    },
+    {
+      "text": "Empieza con C. Parte principal o más importante de algo.",
+      "answer": "Cabecera"
+    },
+    {
+      "text": "Empieza con C. Pelo largo.",
+      "answer": "Cabellera"
+    },
+    {
+      "text": "Empieza con C. Antiguo concejo municipal.",
+      "answer": "Cabildo"
+    },
+    {
+      "text": "Empieza con C. Con la cabeza baja de tristeza.",
+      "answer": "Cabizbajo"
+    },
+    {
+      "text": "Empieza con C. Maíz tostado que se come como golosina.",
+      "answer": "Cabritas"
+    },
+    {
+      "text": "Empieza con C. Fruto seco comestible que se desarrolla bajo tierra.",
+      "answer": "Cacahuete"
+    },
+    {
+      "text": "Empieza con C. Utensilio o vasija roto o inútil.",
+      "answer": "Cachivache"
+    },
+    {
+      "text": "Empieza con C. Objeto viejo o de poco valor.",
+      "answer": "Cachureo"
+    },
+    {
+      "text": "Empieza con C. Jefe de una tribu indígena; persona con gran influencia política en una localidad.",
+      "answer": "Cacique"
+    },
+    {
+      "text": "Empieza con C. Tablado que se levanta para ejecutar a un condenado.",
+      "answer": "Cadalso"
+    },
+    {
+      "text": "Empieza con C. Establecimiento donde se sirven café y otras bebidas.",
+      "answer": "Cafetería"
+    },
+    {
+      "text": "Empieza con C. Desgracia.",
+      "answer": "Calamidad"
+    },
+    {
+      "text": "Empieza con C. Aparato que calienta el agua de una casa.",
+      "answer": "Calefón"
+    },
+    {
+      "text": "Empieza con C. Bahía pequeña donde fondean botes de pescadores.",
+      "answer": "Caleta"
+    },
+    {
+      "text": "Empieza con C. Nota que se otorga en un examen.",
+      "answer": "Calificación"
+    },
+    {
+      "text": "Empieza con C. Prenda que cubre el pie.",
+      "answer": "Calzado"
+    },
+    {
+      "text": "Empieza con C. Habitación donde se visten los deportistas o artistas.",
+      "answer": "Camarín"
+    },
+    {
+      "text": "Empieza con C. Cuarto donde se visten y arreglan los artistas.",
+      "answer": "Camerino"
+    },
+    {
+      "text": "Empieza con C. Persona que conduce un camión.",
+      "answer": "Camionero"
+    },
+    {
+      "text": "Empieza con C. Vehículo de motor para transportar mercancías.",
+      "answer": "Camioneta"
+    },
+    {
+      "text": "Empieza con C. Competencia deportiva en la que se disputa un título.",
+      "answer": "Campeonato"
+    },
+    {
+      "text": "Empieza con C. Persona ruin y despreciable.",
+      "answer": "Canalla"
+    },
+    {
+      "text": "Empieza con C. Portero de un equipo de fútbol; guardián severo.",
+      "answer": "Cancerbero"
+    },
+    {
+      "text": "Empieza con C. Terreno para practicar deportes.",
+      "answer": "Cancha"
+    },
+    {
+      "text": "Empieza con C. Funcionario que en algunos países ocupa el cargo de ministro de Exteriores.",
+      "answer": "Canciller"
+    },
+    {
+      "text": "Empieza con C. Candelero de dos o más brazos.",
+      "answer": "Candelabro"
+    },
+    {
+      "text": "Empieza con C. Muchacho que vende periódicos por la calle.",
+      "answer": "Canillita"
+    },
+    {
+      "text": "Empieza con C. Vasija grande de barro, angosta por la base, con asas.",
+      "answer": "Cántaro"
+    },
+    {
+      "text": "Empieza con C. Composición musical para una o varias voces.",
+      "answer": "Cantata"
+    },
+    {
+      "text": "Empieza con C. Persona que dirige a un grupo de trabajadores.",
+      "answer": "Capataz"
+    },
+    {
+      "text": "Empieza con C. Iglesia pequeña o parte de una iglesia con altar.",
+      "answer": "Capilla"
+    },
+    {
+      "text": "Empieza con C. Deseo repentino.",
+      "answer": "Capricho"
+    },
+    {
+      "text": "Empieza con C. Policía uniformado de Chile.",
+      "answer": "Carabinero"
+    },
+    {
+      "text": "Empieza con C. Interjección que denota extrañeza o disgusto.",
+      "answer": "Caramba"
+    },
+    {
+      "text": "Empieza con C. Cubierta o portada de un libro, disco o película.",
+      "answer": "Carátula"
+    },
+    {
+      "text": "Empieza con C. Aparato para recargar baterías.",
+      "answer": "Cargador"
+    },
+    {
+      "text": "Empieza con C. Dibujo que exagera los rasgos de una persona.",
+      "answer": "Caricatura"
+    },
+    {
+      "text": "Empieza con C. De color rojo muy vivo.",
+      "answer": "Carmesí"
+    },
+    {
+      "text": "Empieza con C. Documento de identidad.",
+      "answer": "Carnet"
+    },
+    {
+      "text": "Empieza con C. Bolso de mano; ministerio.",
+      "answer": "Cartera"
+    },
+    {
+      "text": "Empieza con C. Arte de trazar mapas geográficos.",
+      "answer": "Cartografía"
+    },
+    {
+      "text": "Empieza con C. Bola de metal hueca con pedacitos de hierro dentro que suena al agitarse.",
+      "answer": "Cascabel"
+    },
+    {
+      "text": "Empieza con C. Conjunto de casas en el campo.",
+      "answer": "Caserío"
+    },
+    {
+      "text": "Empieza con C. Cinta magnética para grabar sonidos, guardada en una cajita.",
+      "answer": "Casete"
+    },
+    {
+      "text": "Empieza con C. Selección de actores para una película.",
+      "answer": "Casting"
+    },
+    {
+      "text": "Empieza con C. Gran catástrofe producida por un fenómeno natural.",
+      "answer": "Cataclismo"
+    },
+    {
+      "text": "Empieza con C. Máquina antigua de guerra para lanzar piedras.",
+      "answer": "Catapulta"
+    },
+    {
+      "text": "Empieza con C. Iglesia principal de una diócesis.",
+      "answer": "Catedral"
+    },
+    {
+      "text": "Empieza con C. Estado de la persona privada de libertad.",
+      "answer": "Cautiverio"
+    },
+    {
+      "text": "Empieza con C. Planta de bulbo pequeño que se come tierna.",
+      "answer": "Cebolleta"
+    },
+    {
+      "text": "Empieza con C. Documento que sirve para identificarse.",
+      "answer": "Cédula"
+    },
+    {
+      "text": "Empieza con C. Personaje de un cuento que logra casarse con un príncipe.",
+      "answer": "Cenicienta"
+    },
+    {
+      "text": "Empieza con C. Cortar los extremos de algo.",
+      "answer": "Cercenar"
+    },
+    {
+      "text": "Empieza con C. Mecanismo que se fija en puertas y cofres para cerrarlos con llave.",
+      "answer": "Cerradura"
+    },
+    {
+      "text": "Empieza con C. Elevación de terreno menor que una montaña.",
+      "answer": "Cerro"
+    },
+    {
+      "text": "Empieza con C. Vara que usan los reyes como símbolo de mando.",
+      "answer": "Cetro"
+    },
+    {
+      "text": "Empieza con C. Terreno pequeño de cultivo.",
+      "answer": "Chacra"
+    },
+    {
+      "text": "Empieza con C. Azúcar sin refinar.",
+      "answer": "Chancaca"
+    },
+    {
+      "text": "Empieza con C. Cerdo.",
+      "answer": "Chancho"
+    },
+    {
+      "text": "Empieza con C. Guiso de carne seca, papas y zapallo.",
+      "answer": "Charquicán"
+    },
+    {
+      "text": "Empieza con C. Mechón de pelo que cae sobre la frente.",
+      "answer": "Chasquilla"
+    },
+    {
+      "text": "Empieza con C. Vaina tierna de la judía verde.",
+      "answer": "Chaucha"
+    },
+    {
+      "text": "Empieza con C. Bebida alcohólica hecha de maíz o uva fermentados.",
+      "answer": "Chicha"
+    },
+    {
+      "text": "Empieza con C. Partícula incandescente.",
+      "answer": "Chispa"
+    },
+    {
+      "text": "Empieza con C. Mazorca tierna de maíz.",
+      "answer": "Choclo"
+    },
+    {
+      "text": "Empieza con C. Cerrarse totalmente una herida.",
+      "answer": "Cicatrizar"
+    },
+    {
+      "text": "Empieza con C. Gigante con un solo ojo en la frente, en la mitología griega.",
+      "answer": "Cíclope"
+    },
+    {
+      "text": "Empieza con C. Punto más alto.",
+      "answer": "Cima"
+    },
+    {
+      "text": "Empieza con C. Persona que se dedica a la creación de películas.",
+      "answer": "Cineasta"
+    },
+    {
+      "text": "Empieza con C. Persona aficionada al cine.",
+      "answer": "Cinéfilo"
+    },
+    {
+      "text": "Empieza con C. Utensilio del cine que marca el comienzo de cada toma.",
+      "answer": "Claqueta"
+    },
+    {
+      "text": "Empieza con C. Poner fin a la actividad de un lugar.",
+      "answer": "Clausurar"
+    },
+    {
+      "text": "Empieza con C. Que no tiene valor para afrontar situaciones peligrosas.",
+      "answer": "Cobarde"
+    },
+    {
+      "text": "Empieza con C. Sitio cubierto toscamente para protegerse de la lluvia.",
+      "answer": "Cobertizo"
+    },
+    {
+      "text": "Empieza con C. Cobija de cama.",
+      "answer": "Cobertor"
+    },
+    {
+      "text": "Empieza con C. Alga marina comestible de las costas de Chile.",
+      "answer": "Cochayuyo"
+    },
+    {
+      "text": "Empieza con C. Lugar donde se sirve comida casera.",
+      "answer": "Cocinería"
+    },
+    {
+      "text": "Empieza con C. Persona que cocina por oficio.",
+      "answer": "Cocinero"
+    },
+    {
+      "text": "Empieza con C. Caja resistente para guardar objetos de valor.",
+      "answer": "Cofre"
+    },
+    {
+      "text": "Empieza con C. Comida ligera; almuerzo que se lleva al trabajo.",
+      "answer": "Colación"
+    },
+    {
+      "text": "Empieza con C. Utensilio para separar líquidos de sólidos.",
+      "answer": "Colador"
+    },
+    {
+      "text": "Empieza con C. Taxi que recorre una ruta fija con varios pasajeros.",
+      "answer": "Colectivo"
+    },
+    {
+      "text": "Empieza con C. Oficina de la policía.",
+      "answer": "Comisaría"
+    },
+    {
+      "text": "Empieza con C. Dulce de fruta cocida con azúcar.",
+      "answer": "Compota"
+    },
+    {
+      "text": "Empieza con C. Que provoca emoción.",
+      "answer": "Conmovedor"
+    },
+    {
+      "text": "Empieza con C. Representante de un país en una ciudad extranjera.",
+      "answer": "Cónsul"
+    },
+    {
+      "text": "Empieza con C. Persona que introduce mercancías sin pagar los derechos de aduana.",
+      "answer": "Contrabandista"
+    },
+    {
+      "text": "Empieza con C. Que sucede todos los días.",
+      "answer": "Cotidiano"
+    },
+    {
+      "text": "Empieza con C. Aporte que hace un trabajador a su sistema de pensiones o salud.",
+      "answer": "Cotización"
+    },
+    {
+      "text": "Empieza con C. Relato de hechos por orden cronológico.",
+      "answer": "Crónica"
+    },
+    {
+      "text": "Empieza con C. Viaje turístico por mar en un barco.",
+      "answer": "Crucero"
+    },
+    {
+      "text": "Empieza con C. Expedición militar medieval para recuperar los Santos Lugares.",
+      "answer": "Cruzada"
+    },
+    {
+      "text": "Empieza con C. Grupo de personas que trabajan juntas.",
+      "answer": "Cuadrilla"
+    },
+    {
+      "text": "Empieza con C. Composición musical para cuatro voces o instrumentos.",
+      "answer": "Cuarteto"
+    },
+    {
+      "text": "Empieza con C. Baile nacional de Chile.",
+      "answer": "Cueca"
+    },
+    {
+      "text": "Empieza con C. Oruga, larva de la mariposa.",
+      "answer": "Cuncuna"
+    },
+    {
+      "text": "Empieza con C. Plato típico de Chiloé con mariscos, carne y papas cocidos bajo tierra.",
+      "answer": "Curanto"
     }
   ],
   "D": [
@@ -2497,6 +3585,358 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con D. Persona que amansa y entrena animales salvajes.",
       "answer": "Domador"
+    },
+    {
+      "text": "Empieza con D. Piezas cúbicas con puntos que se usan en juegos de azar.",
+      "answer": "Dados"
+    },
+    {
+      "text": "Empieza con D. Persona que no distingue ciertos colores.",
+      "answer": "Daltónico"
+    },
+    {
+      "text": "Empieza con D. Persona que ha sufrido grave daño en una catástrofe.",
+      "answer": "Damnificado"
+    },
+    {
+      "text": "Empieza con D. Que causa daño.",
+      "answer": "Dañino"
+    },
+    {
+      "text": "Empieza con D. Desastre, fracaso estrepitoso.",
+      "answer": "Debacle"
+    },
+    {
+      "text": "Empieza con D. Obligación que alguien tiene de hacer algo.",
+      "answer": "Deber"
+    },
+    {
+      "text": "Empieza con D. Conjunto de diez normas o principios.",
+      "answer": "Decálogo"
+    },
+    {
+      "text": "Empieza con D. Estrofa de diez versos octosílabos.",
+      "answer": "Décima"
+    },
+    {
+      "text": "Empieza con D. Recitar con entonación.",
+      "answer": "Declamar"
+    },
+    {
+      "text": "Empieza con D. Acción de manifestar algo.",
+      "answer": "Declaración"
+    },
+    {
+      "text": "Empieza con D. Conjunto de objetos con que se ambienta un escenario.",
+      "answer": "Decorado"
+    },
+    {
+      "text": "Empieza con D. Decisión de una autoridad.",
+      "answer": "Decreto"
+    },
+    {
+      "text": "Empieza con D. Razonamiento que va de lo general a lo particular.",
+      "answer": "Deducción"
+    },
+    {
+      "text": "Empieza con D. Muerte de una persona.",
+      "answer": "Defunción"
+    },
+    {
+      "text": "Empieza con D. Quitar categoría.",
+      "answer": "Degradar"
+    },
+    {
+      "text": "Empieza con D. Prueba de comidas o bebidas.",
+      "answer": "Degustación"
+    },
+    {
+      "text": "Empieza con D. Tierra generalmente cercada y destinada a pasto.",
+      "answer": "Dehesa"
+    },
+    {
+      "text": "Empieza con D. Parte anterior de algo.",
+      "answer": "Delantera"
+    },
+    {
+      "text": "Empieza con D. Revelar un delito a la autoridad.",
+      "answer": "Delatar"
+    },
+    {
+      "text": "Empieza con D. Cargo de delegado.",
+      "answer": "Delegación"
+    },
+    {
+      "text": "Empieza con D. Placer del ánimo.",
+      "answer": "Deleite"
+    },
+    {
+      "text": "Empieza con D. Considerar con detenimiento una decisión antes de tomarla.",
+      "answer": "Deliberar"
+    },
+    {
+      "text": "Empieza con D. Persona que comete un delito.",
+      "answer": "Delincuente"
+    },
+    {
+      "text": "Empieza con D. Locura; pérdida de las facultades mentales.",
+      "answer": "Demencia"
+    },
+    {
+      "text": "Empieza con D. Estudio estadístico de las poblaciones humanas.",
+      "answer": "Demografía"
+    },
+    {
+      "text": "Empieza con D. Retraso.",
+      "answer": "Demora"
+    },
+    {
+      "text": "Empieza con D. Probar algo con razones.",
+      "answer": "Demostrar"
+    },
+    {
+      "text": "Empieza con D. Aviso que se da a la autoridad de un delito.",
+      "answer": "Denuncia"
+    },
+    {
+      "text": "Empieza con D. Dar aviso de un delito.",
+      "answer": "Denunciar"
+    },
+    {
+      "text": "Empieza con D. Cada una de las partes en que se divide un edificio.",
+      "answer": "Departamento"
+    },
+    {
+      "text": "Empieza con D. Persona que practica deporte.",
+      "answer": "Deportista"
+    },
+    {
+      "text": "Empieza con D. Malgastar.",
+      "answer": "Derrochar"
+    },
+    {
+      "text": "Empieza con D. Falta de respeto hacia una autoridad.",
+      "answer": "Desacato"
+    },
+    {
+      "text": "Empieza con D. Conducto por donde se evacúa el agua.",
+      "answer": "Desagüe"
+    },
+    {
+      "text": "Empieza con D. Disgusto o inquietud interior.",
+      "answer": "Desazón"
+    },
+    {
+      "text": "Empieza con D. Salirse de los bordes.",
+      "answer": "Desbordar"
+    },
+    {
+      "text": "Empieza con D. Absurdo, disparatado.",
+      "answer": "Descabellado"
+    },
+    {
+      "text": "Empieza con D. Desorden.",
+      "answer": "Desconcierto"
+    },
+    {
+      "text": "Empieza con D. Desgracia o mala suerte.",
+      "answer": "Desdicha"
+    },
+    {
+      "text": "Empieza con D. Situación de quien carece de trabajo.",
+      "answer": "Desempleo"
+    },
+    {
+      "text": "Empieza con D. Paso estrecho entre montañas.",
+      "answer": "Desfiladero"
+    },
+    {
+      "text": "Empieza con D. Romper algo tirando de ello.",
+      "answer": "Desgarrar"
+    },
+    {
+      "text": "Empieza con D. Negligencia, falta de cuidado.",
+      "answer": "Desidia"
+    },
+    {
+      "text": "Empieza con D. Oficina o habitación de trabajo.",
+      "answer": "Despacho"
+    },
+    {
+      "text": "Empieza con D. Desenvoltura al hablar o actuar.",
+      "answer": "Desparpajo"
+    },
+    {
+      "text": "Empieza con D. Decir adiós.",
+      "answer": "Despedirse"
+    },
+    {
+      "text": "Empieza con D. Salida de un avión del suelo.",
+      "answer": "Despegue"
+    },
+    {
+      "text": "Empieza con D. Dejar de dormir.",
+      "answer": "Despertar"
+    },
+    {
+      "text": "Empieza con D. Gasto excesivo y sin sentido.",
+      "answer": "Despilfarro"
+    },
+    {
+      "text": "Empieza con D. Trabajo que se paga por la tarea hecha, no por el tiempo.",
+      "answer": "Destajo"
+    },
+    {
+      "text": "Empieza con D. Habilidad con que se hace algo.",
+      "answer": "Destreza"
+    },
+    {
+      "text": "Empieza con D. Privación o interrupción del sueño.",
+      "answer": "Desvelo"
+    },
+    {
+      "text": "Empieza con D. Parte pequeña de algo.",
+      "answer": "Detalle"
+    },
+    {
+      "text": "Empieza con D. Explosión con ruido fuerte.",
+      "answer": "Detonación"
+    },
+    {
+      "text": "Empieza con D. Obligación de pagar algo a alguien.",
+      "answer": "Deuda"
+    },
+    {
+      "text": "Empieza con D. Dedicado a obras de piedad.",
+      "answer": "Devoto"
+    },
+    {
+      "text": "Empieza con D. Instrumento que sirve para afinar.",
+      "answer": "Diapasón"
+    },
+    {
+      "text": "Empieza con D. Trazar figuras con lápiz.",
+      "answer": "Dibujar"
+    },
+    {
+      "text": "Empieza con D. Manera de pronunciar.",
+      "answer": "Dicción"
+    },
+    {
+      "text": "Empieza con D. Régimen político que concentra todo el poder en una persona.",
+      "answer": "Dictadura"
+    },
+    {
+      "text": "Empieza con D. Fiesta nacional chilena del 18 de septiembre.",
+      "answer": "Dieciocho"
+    },
+    {
+      "text": "Empieza con D. Proceso de convertir alimentos en nutrientes.",
+      "answer": "Digestión"
+    },
+    {
+      "text": "Empieza con D. Aumentar el volumen de algo.",
+      "answer": "Dilatar"
+    },
+    {
+      "text": "Empieza con D. Disolver en un líquido.",
+      "answer": "Diluir"
+    },
+    {
+      "text": "Empieza con D. Explosivo inventado por Alfred Nobel.",
+      "answer": "Dinamita"
+    },
+    {
+      "text": "Empieza con D. Mujer que dirige una película, una orquesta o una empresa.",
+      "answer": "Directora"
+    },
+    {
+      "text": "Empieza con D. Persona que dirige un grupo.",
+      "answer": "Dirigente"
+    },
+    {
+      "text": "Empieza con D. Globo grande que se puede conducir.",
+      "answer": "Dirigible"
+    },
+    {
+      "text": "Empieza con D. Condición que limita alguna capacidad.",
+      "answer": "Discapacidad"
+    },
+    {
+      "text": "Empieza con D. Local donde se baila con música grabada.",
+      "answer": "Discoteca"
+    },
+    {
+      "text": "Empieza con D. Razón que se da para excusar una falta.",
+      "answer": "Disculpa"
+    },
+    {
+      "text": "Empieza con D. Hecho o dicho fuera de razón.",
+      "answer": "Disparate"
+    },
+    {
+      "text": "Empieza con D. Representación ficticia de una sociedad futura indeseable.",
+      "answer": "Distopía"
+    },
+    {
+      "text": "Empieza con D. Que no presta atención.",
+      "answer": "Distraído"
+    },
+    {
+      "text": "Empieza con D. Persona que reparte mercancías.",
+      "answer": "Distribuidor"
+    },
+    {
+      "text": "Empieza con D. Empresa que reparte películas a las salas de cine.",
+      "answer": "Distribuidora"
+    },
+    {
+      "text": "Empieza con D. Que entretiene.",
+      "answer": "Divertido"
+    },
+    {
+      "text": "Empieza con D. Cuota que se paga por un crédito hipotecario.",
+      "answer": "Dividendo"
+    },
+    {
+      "text": "Empieza con D. Moneda extranjera.",
+      "answer": "Divisa"
+    },
+    {
+      "text": "Empieza con D. Plegar algo.",
+      "answer": "Doblar"
+    },
+    {
+      "text": "Empieza con D. Persona que enseña.",
+      "answer": "Docente"
+    },
+    {
+      "text": "Empieza con D. Sistema de reducción de ruido y sonido envolvente en el cine.",
+      "answer": "Dolby"
+    },
+    {
+      "text": "Empieza con D. Poder sobre algo.",
+      "answer": "Dominio"
+    },
+    {
+      "text": "Empieza con D. Dar en dosis.",
+      "answer": "Dosificar"
+    },
+    {
+      "text": "Empieza con D. Persona que sustituye al actor en escenas peligrosas.",
+      "answer": "Double"
+    },
+    {
+      "text": "Empieza con D. Relativo al drama.",
+      "answer": "Dramático"
+    },
+    {
+      "text": "Empieza con D. Tienda de dulces.",
+      "answer": "Dulcería"
+    },
+    {
+      "text": "Empieza con D. Árbol cuyo fruto es el durazno.",
+      "answer": "Duraznero"
     }
   ],
   "E": [
@@ -3103,6 +4543,362 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con E. Pieza donde el jinete apoya el pie al montar a caballo.",
       "answer": "Estribo"
+    },
+    {
+      "text": "Empieza con E. Hervor, movimiento de un líquido al llegar a cierta temperatura.",
+      "answer": "Ebullición"
+    },
+    {
+      "text": "Empieza con E. Técnica médica que obtiene imágenes del interior del cuerpo mediante ultrasonidos.",
+      "answer": "Ecografía"
+    },
+    {
+      "text": "Empieza con E. Obra de construcción.",
+      "answer": "Edificación"
+    },
+    {
+      "text": "Empieza con E. Cobertor relleno de plumas o fibra que se pone sobre la cama.",
+      "answer": "Edredón"
+    },
+    {
+      "text": "Empieza con E. Capacidad de lograr un efecto.",
+      "answer": "Eficacia"
+    },
+    {
+      "text": "Empieza con E. Imagen o representación de una persona.",
+      "answer": "Efigie"
+    },
+    {
+      "text": "Empieza con E. Caso que sirve de modelo.",
+      "answer": "Ejemplo"
+    },
+    {
+      "text": "Empieza con E. Que recobra su forma al soltarse.",
+      "answer": "Elástico"
+    },
+    {
+      "text": "Empieza con E. Acción de escoger.",
+      "answer": "Elección"
+    },
+    {
+      "text": "Empieza con E. Persona que instala o repara equipos eléctricos.",
+      "answer": "Electricista"
+    },
+    {
+      "text": "Empieza con E. Aparato eléctrico de uso doméstico.",
+      "answer": "Electrodoméstico"
+    },
+    {
+      "text": "Empieza con E. Omisión de elementos en una frase; en cine, salto en el tiempo del relato.",
+      "answer": "Elipsis"
+    },
+    {
+      "text": "Empieza con E. Liberar de una autoridad o servidumbre.",
+      "answer": "Emancipar"
+    },
+    {
+      "text": "Empieza con E. Lugar artificial donde se almacenan las aguas de un río.",
+      "answer": "Embalse"
+    },
+    {
+      "text": "Empieza con E. Barco.",
+      "answer": "Embarcación"
+    },
+    {
+      "text": "Empieza con E. Engañar a alguien aprovechándose de su ingenuidad.",
+      "answer": "Embaucar"
+    },
+    {
+      "text": "Empieza con E. Lanzarse con ímpetu contra algo o alguien.",
+      "answer": "Embestir"
+    },
+    {
+      "text": "Empieza con E. Congestión de vehículos que impide circular.",
+      "answer": "Embotellamiento"
+    },
+    {
+      "text": "Empieza con E. Pedal que desconecta el motor de las ruedas.",
+      "answer": "Embrague"
+    },
+    {
+      "text": "Empieza con E. Situación imprevista y grave.",
+      "answer": "Emergencia"
+    },
+    {
+      "text": "Empieza con E. Estación que transmite programas de radio o televisión.",
+      "answer": "Emisora"
+    },
+    {
+      "text": "Empieza con E. Demasiado dulce o meloso.",
+      "answer": "Empalagoso"
+    },
+    {
+      "text": "Empieza con E. Unión de dos cosas por sus extremos.",
+      "answer": "Empalme"
+    },
+    {
+      "text": "Empieza con E. Envase o embalaje.",
+      "answer": "Empaque"
+    },
+    {
+      "text": "Empieza con E. Persona que da trabajo a otra a cambio de un sueldo.",
+      "answer": "Empleador"
+    },
+    {
+      "text": "Empieza con E. Comenzar una obra.",
+      "answer": "Emprender"
+    },
+    {
+      "text": "Empieza con E. Asir algo por el puño o el mango.",
+      "answer": "Empuñar"
+    },
+    {
+      "text": "Empieza con E. Tejido calado que adorna prendas.",
+      "answer": "Encaje"
+    },
+    {
+      "text": "Empieza con E. Persona responsable de algo.",
+      "answer": "Encargado"
+    },
+    {
+      "text": "Empieza con E. Tortilla de maíz rellena.",
+      "answer": "Enchilada"
+    },
+    {
+      "text": "Empieza con E. Territorio incluido en otro de distinto carácter.",
+      "answer": "Enclave"
+    },
+    {
+      "text": "Empieza con E. Reunión de personas.",
+      "answer": "Encuentro"
+    },
+    {
+      "text": "Empieza con E. Conjunto de preguntas hechas a muchas personas para conocer una opinión.",
+      "answer": "Encuesta"
+    },
+    {
+      "text": "Empieza con E. Débil, de poca resistencia.",
+      "answer": "Endeble"
+    },
+    {
+      "text": "Empieza con E. Producto que da sabor dulce.",
+      "answer": "Endulzante"
+    },
+    {
+      "text": "Empieza con E. Local para atender a enfermos o heridos.",
+      "answer": "Enfermería"
+    },
+    {
+      "text": "Empieza con E. Persona que cuida a los enfermos.",
+      "answer": "Enfermero"
+    },
+    {
+      "text": "Empieza con E. Poner frío.",
+      "answer": "Enfriar"
+    },
+    {
+      "text": "Empieza con E. Conjunto de piezas dentadas que encajan entre sí para transmitir movimiento.",
+      "answer": "Engranaje"
+    },
+    {
+      "text": "Empieza con E. Pasta de harina para pegar papel.",
+      "answer": "Engrudo"
+    },
+    {
+      "text": "Empieza con E. Pasar el hilo por el ojo de una aguja.",
+      "answer": "Enhebrar"
+    },
+    {
+      "text": "Empieza con E. Someter una cuestión a examen o juicio.",
+      "answer": "Enjuiciar"
+    },
+    {
+      "text": "Empieza con E. Corrección de un error o de un texto legal.",
+      "answer": "Enmienda"
+    },
+    {
+      "text": "Empieza con E. Introducir algo girándolo.",
+      "answer": "Enroscar"
+    },
+    {
+      "text": "Empieza con E. Recipiente para servir ensaladas.",
+      "answer": "Ensaladera"
+    },
+    {
+      "text": "Empieza con E. Entrada de mar en la tierra, menor que una bahía.",
+      "answer": "Ensenada"
+    },
+    {
+      "text": "Empieza con E. Muy querido.",
+      "answer": "Entrañable"
+    },
+    {
+      "text": "Empieza con E. Preparación para una competición.",
+      "answer": "Entrenamiento"
+    },
+    {
+      "text": "Empieza con E. Diversión.",
+      "answer": "Entretención"
+    },
+    {
+      "text": "Empieza con E. Digno de envidia.",
+      "answer": "Envidiable"
+    },
+    {
+      "text": "Empieza con E. Cubrir algo con papel o tela.",
+      "answer": "Envolver"
+    },
+    {
+      "text": "Empieza con E. Género literario que narra hazañas heroicas.",
+      "answer": "Épica"
+    },
+    {
+      "text": "Empieza con E. Punto de la superficie terrestre sobre el foco de un terremoto.",
+      "answer": "Epicentro"
+    },
+    {
+      "text": "Empieza con E. Poema extenso que narra las hazañas de un héroe.",
+      "answer": "Epopeya"
+    },
+    {
+      "text": "Empieza con E. Disposición del ánimo que da a cada cual lo que merece.",
+      "answer": "Equidad"
+    },
+    {
+      "text": "Empieza con E. Construir o levantar un monumento o edificio.",
+      "answer": "Erigir"
+    },
+    {
+      "text": "Empieza con E. Que va de un lugar a otro sin tener asiento fijo.",
+      "answer": "Errante"
+    },
+    {
+      "text": "Empieza con E. Cada peldaño de una escalera.",
+      "answer": "Escalón"
+    },
+    {
+      "text": "Empieza con E. Espacio de una tienda donde se exhiben productos al público.",
+      "answer": "Escaparate"
+    },
+    {
+      "text": "Empieza con E. Yeso cocido que se usa para inmovilizar un hueso roto.",
+      "answer": "Escayola"
+    },
+    {
+      "text": "Empieza con E. Arte de diseñar los decorados de una obra de teatro o una película.",
+      "answer": "Escenografía"
+    },
+    {
+      "text": "Empieza con E. Que va a la escuela.",
+      "answer": "Escolar"
+    },
+    {
+      "text": "Empieza con E. Ocultar algo.",
+      "answer": "Esconder"
+    },
+    {
+      "text": "Empieza con E. Documento notarial de compraventa.",
+      "answer": "Escritura"
+    },
+    {
+      "text": "Empieza con E. Duda que inquieta la conciencia.",
+      "answer": "Escrúpulo"
+    },
+    {
+      "text": "Empieza con E. Instrumento de dibujo en forma de triángulo rectángulo.",
+      "answer": "Escuadra"
+    },
+    {
+      "text": "Empieza con E. Arte de manejar la espada y otras armas blancas.",
+      "answer": "Esgrima"
+    },
+    {
+      "text": "Empieza con E. Barniz para las uñas.",
+      "answer": "Esmalte"
+    },
+    {
+      "text": "Empieza con E. Tira adhesiva que se usa para sujetar vendajes.",
+      "answer": "Esparadrapo"
+    },
+    {
+      "text": "Empieza con E. Persona que presencia un espectáculo.",
+      "answer": "Espectador"
+    },
+    {
+      "text": "Empieza con E. Vino con burbujas.",
+      "answer": "Espumante"
+    },
+    {
+      "text": "Empieza con E. Aviso de la muerte de una persona, publicado en prensa.",
+      "answer": "Esquela"
+    },
+    {
+      "text": "Empieza con E. Lugar destinado a dejar vehículos.",
+      "answer": "Estacionamiento"
+    },
+    {
+      "text": "Empieza con E. Insignia o bandera de una corporación.",
+      "answer": "Estandarte"
+    },
+    {
+      "text": "Empieza con E. Depósito de agua.",
+      "answer": "Estanque"
+    },
+    {
+      "text": "Empieza con E. Mueble con baldas para colocar libros u objetos.",
+      "answer": "Estantería"
+    },
+    {
+      "text": "Empieza con E. Brazo de mar o arroyo de poco caudal.",
+      "answer": "Estero"
+    },
+    {
+      "text": "Empieza con E. Ardid de guerra; astucia para lograr un fin.",
+      "answer": "Estratagema"
+    },
+    {
+      "text": "Empieza con E. Hacer uso de algo por primera vez, como una película.",
+      "answer": "Estrenar"
+    },
+    {
+      "text": "Empieza con E. Verso o conjunto de versos que se repite en una canción.",
+      "answer": "Estribillo"
+    },
+    {
+      "text": "Empieza con E. Caja o funda para guardar objetos.",
+      "answer": "Estuche"
+    },
+    {
+      "text": "Empieza con E. Acontecimiento importante.",
+      "answer": "Evento"
+    },
+    {
+      "text": "Empieza con E. Traer algo a la memoria.",
+      "answer": "Evocar"
+    },
+    {
+      "text": "Empieza con E. Hoyo hecho en la tierra, por ejemplo en busca de restos arqueológicos.",
+      "answer": "Excavación"
+    },
+    {
+      "text": "Empieza con E. Sobrante, que excede lo necesario.",
+      "answer": "Excedente"
+    },
+    {
+      "text": "Empieza con E. Persona expulsada de su patria.",
+      "answer": "Exiliado"
+    },
+    {
+      "text": "Empieza con E. Espacio de terreno llano.",
+      "answer": "Explanada"
+    },
+    {
+      "text": "Empieza con E. Superficie o longitud de algo.",
+      "answer": "Extensión"
+    },
+    {
+      "text": "Empieza con E. Figurante que aparece en escenas de multitudes en el cine.",
+      "answer": "Extra"
     }
   ],
   "F": [
@@ -3709,6 +5505,310 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con F. Desinfectar un lugar con humo o gases para eliminar plagas.",
       "answer": "Fumigar"
+    },
+    {
+      "text": "Empieza con F. Persona que fabrica productos.",
+      "answer": "Fabricante"
+    },
+    {
+      "text": "Empieza con F. Autor de fábulas.",
+      "answer": "Fabulista"
+    },
+    {
+      "text": "Empieza con F. Extraordinario.",
+      "answer": "Fabuloso"
+    },
+    {
+      "text": "Empieza con F. Aspecto de algo.",
+      "answer": "Faceta"
+    },
+    {
+      "text": "Empieza con F. Cada sección de una universidad.",
+      "answer": "Facultad"
+    },
+    {
+      "text": "Empieza con F. Haz o atado de cosas largas y planas, como billetes.",
+      "answer": "Fajo"
+    },
+    {
+      "text": "Empieza con F. Cada uno de los huesos de los dedos.",
+      "answer": "Falange"
+    },
+    {
+      "text": "Empieza con F. Morir.",
+      "answer": "Fallecer"
+    },
+    {
+      "text": "Empieza con F. Voz más aguda que la natural.",
+      "answer": "Falsete"
+    },
+    {
+      "text": "Empieza con F. Hacer algo falso.",
+      "answer": "Falsificar"
+    },
+    {
+      "text": "Empieza con F. Que tiene mucha hambre.",
+      "answer": "Famélico"
+    },
+    {
+      "text": "Empieza con F. Pariente.",
+      "answer": "Familiar"
+    },
+    {
+      "text": "Empieza con F. Apasionamiento excesivo por una causa.",
+      "answer": "Fanatismo"
+    },
+    {
+      "text": "Empieza con F. Muñeco que se mueve con hilos; persona grotesca.",
+      "answer": "Fantoche"
+    },
+    {
+      "text": "Empieza con F. Revista de aficionados, de pequeña tirada.",
+      "answer": "Fanzine"
+    },
+    {
+      "text": "Empieza con F. Profesión y mundo de los actores y artistas.",
+      "answer": "Farándula"
+    },
+    {
+      "text": "Empieza con F. Paquete grande y apretado de mercancías.",
+      "answer": "Fardo"
+    },
+    {
+      "text": "Empieza con F. Hipócrita; miembro de una antigua secta judía.",
+      "answer": "Fariseo"
+    },
+    {
+      "text": "Empieza con F. Profesional que prepara y vende medicamentos.",
+      "answer": "Farmacéutico"
+    },
+    {
+      "text": "Empieza con F. Cada una de las entregas en que se publica una obra por partes.",
+      "answer": "Fascículo"
+    },
+    {
+      "text": "Empieza con F. Destino adverso.",
+      "answer": "Fatalidad"
+    },
+    {
+      "text": "Empieza con F. Que favorece.",
+      "answer": "Favorable"
+    },
+    {
+      "text": "Empieza con F. Unión de la célula masculina con la femenina para formar un nuevo ser.",
+      "answer": "Fecundación"
+    },
+    {
+      "text": "Empieza con F. Expresión de enhorabuena.",
+      "answer": "Felicitación"
+    },
+    {
+      "text": "Empieza con F. Hecho que se manifiesta y puede ser observado.",
+      "answer": "Fenómeno"
+    },
+    {
+      "text": "Empieza con F. Día festivo en que no se trabaja.",
+      "answer": "Feriado"
+    },
+    {
+      "text": "Empieza con F. Tienda donde se venden herramientas y artículos de metal.",
+      "answer": "Ferretería"
+    },
+    {
+      "text": "Empieza con F. Camino con carriles por donde circulan trenes.",
+      "answer": "Ferrocarril"
+    },
+    {
+      "text": "Empieza con F. Que produce mucho.",
+      "answer": "Fértil"
+    },
+    {
+      "text": "Empieza con F. Que tiene o muestra fervor.",
+      "answer": "Ferviente"
+    },
+    {
+      "text": "Empieza con F. Celo ardiente hacia las cosas de religión o hacia alguien.",
+      "answer": "Fervor"
+    },
+    {
+      "text": "Empieza con F. Celebrar con fiestas.",
+      "answer": "Festejar"
+    },
+    {
+      "text": "Empieza con F. Día en que se celebra algo.",
+      "answer": "Festividad"
+    },
+    {
+      "text": "Empieza con F. Recipiente para llevar comida.",
+      "answer": "Fiambrera"
+    },
+    {
+      "text": "Empieza con F. Garantía de pago o de cumplimiento de una obligación.",
+      "answer": "Fianza"
+    },
+    {
+      "text": "Empieza con F. Pieza que se usa para juegos o para anotar datos.",
+      "answer": "Ficha"
+    },
+    {
+      "text": "Empieza con F. Caja con fichas ordenadas.",
+      "answer": "Fichero"
+    },
+    {
+      "text": "Empieza con F. Persona que aparece en una escena sin papel hablado.",
+      "answer": "Figurante"
+    },
+    {
+      "text": "Empieza con F. Acción de grabar una película.",
+      "answer": "Filmación"
+    },
+    {
+      "text": "Empieza con F. Lugar donde se conservan y proyectan películas.",
+      "answer": "Filmoteca"
+    },
+    {
+      "text": "Empieza con F. Material poroso que retiene impurezas.",
+      "answer": "Filtro"
+    },
+    {
+      "text": "Empieza con F. Persona o equipo que llega a la final de una competición.",
+      "answer": "Finalista"
+    },
+    {
+      "text": "Empieza con F. Documento que da por terminado un contrato de trabajo.",
+      "answer": "Finiquito"
+    },
+    {
+      "text": "Empieza con F. Oficina del fiscal.",
+      "answer": "Fiscalía"
+    },
+    {
+      "text": "Empieza con F. Profesional que trata lesiones con técnicas físicas.",
+      "answer": "Fisioterapeuta"
+    },
+    {
+      "text": "Empieza con F. Aspecto particular del rostro de una persona.",
+      "answer": "Fisonomía"
+    },
+    {
+      "text": "Empieza con F. Que se está ejecutando actualmente; evidente.",
+      "answer": "Flagrante"
+    },
+    {
+      "text": "Empieza con F. Transporte de mercancías.",
+      "answer": "Flete"
+    },
+    {
+      "text": "Empieza con F. Capacidad de doblarse con facilidad.",
+      "answer": "Flexibilidad"
+    },
+    {
+      "text": "Empieza con F. Coquetear.",
+      "answer": "Flirtear"
+    },
+    {
+      "text": "Empieza con F. Dar flores.",
+      "answer": "Florecer"
+    },
+    {
+      "text": "Empieza con F. Correr un líquido.",
+      "answer": "Fluir"
+    },
+    {
+      "text": "Empieza con F. Tubo que emite luz por la acción de una corriente eléctrica.",
+      "answer": "Fluorescente"
+    },
+    {
+      "text": "Empieza con F. Lugar donde se enciende fuego para cocinar.",
+      "answer": "Fogón"
+    },
+    {
+      "text": "Empieza con F. Conjunto de hojas de los árboles.",
+      "answer": "Follaje"
+    },
+    {
+      "text": "Empieza con F. Impreso de pocas hojas con información o publicidad.",
+      "answer": "Folleto"
+    },
+    {
+      "text": "Empieza con F. Promover o impulsar algo.",
+      "answer": "Fomentar"
+    },
+    {
+      "text": "Empieza con F. Médico que auxilia a la justicia examinando cadáveres.",
+      "answer": "Forense"
+    },
+    {
+      "text": "Empieza con F. Que tiene mucha fuerza.",
+      "answer": "Forzudo"
+    },
+    {
+      "text": "Empieza con F. Cada una de las imágenes que componen una película.",
+      "answer": "Fotograma"
+    },
+    {
+      "text": "Empieza con F. Archivo o colección de fotografías.",
+      "answer": "Fototeca"
+    },
+    {
+      "text": "Empieza con F. Romper algo con violencia.",
+      "answer": "Fracturar"
+    },
+    {
+      "text": "Empieza con F. Buque de guerra de tamaño medio.",
+      "answer": "Fragata"
+    },
+    {
+      "text": "Empieza con F. Unión entre hermanos.",
+      "answer": "Fraternidad"
+    },
+    {
+      "text": "Empieza con F. Utensilio para fregar el suelo, con tiras de tela en un palo.",
+      "answer": "Fregona"
+    },
+    {
+      "text": "Empieza con F. Pintura hecha sobre una pared recién enlucida.",
+      "answer": "Fresco"
+    },
+    {
+      "text": "Empieza con F. Cosa de poco valor.",
+      "answer": "Fruslería"
+    },
+    {
+      "text": "Empieza con F. Compilación de leyes antiguas; privilegio de una persona.",
+      "answer": "Fuero"
+    },
+    {
+      "text": "Empieza con F. Aspirar el humo del tabaco.",
+      "answer": "Fumar"
+    },
+    {
+      "text": "Empieza con F. Persona que realiza ejercicios de equilibrio sobre un alambre.",
+      "answer": "Funambulista"
+    },
+    {
+      "text": "Empieza con F. Persona que desempeña un empleo público.",
+      "answer": "Funcionario"
+    },
+    {
+      "text": "Empieza con F. Base.",
+      "answer": "Fundamento"
+    },
+    {
+      "text": "Empieza con F. Finca rural.",
+      "answer": "Fundo"
+    },
+    {
+      "text": "Empieza con F. Cuerpo central de un avión.",
+      "answer": "Fuselaje"
+    },
+    {
+      "text": "Empieza con F. Unión de dos o más cosas en una sola.",
+      "answer": "Fusión"
+    },
+    {
+      "text": "Empieza con F. Que anticipa el futuro; de estilo vanguardista.",
+      "answer": "Futurista"
     }
   ],
   "G": [
@@ -4335,6 +6435,338 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con G. Deportista que practica gimnasia.",
       "answer": "Gimnasta"
+    },
+    {
+      "text": "Empieza con G. Prenda de abrigo larga y con mangas.",
+      "answer": "Gabán"
+    },
+    {
+      "text": "Empieza con G. Impermeable de tela ligera.",
+      "answer": "Gabardina"
+    },
+    {
+      "text": "Empieza con G. Comida compuesta de harina cocida con agua y sal.",
+      "answer": "Gachas"
+    },
+    {
+      "text": "Empieza con G. Broche de metal, formado por un gancho y una anilla.",
+      "answer": "Gafete"
+    },
+    {
+      "text": "Empieza con G. Efecto cómico inesperado en una película.",
+      "answer": "Gag"
+    },
+    {
+      "text": "Empieza con G. Actor que interpreta el papel de protagonista masculino.",
+      "answer": "Galán"
+    },
+    {
+      "text": "Empieza con G. Que ha recibido un premio.",
+      "answer": "Galardonado"
+    },
+    {
+      "text": "Empieza con G. Antiguo barco de remos.",
+      "answer": "Galera"
+    },
+    {
+      "text": "Empieza con G. Pasta dulce y crujiente.",
+      "answer": "Galletita"
+    },
+    {
+      "text": "Empieza con G. Lugar donde se crían gallinas; en el teatro, la parte más alta.",
+      "answer": "Gallinero"
+    },
+    {
+      "text": "Empieza con G. Ir un caballo a galope.",
+      "answer": "Galopar"
+    },
+    {
+      "text": "Empieza con G. Cobertizo grande para guardar cosas.",
+      "answer": "Galpón"
+    },
+    {
+      "text": "Empieza con G. Persona que comete actos de vandalismo.",
+      "answer": "Gamberro"
+    },
+    {
+      "text": "Empieza con G. Movimiento de un jugador para esquivar a otro.",
+      "answer": "Gambeta"
+    },
+    {
+      "text": "Empieza con G. Piel de este animal; paño para limpiar.",
+      "answer": "Gamuza"
+    },
+    {
+      "text": "Empieza con G. Persona que cría ganado.",
+      "answer": "Ganadero"
+    },
+    {
+      "text": "Empieza con G. Beneficio económico.",
+      "answer": "Ganancia"
+    },
+    {
+      "text": "Empieza con G. Persona holgazana.",
+      "answer": "Gandul"
+    },
+    {
+      "text": "Empieza con G. Miembro de una banda de malhechores.",
+      "answer": "Gángster"
+    },
+    {
+      "text": "Empieza con G. Trazo irregular hecho con un lápiz.",
+      "answer": "Garabato"
+    },
+    {
+      "text": "Empieza con G. Asegurar el cumplimiento de algo.",
+      "answer": "Garantizar"
+    },
+    {
+      "text": "Empieza con G. Gancho de hierro.",
+      "answer": "Garfio"
+    },
+    {
+      "text": "Empieza con G. Ácaro que se agarra a la piel de los animales.",
+      "answer": "Garrapata"
+    },
+    {
+      "text": "Empieza con G. Camarero de un restaurante.",
+      "answer": "Garzón"
+    },
+    {
+      "text": "Empieza con G. Persona que instala y repara cañerías de agua y gas.",
+      "answer": "Gásfiter"
+    },
+    {
+      "text": "Empieza con G. Tubería para el transporte de gas a larga distancia.",
+      "answer": "Gasoducto"
+    },
+    {
+      "text": "Empieza con G. Estación de servicio.",
+      "answer": "Gasolinera"
+    },
+    {
+      "text": "Empieza con G. Emplear dinero en algo.",
+      "answer": "Gastar"
+    },
+    {
+      "text": "Empieza con G. Arte de preparar una buena comida.",
+      "answer": "Gastronomía"
+    },
+    {
+      "text": "Empieza con G. Relativo a la buena mesa.",
+      "answer": "Gastronómico"
+    },
+    {
+      "text": "Empieza con G. Sopa fría hecha con tomate, pepino y otras hortalizas.",
+      "answer": "Gazpacho"
+    },
+    {
+      "text": "Empieza con G. Hermanos nacidos del mismo parto.",
+      "answer": "Gemelos"
+    },
+    {
+      "text": "Empieza con G. Disposición a dar sin esperar nada a cambio.",
+      "answer": "Generosidad"
+    },
+    {
+      "text": "Empieza con G. Que da con facilidad.",
+      "answer": "Generoso"
+    },
+    {
+      "text": "Empieza con G. Amabilidad y cortesía en el trato.",
+      "answer": "Gentileza"
+    },
+    {
+      "text": "Empieza con G. Gran cantidad de gente.",
+      "answer": "Gentío"
+    },
+    {
+      "text": "Empieza con G. Cargo o oficina del gerente.",
+      "answer": "Gerencia"
+    },
+    {
+      "text": "Empieza con G. Persona que dirige una empresa.",
+      "answer": "Gerente"
+    },
+    {
+      "text": "Empieza con G. Brotar una semilla.",
+      "answer": "Germinar"
+    },
+    {
+      "text": "Empieza con G. Tiempo que dura el embarazo.",
+      "answer": "Gestación"
+    },
+    {
+      "text": "Empieza con G. Hacer diligencias para conseguir algo.",
+      "answer": "Gestionar"
+    },
+    {
+      "text": "Empieza con G. Persona que gestiona asuntos ajenos.",
+      "answer": "Gestor"
+    },
+    {
+      "text": "Empieza con G. Muy grande.",
+      "answer": "Gigantesco"
+    },
+    {
+      "text": "Empieza con G. Bebida alcohólica de enebro.",
+      "answer": "Ginebra"
+    },
+    {
+      "text": "Empieza con G. Médico especialista en el aparato reproductor femenino.",
+      "answer": "Ginecólogo"
+    },
+    {
+      "text": "Empieza con G. Moverse circularmente.",
+      "answer": "Girar"
+    },
+    {
+      "text": "Empieza con G. Movimiento de rotación; envío de dinero.",
+      "answer": "Giro"
+    },
+    {
+      "text": "Empieza con G. Periodo de la historia terrestre en que se expanden los glaciares.",
+      "answer": "Glaciación"
+    },
+    {
+      "text": "Empieza con G. Terreno cultivado.",
+      "answer": "Gleba"
+    },
+    {
+      "text": "Empieza con G. Plaza donde confluyen varias calles.",
+      "answer": "Glorieta"
+    },
+    {
+      "text": "Empieza con G. Vicio de comer en exceso.",
+      "answer": "Glotonería"
+    },
+    {
+      "text": "Empieza con G. Persona que gobierna.",
+      "answer": "Gobernante"
+    },
+    {
+      "text": "Empieza con G. Persona que juega al golf.",
+      "answer": "Golfista"
+    },
+    {
+      "text": "Empieza con G. Gran porción de mar que entra en la tierra.",
+      "answer": "Golfo"
+    },
+    {
+      "text": "Empieza con G. Persona que participa en un golpe de Estado.",
+      "answer": "Golpista"
+    },
+    {
+      "text": "Empieza con G. Producto para fijar el cabello.",
+      "answer": "Gomina"
+    },
+    {
+      "text": "Empieza con G. Remero que conduce una góndola en Venecia.",
+      "answer": "Gondolero"
+    },
+    {
+      "text": "Empieza con G. Abundancia de grasa.",
+      "answer": "Gordura"
+    },
+    {
+      "text": "Empieza con G. Pájaro pequeño de plumaje pardo.",
+      "answer": "Gorrión"
+    },
+    {
+      "text": "Empieza con G. Filtración de agua por el techo.",
+      "answer": "Gotera"
+    },
+    {
+      "text": "Empieza con G. Peldaño; asiento de un estadio.",
+      "answer": "Grada"
+    },
+    {
+      "text": "Empieza con G. Que va por grados.",
+      "answer": "Gradual"
+    },
+    {
+      "text": "Empieza con G. Planta de la familia del trigo y la caña.",
+      "answer": "Gramínea"
+    },
+    {
+      "text": "Empieza con G. Aparato que reproduce discos.",
+      "answer": "Gramófono"
+    },
+    {
+      "text": "Empieza con G. Aparato que reproduce discos de vinilo.",
+      "answer": "Gramola"
+    },
+    {
+      "text": "Empieza con G. Lugar donde se guarda el grano.",
+      "answer": "Granero"
+    },
+    {
+      "text": "Empieza con G. Caída de granizo.",
+      "answer": "Granizada"
+    },
+    {
+      "text": "Empieza con G. Persona que cuida de una granja.",
+      "answer": "Granjero"
+    },
+    {
+      "text": "Empieza con G. Recompensa en dinero por un servicio.",
+      "answer": "Gratificación"
+    },
+    {
+      "text": "Empieza con G. Arcilla utilizada en alfarería.",
+      "answer": "Greda"
+    },
+    {
+      "text": "Empieza con G. Llave que abre y cierra el paso del agua.",
+      "answer": "Grifo"
+    },
+    {
+      "text": "Empieza con G. Confusión de voces.",
+      "answer": "Griterío"
+    },
+    {
+      "text": "Empieza con G. Falta de educación.",
+      "answer": "Grosería"
+    },
+    {
+      "text": "Empieza con G. Muchacho que aprende el oficio de marinero.",
+      "answer": "Grumete"
+    },
+    {
+      "text": "Empieza con G. Atractivo; valiente.",
+      "answer": "Guapo"
+    },
+    {
+      "text": "Empieza con G. Persona que cuida un bosque.",
+      "answer": "Guardabosque"
+    },
+    {
+      "text": "Empieza con G. Lugar donde se cuida a niños pequeños.",
+      "answer": "Guardería"
+    },
+    {
+      "text": "Empieza con G. Tropa que defiende una plaza; acompañamiento de un plato.",
+      "answer": "Guarnición"
+    },
+    {
+      "text": "Empieza con G. Burla, broma.",
+      "answer": "Guasa"
+    },
+    {
+      "text": "Empieza con G. Bolsa de agua caliente para calentar la cama.",
+      "answer": "Guatero"
+    },
+    {
+      "text": "Empieza con G. Teatro de títeres movidos con la mano.",
+      "answer": "Guiñol"
+    },
+    {
+      "text": "Empieza con G. Persona que escribe guiones para cine o televisión.",
+      "answer": "Guionista"
+    },
+    {
+      "text": "Empieza con G. Legumbre pequeña y verde.",
+      "answer": "Guisante"
     }
   ],
   "H": [
@@ -4945,6 +7377,298 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con H. Persona que es objeto de burla de todos.",
       "answer": "Hazmerreír"
+    },
+    {
+      "text": "Empieza con H. Que tiene destreza para hacer algo.",
+      "answer": "Hábil"
+    },
+    {
+      "text": "Empieza con H. Espacio interior de un vehículo; vivienda.",
+      "answer": "Habitáculo"
+    },
+    {
+      "text": "Empieza con H. Lugar de condiciones apropiadas para que viva un organismo.",
+      "answer": "Hábitat"
+    },
+    {
+      "text": "Empieza con H. Rumor o comentario sin fundamento.",
+      "answer": "Habladuría"
+    },
+    {
+      "text": "Empieza con H. Persona que posee una gran hacienda.",
+      "answer": "Hacendado"
+    },
+    {
+      "text": "Empieza con H. Encontrar algo que se busca.",
+      "answer": "Hallar"
+    },
+    {
+      "text": "Empieza con H. Pan redondo y plano.",
+      "answer": "Hallulla"
+    },
+    {
+      "text": "Empieza con H. Conjunto de mujeres de un soberano musulmán.",
+      "answer": "Harén"
+    },
+    {
+      "text": "Empieza con H. Saciar el apetito.",
+      "answer": "Hartar"
+    },
+    {
+      "text": "Empieza con H. Exceso en la comida.",
+      "answer": "Hartazgo"
+    },
+    {
+      "text": "Empieza con H. Medida de superficie equivalente a diez mil metros cuadrados.",
+      "answer": "Hectárea"
+    },
+    {
+      "text": "Empieza con H. Congelación de agua por el frío de la noche.",
+      "answer": "Helada"
+    },
+    {
+      "text": "Empieza con H. Aparato para conservar alimentos fríos.",
+      "answer": "Heladera"
+    },
+    {
+      "text": "Empieza con H. Tienda donde se venden helados.",
+      "answer": "Heladería"
+    },
+    {
+      "text": "Empieza con H. Lugar donde se guardan diarios y revistas.",
+      "answer": "Hemeroteca"
+    },
+    {
+      "text": "Empieza con H. Sala semicircular con gradas, como la de un parlamento.",
+      "answer": "Hemiciclo"
+    },
+    {
+      "text": "Empieza con H. Proteína de la sangre que transporta el oxígeno.",
+      "answer": "Hemoglobina"
+    },
+    {
+      "text": "Empieza con H. Abrir o rajar un cuerpo sólido sin dividirlo del todo.",
+      "answer": "Hendir"
+    },
+    {
+      "text": "Empieza con H. Tienda donde se venden plantas medicinales.",
+      "answer": "Herbolario"
+    },
+    {
+      "text": "Empieza con H. Persona que recibe una herencia.",
+      "answer": "Heredero"
+    },
+    {
+      "text": "Empieza con H. Hijo de uno de los cónyuges con anterioridad al matrimonio.",
+      "answer": "Hermanastro"
+    },
+    {
+      "text": "Empieza con H. Relación entre hermanos; cofradía.",
+      "answer": "Hermandad"
+    },
+    {
+      "text": "Empieza con H. Persona que trabaja el hierro.",
+      "answer": "Herrero"
+    },
+    {
+      "text": "Empieza con H. Pasar el invierno en estado de letargo.",
+      "answer": "Hibernar"
+    },
+    {
+      "text": "Empieza con H. Boca de riego para apagar incendios.",
+      "answer": "Hidrante"
+    },
+    {
+      "text": "Empieza con H. Combinar con agua; reponer el agua del cuerpo.",
+      "answer": "Hidratar"
+    },
+    {
+      "text": "Empieza con H. Parte de la mecánica que estudia el equilibrio y movimiento de los fluidos.",
+      "answer": "Hidráulica"
+    },
+    {
+      "text": "Empieza con H. Avión que despega sobre el agua.",
+      "answer": "Hidroavión"
+    },
+    {
+      "text": "Empieza con H. Relativo a la higiene.",
+      "answer": "Higiénico"
+    },
+    {
+      "text": "Empieza con H. Árbol cuyo fruto es el higo.",
+      "answer": "Higuera"
+    },
+    {
+      "text": "Empieza con H. Persona que hila.",
+      "answer": "Hilandero"
+    },
+    {
+      "text": "Empieza con H. Coser con puntadas largas, de forma provisional.",
+      "answer": "Hilvanar"
+    },
+    {
+      "text": "Empieza con H. Préstamo garantizado con un inmueble.",
+      "answer": "Hipoteca"
+    },
+    {
+      "text": "Empieza con H. Lado opuesto al ángulo recto en un triángulo rectángulo.",
+      "answer": "Hipotenusa"
+    },
+    {
+      "text": "Empieza con H. Basado en una suposición.",
+      "answer": "Hipotético"
+    },
+    {
+      "text": "Empieza con H. Que hierve.",
+      "answer": "Hirviente"
+    },
+    {
+      "text": "Empieza con H. Perteneciente a España o a países de habla española.",
+      "answer": "Hispano"
+    },
+    {
+      "text": "Empieza con H. Persona que escribe sobre la historia.",
+      "answer": "Historiador"
+    },
+    {
+      "text": "Empieza con H. Exagerado, teatral.",
+      "answer": "Histriónico"
+    },
+    {
+      "text": "Empieza con H. Afición.",
+      "answer": "Hobby"
+    },
+    {
+      "text": "Empieza con H. Lámina de hierro o acero recubierta de estaño.",
+      "answer": "Hojalata"
+    },
+    {
+      "text": "Empieza con H. Persona que trabaja la hojalata.",
+      "answer": "Hojalatero"
+    },
+    {
+      "text": "Empieza con H. Masa de harina y mantequilla que forma muchas capas finas al hornearse.",
+      "answer": "Hojaldre"
+    },
+    {
+      "text": "Empieza con H. Conjunto de hojas secas caídas de los árboles.",
+      "answer": "Hojarasca"
+    },
+    {
+      "text": "Empieza con H. Pasar rápidamente las hojas de un libro.",
+      "answer": "Hojear"
+    },
+    {
+      "text": "Empieza con H. Espacio o anchura que permite moverse con libertad.",
+      "answer": "Holgura"
+    },
+    {
+      "text": "Empieza con H. Gran matanza de seres humanos.",
+      "answer": "Holocausto"
+    },
+    {
+      "text": "Empieza con H. Persona a quien se rinde un tributo.",
+      "answer": "Homenajeado"
+    },
+    {
+      "text": "Empieza con H. Compuesto de elementos de la misma naturaleza.",
+      "answer": "Homogéneo"
+    },
+    {
+      "text": "Empieza con H. Digno de ser honrado.",
+      "answer": "Honorable"
+    },
+    {
+      "text": "Empieza con H. Retribución de un trabajo liberal.",
+      "answer": "Honorarios"
+    },
+    {
+      "text": "Empieza con H. Que procede con honradez.",
+      "answer": "Honrado"
+    },
+    {
+      "text": "Empieza con H. Distribución de las horas de una actividad.",
+      "answer": "Horario"
+    },
+    {
+      "text": "Empieza con H. Grupo de gente indisciplinada.",
+      "answer": "Horda"
+    },
+    {
+      "text": "Empieza con H. Mezcla de cemento, arena, grava y agua.",
+      "answer": "Hormigón"
+    },
+    {
+      "text": "Empieza con H. Lugar donde viven hormigas.",
+      "answer": "Hormiguero"
+    },
+    {
+      "text": "Empieza con H. Pieza doblada en dos que se usa para sujetar el pelo.",
+      "answer": "Horquilla"
+    },
+    {
+      "text": "Empieza con H. Planta comestible que se cultiva en huerta.",
+      "answer": "Hortaliza"
+    },
+    {
+      "text": "Empieza con H. Persona que cuida una huerta.",
+      "answer": "Hortelano"
+    },
+    {
+      "text": "Empieza con H. Que recibe bien a los visitantes.",
+      "answer": "Hospitalario"
+    },
+    {
+      "text": "Empieza con H. Internar a un enfermo.",
+      "answer": "Hospitalizar"
+    },
+    {
+      "text": "Empieza con H. Conjunto de servicios de alojamiento y comida.",
+      "answer": "Hostelería"
+    },
+    {
+      "text": "Empieza con H. Establecimiento que presta alojamiento a viajeros.",
+      "answer": "Hotel"
+    },
+    {
+      "text": "Empieza con H. Campesino de la zona central de Chile.",
+      "answer": "Huaso"
+    },
+    {
+      "text": "Empieza con H. Persona que participa en una huelga.",
+      "answer": "Huelguista"
+    },
+    {
+      "text": "Empieza con H. Terreno donde se cultivan verduras y frutales.",
+      "answer": "Huerta"
+    },
+    {
+      "text": "Empieza con H. Recipiente para huevos.",
+      "answer": "Huevera"
+    },
+    {
+      "text": "Empieza con H. Echar humo.",
+      "answer": "Humear"
+    },
+    {
+      "text": "Empieza con H. Que carece de soberbia.",
+      "answer": "Humilde"
+    },
+    {
+      "text": "Empieza con H. Herir el orgullo de alguien.",
+      "answer": "Humillar"
+    },
+    {
+      "text": "Empieza con H. Preparación de choclo molido envuelta en hojas.",
+      "answer": "Humita"
+    },
+    {
+      "text": "Empieza con H. Sumergir algo en un líquido; destruir.",
+      "answer": "Hundir"
+    },
+    {
+      "text": "Empieza con H. Mamífero carnívoro usado para cazar conejos.",
+      "answer": "Hurón"
     }
   ],
   "I": [
@@ -5563,6 +8287,294 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con I. Bebida que se hace con hierbas en agua caliente, como el té.",
       "answer": "Infusión"
+    },
+    {
+      "text": "Empieza con I. Que rechaza las normas y los valores establecidos.",
+      "answer": "Iconoclasta"
+    },
+    {
+      "text": "Empieza con I. Acción de reconocer a alguien.",
+      "answer": "Identificación"
+    },
+    {
+      "text": "Empieza con I. Rasgos y carácter distintivos de una persona o colectividad.",
+      "answer": "Idiosincrasia"
+    },
+    {
+      "text": "Empieza con I. Falta de conocimiento.",
+      "answer": "Ignorancia"
+    },
+    {
+      "text": "Empieza con I. Contrario a la ley.",
+      "answer": "Ilegal"
+    },
+    {
+      "text": "Empieza con I. Que no se puede leer.",
+      "answer": "Ilegible"
+    },
+    {
+      "text": "Empieza con I. Técnico que se encarga de la iluminación de un set o escenario.",
+      "answer": "Iluminador"
+    },
+    {
+      "text": "Empieza con I. Artista que hace trucos de magia.",
+      "answer": "Ilusionista"
+    },
+    {
+      "text": "Empieza con I. Que existe solo en la imaginación.",
+      "answer": "Imaginario"
+    },
+    {
+      "text": "Empieza con I. Persona tonta.",
+      "answer": "Imbécil"
+    },
+    {
+      "text": "Empieza con I. Hacer algo igual que otro.",
+      "answer": "Imitar"
+    },
+    {
+      "text": "Empieza con I. Falta de paciencia.",
+      "answer": "Impaciencia"
+    },
+    {
+      "text": "Empieza con I. Que juzga sin tomar partido.",
+      "answer": "Imparcial"
+    },
+    {
+      "text": "Empieza con I. Obstáculo.",
+      "answer": "Impedimento"
+    },
+    {
+      "text": "Empieza con I. Incluido sin expresarlo.",
+      "answer": "Implícito"
+    },
+    {
+      "text": "Empieza con I. Que impresiona por su grandeza.",
+      "answer": "Imponente"
+    },
+    {
+      "text": "Empieza con I. Arte y taller de imprimir libros y papeles.",
+      "answer": "Imprenta"
+    },
+    {
+      "text": "Empieza con I. No previsto.",
+      "answer": "Imprevisto"
+    },
+    {
+      "text": "Empieza con I. Hacer algo de pronto, sin preparación.",
+      "answer": "Improvisar"
+    },
+    {
+      "text": "Empieza con I. Que actúa sin reflexión.",
+      "answer": "Impulsivo"
+    },
+    {
+      "text": "Empieza con I. Que no se puede agotar.",
+      "answer": "Inagotable"
+    },
+    {
+      "text": "Empieza con I. Acto con el que se da comienzo a algo.",
+      "answer": "Inauguración"
+    },
+    {
+      "text": "Empieza con I. Dar principio a una cosa con cierta ceremonia.",
+      "answer": "Inaugurar"
+    },
+    {
+      "text": "Empieza con I. Persona que provoca un fuego intencionadamente.",
+      "answer": "Incendiario"
+    },
+    {
+      "text": "Empieza con I. Falta de seguridad.",
+      "answer": "Incertidumbre"
+    },
+    {
+      "text": "Empieza con I. Corte hecho con un instrumento afilado.",
+      "answer": "Incisión"
+    },
+    {
+      "text": "Empieza con I. Tendencia.",
+      "answer": "Inclinación"
+    },
+    {
+      "text": "Empieza con I. Que carece de lógica.",
+      "answer": "Incoherente"
+    },
+    {
+      "text": "Empieza con I. Que no puede medirse; enorme.",
+      "answer": "Inconmensurable"
+    },
+    {
+      "text": "Empieza con I. Aumentar.",
+      "answer": "Incrementar"
+    },
+    {
+      "text": "Empieza con I. Entrada rápida de un grupo armado en territorio enemigo.",
+      "answer": "Incursión"
+    },
+    {
+      "text": "Empieza con I. Intentar averiguar algo discurriendo o con preguntas.",
+      "answer": "Indagar"
+    },
+    {
+      "text": "Empieza con I. Falta de decisión.",
+      "answer": "Indecisión"
+    },
+    {
+      "text": "Empieza con I. Cantidad que se paga para compensar un daño.",
+      "answer": "Indemnización"
+    },
+    {
+      "text": "Empieza con I. Señal que se da para algo.",
+      "answer": "Indicación"
+    },
+    {
+      "text": "Empieza con I. Falta de interés.",
+      "answer": "Indiferencia"
+    },
+    {
+      "text": "Empieza con I. Enfado vehemente contra personas o acciones.",
+      "answer": "Indignación"
+    },
+    {
+      "text": "Empieza con I. Imprescindible.",
+      "answer": "Indispensable"
+    },
+    {
+      "text": "Empieza con I. Que no se afecta por nada; perezoso.",
+      "answer": "Indolente"
+    },
+    {
+      "text": "Empieza con I. Perdonar total o parcialmente una pena.",
+      "answer": "Indultar"
+    },
+    {
+      "text": "Empieza con I. Conjunto de prendas de vestir.",
+      "answer": "Indumentaria"
+    },
+    {
+      "text": "Empieza con I. Poco firme.",
+      "answer": "Inestable"
+    },
+    {
+      "text": "Empieza con I. Subida generalizada de los precios.",
+      "answer": "Inflación"
+    },
+    {
+      "text": "Empieza con I. Representación visual que combina imagen y texto para explicar algo.",
+      "answer": "Infografía"
+    },
+    {
+      "text": "Empieza con I. Documento que describe una situación.",
+      "answer": "Informe"
+    },
+    {
+      "text": "Empieza con I. Conjunto de conocimientos para diseñar y construir obras o máquinas.",
+      "answer": "Ingeniería"
+    },
+    {
+      "text": "Empieza con I. Facultad para inventar con prontitud y facilidad.",
+      "answer": "Ingenio"
+    },
+    {
+      "text": "Empieza con I. Entrada de dinero.",
+      "answer": "Ingreso"
+    },
+    {
+      "text": "Empieza con I. Parte de una planta que se une a otra para que brote.",
+      "answer": "Injerto"
+    },
+    {
+      "text": "Empieza con I. Falta de justicia.",
+      "answer": "Injusticia"
+    },
+    {
+      "text": "Empieza con I. Que está a punto de suceder.",
+      "answer": "Inminente"
+    },
+    {
+      "text": "Empieza con I. Empresa que vende o alquila viviendas.",
+      "answer": "Inmobiliaria"
+    },
+    {
+      "text": "Empieza con I. Bien que no puede trasladarse, como un edificio.",
+      "answer": "Inmueble"
+    },
+    {
+      "text": "Empieza con I. Estado del alma limpia de culpa.",
+      "answer": "Inocencia"
+    },
+    {
+      "text": "Empieza con I. Falta de quietud; desasosiego.",
+      "answer": "Inquietud"
+    },
+    {
+      "text": "Empieza con I. Anotar en una lista.",
+      "answer": "Inscribir"
+    },
+    {
+      "text": "Empieza con I. Atrevimiento.",
+      "answer": "Insolencia"
+    },
+    {
+      "text": "Empieza con I. Persona que vigila o revisa algo.",
+      "answer": "Inspector"
+    },
+    {
+      "text": "Empieza con I. Conjunto de aparatos de una casa o taller.",
+      "answer": "Instalación"
+    },
+    {
+      "text": "Empieza con I. Centro de estudios.",
+      "answer": "Instituto"
+    },
+    {
+      "text": "Empieza con I. Descubierto al aire libre, sin techo.",
+      "answer": "Intemperie"
+    },
+    {
+      "text": "Empieza con I. Cada una de las personas que toman parte en un diálogo.",
+      "answer": "Interlocutor"
+    },
+    {
+      "text": "Empieza con I. Colegio donde viven los alumnos.",
+      "answer": "Internado"
+    },
+    {
+      "text": "Empieza con I. Persona que da vida a un personaje en el cine o el teatro.",
+      "answer": "Intérprete"
+    },
+    {
+      "text": "Empieza con I. Mecanismo que abre o cierra un circuito eléctrico.",
+      "answer": "Interruptor"
+    },
+    {
+      "text": "Empieza con I. Espacio entre dos momentos o entre dos cosas.",
+      "answer": "Intervalo"
+    },
+    {
+      "text": "Empieza con I. Cubrir el agua un lugar.",
+      "answer": "Inundar"
+    },
+    {
+      "text": "Empieza con I. Lista de bienes de un negocio.",
+      "answer": "Inventario"
+    },
+    {
+      "text": "Empieza con I. Lugar cubierto para el cultivo de plantas protegidas del frío.",
+      "answer": "Invernadero"
+    },
+    {
+      "text": "Empieza con I. Acción de convidar a alguien.",
+      "answer": "Invitación"
+    },
+    {
+      "text": "Empieza con I. Regar un terreno.",
+      "answer": "Irrigar"
+    },
+    {
+      "text": "Empieza con I. Institución privada de salud previsional en Chile.",
+      "answer": "Isapre"
     }
   ],
   "J": [
@@ -6165,6 +9177,190 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con J. Niño protagonista de incontables chistes pícaros.",
       "answer": "Jaimito"
+    },
+    {
+      "text": "Contiene la J. Abertura más o menos redonda en una superficie.",
+      "answer": "Agujero"
+    },
+    {
+      "text": "Contiene la J. Conjunto de muebles y ropa de una casa.",
+      "answer": "Ajuar"
+    },
+    {
+      "text": "Contiene la J. Pieza plana con bordes para servir cosas.",
+      "answer": "Bandeja"
+    },
+    {
+      "text": "Contiene la J. Recipiente con tapa para guardar cosas.",
+      "answer": "Caja"
+    },
+    {
+      "text": "Contiene la J. Caja que se encaja en un mueble para guardar cosas.",
+      "answer": "Cajón"
+    },
+    {
+      "text": "Contiene la J. Persona que hace o arregla cerraduras.",
+      "answer": "Cerrajero"
+    },
+    {
+      "text": "Contiene la J. Persona casada, respecto de la otra.",
+      "answer": "Cónyuge"
+    },
+    {
+      "text": "Contiene la J. Conjunto de abejas con su reina.",
+      "answer": "Enjambre"
+    },
+    {
+      "text": "Empieza con J. Que contiene jabón.",
+      "answer": "Jabonoso"
+    },
+    {
+      "text": "Empieza con J. Alabanza propia, presuntuosa.",
+      "answer": "Jactancia"
+    },
+    {
+      "text": "Empieza con J. Respirar con dificultad por cansancio.",
+      "answer": "Jadear"
+    },
+    {
+      "text": "Empieza con J. Animar con palmas y voces.",
+      "answer": "Jalear"
+    },
+    {
+      "text": "Empieza con J. Natural de Jamaica.",
+      "answer": "Jamaicano"
+    },
+    {
+      "text": "Empieza con J. Arte de cultivar jardines.",
+      "answer": "Jardinería"
+    },
+    {
+      "text": "Empieza con J. Vasija de barro con asa.",
+      "answer": "Jarro"
+    },
+    {
+      "text": "Empieza con J. Colchón de paja, hierba o esparto.",
+      "answer": "Jergón"
+    },
+    {
+      "text": "Empieza con J. Instrumento para poner inyecciones.",
+      "answer": "Jeringuilla"
+    },
+    {
+      "text": "Empieza con J. Montar caballos en una fiesta campestre.",
+      "answer": "Jineteada"
+    },
+    {
+      "text": "Empieza con J. Que tiene joroba.",
+      "answer": "Jorobado"
+    },
+    {
+      "text": "Empieza con J. Persona de pocos años.",
+      "answer": "Jovencito"
+    },
+    {
+      "text": "Empieza con J. Cese de la actividad laboral por edad.",
+      "answer": "Jubilación"
+    },
+    {
+      "text": "Empieza con J. Retirar del servicio por edad.",
+      "answer": "Jubilar"
+    },
+    {
+      "text": "Empieza con J. Dejar de trabajar por la edad.",
+      "answer": "Jubilarse"
+    },
+    {
+      "text": "Empieza con J. Religión del pueblo judío.",
+      "answer": "Judaísmo"
+    },
+    {
+      "text": "Empieza con J. Barrio donde vivían los judíos.",
+      "answer": "Judería"
+    },
+    {
+      "text": "Empieza con J. Relativo al juicio o a la administración de justicia.",
+      "answer": "Judicial"
+    },
+    {
+      "text": "Empieza con J. Perteneciente al pueblo hebreo.",
+      "answer": "Judío"
+    },
+    {
+      "text": "Empieza con J. Persona aficionada a la juerga.",
+      "answer": "Juerguista"
+    },
+    {
+      "text": "Empieza con J. Acción lícita en un juego.",
+      "answer": "Jugada"
+    },
+    {
+      "text": "Empieza con J. Mala pasada.",
+      "answer": "Jugarreta"
+    },
+    {
+      "text": "Empieza con J. Entretenerse jugando.",
+      "answer": "Juguetear"
+    },
+    {
+      "text": "Empieza con J. Que juega mucho.",
+      "answer": "Juguetón"
+    },
+    {
+      "text": "Empieza con J. Reunión de personas para tratar asuntos.",
+      "answer": "Junta"
+    },
+    {
+      "text": "Empieza con J. Unir unas cosas con otras.",
+      "answer": "Juntar"
+    },
+    {
+      "text": "Empieza con J. Que atañe al derecho.",
+      "answer": "Jurídico"
+    },
+    {
+      "text": "Empieza con J. Probar algo con razones.",
+      "answer": "Justificar"
+    },
+    {
+      "text": "Empieza con J. Deliberar sobre la culpabilidad de alguien.",
+      "answer": "Juzgar"
+    },
+    {
+      "text": "Contiene la J. Sistema de comunicación humana.",
+      "answer": "Lenguaje"
+    },
+    {
+      "text": "Contiene la J. Información que se transmite de una persona a otra.",
+      "answer": "Mensaje"
+    },
+    {
+      "text": "Contiene la J. Extensión de terreno que se ve desde un sitio.",
+      "answer": "Paisaje"
+    },
+    {
+      "text": "Contiene la J. Billete de un viaje; fragmento de una obra.",
+      "answer": "Pasaje"
+    },
+    {
+      "text": "Contiene la J. Persona que viaja en un vehículo sin conducirlo.",
+      "answer": "Pasajero"
+    },
+    {
+      "text": "Contiene la J. Celosía pequeña o enrejado.",
+      "answer": "Rejilla"
+    },
+    {
+      "text": "Contiene la J. Remozar, dar a alguien el vigor de la juventud.",
+      "answer": "Rejuvenecer"
+    },
+    {
+      "text": "Contiene la J. Parte superior del edificio, cubierta de tejas.",
+      "answer": "Tejado"
+    },
+    {
+      "text": "Contiene la J. Superioridad de alguien o algo respecto de otro.",
+      "answer": "Ventaja"
     }
   ],
   "K": [
@@ -6719,6 +9915,78 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con K. Montaña más alta de África, en Tanzania.",
       "answer": "Kilimanjaro"
+    },
+    {
+      "text": "Contiene la K. Chaqueta impermeable con capucha.",
+      "answer": "Anorak"
+    },
+    {
+      "text": "Contiene la K. Baloncesto.",
+      "answer": "Basket"
+    },
+    {
+      "text": "Contiene la K. Juego de cartas, veintiuna.",
+      "answer": "Blackjack"
+    },
+    {
+      "text": "Contiene la K. Persona excelente en algo.",
+      "answer": "Crack"
+    },
+    {
+      "text": "Contiene la K. Director británico de cine, maestro del suspense y autor de Psicosis.",
+      "answer": "Hitchcock"
+    },
+    {
+      "text": "Empieza con K. Maestro jedi de Luke Skywalker.",
+      "answer": "Kenobi"
+    },
+    {
+      "text": "Empieza con K. Actriz australiana de Moulin Rouge! y Las horas.",
+      "answer": "Kidman"
+    },
+    {
+      "text": "Empieza con K. Capitán de la nave Enterprise.",
+      "answer": "Kirk"
+    },
+    {
+      "text": "Empieza con K. Gigantesco gorila protagonista de una película de 1933.",
+      "answer": "Kong"
+    },
+    {
+      "text": "Empieza con K. Mineral que debilita a Superman.",
+      "answer": "Kryptonita"
+    },
+    {
+      "text": "Empieza con K. Director estadounidense de 2001: una odisea del espacio y El resplandor.",
+      "answer": "Kubrick"
+    },
+    {
+      "text": "Contiene la K. Imagen o aspecto de una persona.",
+      "answer": "Look"
+    },
+    {
+      "text": "Contiene la K. Prenda de abrigo con capucha.",
+      "answer": "Parka"
+    },
+    {
+      "text": "Contiene la K. Bebida alcohólica japonesa de arroz fermentado.",
+      "answer": "Sake"
+    },
+    {
+      "text": "Contiene la K. Tabla con ruedas sobre la que se desliza una persona.",
+      "answer": "Skateboard"
+    },
+    {
+      "text": "Contiene la K. Apellido del héroe de La guerra de las galaxias.",
+      "answer": "Skywalker"
+    },
+    {
+      "text": "Contiene la K. Tubo para respirar mientras se nada con la cara sumergida.",
+      "answer": "Snorkel"
+    },
+    {
+      "text": "Contiene la K. Familia de Invernalia en Juego de tronos.",
+      "answer": "Stark"
     }
   ],
   "L": [
@@ -7337,6 +10605,298 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con L. Hongo que hace fermentar y crecer la masa del pan.",
       "answer": "Levadura"
+    },
+    {
+      "text": "Empieza con L. Trabajo o tarea.",
+      "answer": "Labor"
+    },
+    {
+      "text": "Empieza con L. Trabajador; trabajoso.",
+      "answer": "Laborioso"
+    },
+    {
+      "text": "Empieza con L. Persona que trabaja la tierra.",
+      "answer": "Labrador"
+    },
+    {
+      "text": "Empieza con L. Cultivo de los campos.",
+      "answer": "Labranza"
+    },
+    {
+      "text": "Empieza con L. Dicho del cabello, liso y sin ondas.",
+      "answer": "Lacio"
+    },
+    {
+      "text": "Empieza con L. Periodo de la vida en que el niño se alimenta con leche.",
+      "answer": "Lactancia"
+    },
+    {
+      "text": "Empieza con L. Declive de un monte.",
+      "answer": "Ladera"
+    },
+    {
+      "text": "Empieza con L. Dar ladridos el perro.",
+      "answer": "Ladrar"
+    },
+    {
+      "text": "Empieza con L. Derramar lágrimas.",
+      "answer": "Lagrimear"
+    },
+    {
+      "text": "Empieza con L. Depósito natural de agua, menor que el lago.",
+      "answer": "Laguna"
+    },
+    {
+      "text": "Empieza con L. Digno de ser lamentado.",
+      "answer": "Lamentable"
+    },
+    {
+      "text": "Empieza con L. Pasar la lengua por algo.",
+      "answer": "Lamer"
+    },
+    {
+      "text": "Empieza con L. Plancha delgada de metal u otra materia.",
+      "answer": "Lámina"
+    },
+    {
+      "text": "Empieza con L. Soldado armado con lanza.",
+      "answer": "Lancero"
+    },
+    {
+      "text": "Empieza con L. Persona que maneja una lancha.",
+      "answer": "Lanchero"
+    },
+    {
+      "text": "Empieza con L. Debilidad, falta de energía.",
+      "answer": "Languidez"
+    },
+    {
+      "text": "Empieza con L. Jugador que lanza la pelota.",
+      "answer": "Lanzador"
+    },
+    {
+      "text": "Empieza con L. Instrumento para escribir con tinta.",
+      "answer": "Lapicera"
+    },
+    {
+      "text": "Empieza con L. Lápiz o portaminas.",
+      "answer": "Lapicero"
+    },
+    {
+      "text": "Empieza con L. Propensión a los deleites carnales.",
+      "answer": "Lascivia"
+    },
+    {
+      "text": "Empieza con L. Pila para lavarse las manos.",
+      "answer": "Lavabo"
+    },
+    {
+      "text": "Empieza con L. Mujer que lava la ropa.",
+      "answer": "Lavandera"
+    },
+    {
+      "text": "Empieza con L. Establecimiento donde se lava y plancha la ropa.",
+      "answer": "Lavandería"
+    },
+    {
+      "text": "Empieza con L. Aparato para lavar ropa.",
+      "answer": "Lavarropas"
+    },
+    {
+      "text": "Empieza con L. Persona que reparte o vende leche.",
+      "answer": "Lechero"
+    },
+    {
+      "text": "Empieza con L. Acción de leer.",
+      "answer": "Lectura"
+    },
+    {
+      "text": "Empieza con L. Periodo durante el cual funciona una cámara legislativa.",
+      "answer": "Legislatura"
+    },
+    {
+      "text": "Empieza con L. Hacer legítimo algo.",
+      "answer": "Legitimar"
+    },
+    {
+      "text": "Empieza con L. Parte distante de un lugar.",
+      "answer": "Lejanía"
+    },
+    {
+      "text": "Empieza con L. Pez marino plano, de carne muy apreciada.",
+      "answer": "Lenguado"
+    },
+    {
+      "text": "Empieza con L. Pieza de forma alargada en un zapato.",
+      "answer": "Lengüeta"
+    },
+    {
+      "text": "Empieza con L. Tardanza en hacer algo.",
+      "answer": "Lentitud"
+    },
+    {
+      "text": "Empieza con L. Torpe, tardo en comprender.",
+      "answer": "Lerdo"
+    },
+    {
+      "text": "Empieza con L. Causar una lesión.",
+      "answer": "Lesionar"
+    },
+    {
+      "text": "Empieza con L. Palabra o escrito que se pone para dar noticia de algo.",
+      "answer": "Letrero"
+    },
+    {
+      "text": "Empieza con L. Alzamiento o sublevación.",
+      "answer": "Levantamiento"
+    },
+    {
+      "text": "Empieza con L. Acción de poner en libertad.",
+      "answer": "Liberación"
+    },
+    {
+      "text": "Empieza con L. Persona que vende libros.",
+      "answer": "Librero"
+    },
+    {
+      "text": "Empieza con L. Persona que ha obtenido el título de licenciatura.",
+      "answer": "Licenciado"
+    },
+    {
+      "text": "Empieza con L. Concurso para adjudicar una obra o servicio.",
+      "answer": "Licitación"
+    },
+    {
+      "text": "Empieza con L. Hacer líquida una sustancia sólida.",
+      "answer": "Licuar"
+    },
+    {
+      "text": "Empieza con L. Pelear con un toro; contender.",
+      "answer": "Lidiar"
+    },
+    {
+      "text": "Empieza con L. Poco peso; falta de reflexión.",
+      "answer": "Ligereza"
+    },
+    {
+      "text": "Empieza con L. Alisar una superficie con lija.",
+      "answer": "Lijar"
+    },
+    {
+      "text": "Empieza con L. Poner límites.",
+      "answer": "Limitar"
+    },
+    {
+      "text": "Empieza con L. Dispositivo que quita el agua del cristal delantero de un coche.",
+      "answer": "Limpiaparabrisas"
+    },
+    {
+      "text": "Empieza con L. Acción de limpiar.",
+      "answer": "Limpieza"
+    },
+    {
+      "text": "Empieza con L. Línea que separa dos terrenos.",
+      "answer": "Lindero"
+    },
+    {
+      "text": "Empieza con L. Ciencia que estudia las lenguas.",
+      "answer": "Lingüística"
+    },
+    {
+      "text": "Empieza con L. Que fluye como el agua.",
+      "answer": "Líquido"
+    },
+    {
+      "text": "Empieza con L. Género literario en verso que expresa sentimientos.",
+      "answer": "Lírica"
+    },
+    {
+      "text": "Empieza con L. Que tiene una lesión permanente en un miembro.",
+      "answer": "Lisiado"
+    },
+    {
+      "text": "Empieza con L. Cama de dos pisos.",
+      "answer": "Litera"
+    },
+    {
+      "text": "Empieza con L. Arte de dibujar sobre piedra para imprimir.",
+      "answer": "Litografía"
+    },
+    {
+      "text": "Empieza con L. Que atrae mucho la atención.",
+      "answer": "Llamativo"
+    },
+    {
+      "text": "Empieza con L. Lugar donde se rueda una escena.",
+      "answer": "Locación"
+    },
+    {
+      "text": "Empieza con L. Persona que alquila un local comercial.",
+      "answer": "Locatario"
+    },
+    {
+      "text": "Empieza con L. Medio de transporte colectivo.",
+      "answer": "Locomoción"
+    },
+    {
+      "text": "Empieza con L. Exponente al que se eleva una base para obtener un número.",
+      "answer": "Logaritmo"
+    },
+    {
+      "text": "Empieza con L. Alcanzar lo que se pretende.",
+      "answer": "Lograr"
+    },
+    {
+      "text": "Empieza con L. Sándwich de carne de cerdo.",
+      "answer": "Lomito"
+    },
+    {
+      "text": "Empieza con L. Parte superior del cuerpo de un animal.",
+      "answer": "Lomo"
+    },
+    {
+      "text": "Empieza con L. Largo tiempo de vida.",
+      "answer": "Longevidad"
+    },
+    {
+      "text": "Empieza con L. Distancia entre dos puntos medida sobre una línea.",
+      "answer": "Longitud"
+    },
+    {
+      "text": "Empieza con L. Verdor y frondosidad en las plantas; también, vigor.",
+      "answer": "Lozanía"
+    },
+    {
+      "text": "Empieza con L. Ganancia o provecho.",
+      "answer": "Lucro"
+    },
+    {
+      "text": "Empieza con L. Fruta de pulpa amarilla y dulce, típica de Chile y Perú.",
+      "answer": "Lúcuma"
+    },
+    {
+      "text": "Empieza con L. Relativo al juego.",
+      "answer": "Lúdico"
+    },
+    {
+      "text": "Empieza con L. Natural de un lugar pequeño.",
+      "answer": "Lugareño"
+    },
+    {
+      "text": "Empieza con L. Vicio que consiste en el apetito desordenado de los placeres sexuales.",
+      "answer": "Lujuria"
+    },
+    {
+      "text": "Empieza con L. Que despide luz.",
+      "answer": "Luminoso"
+    },
+    {
+      "text": "Empieza con L. Mancha pequeña en la piel; relativo a la Luna.",
+      "answer": "Lunar"
+    },
+    {
+      "text": "Empieza con L. Persona que fabrica o repara instrumentos de cuerda.",
+      "answer": "Luthier"
     }
   ],
   "M": [
@@ -7991,6 +11551,398 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con M. Expresión por medio de gestos, sin palabras.",
       "answer": "Mímica"
+    },
+    {
+      "text": "Empieza con M. Golpear algo hasta aplastarlo.",
+      "answer": "Machacar"
+    },
+    {
+      "text": "Empieza con M. Curandero o curandera mapuche.",
+      "answer": "Machi"
+    },
+    {
+      "text": "Empieza con M. Sólido y fuerte; conjunto montañoso.",
+      "answer": "Macizo"
+    },
+    {
+      "text": "Empieza con M. Esposa del padre respecto de los hijos de este.",
+      "answer": "Madrastra"
+    },
+    {
+      "text": "Empieza con M. Cueva donde viven ciertos animales, como el conejo.",
+      "answer": "Madriguera"
+    },
+    {
+      "text": "Empieza con M. Levantarse al amanecer.",
+      "answer": "Madrugar"
+    },
+    {
+      "text": "Empieza con M. Taller donde se fabrican o reparan máquinas.",
+      "answer": "Maestranza"
+    },
+    {
+      "text": "Empieza con M. Gran habilidad en una materia.",
+      "answer": "Maestría"
+    },
+    {
+      "text": "Empieza con M. Relativo a la magia.",
+      "answer": "Mágico"
+    },
+    {
+      "text": "Empieza con M. Que se hace con maestría.",
+      "answer": "Magistral"
+    },
+    {
+      "text": "Empieza con M. Tamaño.",
+      "answer": "Magnitud"
+    },
+    {
+      "text": "Empieza con M. Necedad.",
+      "answer": "Majadería"
+    },
+    {
+      "text": "Empieza con M. Arte de lanzar y recoger objetos al aire con habilidad.",
+      "answer": "Malabarismo"
+    },
+    {
+      "text": "Empieza con M. Desazón o incomodidad indefinible.",
+      "answer": "Malestar"
+    },
+    {
+      "text": "Empieza con M. Parte de un automóvil destinada al equipaje.",
+      "answer": "Maletero"
+    },
+    {
+      "text": "Empieza con M. Abundancia de hierbas malas en los campos.",
+      "answer": "Maleza"
+    },
+    {
+      "text": "Empieza con M. Intención de hacer daño.",
+      "answer": "Malicia"
+    },
+    {
+      "text": "Empieza con M. Animal que amamanta a sus crías.",
+      "answer": "Mamífero"
+    },
+    {
+      "text": "Empieza con M. Nacimiento de las aguas que brotan de la tierra.",
+      "answer": "Manantial"
+    },
+    {
+      "text": "Empieza con M. Precepto de una ley, especialmente religiosa.",
+      "answer": "Mandamiento"
+    },
+    {
+      "text": "Empieza con M. Persona que ostenta un cargo de gobierno.",
+      "answer": "Mandatario"
+    },
+    {
+      "text": "Empieza con M. Prenda que se ata a la cintura para proteger la ropa.",
+      "answer": "Mandil"
+    },
+    {
+      "text": "Empieza con M. Reunión pública de personas que reclaman algo.",
+      "answer": "Manifestación"
+    },
+    {
+      "text": "Empieza con M. Ejecutar operaciones para manejar un vehículo.",
+      "answer": "Maniobrar"
+    },
+    {
+      "text": "Empieza con M. Figura con forma humana para exhibir ropa.",
+      "answer": "Maniquí"
+    },
+    {
+      "text": "Empieza con M. Alimento exquisito.",
+      "answer": "Manjar"
+    },
+    {
+      "text": "Empieza con M. Pueblo originario del centro y sur de Chile.",
+      "answer": "Mapuche"
+    },
+    {
+      "text": "Empieza con M. Arbusto chileno de fruto negro y comestible.",
+      "answer": "Maqui"
+    },
+    {
+      "text": "Empieza con M. Persona que maquilla.",
+      "answer": "Maquillista"
+    },
+    {
+      "text": "Empieza con M. Objeto que se coloca entre las hojas de un libro para señalar la página.",
+      "answer": "Marcapáginas"
+    },
+    {
+      "text": "Empieza con M. Seco, mustio.",
+      "answer": "Marchito"
+    },
+    {
+      "text": "Empieza con M. Movimiento tumultuoso de las olas.",
+      "answer": "Marejada"
+    },
+    {
+      "text": "Empieza con M. Agitación violenta del mar.",
+      "answer": "Maremoto"
+    },
+    {
+      "text": "Empieza con M. Material duro y blanco de los colmillos del elefante.",
+      "answer": "Marfil"
+    },
+    {
+      "text": "Empieza con M. Dejar a una persona o grupo fuera de la participación social.",
+      "answer": "Marginar"
+    },
+    {
+      "text": "Empieza con M. Alta dignidad militar.",
+      "answer": "Mariscal"
+    },
+    {
+      "text": "Empieza con M. Pan de cuatro gajos unidos.",
+      "answer": "Marraqueta"
+    },
+    {
+      "text": "Empieza con M. Persona que da masajes.",
+      "answer": "Masajista"
+    },
+    {
+      "text": "Empieza con M. Animal de compañía.",
+      "answer": "Mascota"
+    },
+    {
+      "text": "Empieza con M. Hablar entre dientes.",
+      "answer": "Mascullar"
+    },
+    {
+      "text": "Empieza con M. Que goza con el sufrimiento.",
+      "answer": "Masoquista"
+    },
+    {
+      "text": "Empieza con M. Lugar donde se mata y descuartiza el ganado.",
+      "answer": "Matadero"
+    },
+    {
+      "text": "Empieza con M. Inscripción de un estudiante en un centro.",
+      "answer": "Matrícula"
+    },
+    {
+      "text": "Empieza con M. Útero; molde para fundir.",
+      "answer": "Matriz"
+    },
+    {
+      "text": "Empieza con M. Que ocurre por la mañana.",
+      "answer": "Matutino"
+    },
+    {
+      "text": "Empieza con M. Mover algo de un lado a otro.",
+      "answer": "Mecer"
+    },
+    {
+      "text": "Empieza con M. Vivienda de emergencia con techo de una sola vertiente.",
+      "answer": "Mediagua"
+    },
+    {
+      "text": "Empieza con M. Interceder por alguien.",
+      "answer": "Mediar"
+    },
+    {
+      "text": "Empieza con M. Remedio; ciencia de curar.",
+      "answer": "Medicina"
+    },
+    {
+      "text": "Empieza con M. Falta de talento o calidad.",
+      "answer": "Mediocridad"
+    },
+    {
+      "text": "Empieza con M. Hora en que el Sol está en su punto más alto.",
+      "answer": "Mediodía"
+    },
+    {
+      "text": "Empieza con M. Dicho de un hermano, nacido del mismo parto que otro.",
+      "answer": "Mellizo"
+    },
+    {
+      "text": "Empieza con M. Digno de recordarse.",
+      "answer": "Memorable"
+    },
+    {
+      "text": "Empieza con M. Necesidad de algo; oficio.",
+      "answer": "Menester"
+    },
+    {
+      "text": "Empieza con M. Poco aprecio o desdén.",
+      "answer": "Menosprecio"
+    },
+    {
+      "text": "Empieza con M. Consejero o guía de otra persona.",
+      "answer": "Mentor"
+    },
+    {
+      "text": "Empieza con M. Parte central o esencia de algo.",
+      "answer": "Meollo"
+    },
+    {
+      "text": "Empieza con M. Comida ligera de la tarde.",
+      "answer": "Merienda"
+    },
+    {
+      "text": "Empieza con M. Pescado de carne blanca, muy consumido.",
+      "answer": "Merluza"
+    },
+    {
+      "text": "Empieza con M. Mujer que sirve las mesas.",
+      "answer": "Mesera"
+    },
+    {
+      "text": "Empieza con M. Persona esperada como salvadora.",
+      "answer": "Mesías"
+    },
+    {
+      "text": "Empieza con M. Mesa larga de una tienda o bar.",
+      "answer": "Mesón"
+    },
+    {
+      "text": "Empieza con M. Figura que identifica un término con otro por semejanza.",
+      "answer": "Metáfora"
+    },
+    {
+      "text": "Empieza con M. Fenómeno atmosférico como la lluvia o el rayo.",
+      "answer": "Meteoro"
+    },
+    {
+      "text": "Empieza con M. Aparato que mezcla.",
+      "answer": "Mezclador"
+    },
+    {
+      "text": "Empieza con M. Falta de generosidad.",
+      "answer": "Mezquindad"
+    },
+    {
+      "text": "Empieza con M. Autobús del transporte público en Chile.",
+      "answer": "Micro"
+    },
+    {
+      "text": "Empieza con M. Instrumento óptico para observar objetos muy pequeños.",
+      "answer": "Microscopio"
+    },
+    {
+      "text": "Empieza con M. Actividad de extraer minerales.",
+      "answer": "Minería"
+    },
+    {
+      "text": "Empieza con M. Persona que trabaja en una mina.",
+      "answer": "Minero"
+    },
+    {
+      "text": "Empieza con M. Serie de televisión de pocos capítulos.",
+      "answer": "Miniserie"
+    },
+    {
+      "text": "Empieza con M. Detallista.",
+      "answer": "Minucioso"
+    },
+    {
+      "text": "Empieza con M. Lugar bien situado para contemplar un paisaje.",
+      "answer": "Mirador"
+    },
+    {
+      "text": "Empieza con M. Reunión donde se discuten asuntos políticos.",
+      "answer": "Mitin"
+    },
+    {
+      "text": "Empieza con M. Conjunto de muebles de una casa.",
+      "answer": "Mobiliario"
+    },
+    {
+      "text": "Empieza con M. Uso, modo o costumbre que está en boga.",
+      "answer": "Moda"
+    },
+    {
+      "text": "Empieza con M. Persona que confecciona prendas de vestir.",
+      "answer": "Modista"
+    },
+    {
+      "text": "Empieza con M. Que muestra una moralidad exagerada.",
+      "answer": "Mojigato"
+    },
+    {
+      "text": "Empieza con M. Dar forma.",
+      "answer": "Moldear"
+    },
+    {
+      "text": "Empieza con M. Máquina para moler.",
+      "answer": "Moledora"
+    },
+    {
+      "text": "Empieza con M. Bolsa pequeña para guardar monedas.",
+      "answer": "Monedero"
+    },
+    {
+      "text": "Empieza con M. Monumento de piedra de una sola pieza.",
+      "answer": "Monolito"
+    },
+    {
+      "text": "Empieza con M. Selección y ordenación de las tomas de una película.",
+      "answer": "Montaje"
+    },
+    {
+      "text": "Empieza con M. Lugar donde se habita.",
+      "answer": "Morada"
+    },
+    {
+      "text": "Empieza con M. Objeto que se pone en la boca para impedir hablar.",
+      "answer": "Mordaza"
+    },
+    {
+      "text": "Empieza con M. Morder poco a poco.",
+      "answer": "Mordisquear"
+    },
+    {
+      "text": "Empieza con M. Que se retrasa en el pago de sus deudas.",
+      "answer": "Moroso"
+    },
+    {
+      "text": "Empieza con M. Trigo cocido que se sirve en bebida o en ensalada.",
+      "answer": "Mote"
+    },
+    {
+      "text": "Empieza con M. Traslado de una casa a otra.",
+      "answer": "Mudanza"
+    },
+    {
+      "text": "Empieza con M. Estilo de arquitectura cristiana con influencia árabe.",
+      "answer": "Mudéjar"
+    },
+    {
+      "text": "Empieza con M. Gesto del rostro, generalmente burlón.",
+      "answer": "Mueca"
+    },
+    {
+      "text": "Empieza con M. Obra en la orilla del mar para embarcar y desembarcar.",
+      "answer": "Muelle"
+    },
+    {
+      "text": "Empieza con M. Sanción económica.",
+      "answer": "Multa"
+    },
+    {
+      "text": "Empieza con M. Corporación que administra una comuna.",
+      "answer": "Municipalidad"
+    },
+    {
+      "text": "Empieza con M. Muro defensivo que rodea una ciudad.",
+      "answer": "Muralla"
+    },
+    {
+      "text": "Empieza con M. Tristeza, melancolía.",
+      "answer": "Murria"
+    },
+    {
+      "text": "Empieza con M. Película o espectáculo en que se canta y se baila.",
+      "answer": "Musical"
+    },
+    {
+      "text": "Empieza con M. Voz que se usa para ordenar silencio; en teatro, salida del escenario.",
+      "answer": "Mutis"
     }
   ],
   "N": [
@@ -8597,6 +12549,262 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con N. Nevada intensa y prolongada.",
       "answer": "Nevazón"
+    },
+    {
+      "text": "Empieza con N. Condición de pertenecer a una nación.",
+      "answer": "Nacionalidad"
+    },
+    {
+      "text": "Empieza con N. Persona que nada.",
+      "answer": "Nadador"
+    },
+    {
+      "text": "Empieza con N. Ninguna persona.",
+      "answer": "Nadie"
+    },
+    {
+      "text": "Empieza con N. Bebida hecha con zumo de naranja.",
+      "answer": "Naranjada"
+    },
+    {
+      "text": "Empieza con N. Terreno plantado de naranjos.",
+      "answer": "Naranjal"
+    },
+    {
+      "text": "Empieza con N. Admiración excesiva por uno mismo.",
+      "answer": "Narcisismo"
+    },
+    {
+      "text": "Empieza con N. De nariz grande.",
+      "answer": "Narigudo"
+    },
+    {
+      "text": "Empieza con N. Género literario compuesto por novelas y cuentos.",
+      "answer": "Narrativa"
+    },
+    {
+      "text": "Empieza con N. Relativo a la narración.",
+      "answer": "Narrativo"
+    },
+    {
+      "text": "Empieza con N. Relativo a la nariz.",
+      "answer": "Nasal"
+    },
+    {
+      "text": "Empieza con N. Dulce de leche, huevos y azúcar.",
+      "answer": "Natillas"
+    },
+    {
+      "text": "Empieza con N. Hundirse un barco.",
+      "answer": "Naufragar"
+    },
+    {
+      "text": "Empieza con N. Herida hecha con navaja.",
+      "answer": "Navajazo"
+    },
+    {
+      "text": "Empieza con N. Relativo a las naves.",
+      "answer": "Naval"
+    },
+    {
+      "text": "Empieza con N. Que se puede navegar.",
+      "answer": "Navegable"
+    },
+    {
+      "text": "Empieza con N. Viajar por agua.",
+      "answer": "Navegar"
+    },
+    {
+      "text": "Empieza con N. Cubierto de neblina.",
+      "answer": "Neblinoso"
+    },
+    {
+      "text": "Empieza con N. Masa de gas y polvo en el espacio.",
+      "answer": "Nebulosa"
+    },
+    {
+      "text": "Empieza con N. Dicho o hecho propio de un necio.",
+      "answer": "Necedad"
+    },
+    {
+      "text": "Empieza con N. Que hace falta.",
+      "answer": "Necesario"
+    },
+    {
+      "text": "Empieza con N. Examen anatómico de un cadáver.",
+      "answer": "Necropsia"
+    },
+    {
+      "text": "Empieza con N. Descuidado, que no pone atención.",
+      "answer": "Negligente"
+    },
+    {
+      "text": "Empieza con N. Persona que se dedica a los negocios.",
+      "answer": "Negociante"
+    },
+    {
+      "text": "Empieza con N. Tratar un asunto para llegar a un acuerdo.",
+      "answer": "Negociar"
+    },
+    {
+      "text": "Empieza con N. Cualidad de negro.",
+      "answer": "Negrura"
+    },
+    {
+      "text": "Empieza con N. Planta acuática de grandes hojas flotantes.",
+      "answer": "Nenúfar"
+    },
+    {
+      "text": "Empieza con N. Periodo de la Edad de Piedra con agricultura.",
+      "answer": "Neolítico"
+    },
+    {
+      "text": "Empieza con N. Palabra nueva en una lengua.",
+      "answer": "Neologismo"
+    },
+    {
+      "text": "Empieza con N. Estado de excitación del sistema nervioso.",
+      "answer": "Nerviosismo"
+    },
+    {
+      "text": "Empieza con N. Dolor intenso en un nervio.",
+      "answer": "Neuralgia"
+    },
+    {
+      "text": "Empieza con N. Caída de nieve.",
+      "answer": "Nevada"
+    },
+    {
+      "text": "Empieza con N. Nevada ligera.",
+      "answer": "Nevisca"
+    },
+    {
+      "text": "Empieza con N. Hueco en un muro, para colocar una estatua o un ataúd.",
+      "answer": "Nicho"
+    },
+    {
+      "text": "Empieza con N. Persona que invoca a los muertos.",
+      "answer": "Nigromante"
+    },
+    {
+      "text": "Empieza con N. Mujer con exagerado deseo sexual.",
+      "answer": "Ninfómana"
+    },
+    {
+      "text": "Empieza con N. Claridad y limpieza en la forma de percibir algo.",
+      "answer": "Nitidez"
+    },
+    {
+      "text": "Empieza con N. Poner a nivel.",
+      "answer": "Nivelar"
+    },
+    {
+      "text": "Empieza con N. Clase social de los nobles; cualidad de noble.",
+      "answer": "Nobleza"
+    },
+    {
+      "text": "Empieza con N. Idea o conocimiento básico de algo.",
+      "answer": "Noción"
+    },
+    {
+      "text": "Empieza con N. Dañino o perjudicial.",
+      "answer": "Nocivo"
+    },
+    {
+      "text": "Empieza con N. Que anda de noche.",
+      "answer": "Noctámbulo"
+    },
+    {
+      "text": "Empieza con N. Punto de unión de varios elementos.",
+      "answer": "Nodo"
+    },
+    {
+      "text": "Empieza con N. Lista de nombres propios de una materia.",
+      "answer": "Nomenclatura"
+    },
+    {
+      "text": "Empieza con N. Propuesta para un premio, como el Óscar.",
+      "answer": "Nominación"
+    },
+    {
+      "text": "Empieza con N. Relativo al nombre.",
+      "answer": "Nominal"
+    },
+    {
+      "text": "Empieza con N. Proponer a alguien para un premio.",
+      "answer": "Nominar"
+    },
+    {
+      "text": "Empieza con N. Del norte.",
+      "answer": "Norteño"
+    },
+    {
+      "text": "Empieza con N. Oficina de un notario.",
+      "answer": "Notaría"
+    },
+    {
+      "text": "Empieza con N. Programa de noticias.",
+      "answer": "Noticiario"
+    },
+    {
+      "text": "Empieza con N. Programa de radio o televisión con noticias.",
+      "answer": "Noticiero"
+    },
+    {
+      "text": "Empieza con N. Público y sabido.",
+      "answer": "Notorio"
+    },
+    {
+      "text": "Empieza con N. Que tiene novedad.",
+      "answer": "Novedoso"
+    },
+    {
+      "text": "Empieza con N. Persona que escribe novelas.",
+      "answer": "Novelista"
+    },
+    {
+      "text": "Empieza con N. Cubierto de nubes.",
+      "answer": "Nublado"
+    },
+    {
+      "text": "Empieza con N. Abundancia de nubes en el cielo.",
+      "answer": "Nubosidad"
+    },
+    {
+      "text": "Empieza con N. Cubierto de nubes.",
+      "answer": "Nuboso"
+    },
+    {
+      "text": "Empieza con N. Relativo al núcleo; relativo a la energía del átomo.",
+      "answer": "Nuclear"
+    },
+    {
+      "text": "Empieza con N. Parte central de algo.",
+      "answer": "Núcleo"
+    },
+    {
+      "text": "Empieza con N. Falta de valor legal de un acto.",
+      "answer": "Nulidad"
+    },
+    {
+      "text": "Empieza con N. Sistema de contar o numerar.",
+      "answer": "Numeración"
+    },
+    {
+      "text": "Empieza con N. Estudio de las monedas y medallas.",
+      "answer": "Numismática"
+    },
+    {
+      "text": "Empieza con N. Relativo a la boda.",
+      "answer": "Nupcial"
+    },
+    {
+      "text": "Empieza con N. Abundante o numeroso.",
+      "answer": "Nutrido"
+    },
+    {
+      "text": "Empieza con N. Sustancia que alimenta.",
+      "answer": "Nutriente"
     }
   ],
   "Ñ": [
@@ -9609,6 +13817,306 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con O. Que ve el lado bueno de las cosas.",
       "answer": "Optimista"
+    },
+    {
+      "text": "Empieza con O. Cegar la razón con un empeño.",
+      "answer": "Obcecar"
+    },
+    {
+      "text": "Empieza con O. Cumplir la voluntad de quien manda.",
+      "answer": "Obedecer"
+    },
+    {
+      "text": "Empieza con O. Pieza musical con que se inicia una ópera o un espectáculo.",
+      "answer": "Obertura"
+    },
+    {
+      "text": "Empieza con O. Exceso de grasa en el cuerpo.",
+      "answer": "Obesidad"
+    },
+    {
+      "text": "Empieza con O. Noticia de la muerte de una persona.",
+      "answer": "Obituario"
+    },
+    {
+      "text": "Empieza con O. Razón que se propone en contra de algo.",
+      "answer": "Objeción"
+    },
+    {
+      "text": "Empieza con O. Lente de una cámara; fin que se quiere alcanzar.",
+      "answer": "Objetivo"
+    },
+    {
+      "text": "Empieza con O. Hoja delgada de masa de harina usada en helados y dulces.",
+      "answer": "Oblea"
+    },
+    {
+      "text": "Empieza con O. Inclinado, desviado de la horizontal.",
+      "answer": "Oblicuo"
+    },
+    {
+      "text": "Empieza con O. Taller de panadería o pastelería.",
+      "answer": "Obrador"
+    },
+    {
+      "text": "Empieza con O. Hacer algo; ejecutar una acción.",
+      "answer": "Obrar"
+    },
+    {
+      "text": "Empieza con O. Impúdico, ofensivo para el pudor.",
+      "answer": "Obsceno"
+    },
+    {
+      "text": "Empieza con O. Agasajar con regalos.",
+      "answer": "Obsequiar"
+    },
+    {
+      "text": "Empieza con O. Médico especialista en partos.",
+      "answer": "Obstetra"
+    },
+    {
+      "text": "Empieza con O. Empeño excesivo en mantener una opinión.",
+      "answer": "Obstinación"
+    },
+    {
+      "text": "Empieza con O. Instrumento de viento de forma ovalada.",
+      "answer": "Ocarina"
+    },
+    {
+      "text": "Empieza con O. Relativo al oeste.",
+      "answer": "Occidental"
+    },
+    {
+      "text": "Empieza con O. Que no trabaja; inútil.",
+      "answer": "Ocioso"
+    },
+    {
+      "text": "Empieza con O. Intervalo musical de ocho notas.",
+      "answer": "Octava"
+    },
+    {
+      "text": "Empieza con O. Trabajo o actividad.",
+      "answer": "Ocupación"
+    },
+    {
+      "text": "Empieza con O. Que ocupa un lugar.",
+      "answer": "Ocupante"
+    },
+    {
+      "text": "Empieza con O. Ciencia de los dientes.",
+      "answer": "Odontología"
+    },
+    {
+      "text": "Empieza con O. Ataque.",
+      "answer": "Ofensiva"
+    },
+    {
+      "text": "Empieza con O. Promesa de dar algo; producto rebajado.",
+      "answer": "Oferta"
+    },
+    {
+      "text": "Empieza con O. Persona que trabaja en una oficina.",
+      "answer": "Oficinista"
+    },
+    {
+      "text": "Empieza con O. Conjunto de técnicas y programas para trabajar en una oficina.",
+      "answer": "Ofimática"
+    },
+    {
+      "text": "Empieza con O. Promesa de dar algo.",
+      "answer": "Ofrecimiento"
+    },
+    {
+      "text": "Empieza con O. Abertura para abrochar un botón.",
+      "answer": "Ojal"
+    },
+    {
+      "text": "Empieza con O. Manchas oscuras bajo los ojos.",
+      "answer": "Ojeras"
+    },
+    {
+      "text": "Empieza con O. Gran cantidad de gente que llega de una vez.",
+      "answer": "Oleada"
+    },
+    {
+      "text": "Empieza con O. Tubería para el transporte de petróleo.",
+      "answer": "Oleoducto"
+    },
+    {
+      "text": "Empieza con O. Oler con persistencia.",
+      "answer": "Olfatear"
+    },
+    {
+      "text": "Empieza con O. Relativo al olfato.",
+      "answer": "Olfativo"
+    },
+    {
+      "text": "Empieza con O. Competición deportiva internacional.",
+      "answer": "Olimpiadas"
+    },
+    {
+      "text": "Empieza con O. Aceituna.",
+      "answer": "Oliva"
+    },
+    {
+      "text": "Empieza con O. Que se olvida con facilidad.",
+      "answer": "Olvidadizo"
+    },
+    {
+      "text": "Empieza con O. Árbol de la pampa de gran copa.",
+      "answer": "Ombú"
+    },
+    {
+      "text": "Empieza con O. Falta por haber dejado de hacer algo.",
+      "answer": "Omisión"
+    },
+    {
+      "text": "Empieza con O. Movimiento en forma de ondas.",
+      "answer": "Ondulación"
+    },
+    {
+      "text": "Empieza con O. Posibilidad de elegir.",
+      "answer": "Opción"
+    },
+    {
+      "text": "Empieza con O. Persona que maneja una máquina o un servicio.",
+      "answer": "Operador"
+    },
+    {
+      "text": "Empieza con O. Trabajador manual.",
+      "answer": "Operario"
+    },
+    {
+      "text": "Empieza con O. Obra teatral musical de carácter ligero.",
+      "answer": "Opereta"
+    },
+    {
+      "text": "Empieza con O. Dar una opinión.",
+      "answer": "Opinar"
+    },
+    {
+      "text": "Empieza con O. Que se opone.",
+      "answer": "Oponente"
+    },
+    {
+      "text": "Empieza con O. Persona que se opone a algo o aspira a un empleo por oposición.",
+      "answer": "Opositor"
+    },
+    {
+      "text": "Empieza con O. Ejercer presión sobre algo; someter.",
+      "answer": "Oprimir"
+    },
+    {
+      "text": "Empieza con O. Escoger entre varias cosas.",
+      "answer": "Optar"
+    },
+    {
+      "text": "Empieza con O. Persona que habla en público.",
+      "answer": "Orador"
+    },
+    {
+      "text": "Empieza con O. Arte de hablar con elocuencia.",
+      "answer": "Oratoria"
+    },
+    {
+      "text": "Empieza con O. Mundo, universo.",
+      "answer": "Orbe"
+    },
+    {
+      "text": "Empieza con O. Computadora.",
+      "answer": "Ordenador"
+    },
+    {
+      "text": "Empieza con O. Conjunto de preceptos de una autoridad.",
+      "answer": "Ordenanza"
+    },
+    {
+      "text": "Empieza con O. Estado de huérfano.",
+      "answer": "Orfandad"
+    },
+    {
+      "text": "Empieza con O. Arte de labrar oro, plata y otros metales preciosos.",
+      "answer": "Orfebrería"
+    },
+    {
+      "text": "Empieza con O. Agrupación coral.",
+      "answer": "Orfeón"
+    },
+    {
+      "text": "Empieza con O. Fiesta desenfrenada.",
+      "answer": "Orgía"
+    },
+    {
+      "text": "Empieza con O. Que siente orgullo.",
+      "answer": "Orgulloso"
+    },
+    {
+      "text": "Empieza con O. Posición de algo respecto a los puntos cardinales.",
+      "answer": "Orientación"
+    },
+    {
+      "text": "Empieza con O. Que procede de un lugar.",
+      "answer": "Originario"
+    },
+    {
+      "text": "Empieza con O. Parte de la zoología que estudia las aves.",
+      "answer": "Ornitología"
+    },
+    {
+      "text": "Empieza con O. Instrumentar para orquesta.",
+      "answer": "Orquestar"
+    },
+    {
+      "text": "Empieza con O. Conformidad con la doctrina establecida.",
+      "answer": "Ortodoxia"
+    },
+    {
+      "text": "Empieza con O. Médico que trata los huesos.",
+      "answer": "Ortopedista"
+    },
+    {
+      "text": "Empieza con O. Lugar donde se depositan huesos.",
+      "answer": "Osario"
+    },
+    {
+      "text": "Empieza con O. Premiado con un Óscar de la Academia de cine.",
+      "answer": "Oscarizado"
+    },
+    {
+      "text": "Empieza con O. Movimiento de vaivén.",
+      "answer": "Oscilación"
+    },
+    {
+      "text": "Empieza con O. Conceder algo a alguien.",
+      "answer": "Otorgar"
+    },
+    {
+      "text": "Empieza con O. En otro tiempo.",
+      "answer": "Otrora"
+    },
+    {
+      "text": "Empieza con O. Aclamar con aplausos.",
+      "answer": "Ovacionar"
+    },
+    {
+      "text": "Empieza con O. De forma de óvalo.",
+      "answer": "Ovalado"
+    },
+    {
+      "text": "Empieza con O. Órgano femenino donde se producen los óvulos.",
+      "answer": "Ovario"
+    },
+    {
+      "text": "Empieza con O. Pastor de ovejas.",
+      "answer": "Ovejero"
+    },
+    {
+      "text": "Empieza con O. Desprendimiento del óvulo del ovario.",
+      "answer": "Ovulación"
+    },
+    {
+      "text": "Empieza con O. Hacer que un metal se cubra de óxido.",
+      "answer": "Oxidar"
     }
   ],
   "P": [
@@ -10111,6 +14619,346 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con P. Mago que hace trucos con las manos.",
       "answer": "Prestidigitador"
+    },
+    {
+      "text": "Empieza con P. Edificio aislado, parte de otro mayor; bandera nacional.",
+      "answer": "Pabellón"
+    },
+    {
+      "text": "Empieza con P. Parte interior y superior de la boca; gusto.",
+      "answer": "Paladar"
+    },
+    {
+      "text": "Empieza con P. Barra rígida que gira sobre un punto de apoyo.",
+      "answer": "Palanca"
+    },
+    {
+      "text": "Empieza con P. Tabla donde el pintor mezcla los colores.",
+      "answer": "Paleta"
+    },
+    {
+      "text": "Empieza con P. Fruta de pulpa verde y cremosa.",
+      "answer": "Palta"
+    },
+    {
+      "text": "Empieza con P. Grupo de amigos.",
+      "answer": "Pandilla"
+    },
+    {
+      "text": "Empieza con P. Folleto de carácter agresivo, a menudo político.",
+      "answer": "Panfleto"
+    },
+    {
+      "text": "Empieza con P. Vista de un horizonte muy amplio.",
+      "answer": "Panorama"
+    },
+    {
+      "text": "Empieza con P. Representación que se hace solo con gestos.",
+      "answer": "Pantomima"
+    },
+    {
+      "text": "Empieza con P. Sopa con pedazos de masa.",
+      "answer": "Pantrucas"
+    },
+    {
+      "text": "Empieza con P. Fotógrafo que persigue a los famosos.",
+      "answer": "Paparazzi"
+    },
+    {
+      "text": "Empieza con P. Felicitación que se da a alguien por un suceso feliz.",
+      "answer": "Parabienes"
+    },
+    {
+      "text": "Empieza con P. Cristal delantero de un automóvil.",
+      "answer": "Parabrisas"
+    },
+    {
+      "text": "Empieza con P. Lugar donde se detienen los autobuses.",
+      "answer": "Paradero"
+    },
+    {
+      "text": "Empieza con P. Hecho que parece contradictorio con la lógica.",
+      "answer": "Paradoja"
+    },
+    {
+      "text": "Empieza con P. Lugar de felicidad perfecta.",
+      "answer": "Paraíso"
+    },
+    {
+      "text": "Empieza con P. Muerte, personificada en una mujer.",
+      "answer": "Parca"
+    },
+    {
+      "text": "Empieza con P. Porción pequeña de terreno.",
+      "answer": "Parcela"
+    },
+    {
+      "text": "Empieza con P. Vínculo familiar.",
+      "answer": "Parentesco"
+    },
+    {
+      "text": "Empieza con P. Persona unida a otra por la sangre o el matrimonio.",
+      "answer": "Pariente"
+    },
+    {
+      "text": "Empieza con P. Asamblea legislativa.",
+      "answer": "Parlamento"
+    },
+    {
+      "text": "Empieza con P. Imitar algo de forma burlesca.",
+      "answer": "Parodiar"
+    },
+    {
+      "text": "Empieza con P. Utensilio para asar.",
+      "answer": "Parrilla"
+    },
+    {
+      "text": "Empieza con P. Sacerdote encargado de una parroquia.",
+      "answer": "Párroco"
+    },
+    {
+      "text": "Empieza con P. Plantación de parras.",
+      "answer": "Parronal"
+    },
+    {
+      "text": "Empieza con P. Tienda donde se hacen y venden pasteles.",
+      "answer": "Pastelería"
+    },
+    {
+      "text": "Empieza con P. Persona que hace o vende pasteles.",
+      "answer": "Pastelero"
+    },
+    {
+      "text": "Empieza con P. Placa que identifica un vehículo.",
+      "answer": "Patente"
+    },
+    {
+      "text": "Empieza con P. Conjunto de bienes de una persona o de un país.",
+      "answer": "Patrimonio"
+    },
+    {
+      "text": "Empieza con P. Apoyo económico a un evento o actividad.",
+      "answer": "Patrocinio"
+    },
+    {
+      "text": "Empieza con P. Lento y tranquilo.",
+      "answer": "Pausado"
+    },
+    {
+      "text": "Empieza con P. Suelo duro de una calle.",
+      "answer": "Pavimento"
+    },
+    {
+      "text": "Empieza con P. Derecho de tránsito que se paga en una autopista.",
+      "answer": "Peaje"
+    },
+    {
+      "text": "Empieza con P. Salsa picante de cebolla, tomate, ají y cilantro.",
+      "answer": "Pebre"
+    },
+    {
+      "text": "Empieza con P. Ciencia que trata de la educación.",
+      "answer": "Pedagogía"
+    },
+    {
+      "text": "Empieza con P. Base sobre la que se sostiene una estatua.",
+      "answer": "Pedestal"
+    },
+    {
+      "text": "Empieza con P. Lleno de piedras.",
+      "answer": "Pedregoso"
+    },
+    {
+      "text": "Empieza con P. Persona insignificante y sin dinero.",
+      "answer": "Pelagatos"
+    },
+    {
+      "text": "Empieza con P. Ave de pico largo con una bolsa para guardar peces.",
+      "answer": "Pelícano"
+    },
+    {
+      "text": "Empieza con P. Que tiene riesgo.",
+      "answer": "Peligroso"
+    },
+    {
+      "text": "Empieza con P. Grupo de soldados; conjunto de ciclistas en una carrera.",
+      "answer": "Pelotón"
+    },
+    {
+      "text": "Empieza con P. Local donde se corta y arregla el cabello.",
+      "answer": "Peluquería"
+    },
+    {
+      "text": "Empieza con P. Cuesta o inclinación de un terreno.",
+      "answer": "Pendiente"
+    },
+    {
+      "text": "Empieza con P. Sacrificio impuesto para expiar culpas.",
+      "answer": "Penitencia"
+    },
+    {
+      "text": "Empieza con P. Persona que recibe una pensión.",
+      "answer": "Pensionado"
+    },
+    {
+      "text": "Empieza con P. Viaje a un lugar sagrado.",
+      "answer": "Peregrinación"
+    },
+    {
+      "text": "Empieza con P. Contorno de una figura.",
+      "answer": "Perímetro"
+    },
+    {
+      "text": "Empieza con P. Discurso largo y fastidioso.",
+      "answer": "Perorata"
+    },
+    {
+      "text": "Empieza con P. Desconcertado.",
+      "answer": "Perplejo"
+    },
+    {
+      "text": "Empieza con P. Convencer a alguien con razones.",
+      "answer": "Persuadir"
+    },
+    {
+      "text": "Empieza con P. Perturbar el orden o estado de las cosas.",
+      "answer": "Pervertir"
+    },
+    {
+      "text": "Empieza con P. Tienda donde se vende pescado.",
+      "answer": "Pescadería"
+    },
+    {
+      "text": "Empieza con P. Belén de Navidad; recipiente para el forraje.",
+      "answer": "Pesebre"
+    },
+    {
+      "text": "Empieza con P. Muy malo.",
+      "answer": "Pésimo"
+    },
+    {
+      "text": "Empieza con P. Lugar donde se exhiben cuadros.",
+      "answer": "Pinacoteca"
+    },
+    {
+      "text": "Empieza con P. Persona que inicia una actividad.",
+      "answer": "Pionero"
+    },
+    {
+      "text": "Empieza con P. Técnica de fabricar fuegos artificiales.",
+      "answer": "Pirotecnia"
+    },
+    {
+      "text": "Empieza con P. Minero independiente que trabaja una mina pequeña.",
+      "answer": "Pirquinero"
+    },
+    {
+      "text": "Empieza con P. Cría de peces.",
+      "answer": "Piscicultura"
+    },
+    {
+      "text": "Empieza con P. Aguardiente de uva típico de Chile y Perú.",
+      "answer": "Pisco"
+    },
+    {
+      "text": "Empieza con P. Local donde se venden pizzas.",
+      "answer": "Pizzería"
+    },
+    {
+      "text": "Empieza con P. Agradable.",
+      "answer": "Placentero"
+    },
+    {
+      "text": "Empieza con P. Copiar obras ajenas dándolas como propias.",
+      "answer": "Plagiar"
+    },
+    {
+      "text": "Empieza con P. Edificio con un proyector que reproduce el cielo.",
+      "answer": "Planetario"
+    },
+    {
+      "text": "Empieza con P. Cada toma de cámara que forma una escena.",
+      "answer": "Plano"
+    },
+    {
+      "text": "Empieza con P. Consulta al pueblo sobre un asunto importante.",
+      "answer": "Plebiscito"
+    },
+    {
+      "text": "Empieza con P. Fontanero.",
+      "answer": "Plomero"
+    },
+    {
+      "text": "Empieza con P. Barrio de viviendas modestas; conjunto de habitantes.",
+      "answer": "Población"
+    },
+    {
+      "text": "Empieza con P. Plataforma donde suben los ganadores de una competición.",
+      "answer": "Podio"
+    },
+    {
+      "text": "Empieza con P. Discusión sobre cuestiones de interés público.",
+      "answer": "Polémica"
+    },
+    {
+      "text": "Empieza con P. Camiseta de manga corta.",
+      "answer": "Polera"
+    },
+    {
+      "text": "Empieza con P. Prenda de abrigo con capucha.",
+      "answer": "Polerón"
+    },
+    {
+      "text": "Empieza con P. Fruto de la judía.",
+      "answer": "Poroto"
+    },
+    {
+      "text": "Empieza con P. Persona que solicita un cargo o ingreso.",
+      "answer": "Postulante"
+    },
+    {
+      "text": "Empieza con P. De poca estabilidad o duración.",
+      "answer": "Precario"
+    },
+    {
+      "text": "Empieza con P. Obra que narra hechos anteriores a los de otra ya conocida.",
+      "answer": "Precuela"
+    },
+    {
+      "text": "Empieza con P. Discurso que se lee al inicio de una fiesta.",
+      "answer": "Pregón"
+    },
+    {
+      "text": "Empieza con P. Lo que precede a algo, como una pieza musical.",
+      "answer": "Preludio"
+    },
+    {
+      "text": "Empieza con P. Buena fama y reputación.",
+      "answer": "Prestigio"
+    },
+    {
+      "text": "Empieza con P. Acción de producir.",
+      "answer": "Producción"
+    },
+    {
+      "text": "Empieza con P. Persona que financia y organiza una película.",
+      "answer": "Productor"
+    },
+    {
+      "text": "Empieza con P. Escrito antes del cuerpo de una obra.",
+      "answer": "Prólogo"
+    },
+    {
+      "text": "Empieza con P. Actitud de quien quiere ser el centro de atención.",
+      "answer": "Protagonismo"
+    },
+    {
+      "text": "Empieza con P. Aparato que proyecta imágenes sobre una pantalla.",
+      "answer": "Proyector"
+    },
+    {
+      "text": "Empieza con P. Relativo al niño; ingenuo o trivial.",
+      "answer": "Pueril"
     }
   ],
   "Q": [
@@ -10609,6 +15457,170 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Contiene la Q. Asiento sin respaldo; también, acera en México.",
       "answer": "Banqueta"
+    },
+    {
+      "text": "Contiene la Q. Pronombre demostrativo de lo lejano.",
+      "answer": "Aquel"
+    },
+    {
+      "text": "Contiene la Q. Héroe griego de la guerra de Troya, vulnerable solo en el talón.",
+      "answer": "Aquiles"
+    },
+    {
+      "text": "Contiene la Q. Persona que estudia las civilizaciones antiguas por sus restos.",
+      "answer": "Arqueólogo"
+    },
+    {
+      "text": "Contiene la Q. Deporte con un balón y una canasta.",
+      "answer": "Baloncesto"
+    },
+    {
+      "text": "Contiene la Q. Persona que dirige un banco.",
+      "answer": "Banquero"
+    },
+    {
+      "text": "Contiene la Q. Cortar el paso.",
+      "answer": "Bloquear"
+    },
+    {
+      "text": "Contiene la Q. Clase social acomodada.",
+      "answer": "Burguesía"
+    },
+    {
+      "text": "Contiene la Q. Hacer rico a alguien.",
+      "answer": "Enriquecer"
+    },
+    {
+      "text": "Contiene la Q. Artista que realiza ejercicios de equilibrio.",
+      "answer": "Equilibrista"
+    },
+    {
+      "text": "Contiene la Q. Arte de montar a caballo.",
+      "answer": "Equitación"
+    },
+    {
+      "text": "Contiene la Q. Error que se comete al pensar o hacer algo.",
+      "answer": "Equivocación"
+    },
+    {
+      "text": "Contiene la Q. Deslizarse sobre la nieve con esquís.",
+      "answer": "Esquiar"
+    },
+    {
+      "text": "Contiene la Q. Cortar el pelo o la lana a un animal.",
+      "answer": "Esquilar"
+    },
+    {
+      "text": "Contiene la Q. Evitar con habilidad un peligro.",
+      "answer": "Esquivar"
+    },
+    {
+      "text": "Contiene la Q. Enfermedad mental grave.",
+      "answer": "Esquizofrenia"
+    },
+    {
+      "text": "Contiene la Q. Número de veces que se repite algo.",
+      "answer": "Frecuencia"
+    },
+    {
+      "text": "Contiene la Q. Título nobiliario entre conde y duque.",
+      "answer": "Marqués"
+    },
+    {
+      "text": "Contiene la Q. Cubierta de cristal o metal en una puerta o parada de autobús.",
+      "answer": "Marquesina"
+    },
+    {
+      "text": "Contiene la Q. Grupo de huelguistas; pequeño grupo de soldados.",
+      "answer": "Piquete"
+    },
+    {
+      "text": "Empieza con Q. Reunión acordada.",
+      "answer": "Quedada"
+    },
+    {
+      "text": "Empieza con Q. Permanecer en un lugar.",
+      "answer": "Quedarse"
+    },
+    {
+      "text": "Empieza con Q. Expresar con la voz el dolor o el disgusto.",
+      "answer": "Quejarse"
+    },
+    {
+      "text": "Empieza con Q. Destruir con fuego.",
+      "answer": "Quemar"
+    },
+    {
+      "text": "Empieza con Q. Sentir afecto o deseo por alguien o algo.",
+      "answer": "Querer"
+    },
+    {
+      "text": "Empieza con Q. Persona que fabrica o vende queso.",
+      "answer": "Quesero"
+    },
+    {
+      "text": "Empieza con Q. Parte de una puerta donde se asegura el gozne.",
+      "answer": "Quicio"
+    },
+    {
+      "text": "Empieza con Q. Túnica japonesa de mangas anchas.",
+      "answer": "Quimono"
+    },
+    {
+      "text": "Empieza con Q. Número que resulta de sumar diez y cinco.",
+      "answer": "Quince"
+    },
+    {
+      "text": "Empieza con Q. Persona de quince años.",
+      "answer": "Quinceañero"
+    },
+    {
+      "text": "Empieza con Q. Que sucede cada quince días.",
+      "answer": "Quincenal"
+    },
+    {
+      "text": "Empieza con Q. Cinco veces cien.",
+      "answer": "Quinientos"
+    },
+    {
+      "text": "Empieza con Q. Cereal andino de granos pequeños.",
+      "answer": "Quinua"
+    },
+    {
+      "text": "Empieza con Q. Persona que atiende un quiosco.",
+      "answer": "Quiosquero"
+    },
+    {
+      "text": "Empieza con Q. Relativa a la cirugía.",
+      "answer": "Quirúrgica"
+    },
+    {
+      "text": "Empieza con Q. Adverbio que expresa duda.",
+      "answer": "Quizá"
+    },
+    {
+      "text": "Empieza con Q. Adverbio de duda.",
+      "answer": "Quizás"
+    },
+    {
+      "text": "Contiene la Q. Pieza del ajedrez, la torre.",
+      "answer": "Roque"
+    },
+    {
+      "text": "Contiene la Q. Acción de tocar.",
+      "answer": "Toque"
+    },
+    {
+      "text": "Contiene la Q. Instrumento para comprimir una herida y detener la hemorragia.",
+      "answer": "Torniquete"
+    },
+    {
+      "text": "Contiene la Q. Calma, sosiego.",
+      "answer": "Tranquilidad"
+    },
+    {
+      "text": "Contiene la Q. Poner calma.",
+      "answer": "Tranquilizar"
     }
   ],
   "R": [
@@ -11091,6 +16103,338 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con R. Ladrón de poca monta.",
       "answer": "Ratero"
+    },
+    {
+      "text": "Empieza con R. Maestro y jefe espiritual de una comunidad judía.",
+      "answer": "Rabino"
+    },
+    {
+      "text": "Empieza con R. Que tiene rabia.",
+      "answer": "Rabioso"
+    },
+    {
+      "text": "Empieza con R. Conjunto de frutos unidos a un mismo tallo.",
+      "answer": "Racimo"
+    },
+    {
+      "text": "Empieza con R. Porción de comida.",
+      "answer": "Ración"
+    },
+    {
+      "text": "Empieza con R. Repartir en porciones limitadas.",
+      "answer": "Racionar"
+    },
+    {
+      "text": "Empieza con R. Aparato para calentar una habitación.",
+      "answer": "Radiador"
+    },
+    {
+      "text": "Empieza con R. Que brilla o resplandece.",
+      "answer": "Radiante"
+    },
+    {
+      "text": "Empieza con R. Extremo.",
+      "answer": "Radical"
+    },
+    {
+      "text": "Empieza con R. Base de hormigón sobre la que se levanta una casa.",
+      "answer": "Radier"
+    },
+    {
+      "text": "Empieza con R. Imagen del interior del cuerpo obtenida con rayos X.",
+      "answer": "Radiografía"
+    },
+    {
+      "text": "Empieza con R. Cobertizo hecho con ramas.",
+      "answer": "Ramada"
+    },
+    {
+      "text": "Empieza con R. Plano inclinado para subir o bajar.",
+      "answer": "Rampa"
+    },
+    {
+      "text": "Empieza con R. Granja donde se crían caballos y ganado.",
+      "answer": "Rancho"
+    },
+    {
+      "text": "Empieza con R. Dicho de un alimento, que tiene sabor fuerte por el paso del tiempo.",
+      "answer": "Rancio"
+    },
+    {
+      "text": "Empieza con R. Que se mueve a gran velocidad.",
+      "answer": "Rápido"
+    },
+    {
+      "text": "Empieza con R. Acción de llevarse por fuerza a una persona.",
+      "answer": "Rapto"
+    },
+    {
+      "text": "Empieza con R. Línea o trazo característico.",
+      "answer": "Rasgo"
+    },
+    {
+      "text": "Empieza con R. Aprobar o confirmar actos o dichos.",
+      "answer": "Ratificar"
+    },
+    {
+      "text": "Empieza con R. Forma de ver las cosas tal como son.",
+      "answer": "Realismo"
+    },
+    {
+      "text": "Empieza con R. Reducción del precio.",
+      "answer": "Rebaja"
+    },
+    {
+      "text": "Empieza con R. Refutar con argumentos lo que otro dice.",
+      "answer": "Rebatir"
+    },
+    {
+      "text": "Empieza con R. Que se niega a obedecer.",
+      "answer": "Rebelde"
+    },
+    {
+      "text": "Empieza con R. Bote que da un cuerpo después de chocar contra algo.",
+      "answer": "Rebote"
+    },
+    {
+      "text": "Empieza con R. Honestidad o cautela en la conducta.",
+      "answer": "Recato"
+    },
+    {
+      "text": "Empieza con R. Cobrar o reunir dinero.",
+      "answer": "Recaudar"
+    },
+    {
+      "text": "Empieza con R. Desconfiar de algo.",
+      "answer": "Recelar"
+    },
+    {
+      "text": "Empieza con R. Desconfianza que se tiene de alguien.",
+      "answer": "Recelo"
+    },
+    {
+      "text": "Empieza con R. Lugar donde se atiende a los clientes de un hotel.",
+      "answer": "Recepción"
+    },
+    {
+      "text": "Empieza con R. Proceso de volver a usar materiales.",
+      "answer": "Reciclaje"
+    },
+    {
+      "text": "Empieza con R. Espacio comprendido dentro de ciertos límites.",
+      "answer": "Recinto"
+    },
+    {
+      "text": "Empieza con R. Voz con que se llama a alguien; cosa que atrae.",
+      "answer": "Reclamo"
+    },
+    {
+      "text": "Empieza con R. Premio por algún servicio.",
+      "answer": "Recompensa"
+    },
+    {
+      "text": "Empieza con R. Volver a las amistades o a la concordia.",
+      "answer": "Reconciliar"
+    },
+    {
+      "text": "Empieza con R. Juntar en compendio diversas cosas.",
+      "answer": "Recopilar"
+    },
+    {
+      "text": "Empieza con R. Figura de cuatro lados con ángulos rectos.",
+      "answer": "Rectángulo"
+    },
+    {
+      "text": "Empieza con R. Honradez en la conducta.",
+      "answer": "Rectitud"
+    },
+    {
+      "text": "Empieza con R. Persona que dirige una universidad o colegio.",
+      "answer": "Rector"
+    },
+    {
+      "text": "Empieza con R. Acción de poner por escrito algo; conjunto de redactores de un medio.",
+      "answer": "Redacción"
+    },
+    {
+      "text": "Empieza con R. Rescatar a alguien de una situación penosa.",
+      "answer": "Redimir"
+    },
+    {
+      "text": "Empieza con R. Electrodoméstico que conserva alimentos fríos.",
+      "answer": "Refrigerador"
+    },
+    {
+      "text": "Empieza con R. Sistema político o conjunto de normas.",
+      "answer": "Régimen"
+    },
+    {
+      "text": "Empieza con R. Vuelta al punto de partida.",
+      "answer": "Regreso"
+    },
+    {
+      "text": "Empieza con R. Restituir a alguien o algo a su antiguo estado.",
+      "answer": "Rehabilitar"
+    },
+    {
+      "text": "Empieza con R. Evitar algo con cuidado.",
+      "answer": "Rehuir"
+    },
+    {
+      "text": "Empieza con R. Tiempo en que gobierna un rey.",
+      "answer": "Reinado"
+    },
+    {
+      "text": "Empieza con R. Sustitución de una persona por otra en una tarea.",
+      "answer": "Relevo"
+    },
+    {
+      "text": "Empieza con R. Desigualdad en la superficie de algo.",
+      "answer": "Relieve"
+    },
+    {
+      "text": "Empieza con R. Nueva versión de una película ya realizada.",
+      "answer": "Remake"
+    },
+    {
+      "text": "Empieza con R. Detención de la corriente del agua.",
+      "answer": "Remanso"
+    },
+    {
+      "text": "Empieza con R. Final de algo; última oferta en una subasta.",
+      "answer": "Remate"
+    },
+    {
+      "text": "Empieza con R. Medio para reparar un daño.",
+      "answer": "Remedio"
+    },
+    {
+      "text": "Empieza con R. Persona que envía una carta.",
+      "answer": "Remitente"
+    },
+    {
+      "text": "Empieza con R. Abertura larga y estrecha.",
+      "answer": "Rendija"
+    },
+    {
+      "text": "Empieza con R. Fama de una persona.",
+      "answer": "Renombre"
+    },
+    {
+      "text": "Empieza con R. Dejación voluntaria de algo.",
+      "answer": "Renuncia"
+    },
+    {
+      "text": "Empieza con R. Persona acusada de un delito.",
+      "answer": "Reo"
+    },
+    {
+      "text": "Empieza con R. Conjunto de actores de una película u obra.",
+      "answer": "Reparto"
+    },
+    {
+      "text": "Empieza con R. Conjunto de obras que un artista tiene preparadas.",
+      "answer": "Repertorio"
+    },
+    {
+      "text": "Empieza con R. Trabajo periodístico de investigación sobre un tema.",
+      "answer": "Reportaje"
+    },
+    {
+      "text": "Empieza con R. Periodista que busca noticias.",
+      "answer": "Reportero"
+    },
+    {
+      "text": "Empieza con R. Arte de hacer dulces y pasteles.",
+      "answer": "Repostería"
+    },
+    {
+      "text": "Empieza con R. Daño que se causa a alguien en venganza.",
+      "answer": "Represalia"
+    },
+    {
+      "text": "Empieza con R. Sabor desagradable que deja algo; vicio.",
+      "answer": "Resabio"
+    },
+    {
+      "text": "Empieza con R. Dinero que se exige para liberar a un secuestrado.",
+      "answer": "Rescate"
+    },
+    {
+      "text": "Empieza con R. Acción de guardar algo para después.",
+      "answer": "Reserva"
+    },
+    {
+      "text": "Empieza con R. Garantía que se da por escrito de una operación.",
+      "answer": "Resguardo"
+    },
+    {
+      "text": "Empieza con R. Casa donde se vive.",
+      "answer": "Residencia"
+    },
+    {
+      "text": "Empieza con R. Parte de un asiento donde se apoya la espalda.",
+      "answer": "Respaldo"
+    },
+    {
+      "text": "Empieza con R. Digno de respeto; dicho del público de un espectáculo.",
+      "answer": "Respetable"
+    },
+    {
+      "text": "Empieza con R. Obra de arquitectura o pintura que cubre el altar.",
+      "answer": "Retablo"
+    },
+    {
+      "text": "Empieza con R. Parte de un ejército que va detrás.",
+      "answer": "Retaguardia"
+    },
+    {
+      "text": "Empieza con R. Serie de cosas que están, suceden o se mencionan por su orden.",
+      "answer": "Retahíla"
+    },
+    {
+      "text": "Empieza con R. Lugar apartado donde se vive tranquilamente.",
+      "answer": "Retiro"
+    },
+    {
+      "text": "Empieza con R. Última mano que se da a una obra para perfeccionarla.",
+      "answer": "Retoque"
+    },
+    {
+      "text": "Empieza con R. Exposición de la obra pasada de un artista.",
+      "answer": "Retrospectiva"
+    },
+    {
+      "text": "Empieza con R. Acción de juntar personas.",
+      "answer": "Reunión"
+    },
+    {
+      "text": "Empieza con R. Parte opuesta al frente de una moneda o medalla.",
+      "answer": "Reverso"
+    },
+    {
+      "text": "Empieza con R. Examen de algo.",
+      "answer": "Revisión"
+    },
+    {
+      "text": "Empieza con R. Fuerza y resistencia.",
+      "answer": "Robustez"
+    },
+    {
+      "text": "Empieza con R. Fiesta en que se montan caballos y vacas.",
+      "answer": "Rodeo"
+    },
+    {
+      "text": "Empieza con R. Armario para guardar ropa.",
+      "answer": "Ropero"
+    },
+    {
+      "text": "Empieza con R. Plaza circular donde confluyen calles.",
+      "answer": "Rotonda"
+    },
+    {
+      "text": "Empieza con R. Vivienda tradicional mapuche.",
+      "answer": "Ruca"
     }
   ],
   "S": [
@@ -11577,6 +16921,330 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con S. Polerón deportivo de algodón.",
       "answer": "Sudadera"
+    },
+    {
+      "text": "Empieza con S. Dañar de modo intencionado un servicio o un proceso.",
+      "answer": "Sabotear"
+    },
+    {
+      "text": "Empieza con S. Satisfacer el hambre o el deseo.",
+      "answer": "Saciar"
+    },
+    {
+      "text": "Empieza con S. Mover violentamente algo.",
+      "answer": "Sacudir"
+    },
+    {
+      "text": "Empieza con S. Cantidad de dinero que recibe un trabajador.",
+      "answer": "Salario"
+    },
+    {
+      "text": "Empieza con S. Líquido que segregan las glándulas de la boca.",
+      "answer": "Saliva"
+    },
+    {
+      "text": "Empieza con S. Excepción.",
+      "answer": "Salvedad"
+    },
+    {
+      "text": "Empieza con S. Establecimiento médico para enfermos.",
+      "answer": "Sanatorio"
+    },
+    {
+      "text": "Empieza con S. Pena que una ley establece para quien la infringe.",
+      "answer": "Sanción"
+    },
+    {
+      "text": "Empieza con S. Local donde se venden sándwiches.",
+      "answer": "Sanguchería"
+    },
+    {
+      "text": "Empieza con S. Gusano que chupa sangre.",
+      "answer": "Sanguijuela"
+    },
+    {
+      "text": "Empieza con S. Relativo a la salud.",
+      "answer": "Sanitario"
+    },
+    {
+      "text": "Empieza con S. Templo en que se venera una imagen.",
+      "answer": "Santuario"
+    },
+    {
+      "text": "Empieza con S. Que usa sarcasmo.",
+      "answer": "Sarcástico"
+    },
+    {
+      "text": "Empieza con S. Enfermedad contagiosa de la piel causada por un ácaro.",
+      "answer": "Sarna"
+    },
+    {
+      "text": "Empieza con S. Erupción cutánea leve.",
+      "answer": "Sarpullido"
+    },
+    {
+      "text": "Empieza con S. Taller donde se confeccionan trajes.",
+      "answer": "Sastrería"
+    },
+    {
+      "text": "Empieza con S. Gusto o placer por algo cumplido.",
+      "answer": "Satisfacción"
+    },
+    {
+      "text": "Empieza con S. Grasa sólida de animales.",
+      "answer": "Sebo"
+    },
+    {
+      "text": "Empieza con S. Serie de escenas que forman una unidad en una película.",
+      "answer": "Secuencia"
+    },
+    {
+      "text": "Empieza con S. Enseñanza posterior a la primaria.",
+      "answer": "Secundaria"
+    },
+    {
+      "text": "Empieza con S. Contrato que cubre un riesgo.",
+      "answer": "Seguro"
+    },
+    {
+      "text": "Empieza con S. Escogido.",
+      "answer": "Selecto"
+    },
+    {
+      "text": "Empieza con S. Centro de formación de sacerdotes.",
+      "answer": "Seminario"
+    },
+    {
+      "text": "Empieza con S. Falta de adornos o complicaciones.",
+      "answer": "Sencillez"
+    },
+    {
+      "text": "Empieza con S. Cualidad de actuar con buen juicio.",
+      "answer": "Sensatez"
+    },
+    {
+      "text": "Empieza con S. Que siente con facilidad.",
+      "answer": "Sensible"
+    },
+    {
+      "text": "Empieza con S. Resolución de un juez o tribunal.",
+      "answer": "Sentencia"
+    },
+    {
+      "text": "Empieza con S. Conjunto de señales de tránsito.",
+      "answer": "Señalización"
+    },
+    {
+      "text": "Empieza con S. Entierro de un cadáver.",
+      "answer": "Sepelio"
+    },
+    {
+      "text": "Empieza con S. Lugar donde se entierra un cadáver.",
+      "answer": "Sepultura"
+    },
+    {
+      "text": "Empieza con S. Tira de papel enrollado que se tira en las fiestas.",
+      "answer": "Serpentina"
+    },
+    {
+      "text": "Empieza con S. Estación de servicio donde se vende combustible.",
+      "answer": "Servicentro"
+    },
+    {
+      "text": "Empieza con S. Cada una de las reuniones de un consejo; función de cine.",
+      "answer": "Sesión"
+    },
+    {
+      "text": "Empieza con S. Plató; escenario de rodaje.",
+      "answer": "Set"
+    },
+    {
+      "text": "Empieza con S. Bebida alcohólica hecha con el jugo de la manzana.",
+      "answer": "Sidra"
+    },
+    {
+      "text": "Empieza con S. Ejercicio que imita una situación de peligro.",
+      "answer": "Simulacro"
+    },
+    {
+      "text": "Empieza con S. Asociación de trabajadores para defender sus intereses.",
+      "answer": "Sindicato"
+    },
+    {
+      "text": "Empieza con S. Aciago.",
+      "answer": "Siniestro"
+    },
+    {
+      "text": "Empieza con S. Persona que comete actos ilegales en provecho propio.",
+      "answer": "Sinvergüenza"
+    },
+    {
+      "text": "Empieza con S. Mujer que se dedica a servir.",
+      "answer": "Sirvienta"
+    },
+    {
+      "text": "Empieza con S. Terremoto.",
+      "answer": "Sismo"
+    },
+    {
+      "text": "Empieza con S. Cercar una plaza para rendirla.",
+      "answer": "Sitiar"
+    },
+    {
+      "text": "Empieza con S. Persona que ejerce la autoridad suprema.",
+      "answer": "Soberano"
+    },
+    {
+      "text": "Empieza con S. Cobertor de la cama.",
+      "answer": "Sobrecama"
+    },
+    {
+      "text": "Empieza con S. Tiempo que se está a la mesa después de comer.",
+      "answer": "Sobremesa"
+    },
+    {
+      "text": "Empieza con S. Moderado.",
+      "answer": "Sobrio"
+    },
+    {
+      "text": "Empieza con S. Ayuda en una situación de peligro.",
+      "answer": "Socorro"
+    },
+    {
+      "text": "Empieza con S. Elegante y refinado; muy complejo.",
+      "answer": "Sofisticado"
+    },
+    {
+      "text": "Empieza con S. Parte de la chaqueta que se dobla hacia fuera.",
+      "answer": "Solapa"
+    },
+    {
+      "text": "Empieza con S. Persona que suelda metales.",
+      "answer": "Soldador"
+    },
+    {
+      "text": "Empieza con S. Carencia de compañía.",
+      "answer": "Soledad"
+    },
+    {
+      "text": "Empieza con S. Cualidad de lo que se celebra con pompa.",
+      "answer": "Solemnidad"
+    },
+    {
+      "text": "Empieza con S. Gemido con llanto.",
+      "answer": "Sollozo"
+    },
+    {
+      "text": "Empieza con S. Persona que no se ha casado.",
+      "answer": "Soltero"
+    },
+    {
+      "text": "Empieza con S. Quitasol.",
+      "answer": "Sombrilla"
+    },
+    {
+      "text": "Empieza con S. Composición poética de catorce versos.",
+      "answer": "Soneto"
+    },
+    {
+      "text": "Empieza con S. Fritura de masa de zapallo.",
+      "answer": "Sopaipilla"
+    },
+    {
+      "text": "Empieza con S. Despedir aire por la boca.",
+      "answer": "Soplar"
+    },
+    {
+      "text": "Empieza con S. Sucio, miserable.",
+      "answer": "Sórdido"
+    },
+    {
+      "text": "Empieza con S. Hechizo.",
+      "answer": "Sortilegio"
+    },
+    {
+      "text": "Empieza con S. Quietud, tranquilidad.",
+      "answer": "Sosiego"
+    },
+    {
+      "text": "Empieza con S. Evitar una dificultad.",
+      "answer": "Soslayar"
+    },
+    {
+      "text": "Empieza con S. Vestidura negra que usan los eclesiásticos.",
+      "answer": "Sotana"
+    },
+    {
+      "text": "Empieza con S. Serie derivada de otra anterior.",
+      "answer": "Spin-off"
+    },
+    {
+      "text": "Empieza con S. Pendiente hacia arriba.",
+      "answer": "Subida"
+    },
+    {
+      "text": "Empieza con S. Que se hace a escondidas.",
+      "answer": "Subrepticio"
+    },
+    {
+      "text": "Empieza con S. Ayuda económica oficial.",
+      "answer": "Subsidio"
+    },
+    {
+      "text": "Empieza con S. Que está debajo de la tierra.",
+      "answer": "Subterráneo"
+    },
+    {
+      "text": "Empieza con S. Cosa que ocurre, especialmente si es importante.",
+      "answer": "Suceso"
+    },
+    {
+      "text": "Empieza con S. Breve, conciso.",
+      "answer": "Sucinto"
+    },
+    {
+      "text": "Empieza con S. Establecimiento que depende de otro principal.",
+      "answer": "Sucursal"
+    },
+    {
+      "text": "Empieza con S. Dinero que recibe un trabajador.",
+      "answer": "Sueldo"
+    },
+    {
+      "text": "Empieza con S. Voto para elegir a alguien.",
+      "answer": "Sufragio"
+    },
+    {
+      "text": "Empieza con S. Resumen breve; fase previa de un juicio.",
+      "answer": "Sumario"
+    },
+    {
+      "text": "Empieza con S. Acción de sobrevivir.",
+      "answer": "Supervivencia"
+    },
+    {
+      "text": "Empieza con S. Vendedor ambulante de diarios y revistas.",
+      "answer": "Suplementero"
+    },
+    {
+      "text": "Empieza con S. Ruego humilde.",
+      "answer": "Súplica"
+    },
+    {
+      "text": "Empieza con S. Hendidura que hace el arado en la tierra.",
+      "answer": "Surco"
+    },
+    {
+      "text": "Empieza con S. Aparato que sirve para repostar combustible.",
+      "answer": "Surtidor"
+    },
+    {
+      "text": "Empieza con S. Tensión en el espectador que espera el desenlace de una trama.",
+      "answer": "Suspense"
+    },
+    {
+      "text": "Empieza con S. Materia de que están hechas las cosas.",
+      "answer": "Sustancia"
     }
   ],
   "T": [
@@ -12063,6 +17731,362 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con T. Pequeño mamífero ciego que excava túneles.",
       "answer": "Topo"
+    },
+    {
+      "text": "Empieza con T. Dueño de una taberna.",
+      "answer": "Tabernero"
+    },
+    {
+      "text": "Empieza con T. Superficie plana de juegos o instrumentos.",
+      "answer": "Tablero"
+    },
+    {
+      "text": "Empieza con T. Tabla gruesa; lugar donde se colocan anuncios.",
+      "answer": "Tablón"
+    },
+    {
+      "text": "Empieza con T. Borrar lo escrito con un trazo.",
+      "answer": "Tachar"
+    },
+    {
+      "text": "Empieza con T. Herramienta para hacer agujeros.",
+      "answer": "Taladro"
+    },
+    {
+      "text": "Empieza con T. Lecho conyugal.",
+      "answer": "Tálamo"
+    },
+    {
+      "text": "Empieza con T. Modo o manera de hacer una cosa.",
+      "answer": "Talante"
+    },
+    {
+      "text": "Empieza con T. Cortar árboles por el pie.",
+      "answer": "Talar"
+    },
+    {
+      "text": "Empieza con T. Lugar donde se realiza un trabajo manual.",
+      "answer": "Taller"
+    },
+    {
+      "text": "Empieza con T. Cedazo muy tupido.",
+      "answer": "Tamiz"
+    },
+    {
+      "text": "Empieza con T. Que se puede tocar.",
+      "answer": "Tangible"
+    },
+    {
+      "text": "Empieza con T. Paño que se cuelga de las paredes como adorno.",
+      "answer": "Tapiz"
+    },
+    {
+      "text": "Empieza con T. Que llega tarde.",
+      "answer": "Tardío"
+    },
+    {
+      "text": "Empieza con T. Precio fijado por un servicio.",
+      "answer": "Tarifa"
+    },
+    {
+      "text": "Empieza con T. Plataforma de madera elevada.",
+      "answer": "Tarima"
+    },
+    {
+      "text": "Empieza con T. Vasija cilíndrica de barro o cristal.",
+      "answer": "Tarro"
+    },
+    {
+      "text": "Empieza con T. Pedazo de madera; persona torpe.",
+      "answer": "Tarugo"
+    },
+    {
+      "text": "Empieza con T. Poner precio a algo.",
+      "answer": "Tasar"
+    },
+    {
+      "text": "Empieza con T. Taberna.",
+      "answer": "Tasca"
+    },
+    {
+      "text": "Empieza con T. Aparato que mide la distancia y el precio de un trayecto en taxi.",
+      "answer": "Taxímetro"
+    },
+    {
+      "text": "Empieza con T. Conjunto de conocimientos técnicos.",
+      "answer": "Tecnología"
+    },
+    {
+      "text": "Empieza con T. Mujer que teje.",
+      "answer": "Tejedora"
+    },
+    {
+      "text": "Empieza con T. Programa informativo de televisión.",
+      "answer": "Telediario"
+    },
+    {
+      "text": "Empieza con T. Película hecha para ser emitida por televisión.",
+      "answer": "Telefilme"
+    },
+    {
+      "text": "Empieza con T. Serie de televisión.",
+      "answer": "Teleserie"
+    },
+    {
+      "text": "Empieza con T. Perturbación violenta de la atmósfera.",
+      "answer": "Tempestad"
+    },
+    {
+      "text": "Empieza con T. Trabajador que se contrata solo en una temporada.",
+      "answer": "Temporero"
+    },
+    {
+      "text": "Empieza con T. Perseverancia.",
+      "answer": "Tenacidad"
+    },
+    {
+      "text": "Empieza con T. Lugar donde se tiende la ropa.",
+      "answer": "Tendedero"
+    },
+    {
+      "text": "Empieza con T. Con tensión.",
+      "answer": "Tenso"
+    },
+    {
+      "text": "Empieza con T. Apéndice móvil de algunos animales, como el pulpo.",
+      "answer": "Tentáculo"
+    },
+    {
+      "text": "Empieza con T. Instigar a alguien a hacer algo; palpar.",
+      "answer": "Tentar"
+    },
+    {
+      "text": "Empieza con T. Refrigerio ligero.",
+      "answer": "Tentempié"
+    },
+    {
+      "text": "Empieza con T. Gobierno ejercido por una autoridad religiosa.",
+      "answer": "Teocracia"
+    },
+    {
+      "text": "Empieza con T. Proposición que puede ser demostrada.",
+      "answer": "Teorema"
+    },
+    {
+      "text": "Empieza con T. Tratamiento de una enfermedad.",
+      "answer": "Terapia"
+    },
+    {
+      "text": "Empieza con T. Tela con pelo muy corto y suave.",
+      "answer": "Terciopelo"
+    },
+    {
+      "text": "Empieza con T. Lugar donde acaba una línea de transporte.",
+      "answer": "Terminal"
+    },
+    {
+      "text": "Empieza con T. Recipiente que mantiene la temperatura.",
+      "answer": "Termo"
+    },
+    {
+      "text": "Empieza con T. Espacio abierto de un edificio.",
+      "answer": "Terraza"
+    },
+    {
+      "text": "Empieza con T. Sacudida de la corteza terrestre.",
+      "answer": "Terremoto"
+    },
+    {
+      "text": "Empieza con T. Reunión de personas para conversar.",
+      "answer": "Tertulia"
+    },
+    {
+      "text": "Empieza con T. Terco.",
+      "answer": "Testarudo"
+    },
+    {
+      "text": "Empieza con T. Persona que presencia un hecho y puede declararlo.",
+      "answer": "Testigo"
+    },
+    {
+      "text": "Empieza con T. Instrumento para cortar.",
+      "answer": "Tijeras"
+    },
+    {
+      "text": "Empieza con T. Persona que gobierna el timón.",
+      "answer": "Timonel"
+    },
+    {
+      "text": "Empieza con T. Cobertizo; enredo o confusión.",
+      "answer": "Tinglado"
+    },
+    {
+      "text": "Empieza con T. Establecimiento donde se tiñe y limpia ropa.",
+      "answer": "Tintorería"
+    },
+    {
+      "text": "Empieza con T. Arte de imprimir con tipos.",
+      "answer": "Tipografía"
+    },
+    {
+      "text": "Empieza con T. Rizo de pelo en espiral.",
+      "answer": "Tirabuzón"
+    },
+    {
+      "text": "Empieza con T. Gobierno ejercido sin leyes.",
+      "answer": "Tiranía"
+    },
+    {
+      "text": "Empieza con T. Antipatía o manía hacia alguien.",
+      "answer": "Tirria"
+    },
+    {
+      "text": "Empieza con T. Encabezamiento de una noticia.",
+      "answer": "Titular"
+    },
+    {
+      "text": "Empieza con T. Prenda romana exterior de lana.",
+      "answer": "Toga"
+    },
+    {
+      "text": "Empieza con T. Cubierta de lona para dar sombra.",
+      "answer": "Toldo"
+    },
+    {
+      "text": "Empieza con T. Respeto a las ideas ajenas.",
+      "answer": "Tolerancia"
+    },
+    {
+      "text": "Empieza con T. Cada grabación continua de una escena de cine.",
+      "answer": "Toma"
+    },
+    {
+      "text": "Empieza con T. Juego de azar con boletos y premios.",
+      "answer": "Tómbola"
+    },
+    {
+      "text": "Empieza con T. Unidad de peso equivalente a mil kilogramos.",
+      "answer": "Tonelada"
+    },
+    {
+      "text": "Empieza con T. Lugar común; expresión vulgar.",
+      "answer": "Tópico"
+    },
+    {
+      "text": "Empieza con T. Remolino de viento.",
+      "answer": "Torbellino"
+    },
+    {
+      "text": "Empieza con T. Competición deportiva por eliminación.",
+      "answer": "Torneo"
+    },
+    {
+      "text": "Empieza con T. Falta de habilidad.",
+      "answer": "Torpeza"
+    },
+    {
+      "text": "Empieza con T. Abundante como un torrente.",
+      "answer": "Torrencial"
+    },
+    {
+      "text": "Empieza con T. Torre grande para defensa.",
+      "answer": "Torreón"
+    },
+    {
+      "text": "Empieza con T. Pastel grande.",
+      "answer": "Torta"
+    },
+    {
+      "text": "Empieza con T. Aparato para tostar pan.",
+      "answer": "Tostador"
+    },
+    {
+      "text": "Empieza con T. Persona que trabaja.",
+      "answer": "Trabajador"
+    },
+    {
+      "text": "Empieza con T. Que cuesta mucho esfuerzo.",
+      "answer": "Trabajoso"
+    },
+    {
+      "text": "Empieza con T. Embalse o depósito de agua.",
+      "answer": "Tranque"
+    },
+    {
+      "text": "Empieza con T. Cambio de un vehículo a otro.",
+      "answer": "Transbordo"
+    },
+    {
+      "text": "Empieza con T. Persona que pasa por un lugar.",
+      "answer": "Transeúnte"
+    },
+    {
+      "text": "Empieza con T. Aparato circense formado por una barra suspendida de dos cuerdas.",
+      "answer": "Trapecio"
+    },
+    {
+      "text": "Empieza con T. Hecho de pasar la noche sin dormir.",
+      "answer": "Trasnoche"
+    },
+    {
+      "text": "Empieza con T. Tropezón o resbalón.",
+      "answer": "Traspié"
+    },
+    {
+      "text": "Empieza con T. Cambiar el orden de algo.",
+      "answer": "Trastocar"
+    },
+    {
+      "text": "Empieza con T. Acuerdo entre Estados.",
+      "answer": "Tratado"
+    },
+    {
+      "text": "Empieza con T. Viaje, especialmente por mar o aire.",
+      "answer": "Travesía"
+    },
+    {
+      "text": "Empieza con T. Peinado hecho entrelazando mechones de pelo.",
+      "answer": "Trenza"
+    },
+    {
+      "text": "Empieza con T. Plataforma desde la que se habla al público.",
+      "answer": "Tribuna"
+    },
+    {
+      "text": "Empieza con T. Lugar donde se administra justicia.",
+      "answer": "Tribunal"
+    },
+    {
+      "text": "Empieza con T. Conjunto de personas que conducen una embarcación o avión.",
+      "answer": "Tripulación"
+    },
+    {
+      "text": "Empieza con T. Muchedumbre que se mueve con desorden.",
+      "answer": "Tropel"
+    },
+    {
+      "text": "Empieza con T. Habilidad para producir un efecto ilusorio.",
+      "answer": "Truco"
+    },
+    {
+      "text": "Empieza con T. Pieza con rosca interior.",
+      "answer": "Tuerca"
+    },
+    {
+      "text": "Empieza con T. Máquina que transforma la energía de un fluido en movimiento.",
+      "answer": "Turbina"
+    },
+    {
+      "text": "Empieza con T. Agitado, confuso.",
+      "answer": "Turbulento"
+    },
+    {
+      "text": "Empieza con T. Orden en que se hace algo por tandas.",
+      "answer": "Turno"
+    },
+    {
+      "text": "Empieza con T. Persona que ejerce la tutela de un menor.",
+      "answer": "Tutor"
     }
   ],
   "U": [
@@ -12545,6 +18569,106 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con U. Que tiene prisa o necesidad.",
       "answer": "Urgido"
+    },
+    {
+      "text": "Empieza con U. Situar o instalar a alguien o algo en un lugar.",
+      "answer": "Ubicar"
+    },
+    {
+      "text": "Empieza con U. Natural de Ucrania.",
+      "answer": "Ucraniano"
+    },
+    {
+      "text": "Empieza con U. Producir una úlcera.",
+      "answer": "Ulcerar"
+    },
+    {
+      "text": "Empieza con U. Postura política extrema.",
+      "answer": "Ultraderecha"
+    },
+    {
+      "text": "Empieza con U. Más allá de la muerte.",
+      "answer": "Ultratumba"
+    },
+    {
+      "text": "Empieza con U. Que sigue en orden al décimo.",
+      "answer": "Undécimo"
+    },
+    {
+      "text": "Empieza con U. De un solo color.",
+      "answer": "Unicolor"
+    },
+    {
+      "text": "Empieza con U. Que lleva uniforme.",
+      "answer": "Uniformado"
+    },
+    {
+      "text": "Empieza con U. Cualidad de uniforme.",
+      "answer": "Uniformidad"
+    },
+    {
+      "text": "Empieza con U. Dicho de una prenda, válida para hombres y mujeres.",
+      "answer": "Unisex"
+    },
+    {
+      "text": "Empieza con U. Inflamación en la raíz de la uña.",
+      "answer": "Uñero"
+    },
+    {
+      "text": "Empieza con U. Especialista en urbanismo.",
+      "answer": "Urbanista"
+    },
+    {
+      "text": "Empieza con U. Conjunto de hilos que se colocan en el telar.",
+      "answer": "Urdimbre"
+    },
+    {
+      "text": "Empieza con U. Compuesto orgánico que se elimina en la orina.",
+      "answer": "Urea"
+    },
+    {
+      "text": "Empieza con U. Sección de un hospital donde se atiende a los casos graves.",
+      "answer": "Urgencias"
+    },
+    {
+      "text": "Empieza con U. Que urge.",
+      "answer": "Urgente"
+    },
+    {
+      "text": "Empieza con U. Parte de la medicina que estudia el aparato urinario.",
+      "answer": "Urología"
+    },
+    {
+      "text": "Empieza con U. Natural de Uruguay.",
+      "answer": "Uruguayo"
+    },
+    {
+      "text": "Empieza con U. Que se puede usar.",
+      "answer": "Usable"
+    },
+    {
+      "text": "Empieza con U. Quitar a alguien lo que le pertenece con violencia.",
+      "answer": "Usurpar"
+    },
+    {
+      "text": "Empieza con U. Objetos de uso manual.",
+      "answer": "Utensilios"
+    },
+    {
+      "text": "Empieza con U. Objetos necesarios para una actividad.",
+      "answer": "Útiles"
+    },
+    {
+      "text": "Empieza con U. Acción de usar algo.",
+      "answer": "Utilización"
+    },
+    {
+      "text": "Empieza con U. Frutos de la vid.",
+      "answer": "Uvas"
+    },
+    {
+      "text": "Empieza con U. Natural de Uzbekistán.",
+      "answer": "Uzbeko"
     }
   ],
   "V": [
@@ -13147,6 +19271,298 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con V. Cada uno de los huesos de la columna.",
       "answer": "Vértebra"
+    },
+    {
+      "text": "Empieza con V. Cargo sin ocupar.",
+      "answer": "Vacante"
+    },
+    {
+      "text": "Empieza con V. Estar poco firme; dudar.",
+      "answer": "Vacilar"
+    },
+    {
+      "text": "Empieza con V. Sin contenido.",
+      "answer": "Vacío"
+    },
+    {
+      "text": "Empieza con V. Acción de vagar.",
+      "answer": "Vagabundeo"
+    },
+    {
+      "text": "Empieza con V. Andar sin rumbo.",
+      "answer": "Vagar"
+    },
+    {
+      "text": "Empieza con V. Vagón pequeño para transportar materiales.",
+      "answer": "Vagoneta"
+    },
+    {
+      "text": "Empieza con V. Imprecisión.",
+      "answer": "Vaguedad"
+    },
+    {
+      "text": "Empieza con V. Conjunto de platos y vasos de una casa.",
+      "answer": "Vajilla"
+    },
+    {
+      "text": "Empieza con V. Que presume de valiente.",
+      "answer": "Valentón"
+    },
+    {
+      "text": "Empieza con V. Valor o mérito de una persona.",
+      "answer": "Valía"
+    },
+    {
+      "text": "Empieza con V. Cualidad de lo válido.",
+      "answer": "Validez"
+    },
+    {
+      "text": "Empieza con V. Muy valioso.",
+      "answer": "Valiosísimo"
+    },
+    {
+      "text": "Empieza con V. Cerco que se hace para defender un sitio.",
+      "answer": "Vallado"
+    },
+    {
+      "text": "Empieza con V. Dar valor.",
+      "answer": "Valorar"
+    },
+    {
+      "text": "Empieza con V. Relativo a la vanguardia.",
+      "answer": "Vanguardista"
+    },
+    {
+      "text": "Empieza con V. Convertir en vapor.",
+      "answer": "Vaporizar"
+    },
+    {
+      "text": "Empieza con V. Lugar donde se tienen vacas y se vende leche.",
+      "answer": "Vaquería"
+    },
+    {
+      "text": "Empieza con V. Cría de la vaca; coleta.",
+      "answer": "Vaquita"
+    },
+    {
+      "text": "Empieza con V. Diverso.",
+      "answer": "Variopinto"
+    },
+    {
+      "text": "Empieza con V. Hijo o descendiente.",
+      "answer": "Vástago"
+    },
+    {
+      "text": "Empieza con V. Predecir.",
+      "answer": "Vaticinar"
+    },
+    {
+      "text": "Empieza con V. Conjunto de personas que viven en un lugar próximo.",
+      "answer": "Vecindad"
+    },
+    {
+      "text": "Empieza con V. Conjunto de vecinos de una población.",
+      "answer": "Vecindario"
+    },
+    {
+      "text": "Empieza con V. Prohibir algo.",
+      "answer": "Vedar"
+    },
+    {
+      "text": "Empieza con V. Terreno bajo, llano y fértil.",
+      "answer": "Vega"
+    },
+    {
+      "text": "Empieza con V. Conjunto de plantas de un lugar.",
+      "answer": "Vegetación"
+    },
+    {
+      "text": "Empieza con V. Que obra con impulso y pasión.",
+      "answer": "Vehemente"
+    },
+    {
+      "text": "Empieza con V. Cuidar a alguien durante la noche.",
+      "answer": "Velar"
+    },
+    {
+      "text": "Empieza con V. Rapidez de un movimiento.",
+      "answer": "Velocidad"
+    },
+    {
+      "text": "Empieza con V. Corredor de pruebas cortas.",
+      "answer": "Velocista"
+    },
+    {
+      "text": "Empieza con V. Persona que vende.",
+      "answer": "Vendedor"
+    },
+    {
+      "text": "Empieza con V. Que tiene veneno.",
+      "answer": "Venenoso"
+    },
+    {
+      "text": "Empieza con V. Digno de respeto.",
+      "answer": "Venerable"
+    },
+    {
+      "text": "Empieza con V. Dar culto.",
+      "answer": "Venerar"
+    },
+    {
+      "text": "Empieza con V. Que ofrece ventaja.",
+      "answer": "Ventajoso"
+    },
+    {
+      "text": "Empieza con V. Ventana grande.",
+      "answer": "Ventanal"
+    },
+    {
+      "text": "Empieza con V. Cualidad de veraz.",
+      "answer": "Veracidad"
+    },
+    {
+      "text": "Empieza con V. Que dice siempre la verdad.",
+      "answer": "Veraz"
+    },
+    {
+      "text": "Empieza con V. Fiesta popular nocturna.",
+      "answer": "Verbena"
+    },
+    {
+      "text": "Empieza con V. Abundancia de palabras sin contenido.",
+      "answer": "Verborrea"
+    },
+    {
+      "text": "Empieza con V. Fallo pronunciado por un jurado.",
+      "answer": "Veredicto"
+    },
+    {
+      "text": "Empieza con V. Lugar estrecho y áspero por donde es difícil caminar.",
+      "answer": "Vericueto"
+    },
+    {
+      "text": "Empieza con V. Punto donde se unen dos líneas.",
+      "answer": "Vértice"
+    },
+    {
+      "text": "Empieza con V. Declive por donde corre el agua.",
+      "answer": "Vertiente"
+    },
+    {
+      "text": "Empieza con V. Pieza de entrada de un edificio.",
+      "answer": "Vestíbulo"
+    },
+    {
+      "text": "Empieza con V. Conjunto de prendas.",
+      "answer": "Vestimenta"
+    },
+    {
+      "text": "Empieza con V. Impedir con un veto.",
+      "answer": "Vetar"
+    },
+    {
+      "text": "Empieza con V. Camino por donde se circula.",
+      "answer": "Vía"
+    },
+    {
+      "text": "Empieza con V. Puente para el paso de un camino por un valle.",
+      "answer": "Viaducto"
+    },
+    {
+      "text": "Empieza con V. Que tiene vicios.",
+      "answer": "Vicioso"
+    },
+    {
+      "text": "Empieza con V. Sucesión de hechos contrarios.",
+      "answer": "Vicisitud"
+    },
+    {
+      "text": "Empieza con V. Cortometraje musical que acompaña una canción.",
+      "answer": "Videoclip"
+    },
+    {
+      "text": "Empieza con V. Ventana con cristales de colores.",
+      "answer": "Vidriera"
+    },
+    {
+      "text": "Empieza con V. Cualidad de lo que está en vigor.",
+      "answer": "Vigencia"
+    },
+    {
+      "text": "Empieza con V. Persona que vigila algo.",
+      "answer": "Vigilante"
+    },
+    {
+      "text": "Empieza con V. Fuerte.",
+      "answer": "Vigoroso"
+    },
+    {
+      "text": "Empieza con V. Población pequeña; conjunto de casas.",
+      "answer": "Villa"
+    },
+    {
+      "text": "Empieza con V. Canción popular de Navidad.",
+      "answer": "Villancico"
+    },
+    {
+      "text": "Empieza con V. Persona que cultiva viñas.",
+      "answer": "Viñatero"
+    },
+    {
+      "text": "Empieza con V. Persona que toca el violín.",
+      "answer": "Violinista"
+    },
+    {
+      "text": "Empieza con V. Autorización para entrar en un país extranjero.",
+      "answer": "Visado"
+    },
+    {
+      "text": "Empieza con V. Pegajoso.",
+      "answer": "Viscoso"
+    },
+    {
+      "text": "Empieza con V. Aclamación con vítores.",
+      "answer": "Vitoreo"
+    },
+    {
+      "text": "Empieza con V. Eficaz, vigoroso; también, agudo.",
+      "answer": "Vivaz"
+    },
+    {
+      "text": "Empieza con V. Experiencia vivida.",
+      "answer": "Vivencia"
+    },
+    {
+      "text": "Empieza con V. Terreno donde se crían plantas pequeñas.",
+      "answer": "Vivero"
+    },
+    {
+      "text": "Empieza con V. Lugar para habitar.",
+      "answer": "Vivienda"
+    },
+    {
+      "text": "Empieza con V. Conjunto de palabras de una lengua.",
+      "answer": "Vocabulario"
+    },
+    {
+      "text": "Empieza con V. Comedia ligera con canciones.",
+      "answer": "Vodevil"
+    },
+    {
+      "text": "Empieza con V. Cantidad de voltios de un aparato eléctrico.",
+      "answer": "Voltaje"
+    },
+    {
+      "text": "Empieza con V. Condición de voraz.",
+      "answer": "Voracidad"
+    },
+    {
+      "text": "Empieza con V. Acción de volver al punto de partida.",
+      "answer": "Vuelta"
+    },
+    {
+      "text": "Empieza con V. Dañar o transgredir una ley.",
+      "answer": "Vulnerar"
     }
   ],
   "W": [
@@ -13757,6 +20173,18 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con W. Ciudad inglesa cuyo club de fútbol es conocido como los Wolves.",
       "answer": "Wolverhampton"
+    },
+    {
+      "text": "Contiene la W. Natural de Hawái.",
+      "answer": "Hawaiano"
+    },
+    {
+      "text": "Empieza con W. Masa horneada con cuadrículas, típica de Bélgica.",
+      "answer": "Wafle"
+    },
+    {
+      "text": "Empieza con W. Héroe escocés de la película Braveheart.",
+      "answer": "Wallace"
     }
   ],
   "X": [
@@ -14283,6 +20711,182 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Contiene la X. Sustancia capaz de estallar violentamente, como la dinamita.",
       "answer": "Explosivo"
+    },
+    {
+      "text": "Contiene la X. Que usa con la misma habilidad ambas manos.",
+      "answer": "Ambidextro"
+    },
+    {
+      "text": "Contiene la X. Que ayuda; asistente.",
+      "answer": "Auxiliar"
+    },
+    {
+      "text": "Contiene la X. Practicar el boxeo.",
+      "answer": "Boxear"
+    },
+    {
+      "text": "Contiene la X. Constitución física de una persona.",
+      "answer": "Complexión"
+    },
+    {
+      "text": "Contiene la X. Que tiene la curva hacia fuera.",
+      "answer": "Convexo"
+    },
+    {
+      "text": "Contiene la X. Suplicio de morir clavado en una cruz.",
+      "answer": "Crucifixión"
+    },
+    {
+      "text": "Contiene la X. Compuesto con dos átomos de oxígeno.",
+      "answer": "Dióxido"
+    },
+    {
+      "text": "Contiene la X. Dar proporciones excesivas.",
+      "answer": "Exagerar"
+    },
+    {
+      "text": "Contiene la X. Elevar a alguien; excitar.",
+      "answer": "Exaltar"
+    },
+    {
+      "text": "Contiene la X. Inquirir, investigar algo.",
+      "answer": "Examinar"
+    },
+    {
+      "text": "Contiene la X. Cavar en la tierra.",
+      "answer": "Excavar"
+    },
+    {
+      "text": "Contiene la X. Ir más allá de un límite.",
+      "answer": "Exceder"
+    },
+    {
+      "text": "Contiene la X. Superior calidad.",
+      "answer": "Excelencia"
+    },
+    {
+      "text": "Contiene la X. Cosa que se aparta de la regla.",
+      "answer": "Excepción"
+    },
+    {
+      "text": "Contiene la X. Expresión viva de una emoción.",
+      "answer": "Exclamación"
+    },
+    {
+      "text": "Contiene la X. Decir algo con vehemencia.",
+      "answer": "Exclamar"
+    },
+    {
+      "text": "Contiene la X. Único; que excluye.",
+      "answer": "Exclusivo"
+    },
+    {
+      "text": "Contiene la X. Persona que hace excursiones.",
+      "answer": "Excursionista"
+    },
+    {
+      "text": "Contiene la X. Mostrar en público.",
+      "answer": "Exhibir"
+    },
+    {
+      "text": "Contiene la X. Pretensión desmedida.",
+      "answer": "Exigencia"
+    },
+    {
+      "text": "Contiene la X. Ritual para expulsar al demonio.",
+      "answer": "Exorcismo"
+    },
+    {
+      "text": "Contiene la X. Aumento.",
+      "answer": "Expansión"
+    },
+    {
+      "text": "Contiene la X. Probar para comprobar algo.",
+      "answer": "Experimentar"
+    },
+    {
+      "text": "Contiene la X. Que expresa clara y determinadamente algo.",
+      "answer": "Explícito"
+    },
+    {
+      "text": "Contiene la X. Acción de reconocer un lugar.",
+      "answer": "Exploración"
+    },
+    {
+      "text": "Contiene la X. Aprovechamiento de una riqueza.",
+      "answer": "Explotación"
+    },
+    {
+      "text": "Contiene la X. Número que indica la potencia a la que se eleva otro.",
+      "answer": "Exponente"
+    },
+    {
+      "text": "Contiene la X. Venta de productos al extranjero.",
+      "answer": "Exportación"
+    },
+    {
+      "text": "Contiene la X. Manera de decir algo.",
+      "answer": "Expresión"
+    },
+    {
+      "text": "Contiene la X. Extraer el zumo.",
+      "answer": "Exprimir"
+    },
+    {
+      "text": "Contiene la X. Quitar una propiedad por autoridad.",
+      "answer": "Expropiar"
+    },
+    {
+      "text": "Contiene la X. Echar.",
+      "answer": "Expulsar"
+    },
+    {
+      "text": "Contiene la X. Hacer que algo ocupe más espacio.",
+      "answer": "Extender"
+    },
+    {
+      "text": "Contiene la X. Acabar del todo con algo.",
+      "answer": "Exterminar"
+    },
+    {
+      "text": "Contiene la X. Resumen de un escrito.",
+      "answer": "Extracto"
+    },
+    {
+      "text": "Contiene la X. Echar de menos.",
+      "answer": "Extrañar"
+    },
+    {
+      "text": "Contiene la X. Fuera del orden común.",
+      "answer": "Extraordinario"
+    },
+    {
+      "text": "Contiene la X. Perder.",
+      "answer": "Extraviar"
+    },
+    {
+      "text": "Contiene la X. Cada uno de los miembros del cuerpo.",
+      "answer": "Extremidad"
+    },
+    {
+      "text": "Contiene la X. Dar el valor máximo a algo.",
+      "answer": "Maximizar"
+    },
+    {
+      "text": "Contiene la X. Reacción del oxígeno con un metal.",
+      "answer": "Oxidación"
+    },
+    {
+      "text": "Contiene la X. Aflojar la tensión.",
+      "answer": "Relajar"
+    },
+    {
+      "text": "Contiene la X. Arte de disecar animales muertos.",
+      "answer": "Taxidermia"
+    },
+    {
+      "text": "Contiene la X. Cualidad de tóxico.",
+      "answer": "Toxicidad"
     }
   ],
   "Y": [
@@ -14865,6 +21469,78 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con Y. Curandero que receta hierbas medicinales; también, vendedor de yerba mate.",
       "answer": "Yerbatero"
+    },
+    {
+      "text": "Contiene la Y. Situado en la inmediación de algo.",
+      "answer": "Adyacente"
+    },
+    {
+      "text": "Contiene la Y. Interjección que expresa sorpresa o enfado.",
+      "answer": "Caray"
+    },
+    {
+      "text": "Contiene la Y. Embarcación india pequeña, hecha de un tronco.",
+      "answer": "Cayuco"
+    },
+    {
+      "text": "Contiene la Y. Barra de pintura de cera.",
+      "answer": "Crayón"
+    },
+    {
+      "text": "Contiene la Y. Pronombre relativo posesivo.",
+      "answer": "Cuyo"
+    },
+    {
+      "text": "Contiene la Y. Perder el sentido.",
+      "answer": "Desmayar"
+    },
+    {
+      "text": "Contiene la Y. Capataz de una cuadrilla de trabajadores.",
+      "answer": "Mayoral"
+    },
+    {
+      "text": "Contiene la Y. Chiste de payaso.",
+      "answer": "Payasada"
+    },
+    {
+      "text": "Contiene la Y. Que sirve para la playa.",
+      "answer": "Playero"
+    },
+    {
+      "text": "Contiene la Y. Imagen proyectada.",
+      "answer": "Proyección"
+    },
+    {
+      "text": "Contiene la Y. Cuerpo que se lanza con un arma.",
+      "answer": "Proyectil"
+    },
+    {
+      "text": "Contiene la Y. Líneas largas y estrechas.",
+      "answer": "Rayas"
+    },
+    {
+      "text": "Contiene la Y. Fibra textil artificial.",
+      "answer": "Rayón"
+    },
+    {
+      "text": "Contiene la Y. Riña o pelea violenta.",
+      "answer": "Reyerta"
+    },
+    {
+      "text": "Contiene la Y. Trazar una línea bajo una palabra para destacarla.",
+      "answer": "Subrayar"
+    },
+    {
+      "text": "Contiene la Y. Que le pertenece.",
+      "answer": "Suyo"
+    },
+    {
+      "text": "Contiene la Y. Que te pertenece.",
+      "answer": "Tuyo"
+    },
+    {
+      "text": "Contiene la Y. Persona que mira a otras en su intimidad.",
+      "answer": "Voyeur"
     }
   ],
   "Z": [
@@ -15459,6 +22135,210 @@ window.PASAPALABRA_WORDS = {
     {
       "text": "Empieza con Z. Chaqueta de piel con su lana o pelo.",
       "answer": "Zamarra"
+    },
+    {
+      "text": "Contiene la Z. Fortaleza o castillo.",
+      "answer": "Alcázar"
+    },
+    {
+      "text": "Contiene la Z. Subida de precios.",
+      "answer": "Alza"
+    },
+    {
+      "text": "Contiene la Z. Acción de aprender un oficio o saber.",
+      "answer": "Aprendizaje"
+    },
+    {
+      "text": "Contiene la Z. Obispo de una archidiócesis.",
+      "answer": "Arzobispo"
+    },
+    {
+      "text": "Contiene la Z. Sujetar con fuerza.",
+      "answer": "Atenazar"
+    },
+    {
+      "text": "Contiene la Z. Dar permiso.",
+      "answer": "Autorizar"
+    },
+    {
+      "text": "Contiene la Z. Observar con atención.",
+      "answer": "Avizorar"
+    },
+    {
+      "text": "Contiene la Z. Flor del naranjo.",
+      "answer": "Azahar"
+    },
+    {
+      "text": "Contiene la Z. Casualidad.",
+      "answer": "Azar"
+    },
+    {
+      "text": "Contiene la Z. Dar azotes.",
+      "answer": "Azotar"
+    },
+    {
+      "text": "Contiene la Z. Persona terca.",
+      "answer": "Cabezota"
+    },
+    {
+      "text": "Contiene la Z. Parte de la vía por donde circulan vehículos.",
+      "answer": "Calzada"
+    },
+    {
+      "text": "Contiene la Z. Perseguir animales para matarlos.",
+      "answer": "Cazar"
+    },
+    {
+      "text": "Contiene la Z. De color ceniza; mala suerte.",
+      "answer": "Cenizo"
+    },
+    {
+      "text": "Contiene la Z. Herramienta para cortar metal.",
+      "answer": "Cizalla"
+    },
+    {
+      "text": "Contiene la Z. Dar principio.",
+      "answer": "Comenzar"
+    },
+    {
+      "text": "Contiene la Z. Armadura que cubre el pecho y la espalda.",
+      "answer": "Coraza"
+    },
+    {
+      "text": "Contiene la Z. Presentimiento.",
+      "answer": "Corazonada"
+    },
+    {
+      "text": "Contiene la Z. Cualidad de delgado.",
+      "answer": "Delgadez"
+    },
+    {
+      "text": "Contiene la Z. Dar principio a algo.",
+      "answer": "Empezar"
+    },
+    {
+      "text": "Contiene la Z. Proteína que acelera reacciones.",
+      "answer": "Enzima"
+    },
+    {
+      "text": "Contiene la Z. Bosquejo.",
+      "answer": "Esbozo"
+    },
+    {
+      "text": "Contiene la Z. Falta de algo.",
+      "answer": "Escasez"
+    },
+    {
+      "text": "Contiene la Z. Falta de anchura.",
+      "answer": "Estrechez"
+    },
+    {
+      "text": "Contiene la Z. Dureza o crueldad de una fiera.",
+      "answer": "Fiereza"
+    },
+    {
+      "text": "Contiene la Z. Sinceridad.",
+      "answer": "Franqueza"
+    },
+    {
+      "text": "Contiene la Z. Cualidad de grande.",
+      "answer": "Grandeza"
+    },
+    {
+      "text": "Contiene la Z. Acción de lanzar.",
+      "answer": "Lanzamiento"
+    },
+    {
+      "text": "Contiene la Z. Arrojar.",
+      "answer": "Lanzar"
+    },
+    {
+      "text": "Contiene la Z. Pieza de tela que se pone sobre la cama.",
+      "answer": "Lenzuelo"
+    },
+    {
+      "text": "Contiene la Z. Planta cuya infusión es digestiva.",
+      "answer": "Manzanilla"
+    },
+    {
+      "text": "Contiene la Z. Disponer algo ordenadamente.",
+      "answer": "Organizar"
+    },
+    {
+      "text": "Contiene la Z. Casco de ciertos animales.",
+      "answer": "Pezuña"
+    },
+    {
+      "text": "Contiene la Z. Facultad de pensar.",
+      "answer": "Razón"
+    },
+    {
+      "text": "Contiene la Z. Dignidad de rey.",
+      "answer": "Realeza"
+    },
+    {
+      "text": "Contiene la Z. Negativa a aceptar algo.",
+      "answer": "Rechazo"
+    },
+    {
+      "text": "Contiene la Z. Dirigir oraciones.",
+      "answer": "Rezar"
+    },
+    {
+      "text": "Contiene la Z. Formar rizos.",
+      "answer": "Rizar"
+    },
+    {
+      "text": "Contiene la Z. Mechón de pelo enrollado.",
+      "answer": "Rizo"
+    },
+    {
+      "text": "Contiene la Z. Punto de madurez o perfección de algo.",
+      "answer": "Sazón"
+    },
+    {
+      "text": "Contiene la Z. Vasija grande sin asas.",
+      "answer": "Tazón"
+    },
+    {
+      "text": "Contiene la Z. Falta de seguridad al tratar con otros.",
+      "answer": "Timidez"
+    },
+    {
+      "text": "Contiene la Z. Línea que se hace con un lápiz.",
+      "answer": "Trazo"
+    },
+    {
+      "text": "Contiene la Z. Hacer trenzas.",
+      "answer": "Trenzar"
+    },
+    {
+      "text": "Contiene la Z. Dar con los pies en algo.",
+      "answer": "Tropezar"
+    },
+    {
+      "text": "Contiene la Z. Natural de Vizcaya.",
+      "answer": "Vizcaíno"
+    },
+    {
+      "text": "Empieza con Z. Soldado especializado en excavaciones y fortificaciones.",
+      "answer": "Zapador"
+    },
+    {
+      "text": "Empieza con Z. Mover de un lado a otro con violencia.",
+      "answer": "Zarandear"
+    },
+    {
+      "text": "Empieza con Z. Ciencia que estudia a los animales.",
+      "answer": "Zoología"
+    },
+    {
+      "text": "Empieza con Z. Producir un sonido continuo, como el de las abejas.",
+      "answer": "Zumbar"
+    },
+    {
+      "text": "Empieza con Z. Dar golpes.",
+      "answer": "Zurrar"
     }
   ]
 };
